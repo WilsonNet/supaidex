@@ -1,0 +1,1484 @@
+{
+ "batch": "batch-025",
+ "entries": [
+  {
+   "sequence": 1315130,
+   "term": "字",
+   "senses": [
+    {
+     "defs": [
+      "言葉を書き表すために使う、一つ一つの記号。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "君は文字を書くのが上手だね。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ペンや筆の運び方に表れる、その人のくせ。"
+     ],
+     "notes": [],
+     "example_ja": "彼は字がきれいだ。",
+     "example_paraphrases": [
+      "彼の書く文字は整っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "言いにくい言葉を、その最初の音だけで表す言い方。"
+     ],
+     "notes": [
+      "「〜の字」の形で使う。"
+     ],
+     "example_ja": "あの人の「ほ」の字は恋のことだ。",
+     "example_paraphrases": [
+      "あの人の言う「ほ」は恋を指す。"
+     ],
+     "info": [],
+     "xrefs": [
+      "恋を遠回しに言う言葉。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1153930,
+   "term": "安全",
+   "senses": [
+    {
+     "defs": [
+      "事故や危険がない状態。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "自分の身の安全にもっと気を使うべきだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "危ないこと。害を受けるおそれがある状態。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1253060,
+   "term": "芸術",
+   "senses": [
+    {
+     "defs": [
+      "音楽や絵などを使って、美しさや考えを表すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "歌舞伎は昔から続く日本の文化だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1308300,
+   "term": "市場",
+   "senses": [
+    {
+     "defs": [
+      "品物を持ち寄って、売り買いする場所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "羊や馬を、同じ価値の品物と交換できた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1308305,
+   "term": "市場",
+   "senses": [
+    {
+     "defs": [
+      "商品や株などが取引される場所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "数社が、もうけの大きいペットフードの分野に加わろうとしている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "品物を並べて売る場所。"
+     ],
+     "notes": [
+      "ふつうは「いちば」と読む。"
+     ],
+     "example_ja": "市場で魚を買う。",
+     "example_paraphrases": [
+      "店が並ぶ場所で魚を買う。"
+     ],
+     "info": [],
+     "xrefs": [
+      "品物を売る場所。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1308690,
+   "term": "市民",
+   "senses": [
+    {
+     "defs": [
+      "その国の国籍を持ち、国に属する人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "新しい法律が、国民から自由を取り上げた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある市に住んでいる人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "千葉に住み、東京の会社に通っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の社会で、資本家と労働者の間にあると考えられた人々。"
+     ],
+     "notes": [],
+     "example_ja": "市民階級が育つ。",
+     "example_paraphrases": [
+      "中間の暮らしをする人々が増える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1070320,
+   "term": "ステージ",
+   "senses": [
+    {
+     "defs": [
+      "劇や音楽会で、演じる人が立って演技をする所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "歌手が舞台の上で歌を歌った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人前で歌ったり演じたりすること。"
+     ],
+     "notes": [],
+     "example_ja": "彼女のステージはすばらしい。",
+     "example_paraphrases": [
+      "彼女の演技はとてもよい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事が進む途中の、ある段階。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "レム睡眠は夢を見る段階だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事がどの段階まで進んだかを表すこと。"
+     ],
+     "notes": [],
+     "example_ja": "次のステージに進む。",
+     "example_paraphrases": [
+      "次の段階へ進む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2164670,
+   "term": "広島",
+   "senses": [
+    {
+     "defs": [
+      "中国地方にある県と、その県の市。"
+     ],
+     "notes": [
+      "1945年の原爆を指すときは、カタカナで書くことが多い。"
+     ],
+     "example_ja": "広島へ旅行する。",
+     "example_paraphrases": [
+      "中国地方の町へ遊びに行く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1333560,
+   "term": "集める",
+   "senses": [
+    {
+     "defs": [
+      "一つ所に寄せてまとめる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "切手を少しずつ増やすのが楽しみだ。",
+      "小説家は作品のための資料をそろえた。",
+      "教師は講堂に学生を呼び寄せた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "必要な金を、多くの人から出してもらう。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "計画のための金を得るため、外国へ行った。",
+      "難民を助けるための金を募っている。",
+      "教会に渡す寄付を募っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "多くの人の関心や人気を引きつける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "老人は音楽で多くの人を呼び寄せた。",
+      "その試合は多くの観客を引きつけた。",
+      "この番組は今、多くの人に好かれている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1223060,
+   "term": "規定",
+   "senses": [
+    {
+     "defs": [
+      "決まりとして定めること。また、その決まり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この罪には法律で罰が決められている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "溶液の濃さを表す単位。"
+     ],
+     "notes": [],
+     "example_ja": "規定の溶液を作る。",
+     "example_paraphrases": [
+      "決められた濃さの液を作る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "溶液の濃さを表す度合い。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "体操やフィギュアスケートで、決められた演技をすること。"
+     ],
+     "notes": [],
+     "example_ja": "規定の演技を練習する。",
+     "example_paraphrases": [
+      "決められた動きを練習する。"
+     ],
+     "info": [],
+     "xrefs": [
+      "決められた種目の競技。",
+      "決められた内容の演技。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1257540,
+   "term": "建物",
+   "senses": [
+    {
+     "defs": [
+      "家や店など、人が住んだり使ったりするために建てた物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの家が火事になっているようだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1308640,
+   "term": "市内",
+   "senses": [
+    {
+     "defs": [
+      "ある市の区域の中。",
+      "また、その区域の中にあること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "町の中を案内してあげましょう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "市の区域の外。また、その地域。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1138270,
+   "term": "ライブ",
+   "senses": [
+    {
+     "defs": [
+      "放送や音楽などが、その場で直接行われている様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "町のジャズクラブで生の演奏を楽しむ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "観客の前で歌ったり演奏したりすること。"
+     ],
+     "notes": [],
+     "example_ja": "週末にライブに行く。",
+     "example_paraphrases": [
+      "週末に生の演奏を聞きに行く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "音がよく響く様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "この部屋はライブな響きだ。",
+     "example_paraphrases": [
+      "この部屋は音がよく響く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "音の響きが少ない様子。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1282410,
+   "term": "貢献",
+   "senses": [
+    {
+     "defs": [
+      "社会や人の役に立つよう、力を尽くすこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "国への功績が認められ、爵位を受けた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔、弱い国が強い国に差し出すもの。"
+     ],
+     "notes": [],
+     "example_ja": "属国が貢献を納める。",
+     "example_paraphrases": [
+      "従う国が強い国に品を納める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1509430,
+   "term": "別",
+   "senses": [
+    {
+     "defs": [
+      "二つの物の間に違いがあること。"
+     ],
+     "notes": [],
+     "example_ja": "二つの意見に別はない。",
+     "example_paraphrases": [
+      "二つの意見に違いはない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ほかのものと分かれている様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "別の日にチェスをしよう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ほかのものと分けて、除くこと。"
+     ],
+     "notes": [
+      "「別として」の形でよく使う。"
+     ],
+     "example_ja": "費用は別として考える。",
+     "example_paraphrases": [
+      "費用は除いて考える。"
+     ],
+     "info": [],
+     "xrefs": [
+      "それを除いて、それとは分けること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名詞に付き、その基準で分けることを表す言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "本をテーマごとに分けてください。"
+     ],
+     "info": [],
+     "xrefs": [
+      "男女で分けること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1173800,
+   "term": "映像",
+   "senses": [
+    {
+     "defs": [
+      "画面に映し出される絵や姿のこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その画面の絵は、ピントがずれている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動く絵として記録されたもの。"
+     ],
+     "notes": [],
+     "example_ja": "古い映像を見る。",
+     "example_paraphrases": [
+      "昔の動画を見る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "鏡や水面に映る姿のこと。"
+     ],
+     "notes": [],
+     "example_ja": "水面に映像が映る。",
+     "example_paraphrases": [
+      "水の表面に姿が映る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "心の中に浮かぶ絵や情景のこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "音楽を聞くと、よくジャケットの絵が思い浮かぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1214840,
+   "term": "観光",
+   "senses": [
+    {
+     "defs": [
+      "名所や景色を見るために、旅をすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "旅行者を案内する人を頼めますか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1023840,
+   "term": "インド",
+   "senses": [
+    {
+     "defs": [
+      "アジアの南にある国。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "祖父はインドの血を引いていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1055810,
+   "term": "サイト",
+   "senses": [
+    {
+     "defs": [
+      "ある目的のために用意された場所。"
+     ],
+     "notes": [],
+     "example_ja": "新しいサイトを選ぶ。",
+     "example_paraphrases": [
+      "新しい場所を選ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "インターネット上で情報を公開する場所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "客が集まるようなホームページを作りたい。"
+     ],
+     "info": [],
+     "xrefs": [
+      "ホームページと同じ意味。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1416830,
+   "term": "誰",
+   "senses": [
+    {
+     "defs": [
+      "人を指して、その名前を尋ねる言葉。"
+     ],
+     "notes": [
+      "「だあれ」は強く尋ねる言い方。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あそこに立っている女の人はどの人ですか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1356580,
+   "term": "条約",
+   "senses": [
+    {
+     "defs": [
+      "国どうしが取り決めを結び、文書にしたもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ヨーロッパの国々が、新しい安全のための取り決めを考えている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1431110,
+   "term": "直接",
+   "senses": [
+    {
+     "defs": [
+      "間にほかの人や物をはさまず、すぐに働きかける様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "本人にそのまま話してみてはどうか。"
+     ],
+     "info": [],
+     "xrefs": [
+      "間にほかのものをはさむこと。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1358280,
+   "term": "食べる",
+   "senses": [
+    {
+     "defs": [
+      "食物を口に入れ、かんで飲み込む。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "もっと果物を口にしたほうがよい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "収入を得て生活する。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "脚本家として生活していく決心をした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1261190,
+   "term": "原因",
+   "senses": [
+    {
+     "defs": [
+      "物事を起こすもとになる事柄。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "それで事故が起きた理由が分かった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1264670,
+   "term": "限定",
+   "senses": [
+    {
+     "defs": [
+      "範囲や数を決めて、それ以上に広げないこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "切符は決まった数しかなかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1532310,
+   "term": "明らか",
+   "senses": [
+    {
+     "defs": [
+      "少しも疑うところがなく、はっきりしている様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その船が沈んだのは間違いない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "光が強く、明るい様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "夜が明らかになる。",
+     "example_paraphrases": [
+      "夜が終わり、空が明るくなる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1455210,
+   "term": "特定",
+   "senses": [
+    {
+     "defs": [
+      "ほかのものと区別して、それと決まっている様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "特に決まった人を指して言っているのではない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "どれか一つをはっきりと決めること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "鑑識班は今日の火事の原因を突き止めようとしている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1232440,
+   "term": "拠点",
+   "senses": [
+    {
+     "defs": [
+      "活動の中心となる場所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "仕事を失った彼は、家を中心にして仕事を始めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1362640,
+   "term": "深い",
+   "senses": [
+    {
+     "defs": [
+      "穴や川などの底までの距離が長い様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "地震のあと、人々は地面の大きな穴を驚いてのぞいた。",
+      "雪がたくさん積もっていて、歩くのが大変だった。",
+      "湖の底までの長さはどのくらいか。",
+      "どんな理由があっても、その川で泳いではいけない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "底までの距離が短い様子。"
+     ]
+    },
+    {
+     "defs": [
+      "霧や草などがすき間なく集まっている様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ロンドンで濃い霧に出会った。",
+      "霧が濃く、歩いている人の姿を見分けるのが難しかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人とのつながりや関わりが強い様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "俳句は季節と強く結びついている。",
+      "政治は国民の生活と大きく関わっている。",
+      "君はこの問題に大きく関わっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "感情や味などが強く、激しい様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は彼らに強い憎しみを持った。",
+      "恨みは強く残っている。",
+      "彼女の死は国民に大きな悲しみを与えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "考えや意味が簡単には分からないほど、中身の多い様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は人の心を見抜く力が強い。",
+      "彼は幅広い知識を持つ人だ。",
+      "その展覧会に行くと、古代文明をよく理解できる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "眠りがぐっすりと続いている様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はぐっすりと眠り込んだ。",
+      "窓から光が入り、教授はぐっすりした眠りから目を覚ました。",
+      "彼女はぐっすりと眠った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "時刻や季節がかなり進んでいる様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "もう夜が深い時間だ。",
+     "example_paraphrases": [
+      "もう遅い時間になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "色が濃く、暗い感じがする様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "深い青の海が広がる。",
+     "example_paraphrases": [
+      "濃い青の海が広がっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "野球で、本塁から遠い位置にある様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "打球が深い位置へ飛ぶ。",
+     "example_paraphrases": [
+      "ボールが本塁から遠い所へ飛んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1471970,
+   "term": "俳優",
+   "senses": [
+    {
+     "defs": [
+      "舞台や映画で、役を演じる人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は演じる仕事に就くべきだった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "演技をする人。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1181480,
+   "term": "王国",
+   "senses": [
+    {
+     "defs": [
+      "王が治める国。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "味方の軍がその国を攻めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1450690,
+   "term": "頭",
+   "senses": [
+    {
+     "defs": [
+      "牛や馬などの大きな動物を数える言葉。数字の後に付けて使う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "鹿が一匹だけで走っていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1582310,
+   "term": "頭",
+   "senses": [
+    {
+     "defs": [
+      "人や動物の体の一番上にあり、目や耳などが付く部分。"
+     ],
+     "notes": [],
+     "example_ja": "朝から頭が痛い。",
+     "example_paraphrases": [
+      "朝から体の上の部分が痛む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人や動物の体の上部に生える毛。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "アリスは髪に花を付けている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物を考えたり覚えたりする力。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "付き合っている人は優しくて賢く、独身だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "集団のいちばん上に立つ人。"
+     ],
+     "notes": [],
+     "example_ja": "彼はグループの頭だ。",
+     "example_paraphrases": [
+      "彼は集団の一番上の人だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物のいちばん上の部分。"
+     ],
+     "notes": [],
+     "example_ja": "釘の頭をたたく。",
+     "example_paraphrases": [
+      "釘の上の平らな部分をたたく。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある期間の初めの部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "先週の初めに車を盗まれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人数を数えるときの、一人ひとりのこと。"
+     ],
+     "notes": [],
+     "example_ja": "参加者の頭を数える。",
+     "example_paraphrases": [
+      "参加する人の数を数える。"
+     ],
+     "info": [],
+     "xrefs": [
+      "人数や集団の人の数。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "代金の一部として、前もって払う金。"
+     ],
+     "notes": [],
+     "example_ja": "代金の頭を先に払う。",
+     "example_paraphrases": [
+      "代金の一部を前もって払う。"
+     ],
+     "info": [],
+     "xrefs": [
+      "代金の一部として先に払う金。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "漢字の上側にある部分。"
+     ],
+     "notes": [],
+     "example_ja": "「花」という漢字の頭は草かんむりだ。",
+     "example_paraphrases": [
+      "「花」の漢字の上の部分は草かんむりだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "麻雀で、同じ牌を2枚そろえた組。"
+     ],
+     "notes": [],
+     "example_ja": "同じ牌を2枚集めて頭にする。",
+     "example_paraphrases": [
+      "同じ牌2枚をそろえて組にする。"
+     ],
+     "info": [],
+     "xrefs": [
+      "上がり手の中の、同じ牌2枚の組。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2252670,
+   "term": "頭",
+   "senses": [
+    {
+     "defs": [
+      "名詞に付き、その集団の先頭や、物の上の部分を表す言葉。"
+     ],
+     "notes": [
+      "名詞の後に付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "召使いの長が、スミス夫妻が来たと告げた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞の連用形に付き、その動作が始まる瞬間を表す言葉。"
+     ],
+     "notes": [
+      "動詞の連用形の後に付く。"
+     ],
+     "example_ja": "出がしらに転んだ。",
+     "example_paraphrases": [
+      "出発したすぐ後に転んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2252700,
+   "term": "頭",
+   "senses": [
+    {
+     "defs": [
+      "人の体の一番上の部分を、乱暴に言う言葉。"
+     ],
+     "notes": [],
+     "example_ja": "どたまを打った。",
+     "example_paraphrases": [
+      "体の上の部分を打った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2791490,
+   "term": "頭",
+   "senses": [
+    {
+     "defs": [
+      "古い言い方で、体のいちばん上の部分の形。"
+     ],
+     "notes": [],
+     "example_ja": "かぶしの形がよい。",
+     "example_paraphrases": [
+      "体の上の部分の形が整っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2791510,
+   "term": "頭",
+   "senses": [
+    {
+     "defs": [
+      "人や動物の体の一番上にある部分。"
+     ],
+     "notes": [],
+     "example_ja": "こうべを垂れる。",
+     "example_paraphrases": [
+      "体の上の部分を下げる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2843246,
+   "term": "頭",
+   "senses": [
+    {
+     "defs": [
+      "体の一番上にある部分。他の言葉と組み合わせて使う。"
+     ],
+     "notes": [],
+     "example_ja": "頭痛がして休んだ。",
+     "example_paraphrases": [
+      "頭が痛くて休んだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "体の一番上にある部分。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2856438,
+   "term": "頭",
+   "senses": [
+    {
+     "defs": [
+      "古い言い方で、人や動物の体の上の部分。"
+     ],
+     "notes": [],
+     "example_ja": "かぶりを横に振る。",
+     "example_paraphrases": [
+      "体の上の部分を横に動かす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2856439,
+   "term": "頭",
+   "senses": [
+    {
+     "defs": [
+      "丸い形をした、体の一番上の部分。"
+     ],
+     "notes": [],
+     "example_ja": "つむりをなでる。",
+     "example_paraphrases": [
+      "体の上の部分をやさしく触る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2856440,
+   "term": "頭",
+   "senses": [
+    {
+     "defs": [
+      "体の一番上にある部分を指す、短い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "つむを押さえる。",
+     "example_paraphrases": [
+      "体の上の部分を手で押さえる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "体の一番上にある部分。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1277100,
+   "term": "向ける",
+   "senses": [
+    {
+     "defs": [
+      "体や物の先を、ある方向へ動かす。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "強盗は店員に銃の先を合わせた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある場所へ進むようにする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "土曜日の朝、シカゴへ出発する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある目的のために、金や時間を割り当てる。"
+     ],
+     "notes": [],
+     "example_ja": "研究に時間を向ける。",
+     "example_paraphrases": [
+      "研究のために時間を使う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人をある目的のために送り出す。"
+     ],
+     "notes": [],
+     "example_ja": "現場に人を向ける。",
+     "example_paraphrases": [
+      "現場へ人を送る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある目標を目指して取り組む。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "会社は過去より未来のために努力する方針だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

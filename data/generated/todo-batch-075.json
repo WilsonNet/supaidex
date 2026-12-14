@@ -1,0 +1,1590 @@
+{
+ "batch": "batch-075",
+ "entries": [
+  {
+   "sequence": 1403390,
+   "term": "憎い",
+   "senses": [
+    {
+     "defs": [
+      "ひどく嫌で、腹が立つと感じる状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "愛が強ければ強いほど、裏切られたときの恨みも強くなるということ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "見事で、思わず感心してしまう状態だ。"
+     ],
+     "notes": [],
+     "example_ja": "最後の一手が実に憎い。",
+     "example_paraphrases": [
+      "最後の一手がとても見事で感心する、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1218380,
+   "term": "危ない",
+   "senses": [
+    {
+     "defs": [
+      "害を受けたり失敗したりする可能性が高く、気をつける必要がある状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "火はとても危険だ、という意味。",
+      "夜遅くに女の子が一人で歩くのは危険だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "命や物事が失われそうで、大変な状態にある。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の命が失われそうだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "天気や形勢などがはっきりせず、信用できない様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "天気が今にも崩れそうだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "もう少しで大変なことになるところだった様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "もう少しで事故や失敗になるところだった、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "あやしくて、用心したほうがよい様子だ。"
+     ],
+     "notes": [
+      "よく「アブない」と書く。"
+     ],
+     "example_ja": "危ない商売には関わらない。",
+     "example_paraphrases": [
+      "怪しい商売には関係しない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手に注意を促すときに言う言葉。"
+     ],
+     "notes": [],
+     "example_ja": "危ない、足元に気をつけろ。",
+     "example_paraphrases": [
+      "足元に注意するよう、相手に呼びかける言葉。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1488000,
+   "term": "百",
+   "senses": [
+    {
+     "defs": [
+      "10が10個集まった数。100と書く。"
+     ],
+     "notes": [
+      "「陌」と「佰」は法律の文書で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は銀行の口座から100ドルを引き出した、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1602340,
+   "term": "昼ご飯",
+   "senses": [
+    {
+     "defs": [
+      "正午ごろに食べる食事。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "一緒に昼の食事を食べに出かけませんか、と誘う言葉。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1554370,
+   "term": "涼しい",
+   "senses": [
+    {
+     "defs": [
+      "気温が低めで、心地よくさわやかに感じる状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "日がたつにつれて、気温が下がっていく、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "目に見えるものがはっきりしていて、澄んでいる様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "涼しい目をした子どもだ。",
+     "example_paraphrases": [
+      "澄んで、はっきりした目をしている子どもだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "音や声がはっきりしていて、濁りがない様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "涼しい声で歌を歌う。",
+     "example_paraphrases": [
+      "澄んで、はっきりした声で歌う、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "顔や態度に、困った様子や焦りが見えないこと。"
+     ],
+     "notes": [],
+     "example_ja": "涼しい顔をしてうそをつく。",
+     "example_paraphrases": [
+      "平然とした顔でうそをつく、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "何も気にしていない様子。平然とした様子。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "心に汚れがなく、正しく清らかな様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "涼しい心で人に接する。",
+     "example_paraphrases": [
+      "汚れのない清らかな心で人と関わる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1185195,
+   "term": "下手",
+   "senses": [
+    {
+     "defs": [
+      "位置が低いほうの部分や方向のこと。"
+     ],
+     "notes": [],
+     "example_ja": "町の下手のほうへ歩く。",
+     "example_paraphrases": [
+      "町の低いほうの方へ歩く、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "舞台で、客席から見て左手にあたる場所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そこでベスが、客席から見て左手から登場する、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1000050,
+   "term": "仝",
+   "senses": [
+    {
+     "defs": [
+      "上の内容と同じであることを示す記号。"
+     ],
+     "notes": [],
+     "example_ja": "前の項目に仝と記す。",
+     "example_paraphrases": [
+      "前の項目と同じだという印を付ける、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "すぐ上の内容と同じであること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1000580,
+   "term": "あれ",
+   "senses": [
+    {
+     "defs": [
+      "話し手からも聞き手からも離れた物や人を指す言葉。"
+     ],
+     "notes": [
+      "話し手からも聞き手からも遠い物を指す。はっきり名前を言わなくても分かる物にも使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "目の遠くに見えるものが、この町の大通りだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "話し手の近くにある物を指す言葉。",
+      "聞き手の近くにある物を指す言葉。",
+      "三つ以上の中から一つを選ぶときに使う言葉。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分と同じか下の立場の人を指す言葉。"
+     ],
+     "notes": [
+      "自分と同じか、下の立場の人を指すときに使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの人なら絶対に安心だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前に話題になった時点を指す言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そう言えば、あの時から30年以上たったのですね、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話し手からも聞き手からも離れた場所を指す言葉。"
+     ],
+     "notes": [],
+     "example_ja": "あれが目的の場所だ。",
+     "example_paraphrases": [
+      "遠くに見える所が行きたい場所だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "性器を遠回しに言う言葉。主に男性のものを指す。"
+     ],
+     "notes": [
+      "よく「アレ」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "男性器のあたりが痛く、その部分を遠回しに言っている場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "女性の月経を遠回しに言う言葉。"
+     ],
+     "notes": [
+      "よく「アレ」と書く。"
+     ],
+     "example_ja": "あれの日が近いらしい。",
+     "example_paraphrases": [
+      "月経の時期が近いらしい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1012480,
+   "term": "もう",
+   "senses": [
+    {
+     "defs": [
+      "動作や状態がすでに終わっていることを表す。",
+      "否定の言葉と一緒に使い、これ以上続かないことも表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はすでに家に帰った、という意味。",
+      "君はもう子どもではない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "近いうちに何かが起こることを表す言葉。",
+      "まもなくという意味を表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そろそろ家に帰る時刻だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ種類のものをさらに付け加えることを表す言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "片方は背が高く、残りの片方は背が低い、という意味。",
+      "ビールをもう1杯追加してほしい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "いらいらや驚きなどの感情を強めて表す言葉。"
+     ],
+     "notes": [
+      "感情を強めて表すときに使う。いらいらした気持ちを込めることが多い。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "いらいらしながら、何をしているのかと聞く場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "本当に、または非常に強くそうだと感じていることを表す言葉。"
+     ],
+     "notes": [],
+     "example_ja": "もう、本当にありがたい話だ。",
+     "example_paraphrases": [
+      "本当に心からありがたい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1160790,
+   "term": "一",
+   "senses": [
+    {
+     "defs": [
+      "数字の1。単独の数を表すときや、他の語の前に付くときにも使う。"
+     ],
+     "notes": [
+      "「壱」「弌」「壹」は法律の文書で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "それは1万円として計算されている、という意味。",
+      "卵を12個ずつ箱に詰めなさい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "多くのものの中で最もすぐれていることを表す言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これは東京で最もよいインド料理の店だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "順番が最初であることや、最も重要であることを表す言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "津山で最も高い山は滝山だと思っていた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の始まりのこと。"
+     ],
+     "notes": [],
+     "example_ja": "一からやり直したほうがいい。",
+     "example_paraphrases": [
+      "最初からもう一度やり直したほうがよい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名詞の前に付き、1つのものを表す。"
+     ],
+     "notes": [
+      "名詞の前に付ける。"
+     ],
+     "example_ja": "一つの案を出してみよう。",
+     "example_paraphrases": [
+      "まず1つの考えを出してみよう、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "トランプや競技などで、最も強いものや最もすぐれた人のこと。"
+     ],
+     "notes": [],
+     "example_ja": "チームの一は彼だと決まった。",
+     "example_paraphrases": [
+      "チームで最もすぐれた選手は彼だと決まった、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "トランプで最も強い札。また、すぐれた人。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "三味線などの楽器で、太くて低い音を出す糸。"
+     ],
+     "notes": [],
+     "example_ja": "三味線の一を弾く音だ。",
+     "example_paraphrases": [
+      "三味線の低い音の糸を弾く音だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1182620,
+   "term": "億",
+   "senses": [
+    {
+     "defs": [
+      "1万を1万回足した数。",
+      "100000000と書く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "10億もの人々が英語を使っている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1185200,
+   "term": "ヘタ",
+   "senses": [
+    {
+     "defs": [
+      "技術や能力が低く、うまくできない様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はイギリスで生まれたが、英語を使うのがとても苦手だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "技術や能力が高く、うまくできること。"
+     ]
+    },
+    {
+     "defs": [
+      "やり方が不注意で、配慮に欠ける様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "不注意な動きをしないように気をつけなさい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1189670,
+   "term": "佳",
+   "senses": [
+    {
+     "defs": [
+      "美しくて、立派なこと。"
+     ],
+     "notes": [],
+     "example_ja": "この作品は佳作だと言われる。",
+     "example_paraphrases": [
+      "この作品はよくできた作品だと言われている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1190710,
+   "term": "可",
+   "senses": [
+    {
+     "defs": [
+      "認められて許されること。また、それでよいこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この試験では辞書を持ち込んでよい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "賛成すること。また、賛成の投票。"
+     ],
+     "notes": [],
+     "example_ja": "その案に可の票を投じる。",
+     "example_paraphrases": [
+      "その案に賛成の票を入れる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "成績などの評価で、優・良の下にあたる段階。"
+     ],
+     "notes": [
+      "「優」「良」「可」の三段階評価で使う。"
+     ],
+     "example_ja": "今回の成績は可だった。",
+     "example_paraphrases": [
+      "今回の成績は三段階で最も低い評価だった、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1195710,
+   "term": "課",
+   "senses": [
+    {
+     "defs": [
+      "教科書などの学ぶ項目の単位。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "1時間ではその項目をすべて理解できない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "会社や役所などの組織の一つ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ウイリアムズさんがその部署の仕事をまとめている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "書物の章や学習の項目の番号を表す言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "第10の項目から始めましょう、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1196540,
+   "term": "蚊",
+   "senses": [
+    {
+     "defs": [
+      "人や動物の血を吸う小さな虫。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "小さな虫にたくさん刺まれた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1197760,
+   "term": "蛾",
+   "senses": [
+    {
+     "defs": [
+      "夜、明かりに集まる虫。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "虫は明かりの方へ寄ってくる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1267460,
+   "term": "股",
+   "senses": [
+    {
+     "defs": [
+      "足と胴のつながる部分。左右の足の付け根。"
+     ],
+     "notes": [
+      "特に「股」と書く。"
+     ],
+     "example_ja": "股を開いて座る。",
+     "example_paraphrases": [
+      "両足を広げて座る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "木や道などが二つに分かれる所。フォークの先のとがった部分も指す。"
+     ],
+     "notes": [
+      "特に「叉」と書く。"
+     ],
+     "example_ja": "道の股で右に曲がる。",
+     "example_paraphrases": [
+      "道が二つに分かれる所で右へ曲がる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1268060,
+   "term": "五",
+   "senses": [
+    {
+     "defs": [
+      "数字の5。4の次、6の前の数。"
+     ],
+     "notes": [
+      "「伍」は法律の文書で使う。"
+     ],
+     "example_ja": "五つのりんごを分ける。",
+     "example_paraphrases": [
+      "5個のりんごを分ける、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1314550,
+   "term": "似",
+   "senses": [
+    {
+     "defs": [
+      "ある人や物とそっくりな様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの男の子は父親の顔や性質にそっくりだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1319210,
+   "term": "七",
+   "senses": [
+    {
+     "defs": [
+      "数字の7。6の次、8の前の数。"
+     ],
+     "notes": [
+      "「漆」は法律の文書で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は今朝、7時に起きた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1346290,
+   "term": "升",
+   "senses": [
+    {
+     "defs": [
+      "米や麦などをはかるときに使う四角い容器。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "明かりを容器の下に隠してはいけない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "劇場などで、組に分かれた客席のこと。"
+     ],
+     "notes": [],
+     "example_ja": "升席で演劇を見る。",
+     "example_paraphrases": [
+      "組に分かれた客席で劇を見る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "紙や盤の上に引かれた線でできた四角い区画。"
+     ],
+     "notes": [
+      "特に「マス」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "チェッカー盤の黒と白の区画が交互に並んでいる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "建物の柱のてっぺんに置く、四角い台。"
+     ],
+     "notes": [],
+     "example_ja": "柱の上に升を載せる。",
+     "example_paraphrases": [
+      "柱のてっぺんに四角い台を載せる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1388740,
+   "term": "千",
+   "senses": [
+    {
+     "defs": [
+      "10を100倍した数。1000のこと。"
+     ],
+     "notes": [
+      "「阡」と「仟」は法律の文書で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "飲み代に使った金額は、全部で7千ドルだった、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1399250,
+   "term": "喪",
+   "senses": [
+    {
+     "defs": [
+      "大切な人が亡くなったあと、悲しんで静かに過ごすこと。"
+     ],
+     "notes": [],
+     "example_ja": "喪に服して静かに過ごす。",
+     "example_paraphrases": [
+      "身内が亡くなった悲しみのため、静かに過ごす、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、不幸な出来事や災いのこと。"
+     ],
+     "notes": [],
+     "example_ja": "思いがけない喪に見舞われる。",
+     "example_paraphrases": [
+      "予想しなかった不幸な出来事に遭う、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1461140,
+   "term": "二",
+   "senses": [
+    {
+     "defs": [
+      "1より1つ大きい数。2と書く。"
+     ],
+     "notes": [
+      "「ふ」「ふう」は主に声に出して数えるときに使う。「弐」「貳」「貮」は法律の文書で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その穴の直径は2メートルだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1471120,
+   "term": "派",
+   "senses": [
+    {
+     "defs": [
+      "同じ考えを持つ人たちの集まり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は猫が好きな人の側です、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "政治の世界で、同じ立場を持つ人々の集団。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は福田という政治家の集団に入っていた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "芸術や学問で、共通する作風や考え方を持つ集団。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その彫刻家はルネサンスの作風を受け継ぐ集団に入っている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "宗教の中で、教えや作法を同じくする分かれ目の集団。"
+     ],
+     "notes": [],
+     "example_ja": "同じ宗派の寺を訪ねる。",
+     "example_paraphrases": [
+      "同じ宗教の集団に属する寺を訪ねる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1494860,
+   "term": "不便",
+   "senses": [
+    {
+     "defs": [
+      "物事をするときに手間や苦労が多く、役に立たない状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ここは電車やバスなどの交通が少なくて困る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "都合がよく、役に立つ様子。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1515270,
+   "term": "俸",
+   "senses": [
+    {
+     "defs": [
+      "国や会社から働いた代わりに受け取るお金。"
+     ],
+     "notes": [],
+     "example_ja": "俸を毎月受け取る。",
+     "example_paraphrases": [
+      "給料を毎月受け取る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1515620,
+   "term": "報",
+   "senses": [
+    {
+     "defs": [
+      "出来事や知らせなど、人に伝える内容。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "国民は王様が亡くなったという知らせを聞いて悲しんだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、むくいや仕返しのこと。"
+     ],
+     "notes": [],
+     "example_ja": "悪事の報を受ける。",
+     "example_paraphrases": [
+      "悪い行いのむくいを受ける、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1517560,
+   "term": "砲",
+   "senses": [
+    {
+     "defs": [
+      "火薬の力で弾を遠くへ飛ばす、大きな武器。"
+     ],
+     "notes": [],
+     "example_ja": "城に砲を並べて守る。",
+     "example_paraphrases": [
+      "城に大砲のような武器を並べて守る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1518370,
+   "term": "鳳",
+   "senses": [
+    {
+     "defs": [
+      "めったに使わない言葉で、古い中国の伝説にいる、めでたい雄の鳥。"
+     ],
+     "notes": [],
+     "example_ja": "鳳はめでたい鳥とされる。",
+     "example_paraphrases": [
+      "伝説の鳥は、おめでたいしるしとされている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "中国の伝説にいる、めでたい鳥。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1524900,
+   "term": "鱒",
+   "senses": [
+    {
+     "defs": [
+      "川や海にすむ魚。身は薄い赤色で、食用にする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らは川で魚を釣った、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1525750,
+   "term": "万",
+   "senses": [
+    {
+     "defs": [
+      "否定の言葉と一緒に使い、絶対にそうしないという強い気持ちを表す言葉。"
+     ],
+     "notes": [
+      "打ち消しの文で使う。"
+     ],
+     "example_ja": "万、負けることはない。",
+     "example_paraphrases": [
+      "絶対に負けることはない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1536300,
+   "term": "冶",
+   "senses": [
+    {
+     "defs": [
+      "金属を高い熱でとかして、形を変えること。"
+     ],
+     "notes": [],
+     "example_ja": "鉄を冶して刀を作る。",
+     "example_paraphrases": [
+      "鉄をとかして刀を作る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1543840,
+   "term": "余",
+   "senses": [
+    {
+     "defs": [
+      "目的のもの以外に残っていること。"
+     ],
+     "notes": [],
+     "example_ja": "余った料理を片付ける。",
+     "example_paraphrases": [
+      "残った料理を片付ける、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある数から少しだけ多いこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "少し頭痛がするだけで騒ぐなと怒り、自分の力が尽きたと述べる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い時代に、王や身分の高い人が自分を指して使った言葉。"
+     ],
+     "notes": [],
+     "example_ja": "余は王であるぞ。",
+     "example_paraphrases": [
+      "自分は王だ、と威厳を持って言う言葉。"
+     ],
+     "info": [],
+     "xrefs": [
+      "自分を指す古い言い方。王などが使う。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1564200,
+   "term": "兌",
+   "senses": [
+    {
+     "defs": [
+      "中国の古い書物にある、八つの基本の符号の一つ。沼や西を表す。"
+     ],
+     "notes": [],
+     "example_ja": "兌は沼や西を表す。",
+     "example_paraphrases": [
+      "この符号は沼や西の方角を表す、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "古代中国の占いと哲学の書物。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1579350,
+   "term": "三",
+   "senses": [
+    {
+     "defs": [
+      "数字の3。2の次、4の前の数。"
+     ],
+     "notes": [
+      "「参」は法律の文書で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は手荷物を3つ持っていた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1579470,
+   "term": "四",
+   "senses": [
+    {
+     "defs": [
+      "数字の4。3の次、5の前の数。"
+     ],
+     "notes": [
+      "「肆」は法律の文書で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その湖の直径は4マイルだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1581900,
+   "term": "剃る",
+   "senses": [
+    {
+     "defs": [
+      "刃物を使って、体の毛を根元から切り落とす。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "お父さんが風呂場でひげを切っている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1583090,
+   "term": "八",
+   "senses": [
+    {
+     "defs": [
+      "数字の8。7の次、9の前の数。"
+     ],
+     "notes": [
+      "「捌」は法律の文書で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "会合は8時に終わって解散した、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1584460,
+   "term": "万",
+   "senses": [
+    {
+     "defs": [
+      "10の1000倍の数。10000を表す。"
+     ],
+     "notes": [
+      "「萬」は法律の文書で使うことがある。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "40万ガロンの石油が、パイプからあふれ出た、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "数が非常に多いことのたとえ。"
+     ],
+     "notes": [],
+     "example_ja": "万の星が空に輝く。",
+     "example_paraphrases": [
+      "数えきれないほど多くの星が空で光る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "すべてのもの。ありとあらゆるもの。"
+     ],
+     "notes": [],
+     "example_ja": "万の出来事を経験する。",
+     "example_paraphrases": [
+      "あらゆる出来事を経験する、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、いろいろなものごと。"
+     ],
+     "notes": [],
+     "example_ja": "万の品をそろえた店。",
+     "example_paraphrases": [
+      "いろいろな品物をそろえた店、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1585310,
+   "term": "六",
+   "senses": [
+    {
+     "defs": [
+      "数字の6。5の次、7の前の数。"
+     ],
+     "notes": [
+      "「陸」は法律の文書で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は毎朝、6時に起きる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1585390,
+   "term": "佚",
+   "senses": [
+    {
+     "defs": [
+      "気楽にのんびりして、心地よく過ごすこと。"
+     ],
+     "notes": [],
+     "example_ja": "佚な日々を送りたい。",
+     "example_paraphrases": [
+      "気楽でのんびりした毎日を送りたい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1585540,
+   "term": "儺",
+   "senses": [
+    {
+     "defs": [
+      "古い儀式で、悪い霊を追い払う行事。"
+     ],
+     "notes": [],
+     "example_ja": "儺の行事が今も残る。",
+     "example_paraphrases": [
+      "邪気を追い払う古い行事が、今も残っている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "悪い霊を追い払う行事。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1586840,
+   "term": "或",
+   "senses": [
+    {
+     "defs": [
+      "どれか一つに決まっていない人や物を、名前を伏せて指す言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "どこか特定しない学生に、これから会うところだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1591300,
+   "term": "鋒",
+   "senses": [
+    {
+     "defs": [
+      "刀や槍の先の、鋭くとがった部分。"
+     ],
+     "notes": [],
+     "example_ja": "鋒を相手に向ける。",
+     "example_paraphrases": [
+      "刀の先を相手に向ける、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "言葉で相手の弱い所を鋭く突くこと。"
+     ],
+     "notes": [],
+     "example_ja": "鋭い鋒のある言葉だ。",
+     "example_paraphrases": [
+      "相手を強くとがめる、鋭い言葉だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1600430,
+   "term": "飲み物",
+   "senses": [
+    {
+     "defs": [
+      "口にする液体のこと。水やお茶、ジュースなど。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "何か口にする液体をもらえますか、と頼む言葉。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1602810,
+   "term": "不便",
+   "senses": [
+    {
+     "defs": [
+      "助けが必要で、気の毒に思われる様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "不便な境遇の人を助ける。",
+     "example_paraphrases": [
+      "気の毒な立場の人を助ける、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

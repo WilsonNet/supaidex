@@ -1,0 +1,240 @@
+{
+  "batch": "batch-077",
+  "entries": [
+    {
+      "sequence": 2844205,
+      "term": "盲",
+      "senses": [
+        {
+          "defs": [
+            "目が見えない状態。視力がほとんどないこと。"
+          ],
+          "notes": [],
+          "example_ja": "盲の人が白い杖を使う。",
+          "example_paraphrases": [
+            "目の見えない人が白い杖を使う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2844706,
+      "term": "予",
+      "senses": [
+        {
+          "defs": [
+            "話し手が自分を指す言葉。古い書き言葉で使う。",
+            "王や高い地位にある人が、へりくだって自分たちを指すこともある。"
+          ],
+          "notes": [],
+          "example_ja": "予はそうは思わぬ。",
+          "example_paraphrases": [
+            "私はそうは思わないという古い言い方。"
+          ],
+          "info": [],
+          "xrefs": [
+            "「余」と同じく、自分を指す古い言葉。へりくだる意味もある。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2844799,
+      "term": "闥",
+      "senses": [
+        {
+          "defs": [
+            "宮中のわきにある門のこと。",
+            "また、朝廷を指す古い言葉。"
+          ],
+          "notes": [],
+          "example_ja": "闥は宮中のわき門を指す。",
+          "example_paraphrases": [
+            "古い言葉で、宮中のわき門のこと。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "門や戸口のこと。古い言い方。"
+          ],
+          "notes": [],
+          "example_ja": "闥は門や戸を表す古語だ。",
+          "example_paraphrases": [
+            "古い言葉で、門や戸口のこと。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2847612,
+      "term": "あれ",
+      "senses": [
+        {
+          "defs": [
+            "驚いたり不思議に思ったりしたときに言う言葉。",
+            "気づいたときや、人を呼び止めるときにも使う。"
+          ],
+          "notes": [
+            "驚きや疑いなどの気持ちを表す。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "驚いたことに、そんなに近いとは知らなかった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "助けてほしいときに叫ぶ言葉。女性が使う古い言い方。"
+          ],
+          "notes": [],
+          "example_ja": "あれ、誰か助けて！",
+          "example_paraphrases": [
+            "誰かが助けを求めて叫ぶ場面。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2850990,
+      "term": "百",
+      "senses": [
+        {
+          "defs": [
+            "10の10倍の数。100のこと。"
+          ],
+          "notes": [],
+          "example_ja": "百の花が野原に咲く。",
+          "example_paraphrases": [
+            "100輪の花が野原に咲く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "詩や歌で、数が多いことを表す言葉。",
+            "名詞の前に付き、「たくさんの」という意味を持つ。"
+          ],
+          "notes": [],
+          "example_ja": "百の恵みに感謝する。",
+          "example_paraphrases": [
+            "数え切れないほどの恵みに感謝する。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2856372,
+      "term": "屁",
+      "senses": [
+        {
+          "defs": [
+            "おなかの中にたまったガスが、おしりから出るもの。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "おばあさんはいつもおならをする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "役に立たないもの。取るに足りないこと。"
+          ],
+          "notes": [],
+          "example_ja": "そんなのは屁でもない。",
+          "example_paraphrases": [
+            "そんなことは全く問題にならない。"
+          ],
+          "info": [],
+          "xrefs": [
+            "少しも気にならないこと。大したことではないこと。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2858788,
+      "term": "二",
+      "senses": [
+        {
+          "defs": [
+            "数の一つで、1の次に来る数。2のこと。"
+          ],
+          "notes": [],
+          "example_ja": "二は1の次の数だ。",
+          "example_paraphrases": [
+            "2は1の次にある数だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2859257,
+      "term": "あれ",
+      "senses": [
+        {
+          "defs": [
+            "「ある」の命令形で、強い願いを表す言葉。",
+            "こうなってほしいという気持ちを込めて使う。"
+          ],
+          "notes": [
+            "「ある」の命令形。"
+          ],
+          "example_ja": "永遠に平和であれ。",
+          "example_paraphrases": [
+            "いつまでも平和でいてほしいという願い。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞の名詞形に「お」を付けた言葉に続き、軽い命令や勧めを表す。",
+            "今は古い言い方で、改まった場面で使うことがある。"
+          ],
+          "notes": [
+            "敬語の「御」を付けた、動詞の語幹や動作を表す名詞の後に付く。"
+          ],
+          "example_ja": "どうぞ、お休みあれ。",
+          "example_paraphrases": [
+            "どうぞ休んでくださいという古い言い方。"
+          ],
+          "info": [],
+          "xrefs": [
+            "一度試してみるよう気軽に勧める言葉。"
+          ],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

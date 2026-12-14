@@ -1,0 +1,1523 @@
+{
+ "batch": "batch-060",
+ "entries": [
+  {
+   "sequence": 1336260,
+   "term": "重視",
+   "senses": [
+    {
+     "defs": [
+      "物事を特に大事だと考えること。",
+      "ほかのものより重く扱うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "お金を何より大事だと考える人もいる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1351600,
+   "term": "証拠",
+   "senses": [
+    {
+     "defs": [
+      "あることが本当だと示す、確かなしるし。",
+      "事実を裏付ける材料。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この材料は彼の立場を悪くした、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1578010,
+   "term": "魚",
+   "senses": [
+    {
+     "defs": [
+      "水の中で暮らし、えらで呼吸する動物。",
+      "多くは人が食用にする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "いつもこのやり方で魚の料理を作る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1603050,
+   "term": "故郷",
+   "senses": [
+    {
+     "defs": [
+      "自分が生まれ育った土地。",
+      "心のよりどころとなる、なつかしい土地。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "トムは生まれ育った土地へ帰った、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "生まれ育った土地。生まれた所。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の建物や町が残っている場所。",
+      "古い時代の跡。"
+     ],
+     "notes": [],
+     "example_ja": "故郷の城跡を訪ねる。",
+     "example_paraphrases": [
+      "昔の建物が残る場所を訪ねる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2853884,
+   "term": "故郷",
+   "senses": [
+    {
+     "defs": [
+      "生まれた所や、育った所。",
+      "心のよりどころとなる土地。"
+     ],
+     "notes": [],
+     "example_ja": "故郷の川で泳いだ。",
+     "example_paraphrases": [
+      "生まれ育った土地の川で泳いだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "生まれ育った土地。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1537250,
+   "term": "野",
+   "senses": [
+    {
+     "defs": [
+      "田畑や草原が広がる、広い土地。",
+      "人の手が入っていない平地。"
+     ],
+     "notes": [],
+     "example_ja": "野を歩いて花を摘む。",
+     "example_paraphrases": [
+      "草の広がる所を歩いて花を摘む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の内側の、外から見えない部分。"
+     ],
+     "notes": [],
+     "example_ja": "戸の内側の野を塗る。",
+     "example_paraphrases": [
+      "戸の見えない内側の部分を塗る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が育てていない、自然のままの様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この野生のバラは甘い香りがする、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "自然に生える小さなイチゴ。",
+      "自然の中で暮らすウサギ。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2868256,
+   "term": "野",
+   "senses": [
+    {
+     "defs": [
+      "草が広がる、広い平地。"
+     ],
+     "notes": [],
+     "example_ja": "野の花が咲いている。",
+     "example_paraphrases": [
+      "草の広がる所に花が咲いている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "政府と官庁の外にある社会。",
+      "民間の立場。"
+     ],
+     "notes": [],
+     "example_ja": "野の声を集める。",
+     "example_paraphrases": [
+      "政府の外にいる人の意見を集める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1431850,
+   "term": "珍しい",
+   "senses": [
+    {
+     "defs": [
+      "あまり見かけないこと。",
+      "数が少ないこと。",
+      "普通とは違っていて、目立つ様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これはあまり見かけない種類の魚だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "これまでにない、新しい様子。"
+     ],
+     "notes": [],
+     "example_ja": "珍しい試みが始まる。",
+     "example_paraphrases": [
+      "これまでにない新しいやり方が始まる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "とても良くて、価値がある様子。"
+     ],
+     "notes": [],
+     "example_ja": "珍しい品を贈られる。",
+     "example_paraphrases": [
+      "大変良い品を贈ってもらう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1296440,
+   "term": "在学",
+   "senses": [
+    {
+     "defs": [
+      "学校に籍を置いて、勉強していること。",
+      "学生として学校に通っている状態。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その学校には2000人の学生が通っている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1160540,
+   "term": "育つ",
+   "senses": [
+    {
+     "defs": [
+      "成長して、大きくなる。",
+      "人や動植物が、時をかけて立派になる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "植物は土の中で大きくなる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1404570,
+   "term": "測定",
+   "senses": [
+    {
+     "defs": [
+      "長さや重さなどを、器械や方法で調べること。",
+      "はっきりした数値で表すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "調べた数には正確さが欠かせない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1158950,
+   "term": "違反",
+   "senses": [
+    {
+     "defs": [
+      "決まりや法律に背くこと。",
+      "してはいけないことをすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "不祥事が続いても、警察は平気で切符を切っている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "法律に背く行為。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1168880,
+   "term": "引き起こす",
+   "senses": [
+    {
+     "defs": [
+      "ある出来事の原因となって、それを生じさせる。",
+      "問題や事件を発生させる。"
+     ],
+     "notes": [
+      "「惹き起こす」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の不注意な運転が事故の原因になった、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "倒れた人を手で支えて、立たせる。"
+     ],
+     "notes": [],
+     "example_ja": "倒れた人を引き起こす。",
+     "example_paraphrases": [
+      "倒れた人を支えて立たせる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1473180,
+   "term": "配備",
+   "senses": [
+    {
+     "defs": [
+      "人や物を、必要な場所に配置すること。",
+      "軍隊や器械を所定の位置に置くこと。"
+     ],
+     "notes": [],
+     "example_ja": "警官を現場に配備する。",
+     "example_paraphrases": [
+      "警官を現場の持ち場に置く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1552120,
+   "term": "流す",
+   "senses": [
+    {
+     "defs": [
+      "液体を、低い方へ動かす。",
+      "水などを捨てたり、通したりする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あんな恐ろしい男のために涙を落とす気はない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "木を川に浮かべて、下流へ送る。"
+     ],
+     "notes": [],
+     "example_ja": "丸太を川に流す。",
+     "example_paraphrases": [
+      "丸太を川に浮かべて下へ送る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "水の力で、物を遠くへ運び去る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "洪水でたくさんの家が押し流された、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "放送や音楽を、多くの人に届ける。",
+      "電気を電線に通す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "夕方のニュースで、その裁判の話を最初に放送すると決めた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "うわさや情報を、広く行き渡らせる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "新聞は多くの人に情報を伝える、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "客を探して、町をあちこち走る。"
+     ],
+     "notes": [],
+     "example_ja": "タクシーが客を探して流す。",
+     "example_paraphrases": [
+      "タクシーが客を探して町を走る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "予定していたことを、取りやめる。",
+      "議案などを認めない。"
+     ],
+     "notes": [],
+     "example_ja": "会議を流すことになった。",
+     "example_paraphrases": [
+      "予定していた会議を中止することになった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "将棋で、取った駒を盤に戻さず捨てること。"
+     ],
+     "notes": [],
+     "example_ja": "取った歩を流す。",
+     "example_paraphrases": [
+      "将棋で、取った歩を捨てる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "力を入れず、気楽に物事をする。",
+      "競技などを軽い調子で行う。"
+     ],
+     "notes": [],
+     "example_ja": "最後は軽く流して終える。",
+     "example_paraphrases": [
+      "最後は力を抜いて軽く動いて終える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人を、遠い土地へ追いやる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ナポレオンは遠い島へ追いやられた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "野球で、打球を反対方向へ打つ。"
+     ],
+     "notes": [],
+     "example_ja": "打球を右へ流す。",
+     "example_paraphrases": [
+      "打球を反対の方向へ打つ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞に付いて、いい加減にする意味を表す。",
+      "集中せずに、軽く行う。"
+     ],
+     "notes": [
+      "動詞のます形の後に付く。"
+     ],
+     "example_ja": "人の話を聞き流す。",
+     "example_paraphrases": [
+      "人の話を、真剣に聞かずに済ませる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "おなかの子を、生まれる前に失うこと。"
+     ],
+     "notes": [],
+     "example_ja": "事故で子を流してしまった。",
+     "example_paraphrases": [
+      "事故が原因で、おなかの子を失った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1538130,
+   "term": "約束",
+   "senses": [
+    {
+     "defs": [
+      "将来こうすると、相手に伝えること。",
+      "二人の間で決めた、守るべき事柄。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "自分ですると言ったことは、必ず行うよう努めるべきだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "会う日時を、前もって決めること。",
+      "待ち合わせの予定。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ジムは映画の待ち合わせで相手に来られず、雨の中を1時間待ったので怒っている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "社会で広く決まっている、決まり。"
+     ],
+     "notes": [],
+     "example_ja": "世間の約束に従う。",
+     "example_paraphrases": [
+      "社会で決まった決まりに従う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人の力では変えられない、決まった運命。",
+      "めぐり合わせで決まる縁。"
+     ],
+     "notes": [],
+     "example_ja": "約束された未来を信じる。",
+     "example_paraphrases": [
+      "決まった未来だと信じる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1478780,
+   "term": "半ば",
+   "senses": [
+    {
+     "defs": [
+      "物事の真ん中の時期や場所。",
+      "ちょうど中間のあたり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ハワイへ行く途中でエンジンが壊れなければいい、という意味。",
+      "彼女は40歳の真ん中ごろに再婚した、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二つに分けた、一方の量。",
+      "全体の半分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "人生の意味を知った時には、もう人生の半分が過ぎている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "完全ではなく、一部分だけの様子。",
+      "半分ほど進んだ状態。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "始まりが良ければ、もう半分は終えたようなものだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ほとんど、そうである様子。"
+     ],
+     "notes": [],
+     "example_ja": "試験は半ば諦めていた。",
+     "example_paraphrases": [
+      "試験はほとんど諦めかけていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1604570,
+   "term": "見つける",
+   "senses": [
+    {
+     "defs": [
+      "探していた物や人を、ついに手に入れる。",
+      "目の前の物を、初めて見て知る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ずっと探していた珍しい本を手に入れた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "よく目にして、慣れ親しんでいる。"
+     ],
+     "notes": [],
+     "example_ja": "見つけた顔ぶれがそろう。",
+     "example_paraphrases": [
+      "見慣れた顔ぶれがそろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1320940,
+   "term": "実業",
+   "senses": [
+    {
+     "defs": [
+      "農業・工業・商業など、実際の仕事としての産業。",
+      "物を作ったり売ったりする仕事。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "それは会社を営む人にとって危険の合図になる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1312720,
+   "term": "資源",
+   "senses": [
+    {
+     "defs": [
+      "人が生活や仕事に使う、原材料やエネルギー。",
+      "石油・水・森林など、自然から得るもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "海はさまざまな材料や恵みをくれる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1549470,
+   "term": "利益",
+   "senses": [
+    {
+     "defs": [
+      "売り上げから費用を引いて残る金。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "一郎はもうけより友達との関係を大事にする、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "役に立つこと。ためになること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ためになる本を読みなさい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "神や仏が与える、ありがたい恵み。"
+     ],
+     "notes": [
+      "ふつう「ご」を付けて使う。"
+     ],
+     "example_ja": "ご利益を願いに参る。",
+     "example_paraphrases": [
+      "神や仏の恵みを願う。"
+     ],
+     "info": [],
+     "xrefs": [
+      "神仏の恵み。祈りへの答え。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1409420,
+   "term": "体験",
+   "senses": [
+    {
+     "defs": [
+      "実際に自分で行って、身をもって知ること。",
+      "その時に感じたこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は自分が実際に経験したことを話した、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1267880,
+   "term": "顧問",
+   "senses": [
+    {
+     "defs": [
+      "相談に乗り、助言をする人。",
+      "会社や団体の相談役。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "社長は会議のため、相談役の人たちを集めた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "学校の部活動を指導し、まとめる教師。"
+     ],
+     "notes": [],
+     "example_ja": "部活の顧問になる。",
+     "example_paraphrases": [
+      "部活動の指導役の教師になる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1442730,
+   "term": "田",
+   "senses": [
+    {
+     "defs": [
+      "稲を育てるために水を張った土地。"
+     ],
+     "notes": [],
+     "example_ja": "家の前の田に水を引く。",
+     "example_paraphrases": [
+      "家の前の稲を育てる所に水を引く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1396590,
+   "term": "狙う",
+   "senses": [
+    {
+     "defs": [
+      "武器や投げる物で、ある所を打とうとする。",
+      "的を決めて、そこへ向ける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はその兵士を目がけて矢を放った、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "他人の物や地位を、手に入れようとする。"
+     ],
+     "notes": [],
+     "example_ja": "優勝を狙うチームだ。",
+     "example_paraphrases": [
+      "優勝しようとするチームだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "目標として心に決める。"
+     ],
+     "notes": [],
+     "example_ja": "次の試験で満点を狙う。",
+     "example_paraphrases": [
+      "次の試験で満点を目指す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1327790,
+   "term": "手術",
+   "senses": [
+    {
+     "defs": [
+      "体を切ったり直したりして、病気を治す治療。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "体を切って治す治療を受けなければならない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、手先の器用さのこと。"
+     ],
+     "notes": [],
+     "example_ja": "手先の手術が器用だ。",
+     "example_paraphrases": [
+      "手先で細かい物を扱うのが上手だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1326880,
+   "term": "取り入れる",
+   "senses": [
+    {
+     "defs": [
+      "外にある物を、内側へ入れる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "干した洗濯物を家の中へ入れてください、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "よい考えや方法を、自分の側に受け入れる。",
+      "新しい技術などを、使い始める。"
+     ],
+     "notes": [
+      "「採り入れる」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちはいつも彼の助言を受け入れるわけではない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "作物を畑から収穫する。",
+      "実った物を家の中へ入れる。"
+     ],
+     "notes": [
+      "「穫り入れる」とも書く。"
+     ],
+     "example_ja": "稲を倉に取り入れる。",
+     "example_paraphrases": [
+      "稲を収穫して倉に入れる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1562600,
+   "term": "惑星",
+   "senses": [
+    {
+     "defs": [
+      "太陽の周りを回る、大きな星。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ほかの星にも生き物がいるのか、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "予想外に強い、意外な競争相手。"
+     ],
+     "notes": [],
+     "example_ja": "彼は今回の惑星だ。",
+     "example_paraphrases": [
+      "彼は今回の意外な有力者だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1250660,
+   "term": "携わる",
+   "senses": [
+    {
+     "defs": [
+      "ある仕事や活動に、一員として関わる。",
+      "その仕事を担当する。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は医学の研究に関わっている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1319000,
+   "term": "辞任",
+   "senses": [
+    {
+     "defs": [
+      "自分の職を、自分からやめること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は大統領の職を自分からやめた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1176660,
+   "term": "援助",
+   "senses": [
+    {
+     "defs": [
+      "困っている人を、助けること。",
+      "力を貸して支えること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "サムは助けを求める人なら誰でも助ける、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1309050,
+   "term": "志",
+   "senses": [
+    {
+     "defs": [
+      "こうしたいという、強い気持ち。",
+      "将来の目標。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "何をするにも、強い気持ちが大切だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人を思いやる、親切な心。"
+     ],
+     "notes": [],
+     "example_ja": "志のある人に助けられた。",
+     "example_paraphrases": [
+      "思いやりのある人に助けられた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "感謝の気持ちとして贈る物。"
+     ],
+     "notes": [],
+     "example_ja": "志を贈って感謝を伝える。",
+     "example_paraphrases": [
+      "お礼の品を贈って感謝を伝える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1369530,
+   "term": "人類",
+   "senses": [
+    {
+     "defs": [
+      "地球上のすべての人。",
+      "人という生き物全体。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "人だけが火の使い方を知っている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1371080,
+   "term": "推移",
+   "senses": [
+    {
+     "defs": [
+      "物事の状態が、時間とともに変わること。",
+      "次第に移り変わっていく様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "会社の倒産は先月も多い状態が続いた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "時間が過ぎていくこと。"
+     ],
+     "notes": [],
+     "example_ja": "季節の推移を感じる。",
+     "example_paraphrases": [
+      "季節が変わるのを感じる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1275070,
+   "term": "功績",
+   "senses": [
+    {
+     "defs": [
+      "社会や組織のために残した、優れた仕事。",
+      "ほかの人に認められる働き。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "イタリアの文化が花開くきっかけを作ったのはジョットの働きだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1604550,
+   "term": "見つかる",
+   "senses": [
+    {
+     "defs": [
+      "探していた物や人が、目の前に現れる。",
+      "隠れていたものが、明らかになる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "残念ながら仕事を得られなかった、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1015170,
+   "term": "アクション",
+   "senses": [
+    {
+     "defs": [
+      "映画や物語で、動きの激しい場面。",
+      "何かをする時の動き。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "動きの少ない映画はいつも退屈だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1365770,
+   "term": "身長",
+   "senses": [
+    {
+     "defs": [
+      "人の背の高さ。",
+      "頭の先から足の先までの長さ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "息子はもう私と同じ背の高さだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1136950,
+   "term": "ユーロ",
+   "senses": [
+    {
+     "defs": [
+      "ヨーロッパの多くの国で使われる共通の通貨。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は1日に100ユーロを稼ぐ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "「ヨーロッパ」を表す接頭辞。"
+     ],
+     "notes": [],
+     "example_ja": "ユーロ圏の経済が動く。",
+     "example_paraphrases": [
+      "ヨーロッパ共通通貨を使う地域の経済が動く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1317770,
+   "term": "自殺",
+   "senses": [
+    {
+     "defs": [
+      "自分で自分の命を終わらせること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は自分で命を終わらせようとしたが、失敗した、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1226120,
+   "term": "議席",
+   "senses": [
+    {
+     "defs": [
+      "国会や議会で、議員が座る席。",
+      "議員としての地位。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ニュースによると、午後5時の時点で連立与党が72議席を確保している、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1354250,
+   "term": "上部",
+   "senses": [
+    {
+     "defs": [
+      "物の上の方の部分。",
+      "表面に近い所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "上の方の前で何かが光っている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1484620,
+   "term": "費用",
+   "senses": [
+    {
+     "defs": [
+      "あることをするのに必要な金。",
+      "かかった金の額。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "設備を使うための金は払ってもらう、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1514510,
+   "term": "補給",
+   "senses": [
+    {
+     "defs": [
+      "足りなくなった物を、新しく与えること。",
+      "水や食料などを送り届けること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この薬は元気を新しくしてくれる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1477250,
+   "term": "発揮",
+   "senses": [
+    {
+     "defs": [
+      "持っている力や能力を、外に表すこと。",
+      "十分に働かせること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この作家が本当の力を出しているのは短編小説だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1244230,
+   "term": "区分",
+   "senses": [
+    {
+     "defs": [
+      "いくつかに分けて、区切ること。",
+      "その区切られた部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "土地は8つに分けられた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "種類ごとに分けて、まとめること。"
+     ],
+     "notes": [],
+     "example_ja": "ごみを種類ごとに区分する。",
+     "example_paraphrases": [
+      "ごみを種類ごとに分ける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "分けた結果できた、それぞれの部分。"
+     ],
+     "notes": [],
+     "example_ja": "三つの区分に分ける。",
+     "example_paraphrases": [
+      "三つのまとまりに分ける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1410930,
+   "term": "滞在",
+   "senses": [
+    {
+     "defs": [
+      "ある場所に、しばらくいること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今、おじの家にしばらくいる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1154060,
+   "term": "安打",
+   "senses": [
+    {
+     "defs": [
+      "野球で、打った球が守備に取られずに塁へ出ること。",
+      "守備に取られない打球。"
+     ],
+     "notes": [],
+     "example_ja": "安打を二本打つ。",
+     "example_paraphrases": [
+      "ヒットを2本打つ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

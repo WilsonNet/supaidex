@@ -1,0 +1,1000 @@
+{
+  "batch": "batch-013",
+  "entries": [
+    {
+      "sequence": 1504460,
+      "term": "分類",
+      "senses": [
+        {
+          "defs": ["似たものどうしをまとめ、種類ごとに分けること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は書類を種類ごとに分け終えた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1316380,
+      "term": "次",
+      "senses": [
+        {
+          "defs": ["今のすぐ後に来るもの。", "順番が後ろのもの。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["今度ここへ来る時は、花を持って来ると言っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物事が進んでいく中の、一つの段階。"],
+          "notes": [],
+          "example_ja": "次の段階へ進もう。",
+          "example_paraphrases": ["今の段階が終わったので、その先へ進む。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1041920,
+      "term": "キャラクター",
+      "senses": [
+        {
+          "defs": ["その人らしさを作る、考え方や感じ方の特徴。"],
+          "notes": [],
+          "example_ja": "明るいキャラクターで人気だ。",
+          "example_paraphrases": ["明るい性格なので、多くの人に好かれている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物語や遊びの中に登場する、架空の人物や生き物。"],
+          "notes": [],
+          "example_ja": "ゲームの新しいキャラクターが登場した。",
+          "example_paraphrases": ["遊びの作品に、新しい登場人物が加わった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["コンピューターで扱う、文字や記号の一つ一つ。"],
+          "notes": ["ふつう「キャラクタ」と書く。"],
+          "example_ja": "半角のキャラクターで入力してください。",
+          "example_paraphrases": ["文字や記号を、半分の幅で打ち込んでほしい。"],
+          "info": [],
+          "xrefs": ["文字。アルファベットの一字。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1321110,
+      "term": "実際",
+      "senses": [
+        {
+          "defs": ["見たり聞いたりできる、本当の事柄。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この話は、本当にあった出来事を元にしている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["考えではなく、現に行われていること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["頭で考える理論と、現実の行いとは同じにならないことがある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["本当にそうだと強く感じる様子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["人は本当に、自然のままに動かされている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["仏教の言葉で、真理が及ぶ限界。"],
+          "notes": [],
+          "example_ja": "経典に実際という語が出てくる。",
+          "example_paraphrases": ["仏教の書物に、真理の限界を表す言葉として載っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1538850,
+      "term": "輸送",
+      "senses": [
+        {
+          "defs": ["人や物を、ある場所から別の場所へ運ぶこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私の荷物は、運んでいる途中でなくなった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1327190,
+      "term": "手",
+      "senses": [
+        {
+          "defs": ["腕の先にあり、物をつかんだり持ったりする部分。"],
+          "notes": ["前に付く語では「た」と読むことがある。"],
+          "example_ja": null,
+          "example_paraphrases": ["こちらへ来るように、腕を動かして合図した。"],
+          "info": [],
+          "xrefs": ["人や動物の腕の先の部分。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["動物の前足。"],
+          "notes": [],
+          "example_ja": "犬に手と言って前足を出させる。",
+          "example_paraphrases": ["犬に合図して、前足を差し出させる。"],
+          "info": [],
+          "xrefs": ["犬に前足を出させる言葉。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["道具の、持つために付いた部分。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ここに、持つ所のない鍋がある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["仕事を助けてくれる人や、その働き。"],
+          "notes": [],
+          "example_ja": "手が足りないので、人を集める。",
+          "example_paraphrases": ["働く人が少ないので、人を呼び集める。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["世話や苦労など、かかる労力のこと。"],
+          "notes": [],
+          "example_ja": "この子には手がかかる。",
+          "example_paraphrases": ["この子の世話には、多くの苦労がいる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["問題を解くための、よい方法や工夫。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["よい方法を思いついた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["書いた文字に現れる、その人の筆跡。"],
+          "notes": [],
+          "example_ja": "この字は彼の手に似ている。",
+          "example_paraphrases": ["この文字は、彼が書く字とよく似ている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["同じ性質を持つものの集まり。"],
+          "notes": [],
+          "example_ja": "この手の話はよくある。",
+          "example_paraphrases": ["この種類の話は、よく聞く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人の支配や所有に入ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["今は誰でも、本を買って持つことができる。"],
+          "info": [],
+          "xrefs": ["物を自分のものにすること。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["物事をうまく処理できる力。"],
+          "notes": [],
+          "example_ja": "この仕事は私には手に負えない。",
+          "example_paraphrases": ["この仕事を扱う力が、私には足りない。"],
+          "info": [],
+          "xrefs": ["自分の力では扱えないこと。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["トランプなどで、配られた札の組み合わせ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["よい札の組み合わせが配られた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある物から見た、進む向き。"],
+          "notes": [],
+          "example_ja": "山の手には静かな住宅が多い。",
+          "example_paraphrases": ["高い所にある住宅地には、静かな家が多い。"],
+          "info": [],
+          "xrefs": ["町の中で、高い所にある住宅地。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["囲碁や将棋で、石や駒を置く一つの動作。"],
+          "notes": [],
+          "example_ja": "次の手を考えている。",
+          "example_paraphrases": ["次にどう駒を動かすかを考えている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1414650,
+      "term": "大統領",
+      "senses": [
+        {
+          "defs": ["国民に選ばれて、国を代表する人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["国の代表が、譲らない態度を取った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["親しみを込めて、男性を呼ぶ言葉。"],
+          "notes": ["呼びかけて使う。特に俳優について言う。"],
+          "example_ja": "おい大統領、一杯どうだ。",
+          "example_paraphrases": ["親しみを込めて、男性を飲みに誘う場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223340,
+      "term": "記念",
+      "senses": [
+        {
+          "defs": ["ある出来事を忘れないように、心に留めること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["今日の式は、学校の100年を祝って開かれた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["後で思い出せるように残しておく品。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["アメリカへの旅行を思い出す、よい品になる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1551020,
+      "term": "陸軍",
+      "senses": [
+        {
+          "defs": ["主に地面で戦う、国の軍隊。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["戦争の間、彼は地面で戦う部隊にいた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1172690,
+      "term": "運営",
+      "senses": [
+        {
+          "defs": ["組織や行事を、決まった方針で続けていくこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["すべての学校を開いたままにし、教師の仕事を守るべきだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1006670,
+      "term": "そこ",
+      "senses": [
+        {
+          "defs": ["相手の近くにある場所を指す言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["1時間たたないうちに、その場所に着くだろう。"],
+          "info": [],
+          "xrefs": ["場所を尋ねる言葉。", "話し手の近くの場所。", "話し手からも相手からも遠い場所。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["前に話に出た場所を指す言葉。"],
+          "notes": [],
+          "example_ja": "そこが問題の場所だ。",
+          "example_paraphrases": ["その場所が、問題となっている所だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["前の話の、その時の場面を指す言葉。"],
+          "notes": [],
+          "example_ja": "そこで話が止まった。",
+          "example_paraphrases": ["その時に、話が進まなくなった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["相手を指す、くだけた言い方。"],
+          "notes": [],
+          "example_ja": "そこの君、こっちへ来なさい。",
+          "example_paraphrases": ["目の前にいる人に、こちらへ来るよう言う場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1436050,
+      "term": "底",
+      "senses": [
+        {
+          "defs": ["物の一番下の部分。", "靴の下側や、川の下の面。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "一番下の部分を持ってほしい。",
+            "靴の下側が、すり減って少なくなった。",
+            "バケツの一番下に、穴が開いている。",
+            "船は海の一番下まで沈んだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["心や記憶の、一番奥の部分。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は心の奥まで、ずるい人物だ。",
+            "その場面は、彼の心の奥に残っていた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物事が行き着く、最後のところ。"],
+          "notes": [],
+          "example_ja": "値段は底を打った。",
+          "example_paraphrases": ["値段はもう下がらない所まで来た。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["株などの値段が、これ以上下がらない所。"],
+          "notes": [],
+          "example_ja": "株価は底を離れた。",
+          "example_paraphrases": ["株の値段が、一番低い所から上がり始めた。"],
+          "info": [],
+          "xrefs": ["値段がこれ以上上がらない所。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1409800,
+      "term": "対",
+      "senses": [
+        {
+          "defs": ["二つの組が向かい合って争うことを示す語。", "試合の組み合わせを言うときに使う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["今日は早稲田と慶応が戦う試合がある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["二つの数の間に置き、割合や得点の比べ方を示す語。"],
+          "notes": ["数字と数字の間に置く。"],
+          "example_ja": null,
+          "example_paraphrases": ["試合は6と6で、勝ち負けが決まらなかった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ほかの国や相手との関係を表す言葉に付く。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その会社の昨年、インドへの輸出は1億ドルになった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["二つのものが同じ程度であること。"],
+          "notes": [],
+          "example_ja": "両チームの力は対等だ。",
+          "example_paraphrases": ["二つのチームの実力は同じくらいだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["向かい側にあるものや、その関係。"],
+          "notes": [],
+          "example_ja": "対になる言葉を探す。",
+          "example_paraphrases": ["意味が向かい合う言葉を見つける。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1409810,
+      "term": "対",
+      "senses": [
+        {
+          "defs": ["二つで一組になるもの。"],
+          "notes": [],
+          "example_ja": "対の茶わんを買った。",
+          "example_paraphrases": ["二つで一組の茶わんを買った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["二つの文や句を並べ、形や意味を向かい合わせること。"],
+          "notes": [],
+          "example_ja": "詩では対の形が好まれる。",
+          "example_paraphrases": ["詩では、二つの句を向かい合わせる形が好まれる。"],
+          "info": [],
+          "xrefs": ["二つの句を並べ、形や意味を対応させたもの。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["二つで一組のものを数える言葉。「三対」のように使う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この国の王は人ではなく、空にいる三組の翼を持つ神の獣だという。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["服や小さな家具など、そろった品を数える言葉。"],
+          "notes": [],
+          "example_ja": "スーツを一対あつらえた。",
+          "example_paraphrases": ["服を一組、注文して作ってもらった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1316040,
+      "term": "時期",
+      "senses": [
+        {
+          "defs": ["ある事が行われる、一定の期間。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["1年のこのころは、天気がよく変わる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1516925,
+      "term": "方",
+      "senses": [
+        {
+          "defs": ["進む向き。また、物事を行う手段。"],
+          "notes": ["「ほう」とも言う。"],
+          "example_ja": "この方へお進みください。",
+          "example_paraphrases": ["こちらへ進んでください。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人を丁寧に指す言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["グリーン夫人は、うちの子が歌を教わっている人で、今度の日曜に歌の会を開く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["動詞の連用形に付き、その動作の手段や手順を表す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その少年は、カーブを投げるコツを知っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["手紙の宛先で、その人の所に届ける意を表す言葉。"],
+          "notes": [],
+          "example_ja": "田中様方でお願いします。",
+          "example_paraphrases": ["田中さんの家に届けてほしいと伝える場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある仕事を受け持つ人の意味を表す言葉。"],
+          "notes": ["「がた」とも言う。"],
+          "example_ja": "案内の方に場所を聞いた。",
+          "example_paraphrases": ["案内をする人に、場所を尋ねた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["血筋や親類のつながりを示す言葉。"],
+          "notes": ["「がた」とも言う。"],
+          "example_ja": "母の方の祖母に会った。",
+          "example_paraphrases": ["母の血筋の祖母に会った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1516930,
+      "term": "方",
+      "senses": [
+        {
+          "defs": ["物の向きや、比べたときの側を表す語。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["二人のうち、ジョンの背が高い。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["けんかや話し合いで、自分がつく側。"],
+          "notes": ["よく「私の方」「相手の方」のように使う。"],
+          "example_ja": "私の方から謝ろう。",
+          "example_paraphrases": ["自分から先に謝るつもりだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["同じ性質を持つものの種類。"],
+          "notes": [],
+          "example_ja": "野菜の方に分類される。",
+          "example_paraphrases": ["野菜の種類に入れられる、という意味だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["学問や仕事の分野。"],
+          "notes": [],
+          "example_ja": "数学の方を専攻した。",
+          "example_paraphrases": ["数学の分野を専門に学んだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["二つを比べたときに、一方の側を示す語。"],
+          "notes": [],
+          "example_ja": "こちらの方が安い。",
+          "example_paraphrases": ["二つを比べて、こちらが値段が低い。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物事を行う手段や手順。"],
+          "notes": [],
+          "example_ja": "この方で進めよう。",
+          "example_paraphrases": ["この手段で物事を進めよう。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["正方形の一辺の長さ。"],
+          "notes": [],
+          "example_ja": "この庭は方十メートルある。",
+          "example_paraphrases": ["この庭は、一辺が10メートルの広さだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2254960,
+      "term": "方",
+      "senses": [
+        {
+          "defs": ["古い歌などで使う、まわりの近い所。"],
+          "notes": [],
+          "example_ja": "家の方に人が立つ。",
+          "example_paraphrases": ["家のまわりの近くに、人がいる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["海の近くの岸を指す、古い言い方。"],
+          "notes": [],
+          "example_ja": "浜の方に舟が着いた。",
+          "example_paraphrases": ["海辺に舟が着いた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["場所や時を示す言葉に付く、古い言い方の語尾。"],
+          "notes": ["ふつう「べ」と書き、「え」と読むこともある。"],
+          "example_ja": "古い歌では野の方と書く。",
+          "example_paraphrases": ["昔の歌では、野原のあたりを表すのに使う。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2771030,
+      "term": "ほう",
+      "senses": [
+        {
+          "defs": ["驚いたときや感心したときに出す声。"],
+          "notes": [],
+          "example_ja": "ほう、それは珍しい。",
+          "example_paraphrases": ["驚いて、珍しいことだと感心する場面。"],
+          "info": ["驚きや感心などを込めて言う。"],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["フクロウの鳴き声や、笛の音を表す言葉。"],
+          "notes": [],
+          "example_ja": "フクロウがほうと鳴く。",
+          "example_paraphrases": ["夜にフクロウが、低い声で鳴く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1630190,
+      "term": "共和",
+      "senses": [
+        {
+          "defs": ["国王を置かず、国民が政治を行う考え方。"],
+          "notes": [],
+          "example_ja": "国は共和の道を選んだ。",
+          "example_paraphrases": ["その国は、王を置かない政治の形を選んだ。"],
+          "info": [],
+          "xrefs": ["国民が選んだ代表が政治を行う仕組み。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["力を合わせて、一緒に事を行うこと。"],
+          "notes": [],
+          "example_ja": "平和に共和する道を探る。",
+          "example_paraphrases": ["争わずに力を合わせる方法を探る。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1386060,
+      "term": "設定",
+      "senses": [
+        {
+          "defs": ["新しく決めて、形や条件を作ること。", "物語の舞台や前提を決めること。", "問題を立てること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["決められた料金には、人を働かせる費用が入っていない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["機械やアプリの動きを、好みに合わせて決めること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["鍵の要らない暗証式には、好きな番号を決められる式と、初めから番号が決まった式がある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1219190,
+      "term": "基本",
+      "senses": [
+        {
+          "defs": ["物事の土台になる、大切な部分。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["軍手とスコップは、園芸部で必ず使う道具の一つだという会話。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["だいたいそうだと述べる様子。"],
+          "notes": [],
+          "example_ja": "基本、家で昼ご飯を食べる。",
+          "example_paraphrases": ["ふだんは、家で昼の食事をとる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1490010,
+      "term": "評価",
+      "senses": [
+        {
+          "defs": ["物や人の値打ちを、基準に照らして決めること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["どのような基準で、学生の力を測るかという問い。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["よい働きだと認めて、ほめること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["母親は、その苦労を認めてもらえないことが多い。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1323250,
+      "term": "車両",
+      "senses": [
+        {
+          "defs": ["人や物を運ぶ、車や列車の一台。", "鉄道では、客車や貨車の一つを指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["試験の走行では、どの車も問題なく動いた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1297800,
+      "term": "作戦",
+      "senses": [
+        {
+          "defs": ["目的を果たすために、前もって立てる計画。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["時間を取って、やり方をよく考えよう。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["軍隊がある目的のために行う行動。"],
+          "notes": [],
+          "example_ja": "夜明けに作戦が始まる。",
+          "example_paraphrases": ["朝、空が明るくなるころに、軍の行動が始まる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1428280,
+      "term": "朝",
+      "senses": [
+        {
+          "defs": ["夜が明けてから、昼になるまでの時間。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["6月なのに、寒い午前中だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["午前中にとる食事。"],
+          "notes": [],
+          "example_ja": "朝はパンだけ食べる。",
+          "example_paraphrases": ["午前の食事は、パンだけにする。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1428285,
+      "term": "朝",
+      "senses": [
+        {
+          "defs": ["同じ家系の王が、長く国を治める期間。"],
+          "notes": [],
+          "example_ja": "新しい王朝が始まった。",
+          "example_paraphrases": ["新しい王の家系による政治が始まった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["王が国を治めている間。"],
+          "notes": [],
+          "example_ja": "王の朝は長く続いた。",
+          "example_paraphrases": ["その王が治めた期間は、長かった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある特色を持つ、時代の区切り。"],
+          "notes": [],
+          "example_ja": "文化の朝が訪れた。",
+          "example_paraphrases": ["文化が新しく花開く時代が来た。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["王や天皇が政治を行う、宮中の場所。"],
+          "notes": [],
+          "example_ja": "朝で働く役人もいた。",
+          "example_paraphrases": ["宮中で働く役人もいた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["朝鮮半島の北にある国の、略した呼び名。"],
+          "notes": [],
+          "example_ja": "日朝の話し合いが開かれた。",
+          "example_paraphrases": ["日本と北の国との話し合いが行われた。"],
+          "info": [],
+          "xrefs": ["朝鮮半島の北にある国。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2857350,
+      "term": "朝",
+      "senses": [
+        {
+          "defs": ["夜が明けたころ。", "古い歌で使う言い方。"],
+          "notes": [],
+          "example_ja": "古い歌では朝をあしたと読む。",
+          "example_paraphrases": ["昔の歌では、夜明けを表す言葉をそのように読む。"],
+          "info": [],
+          "xrefs": ["夜が明けてから昼までの時間。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1309950,
+      "term": "指導",
+      "senses": [
+        {
+          "defs": ["人に正しいやり方を教え、導くこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼女は、その党を導く仕事に就くことを認めた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["柔道で、反則に近い行いに対して与える軽い罰。"],
+          "notes": [],
+          "example_ja": "柔道で指導を受けた。",
+          "example_paraphrases": ["柔道で、軽い罰を宣告された。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1254790,
+      "term": "結婚",
+      "senses": [
+        {
+          "defs": ["二人が夫婦になること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["二人で夫婦になりたいという申し出が、次々に届いた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1455170,
+      "term": "特徴",
+      "senses": [
+        {
+          "defs": ["ほかと違う、そのものらしい目立つ点。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["毛の多いまゆ毛が、彼の顔で目立つ所だった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

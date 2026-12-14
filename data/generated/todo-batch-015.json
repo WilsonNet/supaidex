@@ -1,0 +1,1485 @@
+{
+ "batch": "batch-015",
+ "entries": [
+  {
+   "sequence": 1207610,
+   "term": "掛ける",
+   "senses": [
+    {
+     "defs": [
+      "物を高い所や壁に付けて、ぶら下げる。",
+      "旗や帆を高く上げる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "上着をハンガーに吊るしておくよう指示する場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "物を壁に吊るすこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の上に布や紙などを広げて覆う。",
+      "テーブルなどに敷く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "店員がテーブルに白い布を敷いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "眼鏡やネックレスなどを身に付ける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その女性は真珠のネックレスを身に付けていた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "眼鏡を身に付けること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "電話で相手とつながるようにする。",
+      "電話を発信する。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "10円で電話を発信できるか尋ねる場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "電話を発信すること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "あることに時間やお金を使う。",
+      "費用や手間を費やす。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "スーツにそんな大金を使うのはためらわれる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "あることに時間を使うこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "液体や粉を上から振り散らす。",
+      "料理に塩やソースを振る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "料理人は何も振りかけていない。"
+     ],
+     "info": [],
+     "xrefs": [
+      "塩を振りかけること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "機械や器具の電源を入れて動かす。",
+      "時計や目覚ましの時刻を合わせる。",
+      "音楽や映像を流す。"
+     ],
+     "notes": [],
+     "example_ja": "部屋が暑いのでエアコンをかける。",
+     "example_paraphrases": [
+      "暑いので冷房を付ける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人に迷惑や心配を及ぼす。",
+      "相手に負担を強いる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "相手に迷惑を及ぼしたことを深くわびる。",
+      "相手に負担を強いたことを心から謝る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "人に迷惑を及ぼすこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある数を、別の数の回数だけ足し合わせる。",
+      "2つの数を組み合わせて答えを出す計算をする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "4と2を組み合わせると8になる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "錠を下ろして開かないようにする。",
+      "戸締まりをする。"
+     ],
+     "notes": [],
+     "example_ja": "出かける前に玄関の鍵をかける。",
+     "example_paraphrases": [
+      "外出する前に玄関に錠を下ろす。"
+     ],
+     "info": [],
+     "xrefs": [
+      "戸に錠を下ろすこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "腰を下ろして座る。",
+      "物を他の物の上に載せて支える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "座るよう勧める言い方。"
+     ],
+     "info": [],
+     "xrefs": [
+      "腰を下ろして座ること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ひもやテープで物を結ぶ。",
+      "箱などをひもで縛る。"
+     ],
+     "notes": [
+      "「繋ける」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "箱を飾りのテープで結ぶよう頼む場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "勝敗に金や物を出す。",
+      "失敗する覚悟で、危険なことに挑む。"
+     ],
+     "notes": [],
+     "example_ja": "勝負にお金をかけるのは危ない。",
+     "example_paraphrases": [
+      "勝敗に金を出すのは危険だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "金や物を出して勝負すること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "魔法や薬の効き目を人や物に及ぼす。",
+      "術を施す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "相手に術を施して、蛙に変えようと言う場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "催しや行事を行う。",
+      "演劇や祭りを開く。"
+     ],
+     "notes": [],
+     "example_ja": "来月、学校で演劇をかける。",
+     "example_paraphrases": [
+      "来月、学校で劇を上演する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人に対して、ある気持ちを抱く。",
+      "情けや期待を向ける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "誰もがその囚人に同情した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "会議や委員会で、問題を取り上げて話し合う。",
+      "裁判で、事件を審理する。",
+      "案を会議などに出す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その問題は委員会で話し合われている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "裁判で争うこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "さらに増やす。",
+      "数量をより多くする。"
+     ],
+     "notes": [],
+     "example_ja": "工場の生産に拍車をかける。",
+     "example_paraphrases": [
+      "工場の生産をさらに速める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "罠などに動物をおびき寄せて捕まえる。",
+      "網や仕掛けで捕らえる。"
+     ],
+     "notes": [],
+     "example_ja": "網をかけて鳥を捕まえる。",
+     "example_paraphrases": [
+      "網を張って鳥を捕まえる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の上に別の物を載せる。"
+     ],
+     "notes": [],
+     "example_ja": "台の上に板をかける。",
+     "example_paraphrases": [
+      "台の上に板を載せる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "簡単な作りの建物を建てる。",
+      "仮の小屋などを設ける。"
+     ],
+     "notes": [],
+     "example_ja": "空き地に仮の小屋をかける。",
+     "example_paraphrases": [
+      "空き地に間に合わせの小屋を建てる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "損害に備えて保険を契約する。",
+      "保険に入る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その荷物には、あらゆる危険に備える保険が付けられた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "保険を契約すること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "一つの言葉に二つの意味を重ねる。",
+      "和歌で、同じ音を持つ別の言葉を重ねる。"
+     ],
+     "notes": [],
+     "example_ja": "和歌で二つの意味をかけて詠む。",
+     "example_paraphrases": [
+      "和歌で、一語に二つの意味を重ねて詠む。"
+     ],
+     "info": [],
+     "xrefs": [
+      "和歌で、一語に二つの意味を持たせる技法。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形の語幹に付き、動作が途中であることを表す。",
+      "動作を始めたが、まだ終わっていない状態を表す。"
+     ],
+     "notes": [
+      "動詞のます形の語幹に付く。"
+     ],
+     "example_ja": "本を読みかけて、眠くなった。",
+     "example_paraphrases": [
+      "本を読み始めたが、途中で眠くなった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "話を始めること。",
+      "病気が治り始めること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形の語幹に付き、動作を相手に向けることを表す。",
+      "人に呼びかけたり、話したりすることを表す。"
+     ],
+     "notes": [
+      "動詞のます形の語幹に付く。動作を誰かに向けることを表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "農場の主人が彼にほほえみかけた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "人に声をかけること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1407860,
+   "term": "多数",
+   "senses": [
+    {
+     "defs": [
+      "数が多いこと。",
+      "たくさんの人や物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "会議にはたくさんの人が出席した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "数が少ないこと。"
+     ]
+    },
+    {
+     "defs": [
+      "全体の中で、半分より多くの部分。",
+      "大勢の人が選ぶ側。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "大勢の人が彼に賛成した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1436360,
+   "term": "提供",
+   "senses": [
+    {
+     "defs": [
+      "人に物や情報を与えること。",
+      "必要なものを用意して渡すこと。",
+      "血液や臓器を他人のために差し出すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "試用版の配信サーバーで、動画や音声を希望に応じて配信するという内容。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "番組の制作費を負担し、広告を出すこと。"
+     ],
+     "notes": [],
+     "example_ja": "会社が番組の提供を始めた。",
+     "example_paraphrases": [
+      "会社が番組の費用を出し、広告を出すようになった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1191730,
+   "term": "家",
+   "senses": [
+    {
+     "defs": [
+      "人が住むために建てた建物。",
+      "住まいとする所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "木々の間に住まいが見える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ所に住む、親子などの集まり。",
+      "生計を共にする人のまとまり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの一族の栄えは、大戦のころから続いている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "血筋や、代々受け継がれる一族の名。"
+     ],
+     "notes": [],
+     "example_ja": "代々続く家の名を継ぐ。",
+     "example_paraphrases": [
+      "昔から続く一族の名を受け継ぐ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1191740,
+   "term": "家",
+   "senses": [
+    {
+     "defs": [
+      "自分が住んでいる所。",
+      "自分の家族や世帯。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "帰宅したら電話が鳴っていた。",
+      "私の家では牛を十頭飼っている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "自分の住まいや家族のこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が住むための建物。"
+     ],
+     "notes": [],
+     "example_ja": "新しい家を建てる。",
+     "example_paraphrases": [
+      "新しい住まいを建てる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1191750,
+   "term": "家",
+   "senses": [
+    {
+     "defs": [
+      "名字の後ろに付けて、その人の一族を表す。"
+     ],
+     "notes": [
+      "名字の後ろに付ける。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その活動家は、ある一族の情報をさらに調べるよう頼まれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1583250,
+   "term": "いえ",
+   "senses": [
+    {
+     "defs": [
+      "相手の問いや誘いを否定するときに言う言葉。",
+      "相手の言ったことが違うと伝える言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "机の中に本があるかと問われ、無いと答える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人から礼を言われたときに返す言葉。",
+      "相手の感謝をやわらかく断る言葉。"
+     ],
+     "notes": [],
+     "example_ja": "いえ、たいしたことではありません。",
+     "example_paraphrases": [
+      "お礼に対し、大したことではないと答える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2082160,
+   "term": "家",
+   "senses": [
+    {
+     "defs": [
+      "物を売ったり、食べ物を出したりする店。",
+      "商売をする所。"
+     ],
+     "notes": [
+      "ふつうは「屋」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "日本のカレー店は、現地より辛さを抑えて日本人向けにしている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "パンを売る店。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある商売をする人。",
+      "ある仕事を専門にする人。"
+     ],
+     "notes": [
+      "ふつうは「屋」と書く。軽べつ的な意味にもなる。"
+     ],
+     "example_ja": "近所にパン屋ができた。",
+     "example_paraphrases": [
+      "近くにパンを売る店ができた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "金をもらって人を殺す仕事の人。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある性質が強い人。",
+      "そういう性格の人をからかう言い方。"
+     ],
+     "notes": [
+      "ふつうは「屋」と書く。"
+     ],
+     "example_ja": "弟はとても照れ屋だ。",
+     "example_paraphrases": [
+      "弟はすぐに恥ずかしがる性格だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "はずかしがりな人。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が住む建物。"
+     ],
+     "notes": [
+      "ふつうは「家」と書く。"
+     ],
+     "example_ja": "古い家に住んでいる。",
+     "example_paraphrases": [
+      "古い住まいに住んでいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "雨や雪を防ぐため、建物の上を覆う部分。"
+     ],
+     "notes": [],
+     "example_ja": "屋根に雪が積もった。",
+     "example_paraphrases": [
+      "建物の上に雪が積もった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2220280,
+   "term": "家",
+   "senses": [
+    {
+     "defs": [
+      "職業や趣味などを表す名詞に付き、それをする人を表す。"
+     ],
+     "notes": [
+      "職業や趣味、性質などを表す名詞の後に付ける。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "実際には、大きな発見をした人は皆、夢を追う人と見られてきた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "政治を行う職業の人。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2220300,
+   "term": "家",
+   "senses": [
+    {
+     "defs": [
+      "人を表す言葉に付き、その人の住まいを表す。",
+      "くだけた話し言葉で使う。"
+     ],
+     "notes": [
+      "「〜のうち」からできた言い方。"
+     ],
+     "example_ja": "友達んちに泊まる。",
+     "example_paraphrases": [
+      "友達の家に泊まる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2858378,
+   "term": "家",
+   "senses": [
+    {
+     "defs": [
+      "名前などを表す言葉に付き、その人の住まいを表す。",
+      "話し言葉で使う、くだけた言い方。"
+     ],
+     "notes": [],
+     "example_ja": "友達の家は駅のすぐ前にある。",
+     "example_paraphrases": [
+      "友達の住まいは駅のすぐ前にある。"
+     ],
+     "info": [],
+     "xrefs": [
+      "その人の住まい。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1304510,
+   "term": "残る",
+   "senses": [
+    {
+     "defs": [
+      "使われたり減ったりせず、そこにあり続ける。",
+      "後にまだ存在している。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "読むべきページが、あと3ページある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1445980,
+   "term": "党",
+   "senses": [
+    {
+     "defs": [
+      "政治を行うために集まった人々の団体。",
+      "同じ考えを持つ議員の集まり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女はその団体の指導者になることを承諾した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある物や事が好きな人。",
+      "熱心に支持する人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は生まれつきのコーヒー好きだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "甘い物が好きな人。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1340820,
+   "term": "述べる",
+   "senses": [
+    {
+     "defs": [
+      "考えや意見を言葉にして伝える。",
+      "順序立てて話す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は客に別れの言葉を伝えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1365980,
+   "term": "進む",
+   "senses": [
+    {
+     "defs": [
+      "前の方へ動いていく。",
+      "目的地に向かって移動する。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は大勢の人を押し分けて前へ出た。",
+      "彼は1歩、前へ動いた。",
+      "船は目的地の方へ動いていった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "他の人より先を行く。",
+      "次の段階や上の学校へ移る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "理系の大学へ行くのがよいと勧める場面。",
+      "彼はほかの学生よりはるかに先を行っている。",
+      "彼の考えは、生きた時代よりずっと先を行っていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事がよい方へはかどる。",
+      "仕事や計画が順調に運ぶ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "仕事が少しずつ順調にはかどっている。",
+      "1か月たったが、仕事はほとんどはかどっていない。",
+      "英語の勉強はうまくいっているか尋ねる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の程度が一段と強まる。",
+      "悪い状態がひどくなる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "物価の上昇が続くほど、ドルの価値は下がる。",
+      "その国では工業化がさらに進んでいる。",
+      "自然の破壊は驚くほどひどくなっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分から好んで行う。",
+      "積極的な気持ちで取り組む。"
+     ],
+     "notes": [
+      "多く「進んで」の形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は自分から人のために働いた。",
+      "彼女は自分から母の手伝いをした。",
+      "パーティーに行くと決めたが、気乗りがしない。",
+      "彼女は秘密を話すのに乗り気でなかった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "自分から好んで行う様子。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "時計の示す時刻が、正しい時刻より先になっている。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私の時計は1日で1分、先に進んでしまう。",
+      "この時計は10分、先を示している。",
+      "あの時計は1分、先を示している。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "食欲が出て、食べる量が増える。",
+      "食事がはかどる。"
+     ],
+     "notes": [
+      "「食欲」「ご飯」などを主語にして使う。"
+     ],
+     "example_ja": "運動した後はご飯が進む。",
+     "example_paraphrases": [
+      "運動した後は食欲が出て、よく食べられる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1234080,
+   "term": "競技",
+   "senses": [
+    {
+     "defs": [
+      "勝ち負けを決めるために行うスポーツ。",
+      "決められた規則で技を競う催し。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "試合に参加したか尋ねる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1273820,
+   "term": "公式",
+   "senses": [
+    {
+     "defs": [
+      "国や組織が正式に認めたこと。",
+      "公開された、正式な決まり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "記録に残る数の2倍の事故があったと仮定する場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "数や量の関係を式で表したもの。",
+      "決まった計算の手順。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "すべての条件を満たす最良の式は、まだ示されていない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "会社や組織が公開している、正式なアカウント。",
+      "本人や団体が認めた、広報用の窓口。"
+     ],
+     "notes": [],
+     "example_ja": "歌手の公式アカウントをフォローする。",
+     "example_paraphrases": [
+      "歌手本人が認めた広報用のアカウントを登録する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1559790,
+   "term": "連邦",
+   "senses": [
+    {
+     "defs": [
+      "いくつかの国や州が集まって作る国家。",
+      "強い力を持つ中央の政府を共有する結び付き。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "米国の人は、国の税と州の税の両方を納めている。",
+      "米国の中央銀行が、預金の引き出しが殺到するのを止めようとしている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1435920,
+   "term": "帝国",
+   "senses": [
+    {
+     "defs": [
+      "皇帝が治める国。",
+      "広い土地と多くの民族を支配する国。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "英国式の朝食は、大英帝国を作った人々が広めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "明治憲法の下にあった日本の国号。",
+      "当時の日本を指す呼び名。"
+     ],
+     "notes": [],
+     "example_ja": "その国は帝国と名乗っていた。",
+     "example_paraphrases": [
+      "その国は、皇帝が治める国と名乗っていた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "明治憲法の下での日本の国号。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1184140,
+   "term": "下",
+   "senses": [
+    {
+     "defs": [
+      "位置が低い方。",
+      "年齢が若い方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "横になったトラックの下にいると答える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の一番低い所。",
+      "書かれた文字の、終わりの方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "用紙の低い所に名前を書くよう頼む場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物に覆われている所。",
+      "何かの真下。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "雨がコートの中まで染み込んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "あることが終わってすぐの時。"
+     ],
+     "notes": [
+      "「下から」「下より」などの形で使う。"
+     ],
+     "example_ja": "雨がやんだ下から日が差す。",
+     "example_paraphrases": [
+      "雨がやんだすぐ後に日が差す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "地位や力が自分より低い人。",
+      "劣っていること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私はダンテをミルトンより低く評価する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い品を店に渡して、新しい品の代金の一部にすること。",
+      "中古品を下取りに出すこと。"
+     ],
+     "notes": [],
+     "example_ja": "古い車を下取りに出した。",
+     "example_paraphrases": [
+      "古い車を店に渡して、新しい車の代金の一部にした。"
+     ],
+     "info": [],
+     "xrefs": [
+      "古い品を引き取ってもらい、代金の一部にすること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "本番の前に、準備として行うこと。",
+      "前もって済ませておくこと。"
+     ],
+     "notes": [],
+     "example_ja": "料理の下ごしらえをする。",
+     "example_paraphrases": [
+      "料理の前に、材料を切るなどの準備をする。"
+     ],
+     "info": [],
+     "xrefs": [
+      "前もって行う準備。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2004390,
+   "term": "下",
+   "senses": [
+    {
+     "defs": [
+      "ある決まりや力に従う立場。",
+      "指導や監視を受ける立場。"
+     ],
+     "notes": [
+      "多く「〜の下に」「〜の下で」の形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "法律の前では、すべての人が平等だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある物の真下の位置。",
+      "旗や太陽などの下の方。"
+     ],
+     "notes": [],
+     "example_ja": "強い日の下で働く。",
+     "example_paraphrases": [
+      "強い日差しの下で働く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある条件や名目に基づいて行うこと。",
+      "一度の動作で済ませること。"
+     ],
+     "notes": [
+      "「〜の下に」の形で使う。"
+     ],
+     "example_ja": "彼らは同じ約束の下に集まった。",
+     "example_paraphrases": [
+      "彼らは同じ約束を条件に集まった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある人がいる所。",
+      "相手の側。"
+     ],
+     "notes": [
+      "ふつう「元」と書く。"
+     ],
+     "example_ja": "先生の下で学ぶ。",
+     "example_paraphrases": [
+      "先生のそばで学ぶ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "その人の側。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2080200,
+   "term": "下",
+   "senses": [
+    {
+     "defs": [
+      "程度や価値が低いこと。",
+      "ほかの物より劣っていること。"
+     ],
+     "notes": [],
+     "example_ja": "下位のチームと試合をする。",
+     "example_paraphrases": [
+      "順位が低いチームと試合をする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "2冊組みの本の、後の方の巻。",
+      "3冊組みの本の、最後の巻。"
+     ],
+     "notes": [],
+     "example_ja": "文庫の下巻を買った。",
+     "example_paraphrases": [
+      "文庫本の2冊目の巻を買った。"
+     ],
+     "info": [],
+     "xrefs": [
+      "2冊か3冊の本の、最初の巻。",
+      "3冊組みの本の、真ん中の巻。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2080210,
+   "term": "下",
+   "senses": [
+    {
+     "defs": [
+      "川が海に近づいた、終わりの部分。",
+      "川の流れの終わりに近い所。"
+     ],
+     "notes": [],
+     "example_ja": "川の下流で魚を釣る。",
+     "example_paraphrases": [
+      "川が海に近づいた所で魚を釣る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "川の上流の部分。"
+     ]
+    },
+    {
+     "defs": [
+      "物の低い方の部分。",
+      "全体のうち、下の方。"
+     ],
+     "notes": [],
+     "example_ja": "棚の下の段に本を置く。",
+     "example_paraphrases": [
+      "棚の低い段に本を置く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "体の腰から下の部分。",
+      "排泄物や月経を指す、遠回しな言い方。"
+     ],
+     "notes": [],
+     "example_ja": "腰から下が痛む。",
+     "example_paraphrases": [
+      "腰より下の部分が痛む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "都から遠い地方。",
+      "物事の終わりの方。"
+     ],
+     "notes": [],
+     "example_ja": "昔は西の地方を下と呼んだ。",
+     "example_paraphrases": [
+      "昔は都から遠い西の地方をそう呼んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人前で話すにはふさわしくない、下品な内容だ。"
+     ],
+     "notes": [],
+     "example_ja": "下の話ばかりする。",
+     "example_paraphrases": [
+      "下品な話ばかりする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2159100,
+   "term": "下",
+   "senses": [
+    {
+     "defs": [
+      "ある力や条件に支配されている状態。",
+      "ある期間の間。"
+     ],
+     "notes": [],
+     "example_ja": "厳しい条件の下で働く。",
+     "example_paraphrases": [
+      "厳しい条件に支配されて働く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2867124,
+   "term": "下",
+   "senses": [
+    {
+     "defs": [
+      "京都の住所で、南の方角を表す。",
+      "ある地点より南に下がった所。"
+     ],
+     "notes": [
+      "京都の住所の付け方で使う。"
+     ],
+     "example_ja": "京都では南を下がると書く。",
+     "example_paraphrases": [
+      "京都の住所では、南の方角をそう書く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1342540,
+   "term": "初め",
+   "senses": [
+    {
+     "defs": [
+      "物事が動き出す、最初の時。",
+      "一番先の部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "旅行の最初の2日間は雨だった。",
+      "出会いがあれば、必ず別れも来る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "順番が一番先であること。"
+     ],
+     "notes": [
+      "ふつう「初め」と書く。"
+     ],
+     "example_ja": "列の初めに並ぶ。",
+     "example_paraphrases": [
+      "列の一番先に並ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事が起こった、もとの所。"
+     ],
+     "notes": [
+      "ふつう「始め」と書く。"
+     ],
+     "example_ja": "言葉の初めを調べる。",
+     "example_paraphrases": [
+      "言葉がどこから来たのか、もとの形を調べる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "多くの例の中から、代表的なものを挙げる言い方。",
+      "ほかにも同じようなものがあることを示す。"
+     ],
+     "notes": [
+      "「〜を始め」「〜を始めとして」などの形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この語学センターでは、英語などの15か国の言葉が学べる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

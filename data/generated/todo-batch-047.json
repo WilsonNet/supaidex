@@ -1,0 +1,1606 @@
+{
+ "batch": "batch-047",
+ "entries": [
+  {
+   "sequence": 2251080,
+   "term": "首",
+   "senses": [
+    {
+     "defs": [
+      "役所の仕事。また、その職にある人。"
+     ],
+     "notes": [
+      "ふつうは「官」「司」と書く。"
+     ],
+     "example_ja": "その家は昔から首を務めた。",
+     "example_paraphrases": [
+      "その家は、古い時代から役所の仕事をしてきた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "役所などで、仕事をまとめる役目。また、その人。"
+     ],
+     "notes": [],
+     "example_ja": "首として人をまとめる。",
+     "example_paraphrases": [
+      "役所で、仕事をまとめる立場になる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "沖縄の八重山地方で、祭りの儀式を行う女性。"
+     ],
+     "notes": [],
+     "example_ja": "島の祭りで首が祈る。",
+     "example_paraphrases": [
+      "島の祭りで、儀式を行う女性が祈る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2265230,
+   "term": "首",
+   "senses": [
+    {
+     "defs": [
+      "古代の日本で、地方の有力な家に与えられた称号。"
+     ],
+     "notes": [],
+     "example_ja": "古代には首という称号があった。",
+     "example_paraphrases": [
+      "昔の日本に、家の格を示す名があった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "古代日本の家柄や地位を表した称号。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2791500,
+   "term": "首",
+   "senses": [
+    {
+     "defs": [
+      "人形の、顔の付いた上の部分。"
+     ],
+     "notes": [],
+     "example_ja": "人形の首が取れた。",
+     "example_paraphrases": [
+      "人形の顔の部分が、体から外れた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "人や動物の体の一番上の部分。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1437610,
+   "term": "哲学",
+   "senses": [
+    {
+     "defs": [
+      "世界や人間の本当のあり方を、考えて明らかにしようとする学問。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その学生は、物事の根本を考える学問を専門に学んでいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1359150,
+   "term": "信仰",
+   "senses": [
+    {
+     "defs": [
+      "神や仏などを、心から信じる気持ち。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "キリスト教を、心から信じているか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1570120,
+   "term": "やや",
+   "senses": [
+    {
+     "defs": [
+      "程度が少しだけ大きい様子。",
+      "時間が少しだけ経つ様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この学校は、決まりが少しゆるい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1139950,
+   "term": "ランキング",
+   "senses": [
+    {
+     "defs": [
+      "順位をつけて、上から順に並べたもの。"
+     ],
+     "notes": [],
+     "example_ja": "今月のランキングを見る。",
+     "example_paraphrases": [
+      "今月の順位の一覧を見る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "多くのサイトを順に並べ、そこから開けるようにしたページ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このサイトは、サイトを並べた一覧に入っている。よければ押してほしい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1038350,
+   "term": "カメラ",
+   "senses": [
+    {
+     "defs": [
+      "写真をとるための機械。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "おじが、写真をとる機械をくれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1183450,
+   "term": "温泉",
+   "senses": [
+    {
+     "defs": [
+      "地中から出てくる、温かい水。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "温かい湯は、体によいだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "温かい湯が出る所で、客を泊める施設や町。"
+     ],
+     "notes": [],
+     "example_ja": "週末に温泉へ行く。",
+     "example_paraphrases": [
+      "週末に、温かい湯のある所へ出かける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1330880,
+   "term": "収容",
+   "senses": [
+    {
+     "defs": [
+      "人や物を、ある場所に入れること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このホテルは、客を500人まで泊められる。",
+      "あの教会の施設は、逃げてきた人たちを入れている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人を、施設などの中に閉じこめておくこと。"
+     ],
+     "notes": [],
+     "example_ja": "建物に人を収容する。",
+     "example_paraphrases": [
+      "建物の中に人を入れて、外に出さない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "辞書などに、語や項目を入れること。"
+     ],
+     "notes": [],
+     "example_ja": "辞書は多くの語を収容する。",
+     "example_paraphrases": [
+      "辞書には、たくさんの語が入っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1149020,
+   "term": "ワシントン",
+   "senses": [
+    {
+     "defs": [
+      "アメリカの首都。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "アメリカの首都にある友人の家に泊まる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "アメリカにある州の一つ。"
+     ],
+     "notes": [],
+     "example_ja": "ワシントン州は雨が多い。",
+     "example_paraphrases": [
+      "アメリカの州の一つは、雨が多い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1222170,
+   "term": "気候",
+   "senses": [
+    {
+     "defs": [
+      "ある土地の、長い間の天気の様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その国は、天気が穏やかで過ごしやすい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1310370,
+   "term": "施す",
+   "senses": [
+    {
+     "defs": [
+      "金や物を、人や社会に与える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は自分の国を、よい政治で治めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "式や治療などを、行う。"
+     ],
+     "notes": [],
+     "example_ja": "医者が手術を施す。",
+     "example_paraphrases": [
+      "医者が、体を切る治療を行う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "化粧や飾りなどを加えて、手を入れる。"
+     ],
+     "notes": [],
+     "example_ja": "壁に飾りを施す。",
+     "example_paraphrases": [
+      "壁に、きれいな模様を加える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "畑などに、種や肥料をまく。"
+     ],
+     "notes": [],
+     "example_ja": "畑に肥料を施す。",
+     "example_paraphrases": [
+      "畑に、作物を育てるための物をまく。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "よい行いや恵みを、広い範囲に及ぼす。"
+     ],
+     "notes": [],
+     "example_ja": "恩恵を広く人に施す。",
+     "example_paraphrases": [
+      "よいことを、多くの人に広く与える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1486460,
+   "term": "美術館",
+   "senses": [
+    {
+     "defs": [
+      "絵や彫刻などを集めて、人に見せる所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このバスは、美術品を見せる所まで行くか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1153430,
+   "term": "扱い",
+   "senses": [
+    {
+     "defs": [
+      "人や物に対する、接し方や世話の仕方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この旅館は、客への接し方がよい。",
+      "彼女は、息子がひどい目にあったと怒っていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "機械や道具の、使い方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は、銃を扱うときに注意を払わなかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名詞の後に付いて、そのように接する意を表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "少年は、じゃま者として見られて怒った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1379180,
+   "term": "生成",
+   "senses": [
+    {
+     "defs": [
+      "物や状態が新しくできること。また、作り出すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "二つの物を反応させると、別の物ができる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1263860,
+   "term": "現地",
+   "senses": [
+    {
+     "defs": [
+      "実際にそのことが行われている場所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その土地の会社で、仕事を経験する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "今住んでいる土地。"
+     ],
+     "notes": [],
+     "example_ja": "今は現地の家に住んでいる。",
+     "example_paraphrases": [
+      "今は、住んでいる土地の家にいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1181540,
+   "term": "王者",
+   "senses": [
+    {
+     "defs": [
+      "国を治める、最も高い地位の人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "カリフォルニアには、森の王と呼ばれる有名な大木がある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "競技で最も強い人やチーム。"
+     ],
+     "notes": [],
+     "example_ja": "今年の王者は彼だ。",
+     "example_paraphrases": [
+      "今年、一番強いのは彼だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1131680,
+   "term": "ミュージック",
+   "senses": [
+    {
+     "defs": [
+      "音を組み立てて作る芸術。歌や演奏の音。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は町はずれのジャズの店に行って、生の演奏を楽しむ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1343210,
+   "term": "所在",
+   "senses": [
+    {
+     "defs": [
+      "人や物が、どこにあるかということ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その書類は長い間、どこにあるか分からなかったが、この前見つかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1323200,
+   "term": "車体",
+   "senses": [
+    {
+     "defs": [
+      "車の、人や物を載せる部分。"
+     ],
+     "notes": [],
+     "example_ja": "事故で車体が大きくへこんだ。",
+     "example_paraphrases": [
+      "事故で、車の外側の部分がひどく凹んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1593710,
+   "term": "桜",
+   "senses": [
+    {
+     "defs": [
+      "春に淡い色の花を咲かせる木。また、その花。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "少し盛りを過ぎていたが、それでもきれいな花を十分に楽しんできた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "桃色よりも淡く、やわらかい色。"
+     ],
+     "notes": [],
+     "example_ja": "桜色の服を着る。",
+     "example_paraphrases": [
+      "うすい桃色の服を着る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "淡い桃色。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "客や買い手のように見せかける、雇われた人。"
+     ],
+     "notes": [
+      "ふつうは「サクラ」と書き、「偽客」とも書く。"
+     ],
+     "example_ja": "客の中に桜が混じる。",
+     "example_paraphrases": [
+      "客の中に、雇われた人が混じっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "金をもらって、わざと拍手をする人。"
+     ],
+     "notes": [],
+     "example_ja": "舞台の下で桜が拍手する。",
+     "example_paraphrases": [
+      "舞台の下で、雇われた人が手をたたく。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "馬の肉。"
+     ],
+     "notes": [
+      "「桜肉」などの形で使う。"
+     ],
+     "example_ja": "桜肉を鍋に入れる。",
+     "example_paraphrases": [
+      "馬の肉を鍋に入れる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "食用にする馬の肉。",
+      "馬の肉を煮る鍋料理。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1246690,
+   "term": "掘る",
+   "senses": [
+    {
+     "defs": [
+      "地面や物に穴をあける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らは穴をあけて、石油を見つけようとした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の奥深くまで調べる。"
+     ],
+     "notes": [],
+     "example_ja": "問題の奥を深く掘る。",
+     "example_paraphrases": [
+      "問題の奥まで調べて考える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "土の中から、いもや石炭などを取り出す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "土の中から、ジャガイモを取ったことがあるか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "男性同士の性行為で、積極的に動く側になる。"
+     ],
+     "notes": [],
+     "example_ja": "彼はいつも掘る側だ。",
+     "example_paraphrases": [
+      "彼は、その行為で積極的に動く側だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1592970,
+   "term": "交差点",
+   "senses": [
+    {
+     "defs": [
+      "二つ以上の道が交わる所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの道が交わる所で、何があったのか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1659360,
+   "term": "出走",
+   "senses": [
+    {
+     "defs": [
+      "競馬などの競技に、馬や選手が出ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の馬は、大きな競馬の競技に出た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2836285,
+   "term": "抑える",
+   "senses": [
+    {
+     "defs": [
+      "感情や金額などが、ある範囲を超えないようにする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ジェーンは、声を出して泣くのを止められなかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手の動きや力を止めて、それ以上広がらないようにする。"
+     ],
+     "notes": [],
+     "example_ja": "敵の動きを抑える。",
+     "example_paraphrases": [
+      "敵が動かないように、力をおさえる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "相手の動きを止める。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1583260,
+   "term": "避ける",
+   "senses": [
+    {
+     "defs": [
+      "体に触れないように、進む向きを変える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "速く走っていた車は、道路に飛び出した子供に、もう少しでぶつかるところをよけた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "いやなことや面倒なことを、しないようにする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "いやな経験をしないようにするかもしれない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "よくないことが起こらないように、前もって防ぐ。"
+     ],
+     "notes": [],
+     "example_ja": "事故を避けるために注意する。",
+     "example_paraphrases": [
+      "事故が起こらないように、気をつける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "じゃまにならない所へ、物を移す。"
+     ],
+     "notes": [],
+     "example_ja": "机を部屋の隅に避ける。",
+     "example_paraphrases": [
+      "机を、部屋のすみへ動かす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2037700,
+   "term": "機",
+   "senses": [
+    {
+     "defs": [
+      "何かをするのに、ちょうどよい時。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは、そのよい時をできるだけ生かした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "力を加えて仕事をする道具。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "店の人は、肉を細かくする道具の使い方を示して説明した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "空を飛ぶ乗り物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "飛行機は急な角度で上がり、海岸から離れると水平に飛んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "飛行機の数を数えるときに使う言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そのうち3機は、まだ帰ったという連絡がない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "残りの命を数えるときに使う言葉。"
+     ],
+     "notes": [],
+     "example_ja": "残り2機で勝負する。",
+     "example_paraphrases": [
+      "ゲームで、残りの命が2つある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1598530,
+   "term": "出会う",
+   "senses": [
+    {
+     "defs": [
+      "思いがけず、人と顔を合わせる。"
+     ],
+     "notes": [
+      "「出遭う」と書くと、多くよくない意味になる。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "きのう、昔の友人の一人と偶然会った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "道や川などが、一つの所でつながる。"
+     ],
+     "notes": [
+      "特に「出合う」と書く。"
+     ],
+     "example_ja": "二つの川が出会う所。",
+     "example_paraphrases": [
+      "二本の川が、一つの所でつながる場所。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "戦いで、敵の前に進み出て向かい合う。"
+     ],
+     "notes": [
+      "命令の形でよく使う。"
+     ],
+     "example_ja": "夜明けに敵と出会う。",
+     "example_paraphrases": [
+      "夜明けに、敵の前に進み出て向かい合う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1284430,
+   "term": "合う",
+   "senses": [
+    {
+     "defs": [
+      "二つの物が近づいて、一つになる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このベストは、前の合わせ目が閉じない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "大きさや形、考えなどが、相手にぴったりする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この白いコートは、よく似合うだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "かけた費用と得る利益が、同じくらいになる。"
+     ],
+     "notes": [],
+     "example_ja": "この仕事は割に合う。",
+     "example_paraphrases": [
+      "この仕事は、かけた手間に見合う利益がある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞の後に付いて、互いにその動作をする意を表す。"
+     ],
+     "notes": [
+      "動詞の「ます」の形の後ろに付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "二人の女性は、互いに笑いかけた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1351680,
+   "term": "証明",
+   "senses": [
+    {
+     "defs": [
+      "あることが正しいと、証拠を上げて示すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私の考えが正しいことを示そう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1263750,
+   "term": "現象",
+   "senses": [
+    {
+     "defs": [
+      "自然や社会で、実際に起こる目に見えるできごと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このできごとについては、まだ科学の説明がない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1408370,
+   "term": "太陽",
+   "senses": [
+    {
+     "defs": [
+      "地球に光と熱を送る、空にある大きな星。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "マリーゴールドの花は、日が昇ると開く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1282280,
+   "term": "講師",
+   "senses": [
+    {
+     "defs": [
+      "集まりで、話をする人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "話し手は、本題からそれた話をしてしまった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "大学などで授業を受け持つ人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "正しく言うと、私は大学で教えている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "学校で、決まった時間だけ教える人。"
+     ],
+     "notes": [],
+     "example_ja": "講師として学校で教える。",
+     "example_paraphrases": [
+      "決まった時間だけ、学校で教える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "塾で、生徒に教える人。"
+     ],
+     "notes": [],
+     "example_ja": "塾の講師は夜も働く。",
+     "example_paraphrases": [
+      "塾で教える人は、夜も仕事をする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1561840,
+   "term": "論文",
+   "senses": [
+    {
+     "defs": [
+      "ある問題について、調べて考えをまとめた文章。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はその問題について、考えをまとめた文章を書いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1592380,
+   "term": "蔵",
+   "senses": [
+    {
+     "defs": [
+      "物をしまっておくための建物。"
+     ],
+     "notes": [],
+     "example_ja": "米を蔵に入れておく。",
+     "example_paraphrases": [
+      "米を、物をしまっておく建物の中に入れる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1266100,
+   "term": "古墳",
+   "senses": [
+    {
+     "defs": [
+      "昔の力のある人の墓として作られた、土を高く盛った所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "高松塚の墓は、奈良県の明日香村にある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1286160,
+   "term": "国王",
+   "senses": [
+    {
+     "defs": [
+      "一国の最も高い地位にある人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "国民は声を上げて喜び、彼を国の王として迎えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "王の地位や、王が持つ権力。"
+     ],
+     "notes": [],
+     "example_ja": "国王が国を治める。",
+     "example_paraphrases": [
+      "国の一番上の人が、国をまとめる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1286870,
+   "term": "国鉄",
+   "senses": [
+    {
+     "defs": [
+      "国が経営する鉄道。"
+     ],
+     "notes": [],
+     "example_ja": "国鉄で遠くへ行く。",
+     "example_paraphrases": [
+      "国の鉄道に乗って、遠い所へ行く。"
+     ],
+     "info": [],
+     "xrefs": [
+      "国が持つ鉄道。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "1949年から1987年まであった、日本の国有の鉄道。"
+     ],
+     "notes": [],
+     "example_ja": "国鉄は1987年に分かれた。",
+     "example_paraphrases": [
+      "日本の国有の鉄道は、1987年にいくつかの会社に分かれた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "1949年から1987年までの日本の国有鉄道。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1088810,
+   "term": "ドラフト",
+   "senses": [
+    {
+     "defs": [
+      "競技の選手を決めるとき、各チームが順番に人を選ぶ制度。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "契約の書類の下書きを、どうもありがとう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "文章や絵の、まだ完成していない下書き。"
+     ],
+     "notes": [],
+     "example_ja": "計画のドラフトを作る。",
+     "example_paraphrases": [
+      "計画の、まだ決まっていない案を作る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "たるから出して、そのまま飲むビール。"
+     ],
+     "notes": [],
+     "example_ja": "冷たいドラフトを飲む。",
+     "example_paraphrases": [
+      "冷えた、たる出しのビールを飲む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "すき間から入ってくる、冷たい風。"
+     ],
+     "notes": [],
+     "example_ja": "窓のすき間のドラフトが冷たい。",
+     "example_paraphrases": [
+      "窓のすき間から入る風が、冷たく感じる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1284740,
+   "term": "合計",
+   "senses": [
+    {
+     "defs": [
+      "いくつかの数を足して出した数。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この並んだ数を、全部足しなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1414920,
+   "term": "大分",
+   "senses": [
+    {
+     "defs": [
+      "物事の程度が、思ったより大きい様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "痛みが、かなり少なくなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1262070,
+   "term": "原則",
+   "senses": [
+    {
+     "defs": [
+      "多くの場合に当てはまる、基本の決まり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ずっと昔から、この基本の決まりは正しいとされてきた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ふだんはそうする、という考え方。"
+     ],
+     "notes": [],
+     "example_ja": "原則として日曜は休む。",
+     "example_paraphrases": [
+      "決まりとして、日曜日は休む。"
+     ],
+     "info": [],
+     "xrefs": [
+      "ふだんは、そうするのが決まりだという意味。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1506320,
+   "term": "兵器",
+   "senses": [
+    {
+     "defs": [
+      "戦いで相手を傷つけるための道具。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "核の武器を全部禁じて初めて、武器を増やす競争を止められる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1421360,
+   "term": "地帯",
+   "senses": [
+    {
+     "defs": [
+      "ある特徴を持つ、広い土地の範囲。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ツンドラと呼ばれる土地は、気候がとても厳しい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1143920,
+   "term": "ルール",
+   "senses": [
+    {
+     "defs": [
+      "物事を行うときの、決まり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この決まりは、どの場合にも使える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1159930,
+   "term": "医師",
+   "senses": [
+    {
+     "defs": [
+      "病気の診察や治療をする人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの男の人は、きっと病気を治す人だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1349520,
+   "term": "承認",
+   "senses": [
+    {
+     "defs": [
+      "よいと認めて、通すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私の考えを、よいと認めてもらえるか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1197610,
+   "term": "画面",
+   "senses": [
+    {
+     "defs": [
+      "テレビやパソコンなどの、映像が出る部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この表示は、少し見にくい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "テレビなどに映っている像。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "テレビの映り方を調整してほしい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "絵や図が描かれている、平らな面。"
+     ],
+     "notes": [],
+     "example_ja": "絵の画面をよく見る。",
+     "example_paraphrases": [
+      "絵が描かれている面を、よく見る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1223010,
+   "term": "規制",
+   "senses": [
+    {
+     "defs": [
+      "法律や決まりで、ある行為を制限すること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "道路の決まりには従わなければならない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1067190,
+   "term": "スイス",
+   "senses": [
+    {
+     "defs": [
+      "ヨーロッパにある国。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これは、ヨーロッパの国で作られた物か。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

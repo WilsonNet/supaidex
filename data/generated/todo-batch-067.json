@@ -1,0 +1,1323 @@
+{
+  "batch": "batch-067",
+  "entries": [
+    {
+      "sequence": 1238680,
+      "term": "驚く",
+      "senses": [
+        {
+          "defs": [
+            "思いがけない事が起きて、心が落ち着かなくなる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "知事は、委員会の反応が意外だと感じた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "不意の大きな音や揺れに、思わず体が縮む。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "町の人々は、地震の揺れにひどくおそれた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1320760,
+      "term": "質問",
+      "senses": [
+        {
+          "defs": [
+            "分からない事を人に聞くこと。",
+            "また、その内容。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "事故のことを彼に聞いた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1206050,
+      "term": "覚える",
+      "senses": [
+        {
+          "defs": [
+            "見たり聞いたりした事を、忘れないように頭に入れる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼に、知っている事を全部話すのを忘れないでほしい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "繰り返し練習して、できるようになる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "日本語は外国の人には身につけにくい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある感情を、心の中に感じる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その音楽を聞いて、深く心を動かされた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人や物事を、ある考えでとらえる。"
+          ],
+          "notes": [],
+          "example_ja": "私はその話を残念に覚えた。",
+          "example_paraphrases": [
+            "その話を、残念な事だと受けとめた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1323560,
+      "term": "借りる",
+      "senses": [
+        {
+          "defs": [
+            "人の物を、後で返す約束で受け取る。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この本を貸してもらってもいいかと尋ねる場面。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "料金を払って、家や部屋などを一定の間使う。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "２つの部屋があるアパートに、お金を払って住みたい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人の知恵や力を、自分のために使わせてもらう。"
+          ],
+          "notes": [],
+          "example_ja": "人の知恵を借りて問題を解く。",
+          "example_paraphrases": [
+            "自分だけで考えず、他の人の知恵を役立てる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "別の目的のために、他の物を代わりに使う。"
+          ],
+          "notes": [],
+          "example_ja": "空いた部屋を倉庫に借りる。",
+          "example_paraphrases": [
+            "別の目的のために、その部屋を使わせてもらう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1444610,
+      "term": "渡す",
+      "senses": [
+        {
+          "defs": [
+            "川や道の向こう側へ、人や物を移す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "走者は、リレーで次の人にバトンを手渡す必要がある。",
+            "私を、反対の岸まで運んでほしい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "川の上に橋を、一方の岸から他方の岸へかける。"
+          ],
+          "notes": [],
+          "example_ja": "川に橋を渡して村へ行く。",
+          "example_paraphrases": [
+            "川の上に橋をかけて、向こうの村へ通じさせる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "自分の手にある物を、相手の手に移す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "このメモを相手に手渡してほしい。急ぎの用だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2255020,
+      "term": "節",
+      "senses": [
+        {
+          "defs": [
+            "竹などの、二つのふしの間の部分。"
+          ],
+          "notes": [],
+          "example_ja": "竹の節の間の長さを測る。",
+          "example_paraphrases": [
+            "竹の、区切りと区切りの間の長さを測る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1540170,
+      "term": "友達",
+      "senses": [
+        {
+          "defs": [
+            "気軽に話したり、一緒に遊んだりする相手。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "犬は、人にとって一番近しい相手だ。",
+            "メグは、新しく知り合った相手を多く作った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1322320,
+      "term": "捨てる",
+      "senses": [
+        {
+          "defs": [
+            "いらない物を、ごみとして外に出す。"
+          ],
+          "notes": [],
+          "example_ja": "古い雑誌を捨てる。",
+          "example_paraphrases": [
+            "もう読まない本を、ごみとして出す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "世話をするのをやめて、そのまま去る。"
+          ],
+          "notes": [],
+          "example_ja": "古い家を捨てて町を出る。",
+          "example_paraphrases": [
+            "長く住んだ家をそのままにして、町を去る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "考えや望みを、もう追わないと決める。"
+          ],
+          "notes": [],
+          "example_ja": "夢を捨てずに続ける。",
+          "example_paraphrases": [
+            "望みをあきらめないで、続けていく。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "囲碁で、ねらいを果たすために石をわざと取らせる。"
+          ],
+          "notes": [],
+          "example_ja": "わざと石を捨てて勝つ。",
+          "example_paraphrases": [
+            "囲碁で、相手に石を取らせて形を整える。"
+          ],
+          "info": [],
+          "xrefs": [
+            "② 目的のために、わざと相手に取らせる石。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1008910,
+      "term": "どう",
+      "senses": [
+        {
+          "defs": [
+            "物事の様子や方法を尋ねる言葉。",
+            "相手の考えを尋ねるときにも使う。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あの車をどのように始末したのかと尋ねている。"
+          ],
+          "info": [],
+          "xrefs": [
+            "① このような様子。このやり方。",
+            "① そのような様子。そのやり方。",
+            "あのような様子。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1582390,
+      "term": "銅",
+      "senses": [
+        {
+          "defs": [
+            "赤みのある金属。電気や熱をよく通す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この金属は、電気をよく通す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "競技で3位の人がもらう、茶色がかったメダル。"
+          ],
+          "notes": [],
+          "example_ja": "銅メダルを首にかける。",
+          "example_paraphrases": [
+            "3位の賞として、茶色のメダルを首に掛けてもらう。"
+          ],
+          "info": [],
+          "xrefs": [
+            "3位に与えられるメダル。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2255350,
+      "term": "どう",
+      "senses": [
+        {
+          "defs": [
+            "馬を止めたり落ち着かせたりする時に、口にする言葉。"
+          ],
+          "notes": [],
+          "example_ja": "馬を止めるとき、どうと声をかける。",
+          "example_paraphrases": [
+            "馬を止めたいときに、そう声をかける場面。"
+          ],
+          "info": [],
+          "xrefs": [
+            "② 馬を止めたり静かにさせたりするときの声。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1154330,
+      "term": "暗い",
+      "senses": [
+        {
+          "defs": [
+            "光が少なくて、物がよく見えない状態だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "周りがすでに、光の少ない状態になっていると気づいた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "気持ちが沈んで、元気がない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "失敗して気持ちが暗くなる。",
+          "example_paraphrases": [
+            "うまくいかず、心が沈んで元気がなくなる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "色が濃くて、明るさを感じない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "暗い色の服を選ぶ。",
+          "example_paraphrases": [
+            "濃くて、明るさを感じない色の服を選ぶ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "悪い事が起こりそうで、不安を感じさせる様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "暗い過去を思い出す。",
+          "example_paraphrases": [
+            "昔の、人に言えない出来事を思い出す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "先が見えず、成功する望みが薄い様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "この計画の先は暗い。",
+          "example_paraphrases": [
+            "この計画がうまく進む望みは薄い。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある分野の知識が少ない様子だ。"
+          ],
+          "notes": [
+            "「〜に暗い」の形で使う。"
+          ],
+          "example_ja": "私は機械の仕組みに暗い。",
+          "example_paraphrases": [
+            "私は機械の仕組みをよく知らない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "⑤ その分野をよく知っていること。"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1588410,
+      "term": "生む",
+      "senses": [
+        {
+          "defs": [
+            "人や動物が、子どもを体の外に出す。"
+          ],
+          "notes": [],
+          "example_ja": "雌牛が子牛を生む。",
+          "example_paraphrases": [
+            "雌の牛が、子どもの牛を体の外に出す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある物事が、新しい結果や利益を出す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その貸したお金は、８分の利益を出す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1537760,
+      "term": "矢",
+      "senses": [
+        {
+          "defs": [
+            "弓から放って、遠くへ飛ばす細い棒。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "放った細い棒が、まとに当たった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物のすき間に入れて、動かないようにする道具。"
+          ],
+          "notes": [],
+          "example_ja": "机の脚の間に矢を入れる。",
+          "example_paraphrases": [
+            "机の脚のすき間に、動きを止める物を入れる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1445690,
+      "term": "怒る",
+      "senses": [
+        {
+          "defs": [
+            "不満や不快な事があって、強い気持ちを表に出す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その子は、家に残らなければならないと不満を言っていた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相手の間違いを強く注意する。"
+          ],
+          "notes": [
+            "多くは「〜られる」の形で使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "そのままにしておくと、相手に強く注意されるよ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2859682,
+      "term": "怒る",
+      "senses": [
+        {
+          "defs": [
+            "腹を立てて、激しく感情を表す。"
+          ],
+          "notes": [],
+          "example_ja": "大声を上げて怒る。",
+          "example_paraphrases": [
+            "大きな声を出して、腹を立てる。"
+          ],
+          "info": [],
+          "xrefs": [
+            "① 腹を立てる。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "角ばっていて、四角い形をしている。"
+          ],
+          "notes": [],
+          "example_ja": "この石は角が怒っている。",
+          "example_paraphrases": [
+            "この石は、かどが四角く角ばっている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1532350,
+      "term": "明るい",
+      "senses": [
+        {
+          "defs": [
+            "光が十分にあって、物がよく見える状態だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "宝石が、強く光った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "色が薄くて、はっきりしている様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "はっきりした色が、私たちの注意を集めた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "性格が元気で、いつも楽しそうな様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あの子は、楽しそうな笑顔で皆を引きつける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "これから先に、よい結果が期待できる様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "会社の未来は明るい。",
+          "example_paraphrases": [
+            "会社のこれからには、よい見込みがある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある分野の知識を多く持っている様子だ。"
+          ],
+          "notes": [
+            "「〜に明るい」の形で使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "君は地理をよく知っているね。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "不正がなく、誰に対しても公平な様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "明るい選挙が行われる。",
+          "example_paraphrases": [
+            "不正のない、公平な選挙が行われる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1396130,
+      "term": "全部",
+      "senses": [
+        {
+          "defs": [
+            "いくつかある物の、どれも残らないこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "かばんのどれにも、名前を書いた札を付ける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2842901,
+      "term": "華",
+      "senses": [
+        {
+          "defs": [
+            "見た目がはなやかで、目立つこと。"
+          ],
+          "notes": [],
+          "example_ja": "彼の演技には華がある。",
+          "example_paraphrases": [
+            "彼の演技には、人を引きつけるはなやかさがある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "草木に咲く花。また、花が咲くこと。"
+          ],
+          "notes": [],
+          "example_ja": "庭の華がきれいに咲いた。",
+          "example_paraphrases": [
+            "庭の草木に、花が美しく開いた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "中華民国の略で、台湾を指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": "華という字は台湾を指す。",
+          "example_paraphrases": [
+            "その字は、台湾の公式な名の一つを表す。"
+          ],
+          "info": [],
+          "xrefs": [
+            "① 台湾の公式な名。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1269410,
+      "term": "後ろ",
+      "senses": [
+        {
+          "defs": [
+            "物や人の、正面と反対の側。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "髪の毛の、首に近い部分を短く切ってほしい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1260490,
+      "term": "鍵",
+      "senses": [
+        {
+          "defs": [
+            "錠を開けたり閉じたりするための道具。"
+          ],
+          "notes": [],
+          "example_ja": "ドアの鍵をポケットに入れる。",
+          "example_paraphrases": [
+            "ドアを開けるための道具を、ポケットに入れる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "戸やふたを閉めて、開かないようにする仕組み。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ドアを開けようとして、閉める仕組みを壊してしまった。"
+          ],
+          "info": [],
+          "xrefs": [
+            "① 戸に付けて、開かないようにする物。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "問題を解くための、大切な手がかり。"
+          ],
+          "notes": [],
+          "example_ja": "解決の鍵を見つける。",
+          "example_paraphrases": [
+            "問題を解くための、大事な手がかりを見つける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2247650,
+      "term": "鍵",
+      "senses": [
+        {
+          "defs": [
+            "ピアノなどの、指で押す部分。"
+          ],
+          "notes": [],
+          "example_ja": "ピアノの鍵を強く押す。",
+          "example_paraphrases": [
+            "ピアノの、指で押す白い部分を強く押す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1422970,
+      "term": "着く",
+      "senses": [
+        {
+          "defs": [
+            "移動して、目的の場所に到達する。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ロンドンに着くころには、秋の終わりになっているだろう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "いすや席に、体を下ろして座る。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "それぞれ自分の席に座りなさい。"
+          ],
+          "info": [],
+          "xrefs": [
+            "いすに座ること。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1309650,
+      "term": "指",
+      "senses": [
+        {
+          "defs": [
+            "手や足の先に付いた、細く分かれた部分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ドアのすき間に、手の先の細い部分を挟んでしまった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2423450,
+      "term": "指",
+      "senses": [
+        {
+          "defs": [
+            "二人が向かい合っていること。"
+          ],
+          "notes": [],
+          "example_ja": "二人は指を向かい合わせに座った。",
+          "example_paraphrases": [
+            "二人は、顔を合わせて座った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事の進行を妨げるもの。"
+          ],
+          "notes": [],
+          "example_ja": "思わぬ指で話が止まった。",
+          "example_paraphrases": [
+            "思いがけない妨げで、話が進まなくなった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "歌の節が拍子から外れる部分。"
+          ],
+          "notes": [],
+          "example_ja": "歌の中の指を聞き分ける。",
+          "example_paraphrases": [
+            "歌の中で、拍子から外れた部分を聞き分ける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "二人だけで遊ぶ遊び方。"
+          ],
+          "notes": [],
+          "example_ja": "指で勝負をしてみる。",
+          "example_paraphrases": [
+            "二人だけで勝負をしてみる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "言葉の前に付いて、意味を強める働き。"
+          ],
+          "notes": [],
+          "example_ja": "言葉の前に指を付ける。",
+          "example_paraphrases": [
+            "語の頭にその音を付け、意味を強める。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "日本の古い舞の歌を数える言葉。"
+          ],
+          "notes": [],
+          "example_ja": "歌を指で三つ数える。",
+          "example_paraphrases": [
+            "舞の歌を、三つと数える。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1403120,
+      "term": "増す",
+      "senses": [
+        {
+          "defs": [
+            "数量や程度が、前より大きくなる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その知らせを聞いて、彼の心配が大きくなった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1212670,
+      "term": "慣れる",
+      "senses": [
+        {
+          "defs": [
+            "同じ事を何度もして、気にならなくなる。"
+          ],
+          "notes": [
+            "主に「慣れる」と書く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "学生のころは、勉強するのが当たり前になっていた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "繰り返して経験し、うまくできるようになる。"
+          ],
+          "notes": [
+            "主に「慣れる」と書く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "このらくだは人になじんでおとなしいので、誰が乗っても平気だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動物が人になじんで、おとなしくなる。"
+          ],
+          "notes": [
+            "主に「馴れる」と書く。"
+          ],
+          "example_ja": "子犬が人に慣れる。",
+          "example_paraphrases": [
+            "子犬が、人になじんでおとなしくなる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞の後に付いて、その動作が自然にできる状態を表す。"
+          ],
+          "notes": [
+            "動詞の連用形に付けて使う。"
+          ],
+          "example_ja": "歩き慣れた道を進む。",
+          "example_paraphrases": [
+            "何度も通って、歩くことに慣れた道を進む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1414170,
+      "term": "大人",
+      "senses": [
+        {
+          "defs": [
+            "成長して、子どもではなくなった人。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この映画は、成長した人しか見られない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1785170,
+      "term": "大人",
+      "senses": [
+        {
+          "defs": [
+            "人格が優れ、心が広い人。"
+          ],
+          "notes": [],
+          "example_ja": "村の大人を訪ねる。",
+          "example_paraphrases": [
+            "村の、心の広い立派な人を訪ねる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "体が非常に大きい人。"
+          ],
+          "notes": [],
+          "example_ja": "昔話の大人は山より高い。",
+          "example_paraphrases": [
+            "昔話に出てくる、山よりも高い体の持ち主。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "成長した人。子どもでない人。"
+          ],
+          "notes": [],
+          "example_ja": "大人の切符を買う。",
+          "example_paraphrases": [
+            "成長した人用の切符を買う。"
+          ],
+          "info": [],
+          "xrefs": [
+            "成長した人。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "身分が高く、尊敬される人。"
+          ],
+          "notes": [],
+          "example_ja": "殿様は大人と呼ばれた。",
+          "example_paraphrases": [
+            "領主は、身分の高い人として呼ばれていた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2860067,
+      "term": "大人",
+      "senses": [
+        {
+          "defs": [
+            "入場料や運賃の表で、成長した人を指す言葉。"
+          ],
+          "notes": [
+            "入場料や運賃などを示すときに使う。"
+          ],
+          "example_ja": "切符売り場に大人の料金が書いてある。",
+          "example_paraphrases": [
+            "切符を買う所に、成長した人向けの値段が示してある。"
+          ],
+          "info": [],
+          "xrefs": [
+            "小学生以下の子ども。",
+            "小中学生の子ども。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2864579,
+      "term": "大人",
+      "senses": [
+        {
+          "defs": [
+            "学問の深い、立派な人。"
+          ],
+          "notes": [
+            "主に江戸時代、学者が先生を呼ぶときに使った。"
+          ],
+          "example_ja": "弟子は大人に教えを求める。",
+          "example_paraphrases": [
+            "弟子は、学問の深い人に教えを求める。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "土地を治める、身分の高い主人。"
+          ],
+          "notes": [],
+          "example_ja": "城に大人が住んでいる。",
+          "example_paraphrases": [
+            "城には、土地を治める身分の高い人が住んでいる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2866562,
+      "term": "大人",
+      "senses": [
+        {
+          "defs": [
+            "伝説に出てくる、体の非常に大きい人。"
+          ],
+          "notes": [],
+          "example_ja": "山をまたぐ大人の話を聞く。",
+          "example_paraphrases": [
+            "山をまたいで歩く、体の大きい人の話を聞く。"
+          ],
+          "info": [],
+          "xrefs": [
+            "① 体が非常に大きい人。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1298790,
+      "term": "撮る",
+      "senses": [
+        {
+          "defs": [
+            "写真や映像に、物や人の姿を残す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "これは、私の妹の姿を写した写真です。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "音や映像を、機械に残す。"
+          ],
+          "notes": [
+            "主に「録る」と書く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この番組を、映像として残しておいてほしい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1001820,
+      "term": "お金",
+      "senses": [
+        {
+          "defs": [
+            "物を買ったり、料金を払ったりするために使うもの。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その代金を、どのようにして手に入れたのかと尋ねる。"
+          ],
+          "info": [],
+          "xrefs": [
+            "① 物やサービスと交換できるもの。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1189940,
+      "term": "加",
+      "senses": [
+        {
+          "defs": [
+            "ある数に別の数を足す計算。"
+          ],
+          "notes": [],
+          "example_ja": "加の記号を書く。",
+          "example_paraphrases": [
+            "足し算を表す記号を書く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "北アメリカにある国を、漢字一字で表したもの。"
+          ],
+          "notes": [],
+          "example_ja": "加はカナダを指す。",
+          "example_paraphrases": [
+            "その字は、カナダという国を表す。"
+          ],
+          "info": [],
+          "xrefs": [
+            "北アメリカにある国。"
+          ],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

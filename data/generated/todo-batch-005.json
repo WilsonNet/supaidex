@@ -1,0 +1,1309 @@
+{
+ "batch": "batch-005",
+ "entries": [
+  {
+   "sequence": 1465590,
+   "term": "入る",
+   "senses": [
+    {
+     "defs": [
+      "外から中へ移り、内側に来る。",
+      "乗り物や部屋の中に体を移す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "日本の家では、中へ上がる前に靴を脱ぐ必要がある。",
+      "砂が目の中に付いてしまった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "外へ出る。中から外へ移る。"
+     ]
+    },
+    {
+     "defs": [
+      "団体や学校の一員になる。",
+      "ある分野の仕事や活動を始める。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は大学に進まず、仕事の世界に加わった。",
+      "私は水泳の部活の一員になっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある物の中に、他の物が置かれている。",
+      "全体の一部として数えられる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "箱の中にりんごが6個ある。",
+      "この本はどの項目に分けられますか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "容器や建物が、ある量を受け止められる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この球場には5万人が収容できる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "新しい品物や設備が使われるようになる。"
+     ],
+     "notes": [],
+     "example_ja": "新しい機械が入った。",
+     "example_paraphrases": [
+      "新しい機械が使えるようになった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "給料や利益として、手元に来る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼には毎月2000ドルの収入がある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "試合で点が記録される。",
+      "票が集まる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちのチームは最後の回に5点取った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "機械や電気製品が動き始める。"
+     ],
+     "notes": [],
+     "example_ja": "スイッチが入った。",
+     "example_paraphrases": [
+      "スイッチが押されて、電気が通った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "季節や時期が始まる。",
+      "話や交渉が新しい段階に移る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "雨の多い季節が始まった。",
+      "話し合いが新しい段階に進んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "すき間や割れ目ができる。"
+     ],
+     "notes": [],
+     "example_ja": "壁にひびが入った。",
+     "example_paraphrases": [
+      "壁に細い割れ目ができた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "力や気持ちが十分にこもる。"
+     ],
+     "notes": [],
+     "example_ja": "試合に気合が入った。",
+     "example_paraphrases": [
+      "試合に向けて、やる気が十分になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "お茶やコーヒーが飲める状態になる。"
+     ],
+     "notes": [],
+     "example_ja": "お茶が入りました。",
+     "example_paraphrases": [
+      "お茶を飲む準備ができた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "酒を飲んで酔った状態になる。"
+     ],
+     "notes": [],
+     "example_ja": "少し酒が入った。",
+     "example_paraphrases": [
+      "酒を飲んで、少し酔ってきた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1202760,
+   "term": "開始",
+   "senses": [
+    {
+     "defs": [
+      "物事が始まること。また、始めること。",
+      "ある時点から、行動や作業を進めていくこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "飛行機に乗るのは何時からですか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "物事が終わること。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1021160,
+   "term": "イギリス",
+   "senses": [
+    {
+     "defs": [
+      "ヨーロッパの西にある島国。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この国は昔、多くの地域を支配下に置いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ブリテン島の南側を占める地方。"
+     ],
+     "notes": [],
+     "example_ja": "イギリス南部の町を訪ねる。",
+     "example_paraphrases": [
+      "イングランドの南の町を訪ねる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1168660,
+   "term": "よる",
+   "senses": [
+    {
+     "defs": [
+      "物事の原因が、ある事にある。",
+      "ある物のせいで、そうなる。"
+     ],
+     "notes": [
+      "ふつう「依る」「拠る」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この方の力なしに作られた物は、一つもない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある物が支えや条件になっている。",
+      "相手の判断や力に任せる。"
+     ],
+     "notes": [
+      "ふつう「依る」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この理由から、著者の信頼度は資料の信頼度に左右される。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の根拠や出どころが、そこにある。"
+     ],
+     "notes": [
+      "ふつう「因る」「由る」と書く。"
+     ],
+     "example_ja": "うわさは誤解によるものだ。",
+     "example_paraphrases": [
+      "そのうわさは誤解から生まれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "本拠や活動の中心を、ある場所に置く。"
+     ],
+     "notes": [
+      "ふつう「拠る」と書く。"
+     ],
+     "example_ja": "その会社は大阪に拠る。",
+     "example_paraphrases": [
+      "その会社は大阪を本拠にしている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1536350,
+   "term": "夜",
+   "senses": [
+    {
+     "defs": [
+      "日が沈んで暗くなっている間。",
+      "寝るために休む時間。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "暗くなってから、よく眠れないことがありますか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "晩に食べる食事。"
+     ],
+     "notes": [],
+     "example_ja": "夜の食事を作る。",
+     "example_paraphrases": [
+      "晩ご飯を作る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2818630,
+   "term": "よる",
+   "senses": [
+    {
+     "defs": [
+      "動詞の連用形に付き、相手を見下す気持ちを表す。",
+      "平気でそうする、という非難の気持ちを込める。"
+     ],
+     "notes": [
+      "動詞の連用形の後に付く。相手を見下す気持ちを表す。"
+     ],
+     "example_ja": "人の物を取りよる。",
+     "example_paraphrases": [
+      "人の物を平気で取るとは、生意気だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2827999,
+   "term": "夜",
+   "senses": [
+    {
+     "defs": [
+      "晩の数を数える言葉。「〜や」の形で使う。"
+     ],
+     "notes": [
+      "「いち・に・さん」の数え方の数字の後に付く。"
+     ],
+     "example_ja": "三夜連続で雨が降った。",
+     "example_paraphrases": [
+      "3日続けて、夜に雨が降った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1595730,
+   "term": "全て",
+   "senses": [
+    {
+     "defs": [
+      "残るところがなく、全部であること。",
+      "ある範囲の物を一つも残さないこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は子どものために、自分の物を全部あきらめた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "どれもこれも残らない様子。",
+      "完全にそうである様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "人はみな、同じ権利を持つ。",
+      "あなたの案を、残らず話してください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1216880,
+   "term": "含む",
+   "senses": [
+    {
+     "defs": [
+      "中に他の物を中身として持つ。",
+      "全体の一部として取り込む。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このビタミン剤には栄養がたくさん入っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物を口の中に入れて、かまずに保つ。"
+     ],
+     "notes": [],
+     "example_ja": "薬を口に含んで待つ。",
+     "example_paraphrases": [
+      "薬を口の中に入れたまま待つ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "口の中に物を入れたまま、かんだり飲んだりしないこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "心の中に、ある感情や思いを保つ。",
+      "内容を理解して、忘れずに持つ。"
+     ],
+     "notes": [],
+     "example_ja": "彼は恨みを含んだ目で見た。",
+     "example_paraphrases": [
+      "彼は憎いという気持ちを表す目で見た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "言葉や顔に、ある気持ちを表す。",
+      "遠回しに、そういう意味を示す。"
+     ],
+     "notes": [],
+     "example_ja": "彼の返事は不満を含んでいた。",
+     "example_paraphrases": [
+      "彼の返事には、不満の気持ちが表れていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1062910,
+   "term": "シリーズ",
+   "senses": [
+    {
+     "defs": [
+      "同じ形で続く一連の作品や商品。",
+      "続けて行われる試合や催し。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "人気の番組から、秋に新しい2つの番組が生まれる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1140480,
+   "term": "リーグ",
+   "senses": [
+    {
+     "defs": [
+      "スポーツなどで、チームが集まって作る組織。",
+      "その組織が行う試合。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今の時期の試合で、私たちのチームが1位になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1599200,
+   "term": "ドイツ",
+   "senses": [
+    {
+     "defs": [
+      "ヨーロッパの中央にある国。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの考え方は、この国だけのものだったのか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1487660,
+   "term": "必要",
+   "senses": [
+    {
+     "defs": [
+      "なくてはならない様子だ。",
+      "ある目的のために欠かせないこと。"
+     ],
+     "notes": [
+      "「必用」と書くと、単に足りないのではなく、使わなければならない意になる。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "生きるには、食べ物・服・住む所が欠かせない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "そうしなくてはならないこと。",
+      "足りないものを求めること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "歯医者へ行かなくても大丈夫だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1202710,
+   "term": "開催",
+   "senses": [
+    {
+     "defs": [
+      "会や催しを開くこと。",
+      "試合や大会を行うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らは続けて何回か演奏会を開いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1059300,
+   "term": "シーズン",
+   "senses": [
+    {
+     "defs": [
+      "決まった期間に行われる試合の時期。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "もうすぐ野球の試合の時期が始まる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "1年を分けた、ある特徴を持つ時期。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今は苺がよく採れる時期だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "テレビ番組の、1年分の放送のまとまり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私はある海外ドラマの4年目の分を全部見た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある事をするのに適した、決まった時期。"
+     ],
+     "notes": [],
+     "example_ja": "今はスキーのシーズンだ。",
+     "example_paraphrases": [
+      "今はスキーをするのに良い時期だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1536010,
+   "term": "問題",
+   "senses": [
+    {
+     "defs": [
+      "答えを求める問い。",
+      "試験や練習で出す問い。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あなたはその問いを、どうやって解いたのか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "社会や政治で、解決すべき事柄。",
+      "研究などで取り上げる題材。"
+     ],
+     "notes": [],
+     "example_ja": "環境の問題を話し合う。",
+     "example_paraphrases": [
+      "環境についての困った事柄を話し合う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "本当かどうか疑わしい点。",
+      "疑問に思うこと。"
+     ],
+     "notes": [],
+     "example_ja": "証言には問題が残る。",
+     "example_paraphrases": [
+      "証言には、まだ疑わしい点が残る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "世間で広く論じられる話題。",
+      "意見が分かれて争われる事柄。"
+     ],
+     "notes": [],
+     "example_ja": "その政策は問題になった。",
+     "example_paraphrases": [
+      "その政策は世間で議論を呼んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "困った出来事。",
+      "物事がうまく進まない状態。"
+     ],
+     "notes": [],
+     "example_ja": "機械に問題が起きた。",
+     "example_paraphrases": [
+      "機械が故障して困っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1165790,
+   "term": "一般",
+   "senses": [
+    {
+     "defs": [
+      "多くの人や物に共通すること。",
+      "全体に広く当てはまること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その説はまだ、多くの人に認められていない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "特別なところがない、ふつうの様子。",
+      "専門家ではない、普通の人であること。"
+     ],
+     "notes": [],
+     "example_ja": "一般の人の意見を聞く。",
+     "example_paraphrases": [
+      "専門家ではない、ふつうの人の意見を聞く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "他と違う、特別なこと。"
+     ]
+    },
+    {
+     "defs": [
+      "他の場合と変わらないこと。",
+      "ちょうどそのままのように見えること。"
+     ],
+     "notes": [],
+     "example_ja": "行かないのと一般だ。",
+     "example_paraphrases": [
+      "行かないのと変わらない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1587310,
+   "term": "位置",
+   "senses": [
+    {
+     "defs": [
+      "物や人が、ある所のどこにあるかということ。",
+      "場所の、他の物との関係。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の事務所は、町の真ん中にある。",
+      "私は行列がよく見える所にいた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "集団の中での、その人の立場や順位。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その役に誰を選ぶか、考えはありますか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1281020,
+   "term": "考える",
+   "senses": [
+    {
+     "defs": [
+      "頭の中で、ある事についてあれこれ思う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あなたは家族のことを、もっと気にかけるべきだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "いくつかの面を比べて、どうするか決めようとする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "人を幸せにするのは何かを、じっくり考える値打ちがある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある事を事実だと思う。",
+      "自分はそうだと判断する。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "人の中身で判断しようと思っても、それは見ただけでは分からない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "これから先にする事を、心に決める。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "大勢の人の食事の献立を立てるのは大変だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "先に起こる事を予想する。"
+     ],
+     "notes": [],
+     "example_ja": "先に何が起きるか考える。",
+     "example_paraphrases": [
+      "これから先の出来事を予想する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "新しい方法や案を思いつく。"
+     ],
+     "notes": [],
+     "example_ja": "いい方法を考えた。",
+     "example_paraphrases": [
+      "新しいよい手段を思いついた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある物を、ある立場のものとして扱う。"
+     ],
+     "notes": [],
+     "example_ja": "彼を友人と考える。",
+     "example_paraphrases": [
+      "彼のことを友だちだと思う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1549660,
+   "term": "利用",
+   "senses": [
+    {
+     "defs": [
+      "物や仕組みを、役に立つように使うこと。",
+      "人を、自分の目的のために使うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "休みをできるだけうまく使うように。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1652680,
+   "term": "フランス",
+   "senses": [
+    {
+     "defs": [
+      "ヨーロッパの西にある国。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この国は昔、ロシアと戦っていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1451750,
+   "term": "同じ",
+   "senses": [
+    {
+     "defs": [
+      "二つの物の間に、違いがない状態だ。",
+      "二つの事が、ある点で変わらない。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ジャズの音の並びは、バッハが使ったものと変わらない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "どうせそうするなら、という気持ちを表す。",
+      "どちらにしても、という意味を表す。"
+     ],
+     "notes": [
+      "「同じ〜なら」の形で使う。"
+     ],
+     "example_ja": "同じ行くなら、早く行こう。",
+     "example_paraphrases": [
+      "どうせ行くのなら、早く出発しよう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1213720,
+   "term": "監督",
+   "senses": [
+    {
+     "defs": [
+      "部下の仕事を、上から見張って指示すること。",
+      "映画や演劇で、作品全体をまとめること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "代表の役員は、他の役員の仕事ぶりを見張って指示する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "映画や演劇の作品をまとめる人。",
+      "チームの練習や試合を指導する人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "指導者はチームを優勝まであと少しの所まで導いたが、とても残念だった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1155120,
+   "term": "以上",
+   "senses": [
+    {
+     "defs": [
+      "数量が、ある基準より少なくないこと。",
+      "その数を含む、という意味を表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "6歳になった子は、必ず学校に行く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "数量が、ある基準を超えないこと。"
+     ]
+    },
+    {
+     "defs": [
+      "ある範囲や予想を、さらに超えること。",
+      "それより多い、という意味を表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これより安くすると、私たちは損をします。",
+      "要る分より多く、お金を使わないように。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前に書いた事柄を指す言葉。",
+      "ここまでに述べた内容。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ここまで述べたように、誰でもできる簡単な方法で、利益と客は十分に得られる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "「〜からには」と同じ意味で、理由や前提を表す。",
+      "その状態であるからには、という気持ちを表す。"
+     ],
+     "notes": [
+      "動詞の後に付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "役人も人間で、人間であるからには間違えることがあると、彼は分かっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話や物が、そこで終わりであることを表す言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これで全部ですか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1183720,
+   "term": "音楽",
+   "senses": [
+    {
+     "defs": [
+      "音の高さや長さを組み合わせて作る芸術。",
+      "その作品を演奏したり聞いたりすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの曲は、彼をいらいらさせる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1437960,
+   "term": "鉄道",
+   "senses": [
+    {
+     "defs": [
+      "線路の上を列車が走る、人や物の運び方。",
+      "そのための設備や会社。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは、線路などの設備を作る約束をした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1252090,
+   "term": "計画",
+   "senses": [
+    {
+     "defs": [
+      "これから何をするか、前もって決めておくこと。",
+      "その内容をまとめたもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その案には、彼と同じ考えで賛成できた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1343310,
+   "term": "所属",
+   "senses": [
+    {
+     "defs": [
+      "ある団体の一員になっていること。",
+      "ある組織の下に置かれていること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私はどの部活にも入っていない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1048400,
+   "term": "ゲーム",
+   "senses": [
+    {
+     "defs": [
+      "決めた規則に従って、勝ち負けを競う遊び。",
+      "その遊びを楽しむこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは色々な遊びをして楽しんだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "機械の画面に映して行う遊び。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1324940,
+   "term": "主",
+   "senses": [
+    {
+     "defs": [
+      "全体の中で、最も大切な部分を占める様子だ。",
+      "中心となる、大切なもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "本を読むことが、彼の大切な楽しみだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "中心となる、大切なさま。",
+      "大部分を占めて、中心になるさま。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "狂言で、中心の役を助ける二番目の役。"
+     ],
+     "notes": [
+      "ふつう「オモ」と書く。"
+     ],
+     "example_ja": "狂言のオモを演じる。",
+     "example_paraphrases": [
+      "狂言で、中心の役を助ける役を務める。"
+     ],
+     "info": [],
+     "xrefs": [
+      "中心の役を助ける、二番目に重要な役。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1324950,
+   "term": "主",
+   "senses": [
+    {
+     "defs": [
+      "自分に仕事を頼み、給料を払う人。",
+      "自分が仕える相手。"
+     ],
+     "notes": [],
+     "example_ja": "主の命令に従う。",
+     "example_paraphrases": [
+      "自分が仕える人の命令に従う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "国や団体をまとめる、中心の人。"
+     ],
+     "notes": [],
+     "example_ja": "国を治める主が決めた。",
+     "example_paraphrases": [
+      "国をまとめる人が決めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "キリスト教で、神やイエスを呼ぶ言葉。"
+     ],
+     "notes": [],
+     "example_ja": "主に祈りをささげる。",
+     "example_paraphrases": [
+      "神に祈る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "最も大切な事柄。",
+      "第一に考えるべきこと。"
+     ],
+     "notes": [],
+     "example_ja": "何を主とするか決める。",
+     "example_paraphrases": [
+      "何を最も大切にするか決める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

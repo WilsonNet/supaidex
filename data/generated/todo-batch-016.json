@@ -1,0 +1,1079 @@
+{
+  "batch": "batch-016",
+  "entries": [
+    {
+      "sequence": 1348430,
+      "term": "小説",
+      "senses": [
+        {
+          "defs": ["長い物語を文章で書いた作品。", "作者が作り上げた話を読ませるもの。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["本当に起きたことのほうが、作り話より不思議だということ。", "トムが物語の本を読んでいる場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1307850,
+      "term": "子供",
+      "senses": [
+        {
+          "defs": ["生まれてから大人になるまでの人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["自分の子が何人いるかを尋ねる文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1316340,
+      "term": "時点",
+      "senses": [
+        {
+          "defs": ["ある物事が行われた、その瞬間の時刻。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["名前を決めたその瞬間に、もうふさわしくないと分かるという話。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1347870,
+      "term": "小学校",
+      "senses": [
+        {
+          "defs": ["6歳から12歳ぐらいの子が通い、初歩の勉強をする学校。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["相手が初等教育の学校に通っているかを尋ねる文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1596380,
+      "term": "総合",
+      "senses": [
+        {
+          "defs": ["いくつかの物や考えを一つにまとめること。"],
+          "notes": [],
+          "example_ja": "二つの学校を総合して一つにする。",
+          "example_paraphrases": ["二つの学校を一つにまとめる場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["多くの分野を一つにまとめた様子だ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この製品は、様々な情報を一つにまとめた仕組みだという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["哲学で、別々の考えを高い立場から一つにまとめること。"],
+          "notes": [],
+          "example_ja": "二つの考えを総合して新しい説を作る。",
+          "example_paraphrases": ["二つの考えを合わせて、新しい説を作る場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1489420,
+      "term": "表記",
+      "senses": [
+        {
+          "defs": ["文字や記号を使って、言葉を書き表すこと。また、その書き方。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["日本語では、文字でどう書き表すかが難しいという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["封筒や用紙の表面に、住所や名前などを書くこと。"],
+          "notes": [],
+          "example_ja": "封筒に宛名を表記する。",
+          "example_paraphrases": ["封筒の表面に、送り先の名前を書く場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1252390,
+      "term": "警察",
+      "senses": [
+        {
+          "defs": ["犯罪を防ぎ、社会の安全を守る公的な組織。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["そういう時は、安全を守る組織を呼ぶよう指示する文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["犯罪を取り締まる公務員。"],
+          "notes": [],
+          "example_ja": "駅前で警察に声をかけた。",
+          "example_paraphrases": ["駅の前で、警官に話しかけた場面。"],
+          "info": [],
+          "xrefs": ["犯罪を取り締まる公務員。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["事件の届け出を受けたり、捜査の拠点にしたりする建物。"],
+          "notes": [],
+          "example_ja": "警察は駅のすぐ近くにある。",
+          "example_paraphrases": ["事件を扱う建物が、駅の近くにあるという文。"],
+          "info": [],
+          "xrefs": ["事件の届け出を受け付ける建物。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["自分勝手に規則を守らせようとする人。", "また、他人の行動に口出しする人。"],
+          "notes": [],
+          "example_ja": "ルールにうるさい警察みたいな人だ。",
+          "example_paraphrases": ["規則に細かく口出しする人を、からかって言う場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1580820,
+      "term": "数",
+      "senses": [
+        {
+          "defs": ["物の多さや量を表す値。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["計算の勉強では、量を表す値を扱うという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1580825,
+      "term": "数",
+      "senses": [
+        {
+          "defs": ["名詞の前に付いて、二つか三つほどという意味を表す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["木の枝に、何羽かの鳥がとまっている場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物の量や多さを表す値。また、その値の大小。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["今年は仕事を失う人の量が、これまでで最も多くなる見込みだという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["計算すること。また、その計算の結果。"],
+          "notes": [],
+          "example_ja": "計算の数が合わない。",
+          "example_paraphrases": ["計算した値が、正しい結果と一致しないという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["1、2、3のように、物の順序や量を示す記号。"],
+          "notes": [],
+          "example_ja": "紙に数を大きく書く。",
+          "example_paraphrases": ["紙の上に、量を表す記号を大きく書く場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["量や順序を表す概念。計算の対象になるもの。"],
+          "notes": [],
+          "example_ja": "数を使って量を比べる。",
+          "example_paraphrases": ["量や順序を表す概念を用いて、多い少ないを比べる場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人の力では変えられない、物事の成り行き。"],
+          "notes": [],
+          "example_ja": "これも数のうちだとあきらめた。",
+          "example_paraphrases": ["これも運命のうちだと、受け入れた場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1075900,
+      "term": "タイトル",
+      "senses": [
+        {
+          "defs": ["本や作品の名前。また、見出しとして付けられた言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["本の名前を尋ねる文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1529520,
+      "term": "無い",
+      "senses": [
+        {
+          "defs": ["物や人がそこに存在せず、そこが空いている状態だ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["二つの考えに、大きな違いはほとんど無いという文。", "やめる考えは少しも無いと強く言う文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["自分が持っておらず、他人が持っている状態だ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["車などの持ち物が無く、公的な援助で暮らしているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["他に同じ物が存在せず、ただ一つだけの状態だ。"],
+          "notes": [],
+          "example_ja": "こんな機会は他に無い。",
+          "example_paraphrases": ["これほど良い機会は、ほかには存在しないという文。"],
+          "info": [],
+          "xrefs": ["ほかに同じ物が存在せず、ただ一つだけであること。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["打ち消しや不可能の意味を表す。"],
+          "notes": ["「…ことがない」などの形で、否定・経験がないこと・不要・不可能を表す。"],
+          "example_ja": "彼が遅れることは無い。",
+          "example_paraphrases": ["彼が遅れて来るようなことは起こらないという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["形容詞の連用形に付いて、打ち消しの意味を加える。"],
+          "notes": ["形容詞の連用形の後に付く。"],
+          "example_ja": null,
+          "example_paraphrases": ["彼は小言が多いが、根は悪い人ではないという文。", "午前中でも、いつも必ず忙しいとは限らないという文。", "見た目から受ける印象ほど、実際には若くないという文。"],
+          "info": [],
+          "xrefs": ["打ち消しを表す。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["動詞のて形に付いて、動作が未完了であることを表す。"],
+          "notes": ["動詞のて形の後に付く。"],
+          "example_ja": "宿題はまだ終わっていない。",
+          "example_paraphrases": ["宿題がまだ済んでいない状態だという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1414360,
+      "term": "大戦",
+      "senses": [
+        {
+          "defs": ["国と国が大規模に戦うこと。また、その戦争。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あの家が栄え始めたのは、大きな戦争の間からだという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["世界中の多くの国が参加する大きな戦争。"],
+          "notes": [],
+          "example_ja": "世界を巻き込む大戦が起きた。",
+          "example_paraphrases": ["多くの国を巻き込む大きな戦争が始まったという文。"],
+          "info": [],
+          "xrefs": ["多くの国を巻き込む大きな戦争。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1211510,
+      "term": "完全",
+      "senses": [
+        {
+          "defs": ["不足や欠けた所がなく、すべてそろっている様子だ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["書いてあることは、どれも不足なくはっきり示されているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1419270,
+      "term": "団体",
+      "senses": [
+        {
+          "defs": ["多くの人が一緒に行動する集まり。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["学校ごとの集まりで行く人もいるが、多くは各自で行くという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["共通の目的を持つ人々が作った組織。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["人の権利を守る組織が、強い権力を持つ政府に働きかけているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1440600,
+      "term": "展開",
+      "senses": [
+        {
+          "defs": ["物事が先へ進んでいくこと。また、話の筋が変わること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["事件がどう進むか、続けて知らせてほしいという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["活動や力を広い範囲に広げること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["与党が、野党を責める活動を広げているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["数学で、かっこを外して式を広げること。"],
+          "notes": [],
+          "example_ja": "式を展開して整理する。",
+          "example_paraphrases": ["数学で、かっこを外して式を広げる場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["立体を切り開いて、平らな面に広げた図。"],
+          "notes": [],
+          "example_ja": "箱を展開して平らにする。",
+          "example_paraphrases": ["立体を切り開いて、平らな面に広げる場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["圧縮したデータを元の形に戻すこと。"],
+          "notes": [],
+          "example_ja": "圧縮したファイルを展開する。",
+          "example_paraphrases": ["小さくまとめたデータを、元の形に戻す場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["集めた情報を多くの人に知らせること。"],
+          "notes": [],
+          "example_ja": "集めた情報を展開する。",
+          "example_paraphrases": ["集めた情報を、多くの人に知らせる場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1251130,
+      "term": "経営",
+      "senses": [
+        {
+          "defs": ["会社や店を続けていけるように、仕事や人をまとめること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["そのホテルは、彼のおじが切りもりしているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1017590,
+      "term": "アニメ",
+      "senses": [
+        {
+          "defs": ["絵を少しずつ動かして作った動画。テレビや映画で放送されるもの。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その動画作品は、海外でも放送されているという文。"],
+          "info": [],
+          "xrefs": ["絵を動かして作った動画。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1172750,
+      "term": "運行",
+      "senses": [
+        {
+          "defs": ["バスや電車が決まった時刻に走ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["バスが20分おきに走っているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["月や星が決まった道筋を回ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["潮の満ち引きは、月の動きに影響されるという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1082900,
+      "term": "デザイン",
+      "senses": [
+        {
+          "defs": ["物の形や色、模様などを考えて決めること。また、その考案。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼の考案した形や模様は、とても独創的だという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1318720,
+      "term": "自由",
+      "senses": [
+        {
+          "defs": ["他の人に縛られず、自分の考えで決めて行動できる状態。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["お金の使い方も貯め方も、自分の判断で決めてよいという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1254900,
+      "term": "結成",
+      "senses": [
+        {
+          "defs": ["新しい集まりや組織を作ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ボートの競技に出るため、新しいチームが作られたという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1286170,
+      "term": "国家",
+      "senses": [
+        {
+          "defs": ["領土と国民を持ち、政府が治める社会のまとまり。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["同じことが、国についても言えるという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1294330,
+      "term": "妻",
+      "senses": [
+        {
+          "defs": ["結婚している男性から見た、相手の女性。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私は、配偶者の具合を見舞いに病院へ行ったという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["刺身に添える野菜や海草などの付け合わせ。"],
+          "notes": [],
+          "example_ja": "刺身につまを添えて出す。",
+          "example_paraphrases": ["刺身に、付け合わせの野菜をそえて出す場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["主な話に添えて言う、補足の言葉。"],
+          "notes": [],
+          "example_ja": "話のつまに軽い冗談を言う。",
+          "example_paraphrases": ["本題に添えて、軽い冗談を言う場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1453790,
+      "term": "導入",
+      "senses": [
+        {
+          "defs": ["新しい方法や機械を、実際の仕事に取り入れること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["今もネット接続を始めるかどうか話し合う会社があるという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["話や文章の始めの部分。本題に入る前の部分。"],
+          "notes": [],
+          "example_ja": "本の導入を読み返す。",
+          "example_paraphrases": ["本の始めの部分を、もう一度読む場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1056700,
+      "term": "サッカー",
+      "senses": [
+        {
+          "defs": ["11人ずつの二組が、足でボールを蹴って点を取る競技。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["健という人が、毎日ボールの競技をしているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1517090,
+      "term": "方法",
+      "senses": [
+        {
+          "defs": ["ある目的を実現するためのやり方。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["これが、私が英語を学んだやり方だという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1254320,
+      "term": "決勝",
+      "senses": [
+        {
+          "defs": ["試合で、勝敗を最終的に決めること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["最後の試合まで残った走者は5人だったという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["最後に行われる、優勝を決める試合。"],
+          "notes": [],
+          "example_ja": "決勝に進むチームが決まった。",
+          "example_paraphrases": ["最後の試合に進むチームが決まったという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1088830,
+      "term": "ドラマ",
+      "senses": [
+        {
+          "defs": ["テレビで放送される、俳優が演技する物語の番組。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この秋は、めずらしく多くの連続番組を見ているという文。"],
+          "info": [],
+          "xrefs": ["テレビで放送される劇の番組。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["実際に起きた、劇のような出来事。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ナポレオンの一生は、すばらしい劇のような物語だったという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1605270,
+      "term": "基づく",
+      "senses": [
+        {
+          "defs": ["ある物事を土台や根拠として成り立つ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この物語は、本当にあったことを土台にしているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある原因から生じる。その結果として起こる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼らの争いは、誤解が原因で起きたものだという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1591660,
+      "term": "共同",
+      "senses": [
+        {
+          "defs": ["二人以上が一緒に力を合わせて行うこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちはその店を、二人以上で一緒に切りもりしているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["複数の人が同じ物を一緒に使うこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私は妹と同じ部屋を一緒に使っているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1606560,
+      "term": "分かる",
+      "senses": [
+        {
+          "defs": ["物事の意味や内容を理解する。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["マイクが、博の気持ちを理解していると伝える場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["隠れていた事実が明らかになる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼が有名人だと、はっきり分かるという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["相手の話に同意したり、納得したりしたときに言う言葉。"],
+          "notes": [],
+          "example_ja": "分かる、私もそう思う。",
+          "example_paraphrases": ["相手の意見に、自分も同じだと答える場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1589880,
+      "term": "関わる",
+      "senses": [
+        {
+          "defs": ["ある物事に参加したり、深く関係したりする。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["新聞の記事では、彼がその企みに加わっていたという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある事柄とつながりがある。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["客の苦情は、扱いが難しい問題に触れる内容だったという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["悪い結果をもたらすほど、大きな影響を与える。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["これは学校の評判に大きな影響を与える問題だという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある考えや習慣にこだわり、強く執着する。"],
+          "notes": [],
+          "example_ja": "彼は細かいことに拘っている。",
+          "example_paraphrases": ["彼は小さな点に強くこだわっているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1155210,
+      "term": "以来",
+      "senses": [
+        {
+          "defs": ["ある時から後の期間のすべて。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["1988年から今まで、トムに会っていないという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["その時から今に至るまで、ずっと続いている様子。"],
+          "notes": [],
+          "example_ja": "あれ以来、彼に会っていない。",
+          "example_paraphrases": ["その時から今まで、彼と会っていないという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223090,
+      "term": "規模",
+      "senses": [
+        {
+          "defs": ["物事の大きさや広がりの程度。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちのクラスは、人数が増えて大きくなったという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1371260,
+      "term": "水",
+      "senses": [
+        {
+          "defs": ["川や海にあり、色も味もほとんどつかない透明な液体。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["透明な液体を入れて、どろどろになるまで混ぜる指示。"],
+          "info": [],
+          "xrefs": ["熱くした水。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["動物の体の中にある液体。血液やリンパ液など。"],
+          "notes": [],
+          "example_ja": "体の中の水が減った。",
+          "example_paraphrases": ["体を満たす液体が少なくなったという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["大雨などで川からあふれ出た大量の流れ。"],
+          "notes": [],
+          "example_ja": "大雨で水があふれた。",
+          "example_paraphrases": ["大雨で、川の流れが道まであふれた場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["相撲で、取り組みの直前に力士へ渡す飲み物。"],
+          "notes": [],
+          "example_ja": "力士に水を渡した。",
+          "example_paraphrases": ["取り組みの前に、力士へ飲み物を渡す場面。"],
+          "info": [],
+          "xrefs": ["取り組みの直前に力士へ渡す飲み物。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["相撲で、長引いた取り組みの途中に与えられる休み。"],
+          "notes": [],
+          "example_ja": "長い取り組みで水が入った。",
+          "example_paraphrases": ["長引いた試合の途中で、休みになった場面。"],
+          "info": [],
+          "xrefs": ["長引いた取り組みの途中に与えられる休み。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2153780,
+      "term": "水",
+      "senses": [
+        {
+          "defs": ["曜日の一つで、火曜日の次、木曜日の前の日。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["月曜・水曜・金曜と、一日おきに働くという文。"],
+          "info": [],
+          "xrefs": ["一週間の三日目にあたる曜日。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["氷を細かく削り、シロップをかけて食べる冷たい菓子。"],
+          "notes": [],
+          "example_ja": "夏は氷水をよく食べる。",
+          "example_paraphrases": ["暑い季節に、氷を削った冷たい菓子をよく食べるという文。"],
+          "info": [],
+          "xrefs": ["氷を削ってシロップをかけた菓子。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["五行の一つ。冷たく、下へ向かう性質を持つと考えられたもの。"],
+          "notes": [],
+          "example_ja": "五行の水は冬を表す。",
+          "example_paraphrases": ["古い考えで、冷たい性質を持つ要素は冬にあたるとする文。"],
+          "info": [],
+          "xrefs": ["五行の一つで、冷たい性質を持つもの。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1395660,
+      "term": "全体",
+      "senses": [
+        {
+          "defs": ["いくつかの部分を合わせた、まとまりのすべて。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私はその話のすべてを知っているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["前に述べたことの根本的な点を取り上げて言う言葉。"],
+          "notes": [],
+          "example_ja": "全体、何を言いたいのか。",
+          "example_paraphrases": ["そもそも、何が言いたいのかと問いただす場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["疑問の言葉に付いて、強い驚きやいらだちを表す。"],
+          "notes": [],
+          "example_ja": "全体、誰が決めたんだ。",
+          "example_paraphrases": ["いったい誰が決めたのかと、強く問う場面。"],
+          "info": [],
+          "xrefs": ["疑問を強めて言う言葉。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1211490,
+      "term": "完成",
+      "senses": [
+        {
+          "defs": ["作りかけの物が、最後まででき上がること。また、仕上げること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["新しい鉄道は、まだ作り終わっていないという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1213280,
+      "term": "環境",
+      "senses": [
+        {
+          "defs": ["人や物を取り巻く、周りの状況や条件。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["周りの自然に関わる問題を、毎日必ず耳にするという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1302410,
+      "term": "参照",
+      "senses": [
+        {
+          "defs": ["他の本や資料を見て、内容を確かめること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["第10項を見て確かめるよう求める文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["コンピューターで、ファイルやフォルダの中身を開いて見ること。"],
+          "notes": [],
+          "example_ja": "保存したファイルを参照する。",
+          "example_paraphrases": ["コンピューターに保存した書類の中身を開いて見る場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1216060,
+      "term": "関連",
+      "senses": [
+        {
+          "defs": ["二つ以上の物事の間にあるつながり。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["これらの事実は、互いにつながりを持っているという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1282100,
+      "term": "行動",
+      "senses": [
+        {
+          "defs": ["人が体を動かして何かを行うこと。また、その振る舞い。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は友人の振る舞いに腹を立てたという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1444810,
+      "term": "登録",
+      "senses": [
+        {
+          "defs": ["名前や情報を決まった場所に書き記して、正式に受け付けること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["今申し込めば、1年間料金がかからないという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1257500,
+      "term": "建築",
+      "senses": [
+        {
+          "defs": ["家や建物を建てること。また、その技術や学問。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼らは家を建てる作業を始めたという文。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

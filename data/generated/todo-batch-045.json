@@ -1,0 +1,1536 @@
+{
+  "batch": "batch-045",
+  "entries": [
+    {
+      "sequence": 1434250,
+      "term": "低下",
+      "senses": [
+        {
+          "defs": [
+            "数量や程度が下がること。",
+            "悪い方へ変わっていくこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "生まれる子どもが減って学校の生徒も少なくなったが、それはよいことだという話。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1250340,
+      "term": "形状",
+      "senses": [
+        {
+          "defs": [
+            "物の外から見た形や、その作り。"
+          ],
+          "notes": [],
+          "example_ja": "この石の形状は珍しい。",
+          "example_paraphrases": [
+            "この石は変わった形をしている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1414870,
+      "term": "大幅",
+      "senses": [
+        {
+          "defs": [
+            "変化や差が大きいこと。",
+            "程度がはなはだしい様子。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "新しい政策のせいで、物の値段が大きく上がった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "変化や差が小さく、狭いこと。"
+          ]
+        },
+        {
+          "defs": [
+            "布の幅が広いこと。",
+            "着物では約72センチ、洋服では約140センチの幅。"
+          ],
+          "notes": [],
+          "example_ja": "大幅の布を買って着物を縫う。",
+          "example_paraphrases": [
+            "幅の広い布を買って、着物を作る。"
+          ],
+          "info": [],
+          "xrefs": [
+            "約36センチ幅の細い布。",
+            "約45センチ幅の布。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1165970,
+      "term": "一番",
+      "senses": [
+        {
+          "defs": [
+            "順位が最も高いこと。第1位。",
+            "最初であること。"
+          ],
+          "notes": [],
+          "example_ja": "クラスで一番背が高い。",
+          "example_paraphrases": [
+            "クラスで最も背が高い。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "最もよいこと。",
+            "ほかより優れている様子。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "このネクタイが最もよさそうなので、これに決める。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "勝負の1回。ひと勝負。"
+          ],
+          "notes": [],
+          "example_ja": "あと一番だけ勝負する。",
+          "example_paraphrases": [
+            "もう1回だけ試合をする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "試しにやってみる様子。"
+          ],
+          "notes": [],
+          "example_ja": "一番やってみて、だめならやめる。",
+          "example_paraphrases": [
+            "試しにやってみて、うまくいかなければやめる。"
+          ],
+          "info": [],
+          "xrefs": [
+            "試しに行う様子。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "能などで、舞に合わせて歌う一曲。"
+          ],
+          "notes": [],
+          "example_ja": "能の一番を聞く。",
+          "example_paraphrases": [
+            "能の舞に合わせて歌う歌を聞く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1069720,
+      "term": "スタッフ",
+      "senses": [
+        {
+          "defs": [
+            "仕事のために集められた人々。",
+            "職場で働く人。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この計画には、訓練を受けた50人の職員が必要だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1243290,
+      "term": "金融",
+      "senses": [
+        {
+          "defs": [
+            "お金を貸したり返したりする活動。",
+            "また、その仕組みや仕事。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "国がお金の流れを抑える政策を行っている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "お金の動きに関係する様子。"
+          ],
+          "notes": [],
+          "example_ja": "金融の会社に勤める。",
+          "example_paraphrases": [
+            "お金を扱う会社で働く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1482990,
+      "term": "否定",
+      "senses": [
+        {
+          "defs": [
+            "そうではないと打ち消すこと。",
+            "相手の意見や事実を認めないこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その知らせで彼女がとても驚いたことは、間違いない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "そうだと認めること。"
+          ]
+        },
+        {
+          "defs": [
+            "文法で、打ち消しの意味を表すこと。"
+          ],
+          "notes": [],
+          "example_ja": "この文は否定の形だ。",
+          "example_paraphrases": [
+            "この文は打ち消しの言い方だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "コンピューターで、条件の答えを逆にする操作。"
+          ],
+          "notes": [],
+          "example_ja": "否定の計算で答えが逆になる。",
+          "example_paraphrases": [
+            "条件の答えを逆にする計算で、結果が反対になる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1447000,
+      "term": "投げる",
+      "senses": [
+        {
+          "defs": [
+            "手に持った物を、腕を振って遠くへ放す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あの子は犬に向かって石を放った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "途中でやめて、そのままにしておく。"
+          ],
+          "notes": [],
+          "example_ja": "面倒な仕事を投げる。",
+          "example_paraphrases": [
+            "面倒な仕事を途中でやめて、そのままにする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "視線や影などを、ある方向に向ける。"
+          ],
+          "notes": [],
+          "example_ja": "彼は私に冷たい視線を投げた。",
+          "example_paraphrases": [
+            "彼は私を冷たい目で見た。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1201120,
+      "term": "改名",
+      "senses": [
+        {
+          "defs": [
+            "名前を別の名前に変えること。"
+          ],
+          "notes": [],
+          "example_ja": "歌手が改名して活動する。",
+          "example_paraphrases": [
+            "歌手が新しい名前になって活動する。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1350290,
+      "term": "消費",
+      "senses": [
+        {
+          "defs": [
+            "物やお金、時間などを使うこと。",
+            "使って減らすこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その車は燃料をたくさん使う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1248540,
+      "term": "軍人",
+      "senses": [
+        {
+          "defs": [
+            "軍隊に属して働く人。",
+            "兵士や将校など。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "楽な暮らしが、兵士としての心を弱くした。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1473780,
+      "term": "買収",
+      "senses": [
+        {
+          "defs": [
+            "会社や土地などを買って、自分のものにすること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ある会社がほかの会社を3000万ドルで買ったと発表した。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "お金を渡して、不正なことをしてもらうこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼らはその証人にお金を渡そうとしたが、うまくいかなかった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1429200,
+      "term": "調整",
+      "senses": [
+        {
+          "defs": [
+            "食い違いがないように、ちょうどよく合わせること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "座席を自分の体に合うように合わせてください。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "株価が上がった後に、少し下がって落ち着くこと。"
+          ],
+          "notes": [],
+          "example_ja": "株価が調整して落ち着く。",
+          "example_paraphrases": [
+            "株の値段が上がった後に、少し下がって落ち着く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1130570,
+      "term": "ミサイル",
+      "senses": [
+        {
+          "defs": [
+            "遠くまで飛んで行き、目標を壊す武器。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ミサイルの攻撃で、多くの人が亡くなった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1315060,
+      "term": "児童",
+      "senses": [
+        {
+          "defs": [
+            "小学校に通う年ごろの子ども。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その学校の子どもはみんな、新しい先生になついた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1426530,
+      "term": "注意",
+      "senses": [
+        {
+          "defs": [
+            "心を向けて、よく見たり聞いたりすること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "健康にもっと気を付けたほうがいい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "悪いことが起きないように気を付けること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "寝坊しないように気を付けなさい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相手に気を付けるように伝えること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼に、遅れないようにと伝えた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相手の間違いを強く叱ること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あの態度は、きつく叱らないといけない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1360380,
+      "term": "審査",
+      "senses": [
+        {
+          "defs": [
+            "よいか悪いかを調べて、決めること。",
+            "特に、作品や申し込みを調べること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼の作品を評価するときは、経験が足りないことも考えに入れる必要がある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1218450,
+      "term": "危機",
+      "senses": [
+        {
+          "defs": [
+            "危ない状態。このままだと大変なことになる恐れ。",
+            "生き残れるかどうかの分かれ目。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私たちは大きな危険な状態に直面している。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1584190,
+      "term": "北東",
+      "senses": [
+        {
+          "defs": [
+            "北と東の間の方角。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "北と東の間の方向に、低い土地が広がっていた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1113730,
+      "term": "ブラジル",
+      "senses": [
+        {
+          "defs": [
+            "南アメリカにある国の名前。",
+            "コーヒーの産地として有名。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "コーヒーはブラジルの主な産物だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1335080,
+      "term": "十分",
+      "senses": [
+        {
+          "defs": [
+            "足りていて、不足がない様子。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この本を買うのに足りるお金を持っている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "満足できるほど、しっかりと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "もう十分に食べたので、これ以上はいらない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "全体を10等分すること。"
+          ],
+          "notes": [],
+          "example_ja": "土地を十分して分ける。",
+          "example_paraphrases": [
+            "土地を10に分けて配る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1266650,
+      "term": "固定",
+      "senses": [
+        {
+          "defs": [
+            "物が動かないように、しっかり付けること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "このテーブルはぐらぐらするので、しっかり付けてほしい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "金額や条件を変えないで、同じにしておくこと。"
+          ],
+          "notes": [],
+          "example_ja": "給料を固定して働く。",
+          "example_paraphrases": [
+            "給料の額を変えずに働く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "細胞や組織を薬品で固めて、形を保つこと。"
+          ],
+          "notes": [],
+          "example_ja": "標本を固定して保存する。",
+          "example_paraphrases": [
+            "調べるための標本を薬品で固めて保存する。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ネットで同じ名前を使い続ける人の表示名。"
+          ],
+          "notes": [],
+          "example_ja": "掲示板で固定の名前を使う。",
+          "example_paraphrases": [
+            "掲示板で同じ表示名を使い続ける。"
+          ],
+          "info": [],
+          "xrefs": [
+            "ネット掲示板で使う、決まった表示名。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "その名前を使い続ける人。"
+          ],
+          "notes": [],
+          "example_ja": "彼は固定として有名だ。",
+          "example_paraphrases": [
+            "彼は同じ名前を使い続ける人として有名だ。"
+          ],
+          "info": [],
+          "xrefs": [
+            "決まった表示名を使う人。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1524590,
+      "term": "妹",
+      "senses": [
+        {
+          "defs": [
+            "同じ親から生まれ、自分より後に生まれた女性。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あのかわいい女の子は私の妹だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2752050,
+      "term": "妹",
+      "senses": [
+        {
+          "defs": [
+            "昔の言い方で、愛する女性を呼ぶ言葉。"
+          ],
+          "notes": [],
+          "example_ja": "いもと呼んで抱き寄せた。",
+          "example_paraphrases": [
+            "愛する女性をそう呼んで、抱き寄せた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昔の言い方で、女性のきょうだいを指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": "いもは元気にしているか。",
+          "example_paraphrases": [
+            "昔の言い方で、女性のきょうだいの様子を尋ねる場面。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昔の言い方で、友達を指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": "いもと長く話をした。",
+          "example_paraphrases": [
+            "昔の言い方で、友達と長く話した。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1445650,
+      "term": "奴隷",
+      "senses": [
+        {
+          "defs": [
+            "お金も権利も持たず、人の命令だけで働かされる人。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "課長は私を、まるで奴隷のように働かせた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人をそのように扱う制度。"
+          ],
+          "notes": [],
+          "example_ja": "昔は奴隷の制度があった。",
+          "example_paraphrases": [
+            "昔は、人を奴隷として扱う仕組みがあった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1141440,
+      "term": "リスク",
+      "senses": [
+        {
+          "defs": [
+            "悪い結果になるかもしれない危険。",
+            "損をする可能性。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "銀行は、返せない恐れが高い客には高い利息を取る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1328380,
+      "term": "手法",
+      "senses": [
+        {
+          "defs": [
+            "物事を行うときのやり方。",
+            "特に、技術や工夫。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼のやり方は、まったく驚くべきものだった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1193280,
+      "term": "歌詞",
+      "senses": [
+        {
+          "defs": [
+            "歌に付いた言葉。",
+            "曲に合わせて歌う内容。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私はこの歌を、言葉を見ないで歌える。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1431330,
+      "term": "直前",
+      "senses": [
+        {
+          "defs": [
+            "あることが起こる、すぐ前の時。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "試合のすぐ前になると、いつも緊張する。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "すぐ目の前の場所。"
+          ],
+          "notes": [],
+          "example_ja": "駅の直前に店がある。",
+          "example_paraphrases": [
+            "駅のすぐ目の前に店がある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1352590,
+      "term": "上位",
+      "senses": [
+        {
+          "defs": [
+            "順位が上の方であること。",
+            "特に、1位に近いこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "経済誌が選ぶ上位500社は、新しい法律で最も大きな打撃を受けた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "データの桁が上の方であること。"
+          ],
+          "notes": [],
+          "example_ja": "上位の桁から数を読む。",
+          "example_paraphrases": [
+            "大きい位の桁から順に数を読む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "つないだ機器を動かす、中心のコンピューター。"
+          ],
+          "notes": [],
+          "example_ja": "上位の機械にデータを送る。",
+          "example_paraphrases": [
+            "つないだ機器を動かす中心の機械にデータを送る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1547330,
+      "term": "欲しい",
+      "senses": [
+        {
+          "defs": [
+            "手に入れたいと願う状態だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "鉛筆を削るナイフが一本欲しい。"
+          ],
+          "info": [],
+          "xrefs": [
+            "欲しいと思っている様子を見せる。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞のて形に付いて、相手にそうしてくれと願う気持ちを表す。"
+          ],
+          "notes": [
+            "動詞のて形の後に付く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この書類を2部ずつコピーしてくれないか。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1111590,
+      "term": "フランス語",
+      "senses": [
+        {
+          "defs": [
+            "フランスなどで話される言語。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "フランス語は彼らの母語だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1248770,
+      "term": "軍団",
+      "senses": [
+        {
+          "defs": [
+            "多くの部隊をまとめた、大きな軍隊の組織。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その部隊は戦いの中で、多くの見事な作戦に加わった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2085400,
+      "term": "かまくら",
+      "senses": [
+        {
+          "defs": [
+            "東北地方などで1月に行う行事。",
+            "雪で家を作って、その中で遊ぶ。"
+          ],
+          "notes": [],
+          "example_ja": "かまくらを作って遊ぶ。",
+          "example_paraphrases": [
+            "雪の家を作って、中で遊ぶ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "雪を固めて作る小さな家。",
+            "中で子どもが遊ぶ。"
+          ],
+          "notes": [],
+          "example_ja": "雪でかまくらを作る。",
+          "example_paraphrases": [
+            "雪を固めて、小さな家を作る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2827769,
+      "term": "鎌倉",
+      "senses": [
+        {
+          "defs": [
+            "神奈川県にある都市。",
+            "昔、政治の中心だった場所。"
+          ],
+          "notes": [],
+          "example_ja": "鎌倉を歩いて観光する。",
+          "example_paraphrases": [
+            "古い都の町を歩いて見て回る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1349040,
+      "term": "少将",
+      "senses": [
+        {
+          "defs": [
+            "軍隊で、将官の中で最も下の位。"
+          ],
+          "notes": [],
+          "example_ja": "彼は少将に進んだ。",
+          "example_paraphrases": [
+            "彼は軍の高い位に上がった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1283830,
+      "term": "高度",
+      "senses": [
+        {
+          "defs": [
+            "地面や海面からの高さ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "これから少しずつ高さを下げていきます。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "程度が高く、進んだ様子。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この仕事には、高い技術が必要だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1004310,
+      "term": "こう",
+      "senses": [
+        {
+          "defs": [
+            "話し手の近くの物や、話し手の考えを指す言葉。",
+            "「こう思う」のように使う。"
+          ],
+          "notes": [
+            "話し手の近くの物や人、話し手自身、または話し手の考えに使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "違いは次のとおりだ。つまり、彼のほうが君よりよく働く。"
+          ],
+          "info": [],
+          "xrefs": [
+            "そのような様子。",
+            "あのような様子。",
+            "どのような様子か。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事の程度がこのくらいであることを表す。"
+          ],
+          "notes": [],
+          "example_ja": "こうも寒いと困る。",
+          "example_paraphrases": [
+            "これほど寒いと困る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "言葉に詰まったときに出す声。",
+            "「こう、何と言おうか」のように使う。"
+          ],
+          "notes": [
+            "言葉に詰まったときの、間を埋める声。"
+          ],
+          "example_ja": "こう、ちょっと待って。",
+          "example_paraphrases": [
+            "言葉に詰まったときに、間を埋めるために言う声。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1467550,
+      "term": "認識",
+      "senses": [
+        {
+          "defs": [
+            "物事を正しく知ること。",
+            "また、その知識や理解。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "公務員も人間であり、人間である以上は間違えることがあると、彼は分かっている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1414790,
+      "term": "大半",
+      "senses": [
+        {
+          "defs": [
+            "半分より多い部分。",
+            "ほとんど全部に近い数。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ここの学生は、ほとんどがまじめだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ほとんど。大部分。"
+          ],
+          "notes": [],
+          "example_ja": "大半の人が賛成した。",
+          "example_paraphrases": [
+            "ほとんどすべての人が賛成した。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1180570,
+      "term": "横",
+      "senses": [
+        {
+          "defs": [
+            "水平の方向。",
+            "縦に対して、左右の向き。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "母親は赤ん坊をベッドに寝かせた。"
+          ],
+          "info": [],
+          "xrefs": [
+            "体を寝かせる。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "左右の向き。また、その長さ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "道がぬれていたので、車は横にすべったにちがいない。"
+          ],
+          "info": [],
+          "xrefs": [
+            "首を振って嫌だと言う。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物の左右の面。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "家の横は、つる草で覆われていた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "そば。すぐ近くの場所。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あの人は目の横にほくろがある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "関係がないこと。",
+            "直接関わっていない様子。"
+          ],
+          "notes": [],
+          "example_ja": "横から口を出すな。",
+          "example_paraphrases": [
+            "関係のない人が、話に割り込んではいけない。"
+          ],
+          "info": [],
+          "xrefs": [
+            "話に割り込む。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1133090,
+      "term": "メキシコ",
+      "senses": [
+        {
+          "defs": [
+            "北アメリカの南にある国の名前。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私たちは飛行機でメキシコへ旅行した。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1359240,
+      "term": "信号",
+      "senses": [
+        {
+          "defs": [
+            "離れた所に合図を送る仕組み。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "道路の明かりが青に変わった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "道路で車や人を止めたり進めたりする明かり。"
+          ],
+          "notes": [],
+          "example_ja": "信号が赤で車が止まる。",
+          "example_paraphrases": [
+            "道路の明かりが赤なので、車が止まる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1123550,
+      "term": "ボール",
+      "senses": [
+        {
+          "defs": [
+            "遊びや競技で使う、丸い物。"
+          ],
+          "notes": [],
+          "example_ja": "子どもがボールで遊ぶ。",
+          "example_paraphrases": [
+            "子どもが丸い物を投げたりして遊ぶ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "野球で、打つには外れた投球。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "打者は今、ストライクが2つ、ボールが2つだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1605810,
+      "term": "世",
+      "senses": [
+        {
+          "defs": [
+            "人々が暮らす社会。",
+            "広く、社会全体。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "光がこの社会にやって来た。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人が生きている間。",
+            "一生。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "新聞は時代の流れに影響を与える。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある時代。時代の流れ。"
+          ],
+          "notes": [],
+          "example_ja": "新しい世が始まった。",
+          "example_paraphrases": [
+            "新しい時代が始まった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "王などが治める期間。"
+          ],
+          "notes": [],
+          "example_ja": "王の世が長く続く。",
+          "example_paraphrases": [
+            "王が治める期間が長く続く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "今の時代。時勢。"
+          ],
+          "notes": [],
+          "example_ja": "今の世を生きる。",
+          "example_paraphrases": [
+            "今の時代を生きる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事が存在すると考えられる場所。"
+          ],
+          "notes": [],
+          "example_ja": "あの世があると信じる。",
+          "example_paraphrases": [
+            "死んだ後の場所があると信じる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1236900,
+      "term": "教える",
+      "senses": [
+        {
+          "defs": [
+            "知識ややり方を、相手に伝える。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ジョーンズ先生が私たちに英会話を教えてくれる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "行き方や答えを伝える。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "地下鉄までの行き方を教えてもらえませんか。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "宗教の教えを人に伝える。"
+          ],
+          "notes": [],
+          "example_ja": "牧師が聖書を教える。",
+          "example_paraphrases": [
+            "牧師が聖書の話を人に伝える。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

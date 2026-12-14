@@ -1,0 +1,2347 @@
+{
+  "batch": "batch-076",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1605940,
+      "term": "余所",
+      "reading": "よそ",
+      "variants": [
+        "他所（よそ）",
+        "外（よそ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no",
+            "uk"
+          ],
+          "defs": [
+            "another place",
+            "somewhere else",
+            "strange parts"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ここの人たちはよそから来た人をみな嫌う。",
+              "en": "These people hate all foreigners."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① another place; somewhere else; elsewhere",
+              "query": "他所",
+              "text": "他所"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "adj-no",
+            "uk"
+          ],
+          "defs": [
+            "outside (one's family or group)",
+            "someone else",
+            "other people"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "⑥ we; our company; our organization",
+              "query": "内",
+              "text": "内"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "not caring for",
+            "being indifferent to",
+            "taking little notice of",
+            "ignoring",
+            "neglecting"
+          ],
+          "notes": [
+            "as 〜をよそに, 〜をよそにして, etc."
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to neglect; to ignore; to slight; to be indifferent to",
+              "query": "余所にする",
+              "text": "よそにする"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1628500,
+      "term": "です",
+      "reading": "です",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "cop",
+            "aux-v",
+            "pol"
+          ],
+          "defs": [
+            "be",
+            "is"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたに頼んでもよろしいですか。",
+              "en": "May I request a favour of you?"
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "be; is",
+              "query": "だ",
+              "text": "だ"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1630250,
+      "term": "狭間",
+      "reading": "はざま",
+      "variants": [
+        "間（はさま）",
+        "間（はざま）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "gap",
+            "narrow space between things",
+            "interstice"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "valley",
+            "gorge",
+            "ravine"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "loophole (in a castle wall)",
+            "arrow slit",
+            "crenel",
+            "embrasure"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "interval",
+            "pause",
+            "time between events"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "diagonal gap",
+            "move played in a diagonal gap"
+          ],
+          "notes": [
+            "usu. as ハザマ"
+          ],
+          "examples": [],
+          "info": [
+            "space between two stones diagonally apart"
+          ],
+          "xrefs": [
+            {
+              "gloss": "elephant's move; diagonal jump",
+              "query": "ハザマトビ",
+              "text": "ハザマトビ"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1642760,
+      "term": "寝",
+      "reading": "ね",
+      "variants": [
+        "寝（しん）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "sleep"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "寝が足りないので、今日は早めに寝ます。",
+              "en": "Because of my lack of sleep I'm going to bed early tonight."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1857320,
+      "term": "荒れ",
+      "reading": "あれ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "stormy weather",
+            "tempest",
+            "chaps (of skin)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1863520,
+      "term": "戈",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "ge (ancient Chinese dagger-axe)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1912240,
+      "term": "裳",
+      "reading": "も",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "hist"
+          ],
+          "defs": [
+            "traditional skirt"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1912250,
+      "term": "蒙",
+      "reading": "もう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "ignorance"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "covering",
+            "concealing"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Mongolia"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① Mongolia (region); Greater Mongolia; Mongolian Plateau",
+              "query": "蒙古",
+              "text": "蒙古"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1956720,
+      "term": "途",
+      "reading": "と",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "way",
+            "route"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2028980,
+      "term": "で",
+      "reading": "で",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "at",
+            "in"
+          ],
+          "notes": [
+            "indicates location of action"
+          ],
+          "examples": [
+            {
+              "ja": "キャシーがパーティーで何を着ていたか覚えていますか。",
+              "en": "Do you remember what Kathy had on at the party?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "at",
+            "when"
+          ],
+          "notes": [
+            "indicates time of action"
+          ],
+          "examples": [
+            {
+              "ja": "彼らは次の日曜日で二ヶ月当地に滞在していることになる。",
+              "en": "They will have been staying here for two months next Sunday."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "by",
+            "with"
+          ],
+          "notes": [
+            "indicates means of action"
+          ],
+          "examples": [
+            {
+              "ja": "賭け率２対１でレッズが勝つだろう。",
+              "en": "The odds are two-to-one that the Reds win."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "conj",
+            "col"
+          ],
+          "defs": [
+            "so",
+            "therefore",
+            "(and) then",
+            "accordingly"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "で、電話してみたらしいんだけど、その電話先の相手ってのが問題だったのよ。",
+              "en": "And so it seems she tried phoning but it's who was on the other end of that phone that was the problem."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "so; therefore; and; (and) then",
+              "query": "それで",
+              "text": "それで"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "conj",
+            "col"
+          ],
+          "defs": [
+            "by the way",
+            "incidentally",
+            "now then",
+            "well"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① by the way; incidentally; well; now",
+              "query": "ところで",
+              "text": "ところで"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2029000,
+      "term": "へ",
+      "reading": "へ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "to",
+            "towards",
+            "for"
+          ],
+          "notes": [
+            "indicates direction or goal; pronounced え in modern Japanese; occ. written as 江"
+          ],
+          "examples": [
+            {
+              "ja": "あれらはあちこちへと移動していきます。",
+              "en": "They move from place to place."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2029010,
+      "term": "を",
+      "reading": "を",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates direct object of action"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "父は私の楽観を乱さないことにした。",
+              "en": "My father chose not to disturb my optimism."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates subject of causative expression"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は教室で自分の声を届かせることができなかった。",
+              "en": "I couldn't make myself heard in the classroom."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates an area traversed"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私たちは小さなボートで川を下った。",
+              "en": "We went down the river in a small boat."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates time (period) over which action takes place"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "６時を過ぎると従業員は帰り始めた。",
+              "en": "After 6 p.m. the employees began to disappear."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates point of departure or separation of action"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼はお金を払わずにレストランを出ました。",
+              "en": "He left the restaurant without paying."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates object of desire, like, hate, etc."
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたが話をしたがっていたのは誰ですか。",
+              "en": "Who is it that you want to talk to?"
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① indicates the subject of a sentence",
+              "query": "が",
+              "text": "が"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2056760,
+      "term": "化",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "change to ...",
+            "becoming ...",
+            "making into ...",
+            "-ization",
+            "-ification"
+          ],
+          "notes": [
+            "after a noun"
+          ],
+          "examples": [
+            {
+              "ja": "その条件は空文化している。",
+              "en": "The treaty is now a dead letter."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "mechanization; mechanisation",
+              "query": "機械化",
+              "text": "機械化"
+            },
+            {
+              "gloss": "making (a book, etc.) into a film; adapting for the screen",
+              "query": "映画化",
+              "text": "映画化"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2081490,
+      "term": "猛",
+      "reading": "もう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "greatly energetic"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "ferocious"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pref"
+          ],
+          "defs": [
+            "extreme",
+            "severe"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "猛台風が財産に被害を与えた。",
+              "en": "A severe typhoon has done much damage to property."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2089020,
+      "term": "だ",
+      "reading": "だ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "aux-v",
+            "cop"
+          ],
+          "defs": [
+            "be",
+            "is"
+          ],
+          "notes": [
+            "plain copula"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "be; is",
+              "query": "である",
+              "text": "である"
+            },
+            {
+              "gloss": "be; is",
+              "query": "です",
+              "text": "です"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2100260,
+      "term": "顆",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "condyle"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "ctr",
+            "arch"
+          ],
+          "defs": [
+            "counter for grains and small spheres"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2147200,
+      "term": "過",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "pref"
+          ],
+          "defs": [
+            "surplus-",
+            "excess-",
+            "over-"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pref"
+          ],
+          "defs": [
+            "per- (chemical with more of a certain element than found in other compounds of the same constituents)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2180090,
+      "term": "輻",
+      "reading": "や",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "spoke"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "spoke",
+              "query": "スポーク",
+              "text": "スポーク"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2180310,
+      "term": "袍",
+      "reading": "ほう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "round-necked robe worn by members of nobility and the imperial court"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2199740,
+      "term": "瓮",
+      "reading": "へ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "earthenware vessel for alcoholic beverages, etc."
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2202500,
+      "term": "柯",
+      "reading": "ふる",
+      "variants": [
+        "柲（ふる）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "rare"
+          ],
+          "defs": [
+            "handle of an axe",
+            "handle of a hatchet"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2220320,
+      "term": "箇",
+      "reading": "か",
+      "variants": [
+        "个（か）",
+        "個（か）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "ctr",
+            "uk"
+          ],
+          "defs": [
+            "counter used with Sino-Japanese words"
+          ],
+          "notes": [
+            "precedes the thing being counted; e.g. ３か月, ５か所; also written as ヶ or ケ"
+          ],
+          "examples": [
+            {
+              "ja": "彼女は３カ国語も話すことができる。",
+              "en": "She can speak three languages."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2229780,
+      "term": "異",
+      "reading": "こと",
+      "variants": [
+        "殊（こと）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-na",
+            "n-pref",
+            "arch"
+          ],
+          "defs": [
+            "difference (from one another)",
+            "different thing",
+            "other"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "unusual",
+            "extraordinary"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2260970,
+      "term": "翳",
+      "reading": "は",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "large fan-shaped object held by an attendant and used to conceal the face of a noble, etc."
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2267690,
+      "term": "鵬",
+      "reading": "ほう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "chmyth"
+          ],
+          "defs": [
+            "peng (giant bird said to transform from a fish)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "kun (giant fish said to be able to turn into a bird)",
+              "query": "鯤",
+              "text": "鯤"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2271820,
+      "term": "幢",
+      "reading": "どう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "Buddh"
+          ],
+          "defs": [
+            "long-handled Chinese spear bearing a small flag"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① long-handled Chinese spear; lance; pike",
+              "query": "矛",
+              "text": "鉾"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "banner",
+            "hanging"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2429460,
+      "term": "菓",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "fruit"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf",
+            "ctr"
+          ],
+          "defs": [
+            "counter for fruit"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2525520,
+      "term": "破",
+      "reading": "は",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "middle section of a song (in gagaku or noh)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "artistic modulations in traditional Japanese performances; opening, middle and climax (end)",
+              "query": "序破急",
+              "text": "序破急"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2578110,
+      "term": "箆",
+      "reading": "の",
+      "variants": [
+        "篦（の）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "shaft (of an arrow; made of bamboo)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2580180,
+      "term": "弥",
+      "reading": "よ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adv",
+            "arch"
+          ],
+          "defs": [
+            "more and more",
+            "increasingly"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① more and more; all the more; increasingly",
+              "query": "いよいよ",
+              "text": "愈々"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adv",
+            "arch"
+          ],
+          "defs": [
+            "extremely",
+            "very"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2602070,
+      "term": "鬨",
+      "reading": "とき",
+      "variants": [
+        "鯨波（とき）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "battle cry",
+            "war cry"
+          ],
+          "notes": [
+            "also written as 時"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "battle cry; war cry",
+              "query": "鬨の声",
+              "text": "鬨の声"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2648880,
+      "term": "駄",
+      "reading": "だ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "pref"
+          ],
+          "defs": [
+            "poor",
+            "low-grade",
+            "trivial",
+            "insignificant",
+            "worthless"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① poor piece of writing",
+              "query": "駄文",
+              "text": "駄文"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n-suf",
+            "ctr"
+          ],
+          "defs": [
+            "load",
+            "pack",
+            "horse load"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "horse load",
+              "query": "一駄",
+              "text": "一駄"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "packhorse"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2654250,
+      "term": "だ",
+      "reading": "だ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "aux-v"
+          ],
+          "defs": [
+            "did",
+            "(have) done"
+          ],
+          "notes": [
+            "だ after certain verb forms; indicates past or completed action"
+          ],
+          "examples": [
+            {
+              "ja": "３人にはこの食事で十分だ。",
+              "en": "This meal is adequate for three."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "aux-v"
+          ],
+          "defs": [
+            "(please) do"
+          ],
+          "notes": [
+            "indicates mild imperative"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2654270,
+      "term": "で",
+      "reading": "で",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "prt",
+            "conj"
+          ],
+          "defs": [
+            "and"
+          ],
+          "notes": [
+            "forms plain conjunction"
+          ],
+          "examples": [
+            {
+              "ja": "私たちの市の動物園は大きくて新しい。",
+              "en": "The zoo in our city is large and new."
+            },
+            {
+              "ja": "その部屋は広くて明るい。",
+              "en": "The room is spacious and light."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt",
+            "conj"
+          ],
+          "defs": [
+            "(and) then"
+          ],
+          "notes": [
+            "indicates sequential relation"
+          ],
+          "examples": [
+            {
+              "ja": "彼は帽子を取って、丁寧にお辞儀した。",
+              "en": "He took off his hat and made a polite bow."
+            },
+            {
+              "ja": "彼は体の平衡を失って、ひっくり返った。",
+              "en": "He lost his balance and fell down."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt",
+            "conj"
+          ],
+          "defs": [
+            "because (of)",
+            "so",
+            "since"
+          ],
+          "notes": [
+            "indicates causal relation"
+          ],
+          "examples": [
+            {
+              "ja": "暑くて彼は眠れなかった。",
+              "en": "He could not sleep because of the heat."
+            },
+            {
+              "ja": "私は忙しくて行けない。",
+              "en": "I am too busy to go."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt",
+            "conj"
+          ],
+          "defs": [
+            "through (that)",
+            "by"
+          ],
+          "notes": [
+            "indicates instrumental relation"
+          ],
+          "examples": [
+            {
+              "ja": "彼は歩いて学校へ行く。",
+              "en": "He walks to school."
+            },
+            {
+              "ja": "彼は川を泳いで渡った。",
+              "en": "He swam across the river."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt",
+            "conj"
+          ],
+          "defs": [
+            "although",
+            "but",
+            "(and) yet"
+          ],
+          "notes": [
+            "indicates contrastive relation"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "particle used to connect to auxiliary verbs"
+          ],
+          "notes": [
+            "as in て-いる, て-いく, etc."
+          ],
+          "examples": [
+            {
+              "ja": "彼は帽子をかぶっている。",
+              "en": "He has a hat on."
+            },
+            {
+              "ja": "彼は変わってしまった。",
+              "en": "He has changed."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "particle used to form compound verbs"
+          ],
+          "notes": [
+            "as in やって来る"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "please (do)"
+          ],
+          "notes": [
+            "at sentence end; indicates request or light imperative"
+          ],
+          "examples": [
+            {
+              "ja": "電話番号を教えて。",
+              "en": "Give me your phone number."
+            },
+            {
+              "ja": "窓を閉めて。",
+              "en": "Close the window."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2672300,
+      "term": "謂",
+      "reading": "いい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "what was said",
+            "what it means",
+            "origin of a story (or tradition, etc.)"
+          ],
+          "notes": [
+            "usu. as 〜のいい"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2701430,
+      "term": "出洲",
+      "reading": "です",
+      "variants": [
+        "出州（です）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "spit (of land)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2728160,
+      "term": "二",
+      "reading": "アル",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "two"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2747940,
+      "term": "一",
+      "reading": "イー",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "one"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2747950,
+      "term": "三",
+      "reading": "サン",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "three"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2747960,
+      "term": "四",
+      "reading": "スー",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "four"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2747970,
+      "term": "五",
+      "reading": "ウー",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "five"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2747980,
+      "term": "六",
+      "reading": "リュー",
+      "variants": [
+        "六（リィウ）",
+        "六（リウ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "six"
+          ],
+          "notes": [
+            "ロー in mahjong"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2747990,
+      "term": "七",
+      "reading": "チー",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "seven"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2748000,
+      "term": "八",
+      "reading": "パー",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "eight"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2748010,
+      "term": "九",
+      "reading": "チュー",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "nine"
+          ],
+          "notes": [
+            "クー, キュー or チュー in mahjong"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2748020,
+      "term": "十",
+      "reading": "シー",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "ten"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2750580,
+      "term": "覇",
+      "reading": "は",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "supremacy (over a nation)",
+            "hegemony",
+            "domination",
+            "leadership"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to reign supreme; to assume the leadership (hegemony); to dominate",
+              "query": "覇を唱える",
+              "text": "覇を唱える"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "championship",
+            "victory"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2773810,
+      "term": "煮",
+      "reading": "に",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "simmered with",
+            "cooked with"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "boiling",
+            "boiled dish"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2815560,
+      "term": "寡",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "minority",
+            "small numbers"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "① great numbers (of people); numerical superiority; masses",
+              "query": "衆",
+              "text": "衆"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "unmarried person",
+            "widow",
+            "widower"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2820490,
+      "term": "打",
+      "reading": "だ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "ctr",
+            "sports"
+          ],
+          "defs": [
+            "hitting a ball (with a bat, golf club, etc.)",
+            "batting",
+            "stroke"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2821500,
+      "term": "一",
+      "reading": "ひと",
+      "variants": [
+        "一（ひい）",
+        "一（ひ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "pref"
+          ],
+          "defs": [
+            "one"
+          ],
+          "notes": [
+            "esp. ひと"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① one; 1",
+              "query": "一",
+              "text": "一"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "one"
+          ],
+          "notes": [
+            "when counting aloud, usu. ひ or ひい"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2827787,
+      "term": "価",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n-suf",
+            "ctr",
+            "chem"
+          ],
+          "defs": [
+            "valence",
+            "valency"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "valence; valency",
+              "query": "原子価",
+              "text": "原子価"
+            },
+            {
+              "gloss": "electrovalence",
+              "query": "イオン価",
+              "text": "イオン価"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2832539,
+      "term": "砥",
+      "reading": "と",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "whetstone",
+            "grindstone"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "whetstone; grindstone",
+              "query": "砥石",
+              "text": "砥石"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2834041,
+      "term": "駕",
+      "reading": "が",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "vehicle",
+            "horse-drawn carriage"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2842591,
+      "term": "呆",
+      "reading": "ほう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "exp",
+            "net-sl"
+          ],
+          "defs": [
+            "(I'm) shocked"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2842899,
+      "term": "屋",
+      "reading": "おく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "house",
+            "building"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "さあ、みんなで食べ放題の焼き肉屋さんに行こうよ。",
+              "en": "Let's all go to an all-you-can-eat Yakiniku restaurant."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "④ house",
+              "query": "屋",
+              "text": "屋"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "roof"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "文法屋に聞きたいんですが、「be+分詞」はV Cなどのように考えることはできないんですか？",
+              "en": "I'd like to ask a grammarian, isn't it possible to think of 'be + participle' like you do V C and such?"
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "roof",
+              "query": "屋根",
+              "text": "屋根"
+            },
+            {
+              "gloss": "⑤ roof",
+              "query": "屋",
+              "text": "屋"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2843147,
+      "term": "一",
+      "reading": "いつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "one"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① one",
+              "query": "一つ",
+              "text": "一つ"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "same (mind, path, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① solely; entirely; only; or",
+              "query": "一に",
+              "text": "一に"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2843408,
+      "term": "朶",
+      "reading": "だ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "ctr",
+            "rare"
+          ],
+          "defs": [
+            "branch (of flowers)",
+            "cluster",
+            "mass (of clouds)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2843466,
+      "term": "堵",
+      "reading": "と",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "rare"
+          ],
+          "defs": [
+            "fence",
+            "wall",
+            "hedge"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2844158,
+      "term": "禍",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "disaster",
+            "calamity",
+            "misfortune"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

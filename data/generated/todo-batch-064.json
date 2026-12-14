@@ -1,0 +1,1193 @@
+{
+  "batch": "batch-064",
+  "entries": [
+    {
+      "sequence": 1037630,
+      "term": "カット",
+      "senses": [
+        {
+          "defs": ["包丁などで物を切ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["白菜を4分の1に切って、太めの細切りにする。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["金額や分量を減らすこと。", "また、一部を省くこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["交通機関の労働者が、賃金を減らすことに反対してストをした。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["髪の長さを整えること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["髪を肩までの長さに切ってほしいと頼んでいる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["映画やテレビで、切れ目なく写す一区切りの画面。"],
+          "notes": [],
+          "example_ja": "長いカットを何度も撮り直す。",
+          "example_paraphrases": ["一つの場面を何度も取り直している。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["本や新聞に入れる小さな絵。"],
+          "notes": [],
+          "example_ja": "記事に小さなカットを入れる。",
+          "example_paraphrases": ["記事に小さな絵を添える。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["テニスや卓球で、ボールの下を切るように打つこと。"],
+          "notes": [],
+          "example_ja": "卓球でカットを返すのが得意だ。",
+          "example_paraphrases": ["卓球で切るように打ち返すのが上手だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ボールに回転をかけて、相手が打ちにくくなるようにすること。"],
+          "notes": [],
+          "example_ja": "ボールにカットをかけて落とす。",
+          "example_paraphrases": ["ボールに回転をかけて相手の前に落とす。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["野球で、外野からの送球を途中で止めること。"],
+          "notes": [],
+          "example_ja": "外野の送球をカットして止める。",
+          "example_paraphrases": ["外野からの送球を中継で止める。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["トランプで、札を二つの山に分けること。"],
+          "notes": [],
+          "example_ja": "トランプを二つにカットする。",
+          "example_paraphrases": ["札を二組に分ける。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1576630,
+      "term": "塩",
+      "senses": [
+        {
+          "defs": ["海水から取れる白い粒。", "料理の味を付けたり、保存に使ったりする。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["このスープは味が薄く、もう少し入れる必要がある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["苦労やつらい思いのこと。", "古い言い方で、今はあまり使わない。"],
+          "notes": [],
+          "example_ja": "塩の苦労を味わった。",
+          "example_paraphrases": ["つらい思いや苦労を経験した。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["食べ物の味がしょっぱいこと。"],
+          "notes": [],
+          "example_ja": "この漬物は塩が強い。",
+          "example_paraphrases": ["この漬物はしょっぱすぎる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人への対応が冷たく、親しみがない様子。", "話し言葉で使う。"],
+          "notes": [],
+          "example_ja": "塩対応に腹が立った。",
+          "example_paraphrases": ["冷たくあしらわれて怒った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2847901,
+      "term": "塩",
+      "senses": [
+        {
+          "defs": ["酸とアルカリが中和してできる物質。"],
+          "notes": [],
+          "example_ja": "この塩は水によく溶ける。",
+          "example_paraphrases": ["この物質は水に溶けやすい。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["塩素が他の元素と結び付いた化合物。"],
+          "notes": [],
+          "example_ja": "金属と塩素の化合物だ。",
+          "example_paraphrases": ["金属が塩素と結び付いた物質だ。"],
+          "info": [],
+          "xrefs": ["塩素が結び付く反応。また、その化合物。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1264410,
+      "term": "言及",
+      "senses": [
+        {
+          "defs": ["話や文章の中で、ある事柄を取り上げて触れること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["聖書の話を何回か持ち出している。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1314540,
+      "term": "事例",
+      "senses": [
+        {
+          "defs": ["実際に起きたことの一つの例。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["これがぴったりの例だと思う。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1416520,
+      "term": "脱出",
+      "senses": [
+        {
+          "defs": ["危険な所や閉じ込められた所から逃げ出すこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["おじいさんは苦労しながら外へ逃げた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["体の内側の器官が外へ押し出されること。", "医学の用語。"],
+          "notes": [],
+          "example_ja": "内臓が脱出する症状がある。",
+          "example_paraphrases": ["内側の器官が外へ出る病気だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1376250,
+      "term": "整理",
+      "senses": [
+        {
+          "defs": ["散らかった物を片付けて、使いやすくすること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["部屋を片付けたほうがいい。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["借金を返して、貸し借りをなくすこと。"],
+          "notes": [],
+          "example_ja": "借金の整理を先にする。",
+          "example_paraphrases": ["借金を返して片づける。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人員や費用を減らして、規模を小さくすること。"],
+          "notes": [],
+          "example_ja": "会社は人員の整理を進める。",
+          "example_paraphrases": ["会社は人を減らして規模を縮める。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1253450,
+      "term": "劇団",
+      "senses": [
+        {
+          "defs": ["演劇を行う人たちの集まり。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その役者の集まりは3幕の芝居を演じた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1224140,
+      "term": "騎手",
+      "senses": [
+        {
+          "defs": ["馬に乗って走らせる人。", "競馬で馬を走らせる人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["崖から落ちた人と馬はすぐ助けられた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1578080,
+      "term": "興",
+      "senses": [
+        {
+          "defs": ["面白さや楽しみを感じること。"],
+          "notes": [],
+          "example_ja": "音楽が興を添えた。",
+          "example_paraphrases": ["音楽が楽しさを加えた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["詩経で、ある物にたとえて気持ちを表す方法。", "古い中国の詩の用語。"],
+          "notes": [],
+          "example_ja": "漢詩の興の技法を学ぶ。",
+          "example_paraphrases": ["古い中国の詩のたとえ方を学ぶ。"],
+          "info": [],
+          "xrefs": ["漢詩の六つの分類の一つ。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1551650,
+      "term": "立候補",
+      "senses": [
+        {
+          "defs": ["選挙に出ることを自分から名乗り出ること。", "また、大会の開催を名乗り出ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["大統領選に出るのをやめた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1402820,
+      "term": "送信",
+      "senses": [
+        {
+          "defs": ["手紙や電子メールなどを相手に送ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["記者たちは書いた記事をすぐ送った。"],
+          "info": [],
+          "xrefs": ["メールや電波などを受け取ること。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1308880,
+      "term": "師事",
+      "senses": [
+        {
+          "defs": ["ある人を先生として、その人から学ぶこと。"],
+          "notes": [],
+          "example_ja": "若いころ、画家に師事した。",
+          "example_paraphrases": ["画家を先生として学んだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1065560,
+      "term": "ジャパン",
+      "senses": [
+        {
+          "defs": ["日本を指す呼び名。"],
+          "notes": ["主に複合語の中で使う。"],
+          "example_ja": null,
+          "example_paraphrases": ["その新聞にはその話が載っていない。"],
+          "info": [],
+          "xrefs": ["国の名前。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1140190,
+      "term": "ランド",
+      "senses": [
+        {
+          "defs": ["土地や国を表す言葉。", "名前に付けて使うことが多い。"],
+          "notes": [],
+          "example_ja": "子供向けのテーマランドができた。",
+          "example_paraphrases": ["子供が遊べる大きな施設ができた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1295100,
+      "term": "災害",
+      "senses": [
+        {
+          "defs": ["地震や台風などで、人が亡くなったり物が壊れたりすること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["嵐で多くの被害が出た。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1258220,
+      "term": "権力",
+      "senses": [
+        {
+          "defs": ["人を従わせたり、物事を決めたりできる力。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["王はその力を失った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1519210,
+      "term": "忘れる",
+      "senses": [
+        {
+          "defs": ["覚えていたことを思い出せなくなる。", "また、物を持たずに置いてきてしまう。", "やるべきことをしないで過ごす。"],
+          "notes": [],
+          "example_ja": "傘を電車に忘れた。",
+          "example_paraphrases": ["電車の中に傘を置いてきた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1347180,
+      "term": "商店",
+      "senses": [
+        {
+          "defs": ["商品を売る小さな店。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この辺りは店が多い。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1594720,
+      "term": "収集",
+      "senses": [
+        {
+          "defs": ["情報や資料を集めること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["情報を集める必要がある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["切手や絵などを趣味として集めること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私の趣味は外国の切手を集めることだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["家から出るゴミを集めること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちのゴミは週に3回集められる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1117380,
+      "term": "プロダクション",
+      "senses": [
+        {
+          "defs": ["芸能人を育てたり、番組や映画を作ったりする会社。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その会社が若い歌手を一人前に育てた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1342430,
+      "term": "処刑",
+      "senses": [
+        {
+          "defs": ["罪の重い人を殺す刑罰。", "また、その刑を実行すること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["チャールズ1世は首を切られて死んだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1385450,
+      "term": "接触",
+      "senses": [
+        {
+          "defs": ["物と物が触れ合うこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼のおかげで犯人と会えるようになった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人と連絡を取ったり、付き合ったりすること。"],
+          "notes": [],
+          "example_ja": "彼とは長く接触がない。",
+          "example_paraphrases": ["彼とは長い間連絡を取っていない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["二つの図形が一点で接すること。", "数学の用語。"],
+          "notes": [],
+          "example_ja": "円と直線の接触を調べる。",
+          "example_paraphrases": ["円と線が一点で接することを調べる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1543130,
+      "term": "予想",
+      "senses": [
+        {
+          "defs": ["先のことをこうなるだろうと考えること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["どんな結果になると思うかを尋ねている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1613900,
+      "term": "海戦",
+      "senses": [
+        {
+          "defs": ["海の上で行う戦い。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["船が出てすぐ戦いが始まると、乗組員が船に慣れる暇がないことが多い。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1499480,
+      "term": "部品",
+      "senses": [
+        {
+          "defs": ["機械や道具を組み立てるための、一つ一つの部分。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この車の取り替え用の部分が買えない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1241850,
+      "term": "緊急",
+      "senses": [
+        {
+          "defs": ["すぐに対応する必要があること。", "また、そのような様子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["大変なときは119番に電話する。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1409390,
+      "term": "体系",
+      "senses": [
+        {
+          "defs": ["多くの物事が筋道に沿ってまとまった仕組み。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼らはよく考え、苦労してその仕組みを作り上げた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1405860,
+      "term": "続編",
+      "senses": [
+        {
+          "defs": ["前の作品の後に作られた、話の続きの作品。"],
+          "notes": [],
+          "example_ja": "人気の映画の続編が出た。",
+          "example_paraphrases": ["その映画の次の話が公開された。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1354510,
+      "term": "上流",
+      "senses": [
+        {
+          "defs": ["川の水が流れてくる方の側。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["橋よりも水が流れてくる側にボートが見えた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["水が流れてくる側を指す言い方。"],
+          "notes": [],
+          "example_ja": "上流の村まで歩いて行く。",
+          "example_paraphrases": ["水が流れてくる側の村まで歩く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["社会の中で、地位や収入が高い人たち。"],
+          "notes": [],
+          "example_ja": "彼は上流の家の生まれだ。",
+          "example_paraphrases": ["彼は地位の高い家の生まれだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": ["地位や収入が低い人たち。"]
+        }
+      ]
+    },
+    {
+      "sequence": 1561850,
+      "term": "論理",
+      "senses": [
+        {
+          "defs": ["考えや話の筋道。", "正しいと考え方を進める道筋。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["決めるときは考えの筋道より直感を使う。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1351260,
+      "term": "称号",
+      "senses": [
+        {
+          "defs": ["功績のある人に与えられる名。", "地位や資格を表す名。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["陸軍大将が名誉の爵位を受けた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1155180,
+      "term": "以内",
+      "senses": [
+        {
+          "defs": ["ある範囲や時間の中に入っていること。", "「3日まで」のように使う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["1週間のうちに電話する。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1126940,
+      "term": "マイナー",
+      "senses": [
+        {
+          "defs": ["数や程度が小さく、重要でないこと。", "また、あまり知られていないこと。"],
+          "notes": [],
+          "example_ja": "この曲はまだマイナーだ。",
+          "example_paraphrases": ["この曲はまだ広く知られていない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": ["数が多く、重要で有名なこと。"]
+        },
+        {
+          "defs": ["短調の音階。", "暗い感じのする調べ。"],
+          "notes": [],
+          "example_ja": "この曲はマイナーで暗い。",
+          "example_paraphrases": ["この曲は短調で暗い感じだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["アメリカの野球で、上のリーグの下にあるリーグ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["まだ下のリーグだが、近いうちに近くへ来るだろう。"],
+          "info": [],
+          "xrefs": ["アメリカ野球の下位のリーグ。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1021940,
+      "term": "イラスト",
+      "senses": [
+        {
+          "defs": ["文章に添える絵。", "説明のために描いた絵。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["お祝いの絵をいただいて、とても感謝している。"],
+          "info": [],
+          "xrefs": ["絵や図で説明すること。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1390260,
+      "term": "戦時",
+      "senses": [
+        {
+          "defs": ["戦争をしている時期。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["戦争中に起きたなら大変なことになるだろう。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1515650,
+      "term": "報じる",
+      "senses": [
+        {
+          "defs": ["出来事を新聞やテレビで伝える。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その俳優の死はどの新聞でも大きく扱われた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["受けた恩や親切に対して、お返しをする。", "古い言い方。"],
+          "notes": [],
+          "example_ja": "恩を報じる機会が来た。",
+          "example_paraphrases": ["受けた親切に返す時が来た。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1450440,
+      "term": "逃れる",
+      "senses": [
+        {
+          "defs": ["危険や悪いことから逃げて、身を守る。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["人は死から逃げることができない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1444750,
+      "term": "登記",
+      "senses": [
+        {
+          "defs": ["土地や家の権利を公の記録に載せること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この家は私の名前で記録してある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1467710,
+      "term": "熱",
+      "senses": [
+        {
+          "defs": ["物が温かいという性質。", "温度の高い状態。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["温かさが加わると氷は水になる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["体の温度が高くなること。", "病気のしるし。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["体の温度が39度近くまである。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある物事に夢中になる気持ち。", "名詞に付けて使う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は学生運動に夢中になっている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1500750,
+      "term": "復興",
+      "senses": [
+        {
+          "defs": ["壊れた町や経済を、もう一度元のよい状態に戻すこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["それは前より元気になってよみがえった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1603500,
+      "term": "保障",
+      "senses": [
+        {
+          "defs": ["物事が確かだと請け合うこと。", "また、その約束。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼女が正直な人だと私が請け合う。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["品物の質を、売る側が請け合うこと。"],
+          "notes": [],
+          "example_ja": "この機械には5年の保障が付く。",
+          "example_paraphrases": ["この機械は5年間、質を請け合っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1416570,
+      "term": "脱退",
+      "senses": [
+        {
+          "defs": ["団体や組織から抜けること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["すぐにクラブをやめたほうがいい。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1310530,
+      "term": "枝",
+      "senses": [
+        {
+          "defs": ["木の幹から分かれて伸びる細い部分。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["猫は木の枝の間に隠れていた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1430100,
+      "term": "長年",
+      "senses": [
+        {
+          "defs": ["長い年月。", "多くの年。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は長い間、外国に住んでいた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1167450,
+      "term": "一連",
+      "senses": [
+        {
+          "defs": ["続いて一つにつながるまとまり。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼らは続けて何回も音楽会を開いた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["紙1000枚のこと。", "古い数え方。"],
+          "notes": [],
+          "example_ja": "紙を一連だけ注文する。",
+          "example_paraphrases": ["紙を千枚だけ注文する。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["詩の一区切り。", "歌のまとまりの一部。"],
+          "notes": [],
+          "example_ja": "歌の一連を声に出して読む。",
+          "example_paraphrases": ["歌の一つの区切りを音読する。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1601690,
+      "term": "引き続き",
+      "senses": [
+        {
+          "defs": ["途中でやめずに、そのまま続ける様子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["これからもずっと努力を続ける。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["その後に続くことを導く言葉。", "次に何かをするときに使う。"],
+          "notes": [],
+          "example_ja": "引き続き、次の議題に移る。",
+          "example_paraphrases": ["続けて次の話に移る。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1159500,
+      "term": "遺伝子",
+      "senses": [
+        {
+          "defs": ["親の体の特徴を子に伝える、体の中の設計図のようなもの。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その物質は、体の特徴を伝える複雑な物質だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1051230,
+      "term": "コメント",
+      "senses": [
+        {
+          "defs": ["ある事柄について、自分の考えを短く述べたもの。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたの報告書を読んで、意見を書き込んだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1498130,
+      "term": "負担",
+      "senses": [
+        {
+          "defs": ["重い仕事や費用などで、体や心にかかる重さ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は両親にとって重い存在になった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["費用や仕事を自分が引き受けること。"],
+          "notes": [],
+          "example_ja": "費用は私が負担する。",
+          "example_paraphrases": ["お金は私が出す。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1026990,
+      "term": "エース",
+      "senses": [
+        {
+          "defs": ["トランプで、1の札。", "最も強い札の一つ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["手元に1の札が4枚来た。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["チームで最も頼りになる選手。", "特に野球の投手についていう。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は野球チームで一番の投手だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある分野で最も優れた人。"],
+          "notes": [],
+          "example_ja": "彼は営業のエースだ。",
+          "example_paraphrases": ["彼は営業で一番できる人だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["テニスやバレーボールで、相手が返せないサーブ。"],
+          "notes": [],
+          "example_ja": "強烈なエースを決めた。",
+          "example_paraphrases": ["誰も返せないサーブを打った。"],
+          "info": [],
+          "xrefs": ["サーブがそのまま点になること。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1269990,
+      "term": "後任",
+      "senses": [
+        {
+          "defs": ["前の人と交代して、その仕事を引き継ぐ人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["スミス氏が次の委員長になると発表された。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223210,
+      "term": "記号",
+      "senses": [
+        {
+          "defs": ["文字や数以外で、意味を表すために使うしるし。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["「＆」というしるしは「そして」を表す。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1214900,
+      "term": "観察",
+      "senses": [
+        {
+          "defs": ["物や人の様子をよく見て、詳しく調べること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["科学はよく見て調べることに基づいている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1109000,
+      "term": "フィギュア",
+      "senses": [
+        {
+          "defs": ["物の形や姿。", "特に、人の体の形。"],
+          "notes": [],
+          "example_ja": "美しいフィギュアの像が立つ。",
+          "example_paraphrases": ["美しい形の像が立っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人や動物の形を小さく作った飾り。"],
+          "notes": [],
+          "example_ja": "机の上にフィギュアを飾る。",
+          "example_paraphrases": ["机の上に小さな人形を置く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["氷の上で音楽に合わせて踊る競技。"],
+          "notes": [],
+          "example_ja": "冬はフィギュアの試合を見る。",
+          "example_paraphrases": ["冬は氷上の競技の試合を見る。"],
+          "info": [],
+          "xrefs": ["氷の上で演技する競技。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1395780,
+      "term": "全長",
+      "senses": [
+        {
+          "defs": ["物の端から端までの長さ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その翼は端から端まで約4インチある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1077470,
+      "term": "チェコ",
+      "senses": [
+        {
+          "defs": ["ヨーロッパの中央にある国。"],
+          "notes": [],
+          "example_ja": "チェコは内陸の国だ。",
+          "example_paraphrases": ["海に面していない国だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

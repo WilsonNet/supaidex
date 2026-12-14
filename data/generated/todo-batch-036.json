@@ -1,0 +1,1192 @@
+{
+  "batch": "batch-036",
+  "entries": [
+    {
+      "sequence": 1310680,
+      "term": "止める",
+      "senses": [
+        {
+          "defs": [
+            "していた物事を、途中で切り上げて終える。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "キャシーは花を摘むのをやめた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "予定していた物事を取り消す。",
+            "習慣を捨てて、しなくなる。"
+          ],
+          "notes": [],
+          "example_ja": "たばこを止めることにした。",
+          "example_paraphrases": [
+            "たばこを吸う習慣を捨てる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1546550,
+      "term": "葉",
+      "senses": [
+        {
+          "defs": [
+            "植物の枝や茎につき、平たく薄い形をした部分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ここには大きなハスの葉がある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1390020,
+      "term": "川",
+      "senses": [
+        {
+          "defs": [
+            "高い所から低い所へ、水が絶えず流れる道。",
+            "雨や雪が集まり、自然にできた水の流れ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この川の長さは、あの川の3倍だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "川の名前に付けて、その川を指す接尾辞。"
+          ],
+          "notes": [
+            "川の名前の後ろに付けて使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "信濃川と阿賀野川のどちらが長いか尋ねている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1523240,
+      "term": "本名",
+      "senses": [
+        {
+          "defs": [
+            "芸名や偽名ではなく、本当の名前。"
+          ],
+          "notes": [],
+          "example_ja": "本名で歌手としてデビューした。",
+          "example_paraphrases": [
+            "芸名を使わず、本当の名前で歌手になった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1147600,
+      "term": "ロック",
+      "senses": [
+        {
+          "defs": [
+            "鍵をかけて、開かないようにする道具や仕組み。",
+            "機械や車輪などが動かないように固定すること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は自転車の錠の数字を回した。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ラグビーで、スクラムの中央に組み込む選手。"
+          ],
+          "notes": [],
+          "example_ja": "ロックの選手が相手を押した。",
+          "example_paraphrases": [
+            "ラグビーで、中央に入る選手が相手を押した。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2846323,
+      "term": "ロック",
+      "senses": [
+        {
+          "defs": [
+            "強い音と速いリズムが中心の音楽。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "歌手が病気になり、ロックの演奏会が開かれなくなった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "大きな石や岩のこと。"
+          ],
+          "notes": [],
+          "example_ja": "登山でロックを登る。",
+          "example_paraphrases": [
+            "山登りで、岩の部分を登る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "酒に氷を入れて出す飲み方。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "氷を入れた酒を頼んでいる。"
+          ],
+          "info": [],
+          "xrefs": [
+            "氷を入れた酒。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1176950,
+      "term": "演出",
+      "senses": [
+        {
+          "defs": [
+            "劇や映画で、演技や舞台の動きをまとめること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その劇は彼がまとめて作った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "催しや場面を、効果が出るように組み立てること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "照明のつまみで明るさを自由に変えられるようにしてある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1426670,
+      "term": "注目",
+      "senses": [
+        {
+          "defs": [
+            "ある物事に、強く関心を向けること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "よく見てください、という呼びかけ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1517150,
+      "term": "法",
+      "senses": [
+        {
+          "defs": [
+            "国が定めて、国民が従う決まり。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "だれもが同じ決まりの下で平等だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事を行うやり方。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "これは生物の勉強のやり方としてよくない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "文法で、動詞などが表す話し手の気持ちの区別。"
+          ],
+          "notes": [],
+          "example_ja": "英語の法の使い方を習う。",
+          "example_paraphrases": [
+            "英語で、話し手の気持ちを表す形の使い方を習う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "仏教で、教えや真理を指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": "寺で法の話を聞く。",
+          "example_paraphrases": [
+            "寺で仏教の教えを聞く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1448100,
+      "term": "東部",
+      "senses": [
+        {
+          "defs": [
+            "ある地域の東側の部分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "東側の市場を開こうとする意欲が足りない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1408810,
+      "term": "打つ",
+      "senses": [
+        {
+          "defs": [
+            "手や物を勢いよく当てる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "階段から落ちて、背中を強くぶつけた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "時計が時刻を知らせる。",
+            "太鼓やシンバルを鳴らす。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ちょうど8時になったと、時計が知らせた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "雨や波などが、繰り返し当たる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "雨が窓に当たった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "強い感動を与える。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その話を聞いて、強い畏れと敬意を感じた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "釘などを、たたいて中に入れる。",
+            "注射をして、薬を体内に入れる。"
+          ],
+          "notes": [],
+          "example_ja": "医者が腕に注射を打つ。",
+          "example_paraphrases": [
+            "医者が腕に針を刺して薬を入れる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "タイプライターやキーボードで文字を入力する。",
+            "電報などを送る。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "新しい事務員は前の事務員よりタイプが速い。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "書類の決まった欄に書き入れる。",
+            "印を付ける。"
+          ],
+          "notes": [],
+          "example_ja": "欄に丸を打って提出する。",
+          "example_paraphrases": [
+            "決まった場所に丸の印を付けて出す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "そばやうどんをこねて作る。"
+          ],
+          "notes": [],
+          "example_ja": "母が昼にそばを打つ。",
+          "example_paraphrases": [
+            "母が昼の食事にそばを作る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "畑の土を掘り起こす。"
+          ],
+          "notes": [],
+          "example_ja": "農家が畑の土を打つ。",
+          "example_paraphrases": [
+            "農家が畑の土を柔らかくする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "水や粉などを、広く散らす。"
+          ],
+          "notes": [],
+          "example_ja": "庭に水を打って涼む。",
+          "example_paraphrases": [
+            "庭に水をまいて、涼しくする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "勝負事や遊びを行う。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "スロットをしているうちに、あっという間に時間が過ぎた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "前もって金を払う。"
+          ],
+          "notes": [],
+          "example_ja": "店に手付金を打つ。",
+          "example_paraphrases": [
+            "店に前もってお金を払う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "寺や神社に参拝する。"
+          ],
+          "notes": [],
+          "example_ja": "昔の人は寺を打って回った。",
+          "example_paraphrases": [
+            "昔の人は寺を次々に参拝した。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "服の内側に布を付ける。"
+          ],
+          "notes": [],
+          "example_ja": "上着の裏を打つ。",
+          "example_paraphrases": [
+            "上着の内側に別の布を縫い付ける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "罪人を縛って動けないようにする。"
+          ],
+          "notes": [],
+          "example_ja": "役人が罪人を打つ。",
+          "example_paraphrases": [
+            "役人が罪人を縄で縛る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "将棋で、取った駒を盤の好きな所に置く。"
+          ],
+          "notes": [],
+          "example_ja": "持ち駒を盤に打つ。",
+          "example_paraphrases": [
+            "取った駒を好きな場所に置く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "盤の上に石や駒を置いて、勝負を進める。"
+          ],
+          "notes": [],
+          "example_ja": "老人が縁側で碁を打つ。",
+          "example_paraphrases": [
+            "老人が縁側で碁の勝負をする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1347750,
+      "term": "小さい",
+      "senses": [
+        {
+          "defs": [
+            "物の大きさや量が少ない状態だ。",
+            "同じ種類のものと比べて、長さや広がりが少ない状態だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その机はメグには合わないほど小さい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "程度や数が普通より少ない状態だ。"
+          ],
+          "notes": [],
+          "example_ja": "小さい規模の店を開く。",
+          "example_paraphrases": [
+            "あまり大きくない店を開く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "音や声が低い状態だ。"
+          ],
+          "notes": [],
+          "example_ja": "小さい音で音楽を聞く。",
+          "example_paraphrases": [
+            "低い音量で音楽を聞く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "重要でなく、取るに足らない状態だ。"
+          ],
+          "notes": [],
+          "example_ja": "小さいことにこだわる。",
+          "example_paraphrases": [
+            "つまらないことにこだわる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "年が若い状態だ。"
+          ],
+          "notes": [],
+          "example_ja": "小さいころから絵が好きだ。",
+          "example_paraphrases": [
+            "幼いころから絵が好きだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1329340,
+      "term": "首都",
+      "senses": [
+        {
+          "defs": [
+            "国を代表し、政治の中心となる都市。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "東京は日本の政治の中心の都市だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1504160,
+      "term": "分布",
+      "senses": [
+        {
+          "defs": [
+            "物や生き物が、ある範囲に散らばって存在すること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この種類の昆虫は日本中の広い範囲にいる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1085760,
+      "term": "トラック",
+      "senses": [
+        {
+          "defs": [
+            "荷物を運ぶための、大きな車。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は荷物を運ぶ車にはねられた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1558670,
+      "term": "恋",
+      "senses": [
+        {
+          "defs": [
+            "ある人を好きになり、その人を思う気持ち。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "相手に気持ちが伝わらない恋だった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1220570,
+      "term": "期待",
+      "senses": [
+        {
+          "defs": [
+            "よい結果になると信じて、待つこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "何もかもうまくいくように願おう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "将来よい結果を出しそうな様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "期待の新人が試合に出る。",
+          "example_paraphrases": [
+            "これから伸びそうな新しい選手が試合に出る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1389610,
+      "term": "占領",
+      "senses": [
+        {
+          "defs": [
+            "場所や物を、自分だけのものとして使うこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この机は場所を取りすぎている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "軍隊が土地を力で支配すること。"
+          ],
+          "notes": [],
+          "example_ja": "敵の町を占領する。",
+          "example_paraphrases": [
+            "敵の町を力で手に入れる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1410050,
+      "term": "対策",
+      "senses": [
+        {
+          "defs": [
+            "問題を解決したり、悪い結果を防いだりするための方法。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その場だけをしのぐ方法では、薬物の問題は解決できない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1257590,
+      "term": "憲法",
+      "senses": [
+        {
+          "defs": [
+            "国の仕組みや国民の権利を定めた、最も基本となる法。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "アメリカには、権力を分けて互いに抑える仕組みがある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある集まりや団体の決まり。"
+          ],
+          "notes": [],
+          "example_ja": "部活の憲法を作る。",
+          "example_paraphrases": [
+            "部活動の決まりを作る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1106400,
+      "term": "ピアノ",
+      "senses": [
+        {
+          "defs": [
+            "鍵盤を指で押して音を出す楽器。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "だれかが鍵盤楽器を演奏している。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "音楽で、弱く演奏すること。"
+          ],
+          "notes": [],
+          "example_ja": "この部分はピアノで弾く。",
+          "example_paraphrases": [
+            "この部分は弱い音で弾く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "強く演奏すること。"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1426250,
+      "term": "昼",
+      "senses": [
+        {
+          "defs": [
+            "1日のうち、太陽が最も高くなる時刻。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ケンは正午まで家にいるだろう。"
+          ],
+          "info": [],
+          "xrefs": [
+            "正午。1日の真ん中の時刻。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "太陽が出ていて、明るい間。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "朝から夜まで、ずっと彼女のことを考えている。"
+          ],
+          "info": [],
+          "xrefs": [
+            "日が出ている間。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昼に食べる食事。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "昼ご飯にホットドッグを食べた。"
+          ],
+          "info": [],
+          "xrefs": [
+            "昼ご飯。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1111640,
+      "term": "フリー",
+      "senses": [
+        {
+          "defs": [
+            "決まりや制限に縛られないこと。"
+          ],
+          "notes": [],
+          "example_ja": "今日は一日フリーだ。",
+          "example_paraphrases": [
+            "今日は一日、自由に使える。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "料金がかからないこと。"
+          ],
+          "notes": [],
+          "example_ja": "入場はフリーです。",
+          "example_paraphrases": [
+            "入るのに料金がかからない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "会社などに属さず、自分で仕事をすること。"
+          ],
+          "notes": [],
+          "example_ja": "彼はフリーで働く。",
+          "example_paraphrases": [
+            "彼は会社に属さずに働く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "会社に属さずに仕事をする人。"
+          ],
+          "notes": [],
+          "example_ja": "フリーの編集者に頼む。",
+          "example_paraphrases": [
+            "会社に属さない編集者に仕事を頼む。"
+          ],
+          "info": [],
+          "xrefs": [
+            "会社に属さずに働く人。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "どの体にも合うように作られた大きさ。"
+          ],
+          "notes": [],
+          "example_ja": "この靴下はフリーだ。",
+          "example_paraphrases": [
+            "この靴下はどの足にも合う大きさだ。"
+          ],
+          "info": [],
+          "xrefs": [
+            "どの体にも合う大きさ。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "フィギュアスケートで、自由に演技する種目。"
+          ],
+          "notes": [],
+          "example_ja": "フリーの演技を練習する。",
+          "example_paraphrases": [
+            "自由な種目の演技を練習する。"
+          ],
+          "info": [],
+          "xrefs": [
+            "自由に滑る演技の種目。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1421180,
+      "term": "地上",
+      "senses": [
+        {
+          "defs": [
+            "地面の上の部分。土の表面。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "出口から外に出てください。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "地面の下。"
+          ]
+        },
+        {
+          "defs": [
+            "この世のこと。人が生きている世界。"
+          ],
+          "notes": [],
+          "example_ja": "地上の幸せを願う。",
+          "example_paraphrases": [
+            "この世での幸せを願う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1413250,
+      "term": "大学院",
+      "senses": [
+        {
+          "defs": [
+            "大学を卒業した人が、さらに研究や専門の勉強をする所。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "卒業後も研究を続けるつもりだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1186760,
+      "term": "化学",
+      "senses": [
+        {
+          "defs": [
+            "物の作りや変化を調べる学問。"
+          ],
+          "notes": [
+            "「科学」と聞き間違えないよう、話すときは「ばけがく」とも言う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "化学の勉強をするかどうかを尋ねている。"
+          ],
+          "info": [],
+          "xrefs": [
+            "自然の仕組みを調べる学問。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1554720,
+      "term": "領域",
+      "senses": [
+        {
+          "defs": [
+            "国や組織の力が及ぶ土地の範囲。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "民間の飛行機が軍の区域に入ったそうだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "学問や活動の範囲。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その問題は経済学の範囲を大きく超えている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある決まった区域。"
+          ],
+          "notes": [],
+          "example_ja": "この領域には入れない。",
+          "example_paraphrases": [
+            "この区域には入ってはいけない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1272580,
+      "term": "交流",
+      "senses": [
+        {
+          "defs": [
+            "人や物が行き来して、互いに関わること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "お年寄りが互いに行き来し、長く社会に関われるようにする団体ができた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "向きが周期的に変わる電流。"
+          ],
+          "notes": [],
+          "example_ja": "交流の電源を使う。",
+          "example_paraphrases": [
+            "向きが変わる電流の電源を使う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1481780,
+      "term": "藩主",
+      "senses": [
+        {
+          "defs": [
+            "江戸時代に、藩を治めた領主。"
+          ],
+          "notes": [],
+          "example_ja": "藩主が城を建てた。",
+          "example_paraphrases": [
+            "領主が城を建てた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1595970,
+      "term": "制御",
+      "senses": [
+        {
+          "defs": [
+            "機械や装置を思い通りに動かすこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "自分の気持ちを抑える力を失いかける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相手や自分の気持ちを抑えて、従わせること。"
+          ],
+          "notes": [],
+          "example_ja": "怒りの気持ちを制御する。",
+          "example_paraphrases": [
+            "怒りを抑えて、表に出さない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

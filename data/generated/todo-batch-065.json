@@ -1,0 +1,1328 @@
+{
+  "batch": "batch-065",
+  "entries": [
+    {
+      "sequence": 1349370,
+      "term": "床",
+      "senses": [
+        {
+          "defs": [
+            "寝るときに体を休めるための布団やベッド。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私がまだ布団に入らないうちに、電話が鳴り始めたという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "病気で寝ている人のための寝る場所。"
+          ],
+          "notes": [],
+          "example_ja": "病気の父は床についている。",
+          "example_paraphrases": [
+            "父が病気で横になっている、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "和室に設けた、飾り物を置くための少し高い空間。"
+          ],
+          "notes": [],
+          "example_ja": "床の間に花を飾る。",
+          "example_paraphrases": [
+            "和室の飾るための場所に花を置く、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "和室の飾り棚の空間。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "川の底にある、水に沈んだ土や砂の部分。"
+          ],
+          "notes": [],
+          "example_ja": "川の床には石が多い。",
+          "example_paraphrases": [
+            "川の底には石がたくさんある、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "種をまいて苗を育てるための、地面を整えた場所。"
+          ],
+          "notes": [],
+          "example_ja": "苗床に種をまいて育てる。",
+          "example_paraphrases": [
+            "苗を育てるための場所に種をまく、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "畳の中心にある、米のわらを固めて作った部分。"
+          ],
+          "notes": [],
+          "example_ja": "畳の床はわらでできている。",
+          "example_paraphrases": [
+            "畳の中心の芯はわらで作られている、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "部屋の一番低い位置にある、人の歩く平らな面。"
+          ],
+          "notes": [],
+          "example_ja": "床に座って本を読む。",
+          "example_paraphrases": [
+            "部屋の平らな面に座って本を読む、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "部屋の平らな面。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1349380,
+      "term": "床",
+      "senses": [
+        {
+          "defs": [
+            "部屋の下に敷かれた、人が歩いたり座ったりする平らな面。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "部屋の平らな面の上に何かあるか尋ねる文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人形劇で、語り手や三味線を弾く人が上がる場所。"
+          ],
+          "notes": [],
+          "example_ja": "語り手が床に上がる。",
+          "example_paraphrases": [
+            "語り手が人形劇の舞台に上がる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "川の上に板を渡して作った、食事をするための場所。"
+          ],
+          "notes": [],
+          "example_ja": "川の床で食事を楽しむ。",
+          "example_paraphrases": [
+            "川の上に作った場所で食事を楽しむ、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1072810,
+      "term": "スペース",
+      "senses": [
+        {
+          "defs": [
+            "物を置いたり、人が入ったりできる、あいた場所。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この辺りには車を止められる場所がほとんどない、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "文字や単語の間にあるあきのこと。"
+          ],
+          "notes": [],
+          "example_ja": "単語の間にスペースを入れる。",
+          "example_paraphrases": [
+            "単語と単語の間にあきを入れる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "印刷で文字の間をあけるために使う金属の小片のこと。"
+          ],
+          "notes": [],
+          "example_ja": "活字のスペースを棚にしまう。",
+          "example_paraphrases": [
+            "印刷で文字の間をあける小片を棚にしまう、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "地球の大気の外にある広い空間のこと。"
+          ],
+          "notes": [],
+          "example_ja": "宇宙とスペースは同じ意味だ。",
+          "example_paraphrases": [
+            "宇宙のことを同じ意味の言葉で表せる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1242290,
+      "term": "近郊",
+      "senses": [
+        {
+          "defs": [
+            "大きな町の周辺にある、近い地域のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は東京の周りにある地域に住んでいる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1397480,
+      "term": "組み合わせる",
+      "senses": [
+        {
+          "defs": [
+            "二つ以上の物を一つにして、まとまった形にする。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この上着に合う、少し明るい色の服を教えてほしいという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "スポーツで、試合をする人やチームを決めて向かい合わせる。"
+          ],
+          "notes": [],
+          "example_ja": "予選で二人を組み合わせる。",
+          "example_paraphrases": [
+            "予選で二人が対戦するように決める、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1360010,
+      "term": "寝る",
+      "senses": [
+        {
+          "defs": [
+            "体を横にして、眠って休む。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "赤ちゃんが一日中、眠っていたという意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "眠って休むこと。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "布団やベッドに入って、休む準備をする。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "休む前に歯をみがきなさいという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "体を地面や布団の上に横たえる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "少年が春の光を浴びて、上を向いて横になっていたという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人と性的な関係を持つこと。"
+          ],
+          "notes": [],
+          "example_ja": "恋人と一緒に寝る。",
+          "example_paraphrases": [
+            "恋人と性的な関係を持つ、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物の張りや弾力がなくなる。",
+            "麺などが柔らかくなりすぎる。"
+          ],
+          "notes": [],
+          "example_ja": "髪が寝るように整える。",
+          "example_paraphrases": [
+            "髪の毛が倒れて平らになるように整える、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "お金や品物が使われないで、そのまま残っている。"
+          ],
+          "notes": [],
+          "example_ja": "資金が寝るのはもったいない。",
+          "example_paraphrases": [
+            "お金が使われずに残っているのは無駄だという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "しょうゆやみそなどが、時間をかけて味や色を変える。"
+          ],
+          "notes": [],
+          "example_ja": "みそが寝るまで待つ。",
+          "example_paraphrases": [
+            "みその味が良くなるまで時間を置く、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1164170,
+      "term": "一切",
+      "senses": [
+        {
+          "defs": [
+            "抜け落ちるところがなく、全部そろっていること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "それは他のすべてより優れている、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "否定的な言葉と一緒に使い、少しもそうでないことを表す。"
+          ],
+          "notes": [
+            "否定の動詞と一緒に使う。"
+          ],
+          "example_ja": "彼は一切文句を言わない。",
+          "example_paraphrases": [
+            "彼は少しも不満を言わない、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1050590,
+      "term": "コピー",
+      "senses": [
+        {
+          "defs": [
+            "元の物と同じものを作ること、またはその作った物。",
+            "書類や写真を複写機で写すこと。",
+            "歌や演奏を、他の人が演じること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "完成した本を1部送ることを条件に、ソフトを収録する許可を与えるという意味。",
+            "この書類を5枚、複写してくださいという意味。",
+            "このページを写してくださいという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "本物に似せて作った、偽物のこと。"
+          ],
+          "notes": [],
+          "example_ja": "これは本物のコピー商品だ。",
+          "example_paraphrases": [
+            "これは本物に似せて作った偽物だ、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "本の表紙の外側や裏表紙にある、内容を紹介する短い文のこと。"
+          ],
+          "notes": [],
+          "example_ja": "帯に短いコピーを書く。",
+          "example_paraphrases": [
+            "本の帯に短い紹介文を書く、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "広告や宣伝で、人の目を引くために使う短い言葉のこと。"
+          ],
+          "notes": [],
+          "example_ja": "新商品のコピーを考える。",
+          "example_paraphrases": [
+            "新しい商品の宣伝に使う短い言葉を考える、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "広告で使う短い宣伝の言葉。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1578730,
+      "term": "甲",
+      "senses": [
+        {
+          "defs": [
+            "亀や蟹などが体を守るために背中につけている固い部分。"
+          ],
+          "notes": [],
+          "example_ja": "亀の甲はとても硬い。",
+          "example_paraphrases": [
+            "亀の体を守る外側の部分はとても硬い、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "等級を分けたときの一番上の段階のこと。"
+          ],
+          "notes": [],
+          "example_ja": "成績が甲と評された。",
+          "example_paraphrases": [
+            "成績が一番上の段階だと評価された、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "足の指の付け根から足首までの上側の部分。",
+            "手のひらと反対側の、外側の面。"
+          ],
+          "notes": [],
+          "example_ja": "足の甲を踏まれた。",
+          "example_paraphrases": [
+            "足の上の部分を踏まれた、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "契約書などで、先に書かれる当事者のこと。",
+            "裁判の文書で、訴える側のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "一方が損をすれば、もう一方が得をするという意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "契約や順位などで、二番目に書かれる側。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1330790,
+      "term": "収入",
+      "senses": [
+        {
+          "defs": [
+            "働いたり事業をしたりして手に入るお金のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "入ってくるお金より多く使って暮らすな、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "使って出ていくお金。"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1358870,
+      "term": "伸びる",
+      "senses": [
+        {
+          "defs": [
+            "引っ張られて、長く広がる。",
+            "髪や草、身長などが大きくなる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "このセーターは引っ張られて長くなり、形が崩れている、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "曲がっていた物がまっすぐになり、平らになる。"
+          ],
+          "notes": [],
+          "example_ja": "曲がっていた針金が伸びる。",
+          "example_paraphrases": [
+            "曲がっていた針金がまっすぐ平らになる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "絵の具やクリームなどが、表面に薄く広がる。"
+          ],
+          "notes": [],
+          "example_ja": "クリームが肌に伸びる。",
+          "example_paraphrases": [
+            "クリームが肌の表面に薄く広がる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "手などを目的の方向へ長く差し出す。"
+          ],
+          "notes": [],
+          "example_ja": "手が前へ伸びる。",
+          "example_paraphrases": [
+            "手が前の方向へ長く出る、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物の張りや弾力がなくなる。",
+            "麺などが柔らかくなりすぎる。"
+          ],
+          "notes": [],
+          "example_ja": "うどんが伸びる前に食べる。",
+          "example_paraphrases": [
+            "うどんが柔らかくなりすぎる前に食べる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事がうまく進み、規模や力が大きくなる。"
+          ],
+          "notes": [],
+          "example_ja": "売り上げが順調に伸びる。",
+          "example_paraphrases": [
+            "売り上げが順調に増えていく、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "疲れや衝撃で、体の力が抜けて動けなくなる。"
+          ],
+          "notes": [],
+          "example_ja": "暑さでみんなが伸びる。",
+          "example_paraphrases": [
+            "暑さでみんなが疲れて動けなくなる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "期間や時間が、前より長くなる。"
+          ],
+          "notes": [],
+          "example_ja": "会議が夜まで伸びる。",
+          "example_paraphrases": [
+            "会議が夜の時間まで長く続く、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "予定されていた物事が、後の日時に変わる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "会議が来週まで延期された、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "インターネットの投稿や動画などが、多くの人に見られて注目を集める。"
+          ],
+          "notes": [],
+          "example_ja": "この動画は急に伸びる。",
+          "example_paraphrases": [
+            "この動画が急に多くの人に見られるようになる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1498700,
+      "term": "武将",
+      "senses": [
+        {
+          "defs": [
+            "昔の日本で、兵をまとめて戦った地位の高い武士のこと。"
+          ],
+          "notes": [],
+          "example_ja": "歴史の本で武将を調べる。",
+          "example_paraphrases": [
+            "歴史の本で、戦いを指揮した武士について調べる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1435730,
+      "term": "定着",
+      "senses": [
+        {
+          "defs": [
+            "物が同じ場所にしっかり付いて、動かないこと。"
+          ],
+          "notes": [],
+          "example_ja": "のりで紙を板に定着させる。",
+          "example_paraphrases": [
+            "のりで紙を板にしっかり付ける、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "考えや習慣などが、多くの人に受け入れられて当たり前になること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この習慣は日本の人々の間で、すっかり当たり前になった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "写真の像を薬品で固定し、色や形が変わらないようにすること。"
+          ],
+          "notes": [],
+          "example_ja": "写真を薬品で定着する。",
+          "example_paraphrases": [
+            "写真の像を薬品で固定する、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1592110,
+      "term": "区画",
+      "senses": [
+        {
+          "defs": [
+            "土地や建物の中を、いくつかの部分に分けること。",
+            "分けられた部分の一つや、その境目のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼女はここからいくつかの区切りを越えた所に住んでいる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1065290,
+      "term": "ジャズ",
+      "senses": [
+        {
+          "defs": [
+            "アメリカで生まれた音楽の種類。",
+            "決まったメロディーにとらわれず、演奏しながら音楽を作る特徴がある。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ジャズとバッハは、同じ音符を使っているという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1055840,
+      "term": "サイド",
+      "senses": [
+        {
+          "defs": [
+            "物の中心から見て、左右のどちらかの部分のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "交通事故で車の横を少しこすっただけだった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1340570,
+      "term": "出来事",
+      "senses": [
+        {
+          "defs": [
+            "世の中で起こった、何か一つの事柄のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その事件はこのようにして起こった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1107710,
+      "term": "ファイナル",
+      "senses": [
+        {
+          "defs": [
+            "最後の試合や、物事の最後の段階のこと。"
+          ],
+          "notes": [],
+          "example_ja": "大会のファイナルに進んだ。",
+          "example_paraphrases": [
+            "大会の最後の試合に進んだ、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1755220,
+      "term": "山形",
+      "senses": [
+        {
+          "defs": [
+            "日本の東北地方にある県と、その県の中心の市の名前。"
+          ],
+          "notes": [],
+          "example_ja": "山形には温泉が多い。",
+          "example_paraphrases": [
+            "東北地方にある県には温泉が多い、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "山の頂上のように上がとがった形や、その形をしたもの。"
+          ],
+          "notes": [],
+          "example_ja": "空に山形の雲が見える。",
+          "example_paraphrases": [
+            "空に山のような形の雲が見える、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1161550,
+      "term": "一環",
+      "senses": [
+        {
+          "defs": [
+            "ある大きな目的や計画の中で、一つに結びついた部分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "政府は取り締まりの一つとして、不法に入国した外国人を国外へ追い出している、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "植物の茎や葉が、一つの輪のように並んでいる様子。"
+          ],
+          "notes": [],
+          "example_ja": "花びらが一環に並んでいる。",
+          "example_paraphrases": [
+            "花びらが一つの輪のように並んでいる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1220450,
+      "term": "既存",
+      "senses": [
+        {
+          "defs": [
+            "すでに前からあり、新しく作られていないこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "今まであった立派なビルも、その巨大な物の横では小さく見えるという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1050080,
+      "term": "コスト",
+      "senses": [
+        {
+          "defs": [
+            "物を作ったり、サービスを受けたりするために必要なお金のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "値段は作るのにかかるお金と、買いたい人の数で決まる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1330290,
+      "term": "授業",
+      "senses": [
+        {
+          "defs": [
+            "学校などで、先生が生徒に知識や技能を教える時間のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "それは勉強を教える時間が終わる時だった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1293560,
+      "term": "再編",
+      "senses": [
+        {
+          "defs": [
+            "組織や仕組みを、もう一度作り直してまとめ直すこと。"
+          ],
+          "notes": [],
+          "example_ja": "会社の組織を再編する。",
+          "example_paraphrases": [
+            "会社の仕組みを新しく作り直す、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1296820,
+      "term": "財産",
+      "senses": [
+        {
+          "defs": [
+            "人が持っている、お金や土地、家などの価値のあるもの。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "失敗が原因で、持っていたお金や物を全部なくした、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1352670,
+      "term": "上演",
+      "senses": [
+        {
+          "defs": [
+            "劇やオペラなどを、観客の前で実際に演じること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その劇場では今、どんな劇が行われていますか、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1352650,
+      "term": "上映",
+      "senses": [
+        {
+          "defs": [
+            "映画をスクリーンに映して、観客に見せること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "二度目に映画を流す時間が、もうすぐ始まるという意味。",
+            "今週は良い映画が公開されているか尋ねる文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1363170,
+      "term": "真",
+      "senses": [
+        {
+          "defs": [
+            "うそのない、本当のこと。",
+            "本物であること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "反対のことを考えても、それもまた正しいという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "本気の気持ちや、まじめな態度のこと。"
+          ],
+          "notes": [],
+          "example_ja": "彼は真に反省している。",
+          "example_paraphrases": [
+            "彼は本当に深く反省している、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "いつわりのない、正しいこと。"
+          ],
+          "notes": [],
+          "example_ja": "真と偽をはっきりさせる。",
+          "example_paraphrases": [
+            "本物と偽物をはっきり分ける、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "うそや、本物でないこと。"
+          ]
+        },
+        {
+          "defs": [
+            "中国の漢字を、崩さずに整った形で書く書き方のこと。"
+          ],
+          "notes": [],
+          "example_ja": "楷書は真とも呼ばれる。",
+          "example_paraphrases": [
+            "整った書き方の漢字は、真とも呼ばれるという意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "漢字を崩さず、整った形で書く書体。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "芸の世界で、一番の主役として認められた人のこと。"
+          ],
+          "notes": [],
+          "example_ja": "この一座の真は彼だ。",
+          "example_paraphrases": [
+            "この一座で一番の主役は彼だ、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "その興行で一番目立つ主役。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1539230,
+      "term": "優秀",
+      "senses": [
+        {
+          "defs": [
+            "他のものより特に良くて、すぐれている様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼女の書いた文章は、とても良くできているという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1109380,
+      "term": "フィルム",
+      "senses": [
+        {
+          "defs": [
+            "写真を撮るために使う、光に反応する薄い帯状の物。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この写真用の薄い帯を現像してほしい、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1371200,
+      "term": "推測",
+      "senses": [
+        {
+          "defs": [
+            "はっきりとは分からないことを、手がかりから考えること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "相手も同じ考えだと思う、と伝える文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1087030,
+      "term": "トレード",
+      "senses": [
+        {
+          "defs": [
+            "物を売ったり買ったりすること。",
+            "スポーツの選手を、他のチームと交換すること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ジョンソン選手が他のチームに移るといううわさがある、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1555830,
+      "term": "隣",
+      "senses": [
+        {
+          "defs": [
+            "物のすぐ横にあり、間が空いていないこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ジョーダンさんは彼のすぐ横の席に座った、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "すぐ横にある家や、そこに住んでいる人のこと。"
+          ],
+          "notes": [],
+          "example_ja": "隣の家に犬がいる。",
+          "example_paraphrases": [
+            "すぐ横にある家に犬がいる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1317170,
+      "term": "耳",
+      "senses": [
+        {
+          "defs": [
+            "音を聞くための、頭の左右についた器官のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "電話の受話器を聞こえる場所に当てた、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "音を聞く力や、聞こえる働きのこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "音が聞こえにくい人は、手話で話すことができる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "音楽の良し悪しを感じ取る力のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼らには音楽を理解して楽しむ力がない、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "パンの外側の固い部分や、布を織るときの両端の部分のこと。"
+          ],
+          "notes": [],
+          "example_ja": "パンの耳を残さず食べる。",
+          "example_paraphrases": [
+            "パンの外側の固い部分を全部食べる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "鍋ややかんの左右についた、持つための取っ手のこと。"
+          ],
+          "notes": [],
+          "example_ja": "鍋の耳を持って持ち上げる。",
+          "example_paraphrases": [
+            "鍋の取っ手を持って上に上げる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1584660,
+      "term": "明日",
+      "senses": [
+        {
+          "defs": [
+            "今日の次の日で、今より一日後に来る日のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "次の日は一日中、予定がなくて暇だという意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "今のすぐ後に来る、近い将来のこと。"
+          ],
+          "notes": [],
+          "example_ja": "明日の社会を考えて働く。",
+          "example_paraphrases": [
+            "近い将来の社会を考えながら働く、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

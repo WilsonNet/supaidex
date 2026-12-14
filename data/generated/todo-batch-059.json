@@ -1,0 +1,1549 @@
+{
+ "batch": "batch-059",
+ "entries": [
+  {
+   "sequence": 1220980,
+   "term": "機種",
+   "senses": [
+    {
+     "defs": [
+      "同じ種類の製品の中で、形や性能が違うものを分けた呼び名。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "性能と美しいデザインが合わさって、この型の評判を高めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "飛行機の型や種類。"
+     ],
+     "notes": [],
+     "example_ja": "新しい機種の飛行機が飛ぶ。",
+     "example_paraphrases": [
+      "新しい型の飛行機が空を飛ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1342050,
+   "term": "巡る",
+   "senses": [
+    {
+     "defs": [
+      "ある物のまわりを、円を描くように進む。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "太陽のまわりを回るすべての惑星を、私たちは調べるだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "まわりを取り囲む。"
+     ],
+     "notes": [],
+     "example_ja": "城のまわりを堀が巡る。",
+     "example_paraphrases": [
+      "城のまわりをお堀が囲んでいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "季節や順番が、また同じように来る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "春がもう一度やってきた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "あちこちを旅して回る。"
+     ],
+     "notes": [],
+     "example_ja": "各地の寺を巡る旅をする。",
+     "example_paraphrases": [
+      "いろいろな土地の寺を訪ねて旅をする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある事柄を中心にして、問題や争いが起こる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "国会では、この問題を中心に与党と野党が争った。"
+     ],
+     "info": [],
+     "xrefs": [
+      "…を中心にして、そのことを話題にする言い方。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1164570,
+   "term": "一帯",
+   "senses": [
+    {
+     "defs": [
+      "ある場所と、そのまわりの全部。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "まわりの広い範囲に雨が降っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "土地が広く続いている区域。"
+     ],
+     "notes": [],
+     "example_ja": "この一帯は田んぼが多い。",
+     "example_paraphrases": [
+      "この広い区域には田んぼが多い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1297130,
+   "term": "阪神",
+   "senses": [
+    {
+     "defs": [
+      "大阪と神戸を合わせて指す言い方。"
+     ],
+     "notes": [],
+     "example_ja": "阪神の電車に乗る。",
+     "example_paraphrases": [
+      "大阪と神戸を結ぶ電車に乗る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "鉄道や百貨店、野球のチームなどの会社の名前。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "大雨で、今日の阪神と巨人の試合は中止になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1234550,
+   "term": "共産党",
+   "senses": [
+    {
+     "defs": [
+      "共産主義の考えに基づく政党。"
+     ],
+     "notes": [],
+     "example_ja": "共産党の人が演説する。",
+     "example_paraphrases": [
+      "共産主義の政党の人が話をする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1548720,
+   "term": "落語",
+   "senses": [
+    {
+     "defs": [
+      "一人で座り、扇子などを使って笑い話を語る話芸。"
+     ],
+     "notes": [],
+     "example_ja": "寄席で落語を聞く。",
+     "example_paraphrases": [
+      "寄席で話芸を聞いて楽しむ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1387640,
+   "term": "先行",
+   "senses": [
+    {
+     "defs": [
+      "ほかのものより先に行くこと。"
+     ],
+     "notes": [],
+     "example_ja": "工事が予定より先行する。",
+     "example_paraphrases": [
+      "工事が予定の時期より早く進む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある物事より前に起こること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "光るのが先で、雷の音は後から来る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "試合で、先に点を取ること。"
+     ],
+     "notes": [],
+     "example_ja": "序盤で先行を許した。",
+     "example_paraphrases": [
+      "試合の始めに、相手に先に点を取られた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "競馬で、先頭のすぐ後ろを走る馬。"
+     ],
+     "notes": [],
+     "example_ja": "その馬は先行の位置を走る。",
+     "example_paraphrases": [
+      "その馬は先頭のすぐ後ろを走っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1060130,
+   "term": "シカゴ",
+   "senses": [
+    {
+     "defs": [
+      "アメリカの北部にある大きな都市の名前。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "シカゴの近くでは雨が降っていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1552440,
+   "term": "流通",
+   "senses": [
+    {
+     "defs": [
+      "物やお金が、売り買いによって社会の中を回ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そのため世の中を回るお金が減り、物価の上がり方が落ち着く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "空気や水などが、ある場所を流れて回ること。"
+     ],
+     "notes": [],
+     "example_ja": "部屋の空気の流通をよくする。",
+     "example_paraphrases": [
+      "部屋の空気がよく流れるようにする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1584180,
+   "term": "北側",
+   "senses": [
+    {
+     "defs": [
+      "ある物や場所から見て、北のほうの面。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "カナダはアメリカの北にある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2830705,
+   "term": "身体",
+   "senses": [
+    {
+     "defs": [
+      "人や動物の、頭から手足までの部分。"
+     ],
+     "notes": [
+      "「からだ」と読むことが多い。"
+     ],
+     "example_ja": "毎日の運動で身体を動かす。",
+     "example_paraphrases": [
+      "毎日運動して体を動かす。"
+     ],
+     "info": [],
+     "xrefs": [
+      "体を指す語。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1312780,
+   "term": "資本",
+   "senses": [
+    {
+     "defs": [
+      "商売や会社を始め、続けるための元になるお金。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らには次の工場を建てるだけのお金がある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1274450,
+   "term": "公認",
+   "senses": [
+    {
+     "defs": [
+      "公の機関が、正しいと認めること。"
+     ],
+     "notes": [],
+     "example_ja": "公認の記録として残る。",
+     "example_paraphrases": [
+      "公の機関が認めた記録として残る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1413740,
+   "term": "大佐",
+   "senses": [
+    {
+     "defs": [
+      "軍隊で、中佐のすぐ上の階級。"
+     ],
+     "notes": [
+      "旧日本海軍では「だいさ」と読んだ。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は2年前に、より上の階級に上がった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1481700,
+   "term": "繁殖",
+   "senses": [
+    {
+     "defs": [
+      "動物や植物が子どもを増やし、数が多くなること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "8月の終わりに、彼らは子どものために長い旅に出る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1373060,
+   "term": "数字",
+   "senses": [
+    {
+     "defs": [
+      "0から9までを使って数を書くための記号。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "小切手の金額は、記号と漢字の両方で書いてください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "数量を表す、まとまった数の値。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その数は、とても数えられないほど大きなものだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ほんの少しの文字数。"
+     ],
+     "notes": [],
+     "example_ja": "数字だけの短い手紙が届いた。",
+     "example_paraphrases": [
+      "ほんの少しの文字だけの手紙が届いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1281170,
+   "term": "考慮",
+   "senses": [
+    {
+     "defs": [
+      "決める前に、いろいろな面からよく考えること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らと一緒に行くかどうか、今考えている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1533130,
+   "term": "免許",
+   "senses": [
+    {
+     "defs": [
+      "ある行為をしてよいと、公の機関が認めること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "やっと運転する資格を手に入れた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "車を運転するための資格。また、その証明書。"
+     ],
+     "notes": [],
+     "example_ja": "免許を取って車に乗る。",
+     "example_paraphrases": [
+      "資格を取って車を運転する。"
+     ],
+     "info": [],
+     "xrefs": [
+      "車を運転するための資格。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1432410,
+   "term": "追う",
+   "senses": [
+    {
+     "defs": [
+      "前に行く人や物の後を、続けて進む。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その警官は泥棒の後を追いかけていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "変化や決まりに遅れないように、次々に確かめる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "エイズ研究のすべての変化を、ずっと確かめ続けることはできない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "外へ出るように強くせまる。"
+     ],
+     "notes": [],
+     "example_ja": "害虫を畑から追う。",
+     "example_paraphrases": [
+      "害虫を畑の外へ出す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動物などを、行きたい方向へ動かしながら進む。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "牛を牧草地へ連れて行く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "時間や仕事にせまられて、ゆとりがなくなる。"
+     ],
+     "notes": [
+      "受身形で使うことが多い。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今日は時間がなくて、忙しくしているよ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1400080,
+   "term": "操縦",
+   "senses": [
+    {
+     "defs": [
+      "乗り物を、思うように動かすこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ジェット機では、いい加減な動かし方は許されない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人をうまく動かして、思い通りにすること。"
+     ],
+     "notes": [],
+     "example_ja": "部下をうまく操縦する。",
+     "example_paraphrases": [
+      "部下をうまく動かして、自分の思い通りにする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1330360,
+   "term": "授与",
+   "senses": [
+    {
+     "defs": [
+      "賞や資格などを、正式に相手に与えること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "学校はメアリーに賞を贈った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1516310,
+   "term": "抱える",
+   "senses": [
+    {
+     "defs": [
+      "両腕で、物を胸の前に持つ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "急いで荷物を持って家に帰ったら。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "問題や借金などを、自分で引き受ける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ここ数年、南アフリカ連邦には人種の問題があった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人を雇って、自分の所で働かせる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は若いのに、養わなければならない大家族がいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1490080,
+   "term": "評論",
+   "senses": [
+    {
+     "defs": [
+      "物事の価値や良し悪しについて、意見を述べた文章。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "芸術家は、批評を軽く見ることがある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1109290,
+   "term": "フィリピン",
+   "senses": [
+    {
+     "defs": [
+      "東南アジアにある、たくさんの島からなる国の名前。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は去年の今ごろ、フィリピンを旅行していた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1307430,
+   "term": "士官",
+   "senses": [
+    {
+     "defs": [
+      "軍で、兵士を指揮する立場の人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は海軍の指揮官としての仕事を受けた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1294910,
+   "term": "栽培",
+   "senses": [
+    {
+     "defs": [
+      "田や畑で、作物を育てること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その農場の持ち主は、いろいろな作物を育てている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1417030,
+   "term": "単に",
+   "senses": [
+    {
+     "defs": [
+      "ほかの理由や考えがなく、それだけである様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はただ興味があったので、それをしただけだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1120030,
+   "term": "ベルギー",
+   "senses": [
+    {
+     "defs": [
+      "ヨーロッパの西部にある国の名前。"
+     ],
+     "notes": [],
+     "example_ja": "ベルギーのチョコは有名だ。",
+     "example_paraphrases": [
+      "ベルギーのチョコレートはよく知られている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1375390,
+   "term": "性質",
+   "senses": [
+    {
+     "defs": [
+      "生まれつき持っている、心の特徴。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は生まれつき、考えを変えないところがある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "その物が持つ、ほかの物と違う特徴。"
+     ],
+     "notes": [],
+     "example_ja": "水の性質を調べる。",
+     "example_paraphrases": [
+      "水が持つ特徴を調べる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1591140,
+   "term": "起源",
+   "senses": [
+    {
+     "defs": [
+      "物事が始まった、その元。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この民族がどこから来たのかは、まだよく分かっていない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1524720,
+   "term": "毎日",
+   "senses": [
+    {
+     "defs": [
+      "休まずに、どの日も同じように行う様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その犬に、一日も欠かさず食べ物をあげてください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1356930,
+   "term": "蒸気",
+   "senses": [
+    {
+     "defs": [
+      "水が熱せられて、気体になったもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そのエンジンは、熱せられた水の気体の力で動く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "その気体の力で動く船や汽車。"
+     ],
+     "notes": [],
+     "example_ja": "蒸気で走る汽車に乗る。",
+     "example_paraphrases": [
+      "水の気体の力で走る汽車に乗る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "水の気体の力で進む船。",
+      "水の気体の力で走る汽車。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1357990,
+   "term": "触れる",
+   "senses": [
+    {
+     "defs": [
+      "物が体に軽く当たって、その感覚が伝わる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "何かが足に当たるのを感じた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "手や口などの一部を、物に当てる。"
+     ],
+     "notes": [
+      "「手を触れる」「口を触れる」のように使う。"
+     ],
+     "example_ja": "手を触れてはいけない。",
+     "example_paraphrases": [
+      "手を当てないでください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある物事を、実際に経験する。"
+     ],
+     "notes": [],
+     "example_ja": "外国の文化に触れる。",
+     "example_paraphrases": [
+      "外国の文化を実際に経験する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話の中で、ある話題を少し取り上げる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の手紙は、その事件のことを遠回しに書いている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "法律や決まりに反する。"
+     ],
+     "notes": [],
+     "example_ja": "法に触れる行いをする。",
+     "example_paraphrases": [
+      "法律に反することをする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "広く知られるように伝える。"
+     ],
+     "notes": [],
+     "example_ja": "そのうわさは国中へ触れた。",
+     "example_paraphrases": [
+      "そのうわさは国じゅうに広まった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1109460,
+   "term": "フィンランド",
+   "senses": [
+    {
+     "defs": [
+      "ヨーロッパの北にある国の名前。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その船はフィンランドへ向かう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1555610,
+   "term": "臨時",
+   "senses": [
+    {
+     "defs": [
+      "決まった時ではなく、その時だけ行うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私はその会社で、その時だけの仕事を得た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "普通とは違う、特別な。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らは貿易の問題について、特別な集まりを開いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1278010,
+   "term": "工学",
+   "senses": [
+    {
+     "defs": [
+      "物を作り、生活に役立てるための学問。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "戦後、日本は科学ともの作りの技術で大きく進んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1208920,
+   "term": "株",
+   "senses": [
+    {
+     "defs": [
+      "会社にお金を出した人が受け取る、売買できる券。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はたくさんのお金を、会社への出資金に回した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "木を切った後に残る、根に近い部分。"
+     ],
+     "notes": [
+      "もとの意味。"
+     ],
+     "example_ja": "切った株が畑に残る。",
+     "example_paraphrases": [
+      "切った木の根に近い部分が畑に残る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "根や茎が付いた、植物のひとまとまり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は花壇に、パンジーをいくつか植えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ種類の中で、細かく分けた系統。"
+     ],
+     "notes": [],
+     "example_ja": "新しい株の菌が見つかる。",
+     "example_paraphrases": [
+      "同じ菌の、新しい種類が見つかる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "会社名の後ろに付け、その会社の形を示す言葉。"
+     ],
+     "notes": [
+      "会社名に付け、「(株)」や「㈱」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "レイクという会社が、3000万ドルで買われた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "出資した人で作る会社の形。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "店や会社に付いた、客や信用などの価値。"
+     ],
+     "notes": [],
+     "example_ja": "長く続けた店の株が上がる。",
+     "example_paraphrases": [
+      "長く続けた店の信用が高まる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "世間での評判や人気。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "学生の間で、彼の評判が急に高まった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分が得意な分野。"
+     ],
+     "notes": [
+      "「お株」の形で使うことが多い。"
+     ],
+     "example_ja": "歌は彼女のお株だ。",
+     "example_paraphrases": [
+      "歌は彼女が得意なものだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "得意なこと。強いところ。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1238410,
+   "term": "興味",
+   "senses": [
+    {
+     "defs": [
+      "ある物事に心をひかれる気持ち。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "花のことに心をひかれるかを尋ねている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1442050,
+   "term": "伝承",
+   "senses": [
+    {
+     "defs": [
+      "古くからの話や習慣を、次の世代へ伝えること。"
+     ],
+     "notes": [],
+     "example_ja": "村に古い伝承が残る。",
+     "example_paraphrases": [
+      "村に、昔から伝わる話が残っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1029620,
+   "term": "エピソード",
+   "senses": [
+    {
+     "defs": [
+      "ある出来事についての、短い話。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そのつらい話は、私の心に強く響いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "連続した番組や物語の、一回分。"
+     ],
+     "notes": [],
+     "example_ja": "ドラマの新しいエピソードを見る。",
+     "example_paraphrases": [
+      "ドラマの新しい一回分を見る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1550930,
+   "term": "離脱",
+   "senses": [
+    {
+     "defs": [
+      "入っていた集まりや場所から、抜け出ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "国民党は、政府が倒れる前に政権から抜ける必要があった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1332240,
+   "term": "修道院",
+   "senses": [
+    {
+     "defs": [
+      "修行をしながら暮らす人が集まる所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "昔、修行する人たちがその建物でよくテニスをしていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1227800,
+   "term": "休止",
+   "senses": [
+    {
+     "defs": [
+      "していた物事を、しばらく止めること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このレジは今、使っていませんよ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1162050,
+   "term": "一軍",
+   "senses": [
+    {
+     "defs": [
+      "兵士の集まり。"
+     ],
+     "notes": [],
+     "example_ja": "一軍が北へ進む。",
+     "example_paraphrases": [
+      "兵士の集まりが北へ進む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "軍のすべての兵士。"
+     ],
+     "notes": [],
+     "example_ja": "一軍がそろって行進する。",
+     "example_paraphrases": [
+      "すべての兵士が一緒に行進する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "スポーツで、一番力のある選手の集まり。"
+     ],
+     "notes": [],
+     "example_ja": "一軍の選手に選ばれる。",
+     "example_paraphrases": [
+      "一番力のある選手の集まりに入る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "二番目の選手の集まり。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "学校などで、目立って人気のある生徒の集まり。"
+     ],
+     "notes": [],
+     "example_ja": "一軍の人たちが集まる。",
+     "example_paraphrases": [
+      "人気のある生徒たちが集まる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1365480,
+   "term": "診断",
+   "senses": [
+    {
+     "defs": [
+      "医者が、病気の種類や具合を調べること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その女性は、一人ずつよく調べて病気を見つけている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1481760,
+   "term": "藩",
+   "senses": [
+    {
+     "defs": [
+      "江戸時代に、大名が治めていた土地。"
+     ],
+     "notes": [],
+     "example_ja": "昔の藩の地図を見る。",
+     "example_paraphrases": [
+      "昔、大名が治めていた土地の地図を見る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1123850,
+   "term": "ボストン",
+   "senses": [
+    {
+     "defs": [
+      "アメリカの東部にある都市の名前。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちはボストンまで行かなかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1342260,
+   "term": "順位",
+   "senses": [
+    {
+     "defs": [
+      "競争や試験で、上から数えたときの位置。"
+     ],
+     "notes": [],
+     "example_ja": "順位が上がって喜ぶ。",
+     "example_paraphrases": [
+      "上から数えた位置が上がって喜ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1589040,
+   "term": "遅れる",
+   "senses": [
+    {
+     "defs": [
+      "決まった時刻より後になる。"
+     ],
+     "notes": [
+      "ふつう「遅れる」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "アンディはいつもデートの時間に間に合う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ほかの人より、進み方が少なくなる。"
+     ],
+     "notes": [
+      "「後れる」と書くことも多い。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女の勉強は、ほかの人よりずっと進んでいない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "家族や親しい人に先に死なれる。"
+     ],
+     "notes": [
+      "「後れる」と書くことも多い。"
+     ],
+     "example_ja": "彼は若い時に父に遅れた。",
+     "example_paraphrases": [
+      "彼は若い時に、母に先に死なれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "時計の示す時刻が、正しい時刻より前になる。"
+     ],
+     "notes": [],
+     "example_ja": "この時計は少し遅れる。",
+     "example_paraphrases": [
+      "この時計が示す時刻は、正しい時刻より少し前になる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1307990,
+   "term": "子孫",
+   "senses": [
+    {
+     "defs": [
+      "ある人の血を受け継いで、後に生まれた人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "アメリカは長く「るつぼ」と呼ばれてきたが、国民の多くが移民の血を引く人だからだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1629 @@
+{
+ "batch": "batch-062",
+ "entries": [
+  {
+   "sequence": 1475720,
+   "term": "迫る",
+   "senses": [
+    {
+     "defs": [
+      "時間や物事がすぐ近くまで来る。",
+      "逃げ場がないほど間近に感じられる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "残り時間がどんどん少なくなっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手に強く求めて、ある行動をさせようとする。",
+      "無理に従わせる。"
+     ],
+     "notes": [],
+     "example_ja": "店は客に支払いを迫った。",
+     "example_paraphrases": [
+      "店は客に早くお金を払うよう強く求めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1396530,
+   "term": "措置",
+   "senses": [
+    {
+     "defs": [
+      "問題を解決したり、悪い状態を防いだりするために取る具体的な手段。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "手遅れになる前に、必要な対応を取るべきだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1144930,
+   "term": "レコーディング",
+   "senses": [
+    {
+     "defs": [
+      "音や声を記録として残すこと。"
+     ],
+     "notes": [],
+     "example_ja": "スタジオで歌をレコーディングする。",
+     "example_paraphrases": [
+      "録音用の部屋で歌を録音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1545790,
+   "term": "様",
+   "senses": [
+    {
+     "defs": [
+      "人名や役職の後に付いて、その人への敬意を表す言葉。"
+     ],
+     "notes": [
+      "人の名前や役職などの後に付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "何というみっともない状態になったのか、という意味。",
+      "彼女は王女になる夢を見た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "「お」や「ご」の付いた言葉に付いて、丁寧な言い方にする言葉。"
+     ],
+     "notes": [
+      "ふつう「お」や「ご」の付いた名詞やな形容詞の後に付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "とても親切にしてもらったことへのお礼の言葉。"
+     ],
+     "info": [],
+     "xrefs": [
+      "食事が粗末だったことをわびる言葉。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の状態や外見、見え方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ふらふらと歩き回る姿は、とても危なっかしいという意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1605840,
+   "term": "様",
+   "senses": [
+    {
+     "defs": [
+      "動詞のます形の語幹に付いて、その動作をしそうな気配を表す。"
+     ],
+     "notes": [
+      "ふつう、動詞のます形の語幹の後に付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ケンは人懐っこくて親しみやすい人らしい。"
+     ],
+     "info": [],
+     "xrefs": [
+      "物事がそうであるらしいと推量する言い方。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形の語幹に付いて、その方法や手段を表す。"
+     ],
+     "notes": [
+      "ふつう、動詞のます形の語幹の後に付く。"
+     ],
+     "example_ja": "彼はものの言い様が強い。",
+     "example_paraphrases": [
+      "彼は物の言い方がきつい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名詞に付いて、その形やデザイン、作風を表す。"
+     ],
+     "notes": [
+      "ふつう、名詞の後に付く。"
+     ],
+     "example_ja": "古典の様を学ぶ。",
+     "example_paraphrases": [
+      "古典の様式を学ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名詞に付いて、それに似ていることを表す。"
+     ],
+     "notes": [
+      "ふつう、名詞の後に付く。"
+     ],
+     "example_ja": "雪の様な白い花が咲く。",
+     "example_paraphrases": [
+      "雪みたいに白い花が咲く。"
+     ],
+     "info": [],
+     "xrefs": [
+      "それと似ていることを表す言い方。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "考えたり話したりした内容のこと。"
+     ],
+     "notes": [],
+     "example_ja": "その様を文章に残す。",
+     "example_paraphrases": [
+      "考えたことや話したことを文章に書き残す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1562850,
+   "term": "腕",
+   "senses": [
+    {
+     "defs": [
+      "肩から手首までの部分。物を持ったり動かしたりするのに使う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "病気のため、彼の手と腕は弱り、ペンも持てず文字も打てなくなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事をうまく行うための能力や技術。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "給料の額は、あなたの技量によって決まるということ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "体の力。特に、物を動かす肉体の力。"
+     ],
+     "notes": [],
+     "example_ja": "彼は腕の力で重い荷物を持ち上げた。",
+     "example_paraphrases": [
+      "彼は体の力を使って重い荷物を持ち上げた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2139850,
+   "term": "腕",
+   "senses": [
+    {
+     "defs": [
+      "肩から手首までの部分。古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "力士は大きなかいなを広げた。",
+     "example_paraphrases": [
+      "力士は太い腕を広げた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "肩からひじまでの部分。古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "かいなを大きく振って歩く。",
+     "example_paraphrases": [
+      "肩からひじまでを大きく振って歩く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1214330,
+   "term": "簡単",
+   "senses": [
+    {
+     "defs": [
+      "手間がかからず、すぐにできる状態だ。",
+      "込み入ったところがない様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私にとってテニスをするのは易しいことだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "手短に済ませる様子だ。",
+      "わずかな手間で終わること。"
+     ],
+     "notes": [],
+     "example_ja": "簡単な説明で理解できた。",
+     "example_paraphrases": [
+      "短い説明だけで内容が分かった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1154520,
+   "term": "暗殺",
+   "senses": [
+    {
+     "defs": [
+      "人を密かに狙って殺すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その暴力団は、敵の親分を殺す計画の仲間に彼を入れた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1097060,
+   "term": "バージニア",
+   "senses": [
+    {
+     "defs": [
+      "アメリカ合衆国の東部にある州の名前。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その年、彼らはその土地に住み続けることに決めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1123880,
+   "term": "ボタン",
+   "senses": [
+    {
+     "defs": [
+      "衣服の合わせ目を留めるための小さな丸い道具。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "コートの留め具が取れていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "押すと機械が動いたり音が出たりする小さな部品。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "緊急のときは、この部分を押すこと。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1180470,
+   "term": "押す",
+   "senses": [
+    {
+     "defs": [
+      "手や体で物に力を加えて向こうへ動かす。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "写真を撮るためにシャッターを押してほしい、という依頼。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物を下や内側へ強く動かす。力を加える。"
+     ],
+     "notes": [
+      "「圧す」とも書く。"
+     ],
+     "example_ja": "赤いボタンを強く押す。",
+     "example_paraphrases": [
+      "赤いボタンに強く力を加える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "印を紙などに付ける。はんを当てて印を残す。"
+     ],
+     "notes": [
+      "「捺す」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その箱には作った会社の印が付けてある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "金を薄く延ばした箔を物の表面に貼り付ける。"
+     ],
+     "notes": [],
+     "example_ja": "職人が箱に金箔を押す。",
+     "example_paraphrases": [
+      "職人が箱に金の薄い箔を貼る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手に強く求めて、ある行動をさせようとする。"
+     ],
+     "notes": [],
+     "example_ja": "彼は相手に無理な要求を押した。",
+     "example_paraphrases": [
+      "彼は相手に無理な要求を強く出した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "力や勢いが勝っていて、相手を従わせる。"
+     ],
+     "notes": [
+      "ふつう受身で使う。「圧す」とも書く。"
+     ],
+     "example_ja": "敵の数に押されて負けた。",
+     "example_paraphrases": [
+      "敵の人数の多さに負けて、勝つことができなかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "方針や計画を変えずに、そのまま進める。"
+     ],
+     "notes": [],
+     "example_ja": "市は計画を押して進めた。",
+     "example_paraphrases": [
+      "市は計画を途中でやめずに進めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "反対や困難を無視して、無理に物事を行う。"
+     ],
+     "notes": [
+      "「〜を押して」の形で使う。"
+     ],
+     "example_ja": "彼は病気を押して出席した。",
+     "example_paraphrases": [
+      "彼は体の不調を無視して集まりに出た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "確かめる。改めて念入りに確認する。"
+     ],
+     "notes": [],
+     "example_ja": "彼は念を押して確認した。",
+     "example_paraphrases": [
+      "彼はもう一度念入りに確かめた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "人にもう一度伝えて、確かめること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "予定より遅れる。"
+     ],
+     "notes": [],
+     "example_ja": "工事が押して開店が遅れた。",
+     "example_paraphrases": [
+      "工事が予定より遅れて、店の開店が遅くなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "石を使う遊びで、相手の石と力比べをして自分の石を前へ進めること。"
+     ],
+     "notes": [],
+     "example_ja": "自分の石を前へ押す。",
+     "example_paraphrases": [
+      "自分の石を相手の石に当てて前へ進める。"
+     ],
+     "info": [],
+     "xrefs": [
+      "相手の石と力を比べて前へ出ること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1028500,
+   "term": "エジプト",
+   "senses": [
+    {
+     "defs": [
+      "アフリカ大陸の北東にある国の名前。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その国では普段どんな物を食べて暮らしているのか、という質問。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1402300,
+   "term": "装甲",
+   "senses": [
+    {
+     "defs": [
+      "戦車や船などを金属の板で覆い、攻撃から守ること。"
+     ],
+     "notes": [],
+     "example_ja": "戦車は厚い装甲で守られている。",
+     "example_paraphrases": [
+      "戦車は厚い金属の板で覆われて守られている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1466290,
+   "term": "入手",
+   "senses": [
+    {
+     "defs": [
+      "必要な物や情報を自分の手に入れること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これらの品物を手に入れるのはかなり難しい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1363130,
+   "term": "申請",
+   "senses": [
+    {
+     "defs": [
+      "役所や会社などに、あることを認めてほしいと願い出ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "パスポートを出す手続きをもう済ませたか、という質問。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1378840,
+   "term": "生涯",
+   "senses": [
+    {
+     "defs": [
+      "人が生まれてから死ぬまでの間。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "叔母は幸せな一生を送った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "生きている間ずっとそうである様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は一生結婚せずに独りのままだった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1374930,
+   "term": "制覇",
+   "senses": [
+    {
+     "defs": [
+      "競争や戦いで相手に勝ち、すべてを自分のものにすること。"
+     ],
+     "notes": [],
+     "example_ja": "彼は大会を制覇した。",
+     "example_paraphrases": [
+      "彼は大会で勝って首位に立った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "大会や選手権で優勝すること。"
+     ],
+     "notes": [],
+     "example_ja": "チームはリーグを制覇した。",
+     "example_paraphrases": [
+      "チームはリーグ戦で優勝した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1214810,
+   "term": "観客",
+   "senses": [
+    {
+     "defs": [
+      "スポーツや劇などを見るために集まった人々。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "見に来た人たちは彼のホームランに喜んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1501060,
+   "term": "福祉",
+   "senses": [
+    {
+     "defs": [
+      "国や社会が、生活に困る人を支えて暮らしを守ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の福祉についての考えは、現実から離れて抽象的なものだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1357510,
+   "term": "職業",
+   "senses": [
+    {
+     "defs": [
+      "人が仕事として続けて行うもの。生計を得るための仕事。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は弁護士として働いている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1148850,
+   "term": "ワイン",
+   "senses": [
+    {
+     "defs": [
+      "ぶどうの果汁を発酵させて作る酒。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの美味しい酒をどうして飲まないのか、という問いかけ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1229200,
+   "term": "救助",
+   "senses": [
+    {
+     "defs": [
+      "危険な状態にある人を助け出すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はおぼれかけた少年を助け出した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1168190,
+   "term": "印刷",
+   "senses": [
+    {
+     "defs": [
+      "文字や絵を紙などに刷り出して、多くの部数を作ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その知らせは急いで紙に刷られた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1296680,
+   "term": "罪",
+   "senses": [
+    {
+     "defs": [
+      "法律や道徳に反する悪い行い。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ビルはその悪い行いをしていなかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "悪い行いに対して受ける罰。"
+     ],
+     "notes": [],
+     "example_ja": "裁判で罪の重さが決まった。",
+     "example_paraphrases": [
+      "裁判で罰の程度が決まった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "失敗や事故の責任があること。"
+     ],
+     "notes": [],
+     "example_ja": "失敗の罪は私にある。",
+     "example_paraphrases": [
+      "失敗の責任は私にある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手の気持ちを考えない軽率なこと。"
+     ],
+     "notes": [],
+     "example_ja": "罪なことを言ってしまった。",
+     "example_paraphrases": [
+      "相手を傷つける軽率なことを言ってしまった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1208240,
+   "term": "括弧",
+   "senses": [
+    {
+     "defs": [
+      "文章で、説明や補足の部分を囲む記号。「（　）」など。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "記号の中の言葉を短くした形にしなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1096970,
+   "term": "バー",
+   "senses": [
+    {
+     "defs": [
+      "酒を飲ませる店。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "二人の男はその店で飲んでいた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "食べ物や飲み物を売るカウンター。"
+     ],
+     "notes": [],
+     "example_ja": "店のバーに並んで飲む。",
+     "example_paraphrases": [
+      "店のカウンターに並んで酒を飲む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "高跳びや棒高跳びで越える横木。また、サッカーなどのゴールの横棒や、バレエの練習用の手すり。"
+     ],
+     "notes": [],
+     "example_ja": "選手はバーを軽く越えた。",
+     "example_paraphrases": [
+      "選手は横木を軽々と飛び越えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1535850,
+   "term": "戻す",
+   "senses": [
+    {
+     "defs": [
+      "物を元あった場所へ移す。また、元の状態にすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その本を棚に置き直しておきなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "食べた物を口から吐き出す。"
+     ],
+     "notes": [],
+     "example_ja": "気分が悪くて朝食を戻した。",
+     "example_paraphrases": [
+      "気分が悪くなって、食べた物を吐いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "下がっていた市場の値段が再び上がる。"
+     ],
+     "notes": [],
+     "example_ja": "株価が少し値を戻した。",
+     "example_paraphrases": [
+      "下がっていた株の値段が少し上がった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1406760,
+   "term": "損傷",
+   "senses": [
+    {
+     "defs": [
+      "物や体が壊れたり傷ついたりすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私はその事故で右足にけがをした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1053230,
+   "term": "コンビ",
+   "senses": [
+    {
+     "defs": [
+      "二人で組んで一緒に行動する組み合わせ。また、その二人。"
+     ],
+     "notes": [],
+     "example_ja": "二人は名コンビとして活躍した。",
+     "example_paraphrases": [
+      "二人は息の合う組として活躍した。"
+     ],
+     "info": [],
+     "xrefs": [
+      "組み合わせ。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1576870,
+   "term": "俺",
+   "senses": [
+    {
+     "defs": [
+      "男性が自分を指す、くだけた言い方。"
+     ],
+     "notes": [
+      "くだけた、やや荒い言い方。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "相手は自分を殺そうとしている、という場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1513750,
+   "term": "保守",
+   "senses": [
+    {
+     "defs": [
+      "機械や設備が壊れないように手入れをすること。"
+     ],
+     "notes": [],
+     "example_ja": "建物の保守を業者に頼む。",
+     "example_paraphrases": [
+      "建物の手入れを専門の業者に頼む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い伝統や今の制度を守ろうとする考え方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は伝統を重んじる考えに近い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1237680,
+   "term": "狭い",
+   "senses": [
+    {
+     "defs": [
+      "空間や幅が小さく、ゆとりがない状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この部屋は私たちにとって小さすぎる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "考え方や範囲が広くなく、限られている状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女はごく限られた範囲の中でしか物事を見られない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1559400,
+   "term": "連携",
+   "senses": [
+    {
+     "defs": [
+      "複数の人や組織が力を合わせて物事を行うこと。"
+     ],
+     "notes": [],
+     "example_ja": "二つの会社が連携して進めた。",
+     "example_paraphrases": [
+      "二つの会社が協力して仕事を進めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二つ以上の仕組みや機能をつなげて一つにすること。"
+     ],
+     "notes": [],
+     "example_ja": "二つのシステムを連携させる。",
+     "example_paraphrases": [
+      "二つの仕組みをつなげて一緒に動かす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1236600,
+   "term": "強力",
+   "senses": [
+    {
+     "defs": [
+      "力や効果がとても大きい様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "日本の軍隊はとても力が強かった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1110230,
+   "term": "フォード",
+   "senses": [
+    {
+     "defs": [
+      "川を歩いて渡れる浅い所。"
+     ],
+     "notes": [],
+     "example_ja": "川のフォードを歩いて渡った。",
+     "example_paraphrases": [
+      "川の浅い所を歩いて渡った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "アメリカの自動車会社、またはその会社が作る車の名前。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "「あなたの車はどこの会社の製品ですか」「フォード社のです」"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1251120,
+   "term": "経緯",
+   "senses": [
+    {
+     "defs": [
+      "物事が今の状態になるまでの、詳しい事情や進み方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女が今の名声を得るまでに至った事情は劇的だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "物事の詳しい事情や、これまでの進み方。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "経度と緯度。"
+     ],
+     "notes": [],
+     "example_ja": "地図で経緯を調べる。",
+     "example_paraphrases": [
+      "地図で東西と南北の位置を表す数値を調べる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "織物の縦糸と横糸。"
+     ],
+     "notes": [],
+     "example_ja": "布の経緯をよく見る。",
+     "example_paraphrases": [
+      "布の縦の糸と横の糸をよく見る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1451210,
+   "term": "動く",
+   "senses": [
+    {
+     "defs": [
+      "位置や姿勢が変わる。物が揺れたり場所を移したりする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "家の中の何かが場所を移すのを感じた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "機械などが正しく働く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "まだ使えるうちに売ってしまわなければならない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある目的のために、実際に行動を起こす。"
+     ],
+     "notes": [],
+     "example_ja": "政府がやっと動いた。",
+     "example_paraphrases": [
+      "政府がようやく実際に行動を始めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人の言葉や行動に心が揺さぶられる。影響を受ける。"
+     ],
+     "notes": [],
+     "example_ja": "彼の言葉に心が動いた。",
+     "example_paraphrases": [
+      "彼の言葉を聞いて、気持ちが変わった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "状態や数値が一定ではなくなる。変わる。"
+     ],
+     "notes": [
+      "時に「動かぬ」「動かない」などの形で「確実な」という意味を表す。"
+     ],
+     "example_ja": "天気は日によって動く。",
+     "example_paraphrases": [
+      "天気は日によって変わる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "別の場所や担当へ移される。"
+     ],
+     "notes": [],
+     "example_ja": "彼は別の部署に動いた。",
+     "example_paraphrases": [
+      "彼は別の仕事の部署へ移された。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1554790,
+   "term": "領土",
+   "senses": [
+    {
+     "defs": [
+      "国が自分のものとして支配している土地。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの島はアメリカが支配する土地だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1308210,
+   "term": "市街地",
+   "senses": [
+    {
+     "defs": [
+      "家や店、建物が多く集まっている都会の区域。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その町の地図をもう一度よく見てください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1316400,
+   "term": "次ぐ",
+   "senses": [
+    {
+     "defs": [
+      "あるもののすぐ後に続く。また、順位がすぐ下にある。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "清潔を保つことは、神を敬う心に続いて大切な美徳だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1362810,
+   "term": "深夜",
+   "senses": [
+    {
+     "defs": [
+      "夜の遅い時間帯。日付が変わるころ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "夜遅くのテレビで、カウボーイの映画を見ましたか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1270910,
+   "term": "語",
+   "senses": [
+    {
+     "defs": [
+      "言葉のこと。また、言葉の数を数える単位。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その文章を200語以内で要約してください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある国や地域で使われる言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "メキシコではどんな言葉が話されているのか、という質問。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が話す言葉や話し方。"
+     ],
+     "notes": [],
+     "example_ja": "彼の語は心に響いた。",
+     "example_paraphrases": [
+      "彼の言葉は心に強く感動を与えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1017600,
+   "term": "アニメーション",
+   "senses": [
+    {
+     "defs": [
+      "絵を少しずつ変化させて、動いているように見せる作品や技法。"
+     ],
+     "notes": [],
+     "example_ja": "この映画はアニメーションだ。",
+     "example_paraphrases": [
+      "この映画は絵を動かして作られた作品だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1251700,
+   "term": "経路",
+   "senses": [
+    {
+     "defs": [
+      "目的地まで行くために通る道筋。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は一人で飛ぶことに慣れていた。そして想像の中で何度もこの道筋を飛んでいた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事が進む順序や段階。"
+     ],
+     "notes": [],
+     "example_ja": "申請の経路を確認する。",
+     "example_paraphrases": [
+      "願い出る手続きの順序を確かめる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1327020,
+   "term": "取材",
+   "senses": [
+    {
+     "defs": [
+      "記事や作品を作るために、必要な資料や話を集めること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女はお金の市場についての報道を担当している。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1108900,
+   "term": "フィールド",
+   "senses": [
+    {
+     "defs": [
+      "競技場や運動場。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "選手たちが競技場に現れると、見ている人たちの歓声が大きく響いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "草が生えている広い土地。野原。"
+     ],
+     "notes": [],
+     "example_ja": "牛が広いフィールドで草を食べる。",
+     "example_paraphrases": [
+      "牛が広い野原で草を食べている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "研究や活動の範囲や領域。"
+     ],
+     "notes": [],
+     "example_ja": "彼は新しいフィールドを開いた。",
+     "example_paraphrases": [
+      "彼は新しい研究の領域を作った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物理学で、力や働きが及ぶ空間。電場や磁場など。"
+     ],
+     "notes": [],
+     "example_ja": "磁石の周りにフィールドができる。",
+     "example_paraphrases": [
+      "磁石の周りに力が働く空間ができる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "書類や画面で、文字や数値を書き込む欄。"
+     ],
+     "notes": [],
+     "example_ja": "このフィールドに名前を書く。",
+     "example_paraphrases": [
+      "この書き込み欄に名前を記入する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1322210,
+   "term": "射撃",
+   "senses": [
+    {
+     "defs": [
+      "鉄砲などで狙った的を撃つこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は獲物を狙って撃つのが上手だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1436660,
+   "term": "締結",
+   "senses": [
+    {
+     "defs": [
+      "条約や契約を正式に結ぶこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "さまざまな問題や回り道を経て、ついに条約が結ばれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二つの部品をしっかりつなぎ合わせること。"
+     ],
+     "notes": [],
+     "example_ja": "部品をボルトで締結する。",
+     "example_paraphrases": [
+      "部品をボルトでしっかり固定する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

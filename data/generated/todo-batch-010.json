@@ -1,0 +1,1440 @@
+{
+ "batch": "batch-010",
+ "entries": [
+  {
+   "sequence": 1495770,
+   "term": "付ける",
+   "senses": [
+    {
+     "defs": [
+      "物を他の物に近づけて、離れないようにする。",
+      "書類などに文字や印を加える。",
+      "薬やクリームを体に塗る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "上着の代金は私の勘定に回しておきなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "家の中に設備や道具を備える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "家を直すとき、この部屋だけに防音と内側の鍵を備えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "体に衣類や道具を身にまとう。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "鎧を身にまとった人が転ぶと、大きな音がする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "毎日の出来事を日記に書き記す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は昔、日記を書いていたが、今は書いていない。"
+     ],
+     "info": [],
+     "xrefs": [
+      "毎日の出来事を記録し続けること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "商品に値段を決めて示す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの店では商品を安くして、値段を決めてある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "使う分を決めて、人や目的に割り当てる。"
+     ],
+     "notes": [],
+     "example_ja": "毎月の食費に予算をつける。",
+     "example_paraphrases": [
+      "毎月、食べ物に使うお金の上限を決める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "船や車を、他の物のそばに近づける。"
+     ],
+     "notes": [],
+     "example_ja": "船を岸につける。",
+     "example_paraphrases": [
+      "船を岸の近くに近づける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "見張りのために、人をそばに置く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "警官はその男の後を追わせた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人の後を、気づかれないように追う。"
+     ],
+     "notes": [],
+     "example_ja": "怪しい男の後をつける。",
+     "example_paraphrases": [
+      "怪しい男の後ろを追いかける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "弾や火薬を武器に詰める。",
+      "人に勇気や元気を与える。"
+     ],
+     "notes": [],
+     "example_ja": "先生の言葉が生徒に勇気をつけた。",
+     "example_paraphrases": [
+      "先生の言葉が生徒を元気づけた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人や物の様子を、注意して見続ける。"
+     ],
+     "notes": [],
+     "example_ja": "警察が容疑者に目をつけた。",
+     "example_paraphrases": [
+      "警察が容疑者を注意して見張った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人と人の間に、良い関係や理解を作る。"
+     ],
+     "notes": [],
+     "example_ja": "二人の間に連絡をつける。",
+     "example_paraphrases": [
+      "二人が連絡を取り合えるようにする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "明かりや電源を入れる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "テレビを入れた直後、ヒューズが切れた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "明かりや電源を入れること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "草木が花や実を生じる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私の木は少し花が咲いたが、実はできなかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物と物を接触させる。"
+     ],
+     "notes": [
+      "ふつうは「ツケる」と言う。"
+     ],
+     "example_ja": "球に回転をつけて打つ。",
+     "example_paraphrases": [
+      "球に回転をかけて打つ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "物を他の物に当てること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形に付き、動作を強く激しく行う意を表す。"
+     ],
+     "notes": [
+      "動詞のます形の語幹に付く。"
+     ],
+     "example_ja": "彼は私を怒鳴りつけた。",
+     "example_paraphrases": [
+      "彼は私に大きな声でどなった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "大きな声でどなること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形に付き、その動作に慣れている意を表す。"
+     ],
+     "notes": [
+      "動詞のます形の語幹に付く。"
+     ],
+     "example_ja": "長年使いつけた机を手放す。",
+     "example_paraphrases": [
+      "長く使って慣れた机を手放す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1333040,
+   "term": "終了",
+   "senses": [
+    {
+     "defs": [
+      "物事が終わること。",
+      "また、終わらせること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "トムは仕事の終わりの時刻を過ぎて働くと、時給が5割増しだった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "物事を始めること。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1117030,
+   "term": "プロ",
+   "senses": [
+    {
+     "defs": [
+      "仕事として請け負い、報酬を受けて行う人。",
+      "その道の専門家。"
+     ],
+     "notes": [],
+     "example_ja": "彼はプロの歌手だ。",
+     "example_paraphrases": [
+      "彼は歌を仕事にしている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "仕事として行う人。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "催しや演奏などの予定。"
+     ],
+     "notes": [],
+     "example_ja": "イベントのプロを確認する。",
+     "example_paraphrases": [
+      "催しの予定を確かめる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "催しや演奏の予定。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "作品を作る会社や、その活動。"
+     ],
+     "notes": [],
+     "example_ja": "映像のプロを立ち上げた。",
+     "example_paraphrases": [
+      "映像を作る会社を立ち上げた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "作品を作る会社や活動。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "賃金で生活する労働者。",
+      "また、その階級。"
+     ],
+     "notes": [],
+     "example_ja": "プロの連帯を呼びかけた。",
+     "example_paraphrases": [
+      "労働者が団結するよう呼びかけた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "賃金で暮らす労働者。",
+      "賃金で暮らす労働者の集まり。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "考えを広めるための宣伝。"
+     ],
+     "notes": [],
+     "example_ja": "戦時のプロを調べる。",
+     "example_paraphrases": [
+      "戦争中の宣伝を調べる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "考えを広めるための宣伝。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1192850,
+   "term": "果たす",
+   "senses": [
+    {
+     "defs": [
+      "約束や義務を最後まで行う。",
+      "計画したことを成し遂げる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その務めを最後まで行うべきだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形に付き、動作を最後までし終える意を表す。"
+     ],
+     "notes": [
+      "動詞のます形の語幹に付く。"
+     ],
+     "example_ja": "本を読み果たした。",
+     "example_paraphrases": [
+      "本を最後まで読み終えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1558050,
+   "term": "歴史",
+   "senses": [
+    {
+     "defs": [
+      "過去に起きた出来事を、時間の順にまとめたもの。",
+      "また、その記録や学問。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は地理よりも、過去の出来事を学ぶ科目が好きだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1293940,
+   "term": "最終",
+   "senses": [
+    {
+     "defs": [
+      "順番の一番後にあること。",
+      "また、そのもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "一番後の電車はいつ出ますか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "その日の一番後の電車やバス。"
+     ],
+     "notes": [],
+     "example_ja": "最終に乗って帰る。",
+     "example_paraphrases": [
+      "その日の最後の電車で帰る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1346240,
+   "term": "勝利",
+   "senses": [
+    {
+     "defs": [
+      "争いや試合に勝つこと。",
+      "また、その勝ち。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "勝つことを疑っていない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "負けること。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1325260,
+   "term": "主義",
+   "senses": [
+    {
+     "defs": [
+      "考え方や行動のよりどころとなる決まり。",
+      "また、それを表す言葉の後ろに付く語。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "それは私の考え方に反する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1374810,
+   "term": "制作",
+   "senses": [
+    {
+     "defs": [
+      "映画や本など、作られた作品。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼が次に作った作品は、意欲的なミュージカルだった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "作品を作ること。",
+      "また、その活動。"
+     ],
+     "notes": [],
+     "example_ja": "新しい映画を制作する。",
+     "example_paraphrases": [
+      "新しい映画を作る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1342550,
+   "term": "初めて",
+   "senses": [
+    {
+     "defs": [
+      "それまでに経験がなく、最初の時に。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "16歳のとき、最初にテニスをした。"
+     ],
+     "info": [],
+     "xrefs": [
+      "物事を始めること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のて形に付き、その行為があってこそ成り立つ意を表す。"
+     ],
+     "notes": [
+      "動詞のて形の後ろに付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "抗議があってこそ、自由で開かれた社会が保たれる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "最初の機会。",
+      "また、最初であること。"
+     ],
+     "notes": [],
+     "example_ja": "この大会が初めてだ。",
+     "example_paraphrases": [
+      "この大会が最初の経験だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1531330,
+   "term": "名",
+   "senses": [
+    {
+     "defs": [
+      "人や物を呼ぶときの言葉。",
+      "姓とは別の、個人を指す呼び方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私はいつまでも彼の名前を忘れない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "作品や本などに付けられた題。"
+     ],
+     "notes": [],
+     "example_ja": "その本の名を忘れた。",
+     "example_paraphrases": [
+      "その本の題を忘れた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "世間に広く知られること。",
+      "また、その評判。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は歌手として世間に知られるようになった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "何かをするための、表向きの言い訳。"
+     ],
+     "notes": [],
+     "example_ja": "彼は親切の名を借りて近づいた。",
+     "example_paraphrases": [
+      "彼は親切そうに見せかけて近づいた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1283850,
+   "term": "高等",
+   "senses": [
+    {
+     "defs": [
+      "程度が高く、上の段階にあること。",
+      "また、そのさま。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "人は、より進んだ段階の哺乳類だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1343950,
+   "term": "書く",
+   "senses": [
+    {
+     "defs": [
+      "文字や記号で、言葉を表す。",
+      "文章を作る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ここに自分の名前を記してもらえませんか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "線や色で、形や絵を表す。"
+     ],
+     "notes": [],
+     "example_ja": "白い紙に絵を書く。",
+     "example_paraphrases": [
+      "白い紙に絵をかく。"
+     ],
+     "info": [],
+     "xrefs": [
+      "線や色で形を表すこと。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1013190,
+   "term": "より",
+   "senses": [
+    {
+     "defs": [
+      "二つのうち、一方を基準にして比べることを示す助詞。",
+      "「AはBに比べて…」の形で使う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "柔道では、力よりも技を重んじる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二つを比べて、一方を選ぶことを示す助詞。",
+      "「AではなくBのほうを選ぶ」意を表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私はお金ではなく、名誉を選ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "時間や場所の始まりを示す助詞。",
+      "「7月10日から」と同じ働きをする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "7月10日から札幌の支店を開く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "打ち消しの文で、それ以外にないことを示す助詞。"
+     ],
+     "notes": [
+      "打ち消しの文で「…ほかにない」の形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "もうこれ以外に方法はない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "程度がさらに増すことを示す副詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私はもっと一生懸命に勉強しようと決めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1550140,
+   "term": "理由",
+   "senses": [
+    {
+     "defs": [
+      "なぜそうなったかを説明する事柄。",
+      "また、行いのもとになる考え。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "どうして私が謝らなければならないのですか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1294890,
+   "term": "採用",
+   "senses": [
+    {
+     "defs": [
+      "新しい方法や道具を取り入れて使うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "6世紀にアングロ・サクソン族はローマの文字を使い始めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人を仕事に雇い入れること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "都会の会社は、できる若者を雇おうと競い合った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1236070,
+   "term": "強い",
+   "senses": [
+    {
+     "defs": [
+      "力や働きが大きく、はっきりしている状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その釣り人は、糸が引かれる力を強く感じた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "体の力があり、丈夫な状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "象は体の力が大きい動物だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある分野で技能が高い状態だ。"
+     ],
+     "notes": [],
+     "example_ja": "彼は数学に強い。",
+     "example_paraphrases": [
+      "彼は数学が得意だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある事柄に耐える力がある状態だ。"
+     ],
+     "notes": [
+      "「…に」を伴って使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この布は、何度洗っても傷みにくい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "形が崩れにくく、しっかりしている状態だ。"
+     ],
+     "notes": [],
+     "example_ja": "この木は曲げても強い。",
+     "example_paraphrases": [
+      "この木は曲げても折れにくい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "程度がはなはだしく、激しい状態だ。"
+     ],
+     "notes": [],
+     "example_ja": "朝から強い雨が降る。",
+     "example_paraphrases": [
+      "朝から激しい雨が降っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "信頼できて、しっかりしている状態だ。"
+     ],
+     "notes": [],
+     "example_ja": "彼は困ったときに強い。",
+     "example_paraphrases": [
+      "彼は困ったときに頼りになる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2087680,
+   "term": "強い",
+   "senses": [
+    {
+     "defs": [
+      "物が固く、しなやかでない状態だ。"
+     ],
+     "notes": [],
+     "example_ja": "冷めた餅は固くてこわい。",
+     "example_paraphrases": [
+      "冷めた餅は固くてかたい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "考えが固く、人の話を聞かない状態だ。"
+     ],
+     "notes": [],
+     "example_ja": "祖父は考えがこわい。",
+     "example_paraphrases": [
+      "祖父は考えを変えない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "体が疲れて動けない状態だ。",
+      "古い言い方で使う。"
+     ],
+     "notes": [],
+     "example_ja": "仕事の後で体がこわい。",
+     "example_paraphrases": [
+      "仕事の後で体が疲れている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1397630,
+   "term": "組織",
+   "senses": [
+    {
+     "defs": [
+      "多くの人が集まり、役割を分けて活動する集団。",
+      "また、その集団を作ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "役員の会議が作られ、新しい案について話し合った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事を成り立たせる部分の組み立て。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "脳には、これらの解剖学的な仕組みをつなぐ全体の回路が必要だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ目的でまとまった、団体や仕組み。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "党の幹部たちは、党の仕組みの欠陥に取り組んでいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ形や働きを持つ細胞の集まり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "次の話し合いは、生まれる前の子の細胞の移植についてだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "岩石を作る粒の並び方。"
+     ],
+     "notes": [],
+     "example_ja": "石の組織を顕微鏡で見る。",
+     "example_paraphrases": [
+      "石の粒の並び方を拡大して見る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "石の粒の並び方。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "布の糸の組み合わせ方。"
+     ],
+     "notes": [],
+     "example_ja": "布の組織を調べる。",
+     "example_paraphrases": [
+      "布の糸の組み方を調べる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1380690,
+   "term": "製造",
+   "senses": [
+    {
+     "defs": [
+      "工場などで、品物を作ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その工場では、おもちゃを作っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1254380,
+   "term": "決定",
+   "senses": [
+    {
+     "defs": [
+      "物事をこうすると決めること。",
+      "また、その決めた内容。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは最後の判断を下した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1593830,
+   "term": "様々",
+   "senses": [
+    {
+     "defs": [
+      "種類が多く、いろいろである状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "庭には、いろいろな花がたくさん咲いていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1603990,
+   "term": "町",
+   "senses": [
+    {
+     "defs": [
+      "家や店が集まり、人が住んでいる所。"
+     ],
+     "notes": [
+      "「町」と書くことが多い。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "町じゅうが一面、雪に覆われた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が集まる、にぎやかな通り。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "楽隊が通りを練り歩いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人や車が通る道。"
+     ],
+     "notes": [],
+     "example_ja": "町を歩いて帰る。",
+     "example_paraphrases": [
+      "通りを歩いて帰る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1251110,
+   "term": "経る",
+   "senses": [
+    {
+     "defs": [
+      "時間が過ぎていく。"
+     ],
+     "notes": [],
+     "example_ja": "10年が経った。",
+     "example_paraphrases": [
+      "10年という時間が過ぎた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある場所や段階を通り過ぎる。"
+     ],
+     "notes": [],
+     "example_ja": "港を経て都会へ行く。",
+     "example_paraphrases": [
+      "港を通って都会へ向かう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある経験や過程を通る。"
+     ],
+     "notes": [],
+     "example_ja": "多くの失敗を経て学ぶ。",
+     "example_paraphrases": [
+      "多くの失敗を経験して学ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1535560,
+   "term": "目的",
+   "senses": [
+    {
+     "defs": [
+      "何かをしようとするときに、目指す事柄。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼が目指しているのは、その試験に受かることだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1560040,
+   "term": "路線",
+   "senses": [
+    {
+     "defs": [
+      "電車やバスが決まった所を結ぶ道筋。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "バスの道筋を書いた地図をもらえますか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "団体や組織が取る、基本的な方針。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "大統領は、譲らない方針を取った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1258810,
+   "term": "県",
+   "senses": [
+    {
+     "defs": [
+      "国の下に置かれ、いくつかの市や町をまとめる区域。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "チューリップは、私たちの県を代表する花です。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1338180,
+   "term": "出す",
+   "senses": [
+    {
+     "defs": [
+      "中にある物を、外へ移す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "お金が要るなら、銀行から下ろしてもよい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "隠していた物や考えを、人に見せる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この件では、自分の名前を明かしたくない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "書類や答案を、決められた所に渡す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "答案を渡す前に、もう一度読み直しなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "広く人に知られるようにする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "1月20日の午前中に、最後の議題を知らせる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "隠れていた事実を明るみにすること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "手紙や荷物を相手へ送る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "先に送った記事がやっと雑誌に載った。送り続けた甲斐があった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "郵便で手紙を送ること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "声や音を生じさせる。",
+      "火を起こす。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "政府は次のような考えを公に示した。"
+     ],
+     "info": [],
+     "xrefs": [
+      "声を立てて話すこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "食べ物や飲み物を客に用意する。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ここでは、おいしい料理を客に用意している。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形に付き、外へ現れる意を加える。"
+     ],
+     "notes": [
+      "動詞のます形の語幹に付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "痛みはいつから始まりましたか。"
+     ],
+     "info": [],
+     "xrefs": [
+      "中から外へ勢いよく出ること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形に付き、動作が始まる意を表す。"
+     ],
+     "notes": [
+      "動詞のます形の語幹に付く。"
+     ],
+     "example_ja": "赤ん坊が泣きだした。",
+     "example_paraphrases": [
+      "赤ん坊が泣き始めた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "急に歌を歌い始めること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "金額や給料を支払う。"
+     ],
+     "notes": [],
+     "example_ja": "今月の給料を出す。",
+     "example_paraphrases": [
+      "今月分の給料を払う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "子どもの学費を負担して、学校に通わせる。"
+     ],
+     "notes": [],
+     "example_ja": "親が私を大学まで出した。",
+     "example_paraphrases": [
+      "親が私を大学まで通わせた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "店や支店を新しく開く。"
+     ],
+     "notes": [],
+     "example_ja": "駅前に支店を出す。",
+     "example_paraphrases": [
+      "駅の前に新しい支店を開く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

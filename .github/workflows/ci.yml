@@ -1,0 +1,37 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: pytest
+
+  build:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: python -m agentdex.fetch_source
+      - run: python -m agentdex.build --date 2026-12-14
+      - run: python -m agentdex.validate dist/agentdex.zip
+      - run: python tools/validate_yomitan.py dist/agentdex.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agentdex
+          path: |
+            dist/agentdex.zip
+            dist/manifest.json

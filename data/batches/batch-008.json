@@ -1,0 +1,2275 @@
+{
+  "batch": "batch-008",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1463770,
+      "term": "日",
+      "reading": "ひ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "day",
+            "days"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この服は寒い冬の日には向かない。",
+              "en": "These clothes are not appropriate for a cold winter day."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "sun",
+            "sunshine",
+            "sunlight"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この部屋はあまり日が当たらない。",
+              "en": "This room does not get much sun."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(the) day",
+            "daytime",
+            "daylight"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "冬が近づくにつれて日が短くなる。",
+              "en": "The days grow shorter as winter approaches."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "date",
+            "deadline"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "会議の日を決めなさい。",
+              "en": "Fix a date for the meeting."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(past) days",
+            "time (e.g. of one's childhood)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "われわれは過ぎし日の事を、必ずしも愛情とは言えないまでも少なくとも一種の憧れを持ってふりかえるのである。",
+              "en": "We look back on days gone by, if not always with affections, at any rate with a kind of wistfulness."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "case (esp. unfortunate)",
+            "event"
+          ],
+          "notes": [
+            "as 〜した日には, 〜と来た日には, etc."
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2083100,
+      "term": "日",
+      "reading": "にち",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "abbr"
+          ],
+          "defs": [
+            "Sunday"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "土日月の午前１０時半から午後４時まで開館。",
+              "en": "Open from 10:30am to 4pm on Sat, Sun, and Mon."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "Sunday",
+              "query": "日曜",
+              "text": "日曜"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "nth day (of the month)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "１３日の金曜日は不吉な日だと言われている。",
+              "en": "It is said that Friday the 13th is an unlucky day."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "ctr"
+          ],
+          "defs": [
+            "counter for days"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その知らせが届いたのは２・３日たってからだった。",
+              "en": "It was not until a few days later that the news arrived."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "abbr"
+          ],
+          "defs": [
+            "Japan"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "Japan",
+              "query": "日本",
+              "text": "日本"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2083110,
+      "term": "日",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n-suf"
+          ],
+          "defs": [
+            "day of month"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "ctr"
+          ],
+          "defs": [
+            "counter for days"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2856786,
+      "term": "日",
+      "reading": "んち",
+      "variants": [
+        "日（ち）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "suf",
+            "col"
+          ],
+          "defs": [
+            "nth day (of the month)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② nth day (of the month)",
+              "query": "日",
+              "text": "日"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "ctr",
+            "col"
+          ],
+          "defs": [
+            "counter for days"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "③ counter for days",
+              "query": "日",
+              "text": "日"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1307550,
+      "term": "始める",
+      "reading": "はじめる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to start",
+            "to begin",
+            "to commence",
+            "to initiate",
+            "to originate"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "いつゴルフを始めたのですか。",
+              "en": "When did you begin playing golf?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to start up (a business, society, etc.)",
+            "to open (e.g. a store)",
+            "to establish"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私たちは姉妹３人で喫茶店を始めた。",
+              "en": "We three sisters opened a coffee shop."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "aux-v",
+            "v1"
+          ],
+          "defs": [
+            "to start ...",
+            "to begin to ..."
+          ],
+          "notes": [
+            "after the -masu stem of a verb"
+          ],
+          "examples": [
+            {
+              "ja": "飲み過ぎて部屋が回り始めた。",
+              "en": "The room started to spin after I drank too much."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1157510,
+      "term": "異なる",
+      "reading": "ことなる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to differ",
+            "to be different",
+            "to disagree",
+            "to vary",
+            "to diverge"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼らの意見は私のとは異なっている。",
+              "en": "Their opinions differ from mine."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1343100,
+      "term": "所",
+      "reading": "ところ",
+      "variants": [
+        "処（ところ）",
+        "所（とこ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adv",
+            "suf"
+          ],
+          "defs": [
+            "place",
+            "spot",
+            "scene",
+            "site"
+          ],
+          "notes": [
+            "also pronounced どころ when a suffix"
+          ],
+          "examples": [
+            {
+              "ja": "さあ、今汲みなさい。そして宴会の世話役の所に持っていきなさい。",
+              "en": "Now draw some out and take it to the master of the banquet."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "suf",
+            "uk"
+          ],
+          "defs": [
+            "address"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "suf",
+            "uk"
+          ],
+          "defs": [
+            "district",
+            "area",
+            "locality"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "suf",
+            "uk"
+          ],
+          "defs": [
+            "one's house"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "「そのうちに、あなたのところにお邪魔してもいいですか」「どうぞ、どうぞ」",
+              "en": "\"Do you mind if I call on you sometime?\" \"No, not at all.\""
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "suf",
+            "uk"
+          ],
+          "defs": [
+            "point",
+            "aspect",
+            "side",
+            "facet"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "驚かない所をみると知ってたのね。",
+              "en": "Seeing that you're not surprised, I think you must have known."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① good thing; strong point",
+              "query": "いいとこ",
+              "text": "いいとこ"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "suf",
+            "uk"
+          ],
+          "defs": [
+            "passage (in text)",
+            "part"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "suf",
+            "uk"
+          ],
+          "defs": [
+            "space",
+            "room"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "suf",
+            "uk"
+          ],
+          "defs": [
+            "thing",
+            "matter"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "おじを見送りに駅に行ってきたところだ。",
+              "en": "I have been to the station to see my uncle off."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "whereupon",
+            "as a result"
+          ],
+          "notes": [
+            "after the plain past form of a verb"
+          ],
+          "examples": [
+            {
+              "ja": "あっ、いけない！忘れるところだった！",
+              "en": "Oh, no! I almost forgot!"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "about to",
+            "on the verge of"
+          ],
+          "notes": [
+            "after present form of a verb"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "was just doing",
+            "was in the process of doing",
+            "have just done",
+            "just finished doing"
+          ],
+          "notes": [
+            "after past form of a verb"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "approximately",
+            "around",
+            "about"
+          ],
+          "notes": [
+            "after a quantity + が"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1021360,
+      "term": "イタリア",
+      "reading": "イタリア",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "Italy"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この靴はイタリア製です。",
+              "en": "These shoes are made in Italy."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1544730,
+      "term": "与える",
+      "reading": "あたえる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to give (esp. to someone of lower status)",
+            "to bestow",
+            "to grant",
+            "to confer",
+            "to present",
+            "to award"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "人は天から与えられるのでなければ、なにもうけることはできません。",
+              "en": "A man can receive only what is given to him from heaven."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to provide",
+            "to afford",
+            "to offer",
+            "to supply"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to assign"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to cause"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to pass (a variable to a function)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1250220,
+      "term": "形",
+      "reading": "かたち",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(physical) form",
+            "shape",
+            "figure"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "物質は温度によって形を変える。",
+              "en": "Matter changes its form according to temperature."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "visage",
+            "(facial) features",
+            "appearance (of a person)",
+            "figure",
+            "looks"
+          ],
+          "notes": [
+            "occ. written 貌"
+          ],
+          "examples": [
+            {
+              "ja": "神は自分の形に人を創造された。",
+              "en": "God created man in his own image."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "form (as opposed to substance)",
+            "manner (of action)",
+            "style",
+            "(outward) appearance"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "自然は、環境面での危険に対しては他の形の防御を与えている。",
+              "en": "Nature provides other forms of protection against environmental dangers."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(resultant) state",
+            "situation",
+            "condition",
+            "form"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "地方の党員たちは自党に有利な形の選挙区割りをもくろんでいます。",
+              "en": "Local party members are trying to gerrymander the district."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "behaviour (towards others)",
+            "attitude",
+            "demeanor",
+            "manners"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "go"
+          ],
+          "defs": [
+            "shape (positional qualities of a group of stones)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1423430,
+      "term": "中央",
+      "reading": "ちゅうおう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "centre",
+            "center",
+            "middle",
+            "heart"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私たちはその部屋の中央に座った。",
+              "en": "We sat in the center of the room."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "capital",
+            "seat of government"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② the country; countryside; the provinces; rural area",
+              "query": "地方",
+              "text": "地方"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1386090,
+      "term": "設立",
+      "reading": "せつりつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "establishment",
+            "founding"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "わが校は１９００年に設立されました。",
+              "en": "Our school was founded in 1990."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "incorporation (of a business)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1317110,
+      "term": "示す",
+      "reading": "しめす",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5s",
+            "vt"
+          ],
+          "defs": [
+            "to (take out and) show",
+            "to demonstrate",
+            "to tell",
+            "to exemplify",
+            "to make apparent"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "何もかも彼の有罪をしめしている。",
+              "en": "Everything points to his guilt."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5s",
+            "vt"
+          ],
+          "defs": [
+            "to point out (finger, clock hand, needle, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5s",
+            "vt"
+          ],
+          "defs": [
+            "to indicate",
+            "to show",
+            "to represent",
+            "to signify",
+            "to display"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1449110,
+      "term": "当初",
+      "reading": "とうしょ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "beginning",
+            "start",
+            "outset"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その会合は当初の予定どおりに開催された。",
+              "en": "The meeting was held as intended at the outset."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "adv"
+          ],
+          "defs": [
+            "at first",
+            "at the beginning",
+            "initially",
+            "originally"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "当初抗議する人はほんのわずかだったが、今やそこらじゅうから湧き起こっている。",
+              "en": "At first only a few people protested, but now they're all coming out of the woodwork."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1583460,
+      "term": "描く",
+      "reading": "えがく",
+      "variants": [
+        "描く（かく）",
+        "画く（えがく）",
+        "画く（かく）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to draw",
+            "to paint",
+            "to sketch"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "やっと絵を描き終えた。",
+              "en": "Finally, I finished a painting."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② to draw; to paint",
+              "query": "書く",
+              "text": "書く"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to depict",
+            "to describe"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to picture in one's mind",
+            "to imagine"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to form a certain shape (e.g. path of an action, appearance of an object, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1315920,
+      "term": "時間",
+      "reading": "じかん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "time"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "いつだって読書の時間は見つけられる。",
+              "en": "We can always find time for reading."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "hour"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は勤勉な生徒だ。毎日３時間彼は勉強している。",
+              "en": "He is a diligent student. He studies three hours every day."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "period",
+            "class",
+            "lesson"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1421020,
+      "term": "地区",
+      "reading": "ちく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "district",
+            "area",
+            "zone",
+            "quarter",
+            "section",
+            "region"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたはこの地区をよく知っていますか。",
+              "en": "Are you familiar with this area?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1405800,
+      "term": "続ける",
+      "reading": "つづける",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to continue",
+            "to keep up",
+            "to keep on"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は少し休んだ後仕事を続けた。",
+              "en": "He continued his work after a short break."
+            },
+            {
+              "ja": "敵は攻撃を一日中続けた。",
+              "en": "The enemy kept up their attack all day."
+            },
+            {
+              "ja": "私は話題を変えようとしたが、彼らは政治の話を続けた。",
+              "en": "I tried to change the subject, but they went on talking about politics."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to join together",
+            "to connect (spaces, things, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to do in succession",
+            "to do one after another"
+          ],
+          "notes": [
+            "usu. as 続けて"
+          ],
+          "examples": [
+            {
+              "ja": "ツグミは歌を２度続けて歌う。",
+              "en": "The thrush sings each song twice over."
+            },
+            {
+              "ja": "その生徒は三回続けて授業に出なかった。",
+              "en": "The student missed class three times in a row."
+            },
+            {
+              "ja": "このトーナメントに優勝するには、７回続けて勝たなくてはいけません。",
+              "en": "We have to win seven times in a row to win this tournament."
+            },
+            {
+              "ja": "３日続けて雨が降った。",
+              "en": "It rained three days on end."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "aux-v",
+            "v1"
+          ],
+          "defs": [
+            "to continue ...",
+            "to keep on ..."
+          ],
+          "notes": [
+            "after the -masu stem of a verb"
+          ],
+          "examples": [
+            {
+              "ja": "彼は何事もなかったように本を読み続けた。",
+              "en": "He went on reading the book as if nothing had happened."
+            },
+            {
+              "ja": "雨が三日間降り続けた。",
+              "en": "It rained for three days on end."
+            },
+            {
+              "ja": "ケンはその歌を歌い続けた。",
+              "en": "Ken kept on singing that song."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1338240,
+      "term": "出る",
+      "reading": "でる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to leave",
+            "to exit",
+            "to go out",
+            "to come out",
+            "to get out"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "① to enter; to come in; to go in; to get in; to arrive",
+              "query": "入る",
+              "text": "入る"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to leave (on a journey)",
+            "to depart",
+            "to start out",
+            "to set out"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to move forward"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to come to",
+            "to get to",
+            "to lead to",
+            "to reach"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to appear",
+            "to come out",
+            "to emerge",
+            "to surface",
+            "to come forth",
+            "to turn up",
+            "to be found",
+            "to be detected",
+            "to be discovered",
+            "to be exposed",
+            "to show",
+            "to be exhibited",
+            "to be on display"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私の家におばけが出たのは本当だ。",
+              "en": "It's true that a ghost appeared at my house."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to appear (in print)",
+            "to be published",
+            "to be announced",
+            "to be issued",
+            "to be listed",
+            "to come out"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to attend",
+            "to participate",
+            "to take part",
+            "to enter (an event)",
+            "to play in",
+            "to perform"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to be stated",
+            "to be expressed",
+            "to come up",
+            "to be brought up",
+            "to be raised"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to sell"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to exceed",
+            "to go over"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to stick out",
+            "to protrude"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to break out",
+            "to occur",
+            "to start",
+            "to originate"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to be produced"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to come from",
+            "to be derived from"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to be given",
+            "to get",
+            "to receive",
+            "to be offered",
+            "to be provided",
+            "to be presented",
+            "to be submitted",
+            "to be handed in",
+            "to be turned in",
+            "to be paid"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to answer (phone, door, etc.)",
+            "to get"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "電話には出なかったからメールしておきました。",
+              "en": "He didn't answer the phone, so I left him an email."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to assume (an attitude)",
+            "to act",
+            "to behave"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to pick up (speed, etc.)",
+            "to gain"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to flow (e.g. tears)",
+            "to run",
+            "to bleed"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to graduate"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "アメリカの学生の中には苦労して働きながら大学を出る者が多い。",
+              "en": "Many American students work their way through university."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to ejaculate",
+            "to cum"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2831062,
+      "term": "でる",
+      "reading": "でる",
+      "variants": [
+        "てる（てる）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "exp",
+            "aux-v",
+            "v1",
+            "col"
+          ],
+          "defs": [
+            "to be ...-ing"
+          ],
+          "notes": [
+            "indicates continuing action; from（て／で）いる"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "③ to be ...-ing",
+              "query": "いる",
+              "text": "いる"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "exp",
+            "aux-v",
+            "v1",
+            "col"
+          ],
+          "defs": [
+            "to have ...-ed",
+            "to be ...-ed"
+          ],
+          "notes": [
+            "indicates continuing state; from（て／で）いる"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "④ to have ...-ed; to be ...-ed",
+              "query": "いる",
+              "text": "いる"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1307770,
+      "term": "子",
+      "reading": "こ",
+      "variants": [
+        "児（こ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "child",
+            "kid",
+            "teenager",
+            "youngster",
+            "young (non-adult) person"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その子は母親に甘えた。",
+              "en": "The child played the baby to his mother."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "(one's) child",
+            "offspring"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "young woman"
+          ],
+          "notes": [
+            "also 娘"
+          ],
+          "examples": [
+            {
+              "ja": "ふふっ・・・その子、人間じゃないの。ロボットなのよ。ア・ン・ド・ロ・イ・ド。",
+              "en": "Ha-ha ... She isn't human. She's a robot; A-n-d-r-o-i-d."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "young (animal)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "鯨は哺乳動物である。言い換えれば子に乳を与える。",
+              "en": "A whale is a mammal; in other words it feeds milk to its young."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "young (animal)",
+              "query": "仔",
+              "text": "仔"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "offshoot"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "interest"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "losing everything; suffering a total loss; coming to nothing",
+              "query": "元も子もない",
+              "text": "元も子もない"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "new share"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② new share; new stock",
+              "query": "子株",
+              "text": "子株"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "player who is not a dealer"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② dealer; banker",
+              "query": "親",
+              "text": "親"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "young geisha",
+            "young prostitute"
+          ],
+          "notes": [
+            "also 姑"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "bird egg"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n-suf"
+          ],
+          "defs": [
+            "-er (often of young women)"
+          ],
+          "notes": [
+            "after a noun or -masu stem"
+          ],
+          "examples": [
+            {
+              "ja": "彼はきっすいのロンドン子です。",
+              "en": "He's a genuine Londoner."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1307780,
+      "term": "子",
+      "reading": "ね",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "the Rat (first sign of the Chinese zodiac)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "hour of the Rat (around midnight, 11pm to 1am, or 12 midnight to 2am)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "hour of the Rat (around midnight, 11pm to 1am, or 12 midnight to 2am)",
+              "query": "子の刻",
+              "text": "子の刻"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "north"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "eleventh month of the lunar calendar"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1481800,
+      "term": "販売",
+      "reading": "はんばい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "sale",
+            "sales",
+            "selling",
+            "marketing"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その新米のセールスマンが、トップの販売実績をあげたやり方は指導員の目を見はらせた。",
+              "en": "The manner in which the new salesman made top sales level was an eye-opener to his supervisor."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1453550,
+      "term": "同様",
+      "reading": "どうよう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-no",
+            "adj-na",
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "same",
+            "similar",
+            "(just) like",
+            "equal"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この車は新車同様だ。",
+              "en": "This car is like new."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1581210,
+      "term": "かつて",
+      "reading": "かつて",
+      "variants": [
+        "かって（かって）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adv",
+            "adj-no",
+            "uk"
+          ],
+          "defs": [
+            "once",
+            "before",
+            "formerly",
+            "ever",
+            "former",
+            "ex-"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "一般に日本人は、自分たちがかつてより暮らし向きがよくなったと考えている。",
+              "en": "The Japanese at large consider themselves better off than they used to be."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adv",
+            "adj-no",
+            "uk"
+          ],
+          "defs": [
+            "never yet",
+            "never before",
+            "first time",
+            "still not happened"
+          ],
+          "notes": [
+            "used with neg. verb"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1345250,
+      "term": "女性",
+      "reading": "じょせい",
+      "variants": [
+        "女性（にょしょう）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "woman",
+            "female"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その少女は大きくなってすらりとした女性になった。",
+              "en": "The girl has grown into a slender woman."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "adj-no",
+            "gramm"
+          ],
+          "defs": [
+            "feminine gender"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

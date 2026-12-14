@@ -1,0 +1,1556 @@
+{
+  "batch": "batch-069",
+  "entries": [
+    {
+      "sequence": 1252560,
+      "term": "軽い",
+      "senses": [
+        {
+          "defs": [
+            "重さが少なく、持ち運ぶのに楽な様子だ。",
+            "物の動きや手応えが少なく、すっと進む様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "スーツケースは重そうに見えるが、実際はとても楽だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "重くて、持ち運ぶのに苦労すること。"
+          ]
+        },
+        {
+          "defs": [
+            "体の動きが速く、力を入れずに動ける様子だ。",
+            "足取りが楽で、すいすい歩ける状態だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "終わった後も、足がとても楽に動くと感じた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "程度が弱く、深刻ではない様子だ。",
+            "大事に至らないほど小さいこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は大けがをせず、弱い打ち身だけで済んだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "力や量が少なく、やわらかい様子だ。",
+            "気持ちが明るく、重くない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "肩をそっと触られたのに気づいた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "面倒な所がなく、取り組みやすい様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "軽い仕事なら任せてください。",
+          "example_paraphrases": [
+            "難しい所がほとんどない仕事なら引き受けられる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "思ったことをすぐ口にしてしまい、秘密を守れない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私は短気で、思ったことをすぐ口にする男だ。"
+          ],
+          "info": [],
+          "xrefs": [
+            "すぐに余計なことを言ってしまい、秘密を守れないこと。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "囲碁や将棋などのゲームで、石や形が捨てやすく、犠牲にできる様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "この石は軽い形なので捨てやすい。",
+          "example_paraphrases": [
+            "この形は融通が利くので、切り捨てて別の得を狙える。"
+          ],
+          "info": [
+            "中身がしっかりしていない石で、捨てて別の場所で得をするために使えるもの。"
+          ],
+          "xrefs": [
+            "形や石が重く、動かしにくいこと。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "コンピューターやソフトの動きが速く、反応がよいこと。"
+          ],
+          "notes": [],
+          "example_ja": "このアプリは動作が軽い。",
+          "example_paraphrases": [
+            "このソフトは動きが速く、すぐに反応する。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1533580,
+      "term": "面白い",
+      "senses": [
+        {
+          "defs": [
+            "心を引きつけ、もっと知りたい、見たいと感じさせる様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "新聞には、読んで楽しい記事が何もない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "笑いたくなるほど変で、おかしい様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私が読んだ本の中で、一番おかしくて楽しい本だ。",
+            "彼女は子供たちに、笑えるおかしな話をした。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "楽しくて、気持ちよく過ごせる様子だ。",
+            "見たり聞いたりしていて飽きない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この本は、読んでいて楽しい内容の本だ。",
+            "野生の鳥を観察するのは、とても楽しい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事の調子がよく、満足できる様子だ。",
+            "将来に希望が持てる状態だ。"
+          ],
+          "notes": [
+            "ふつう、打ち消しの形で使って、好ましくない様子を表す。"
+          ],
+          "example_ja": "結果は面白くなかった。",
+          "example_paraphrases": [
+            "思ったようなよい結果にはならなかった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1009330,
+      "term": "どんな",
+      "senses": [
+        {
+          "defs": [
+            "物事の種類や性質を尋ねる言葉。",
+            "名詞の前に置いて使う。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "どのような場所が好きですか。"
+          ],
+          "info": [],
+          "xrefs": [
+            "このような種類のもの。",
+            "そのような種類のもの。",
+            "あのような種類のもの。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "どれであっても当てはまること。",
+            "全ての場合や物をまとめて指す言葉。"
+          ],
+          "notes": [
+            "「どんな…でも」「どんな…も」などの形で使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私はどのような戦争にも反対だ。",
+            "何が起きても、自分の考えを変えない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1218760,
+      "term": "喜ぶ",
+      "senses": [
+        {
+          "defs": [
+            "うれしい出来事があって、明るい気持ちになる。",
+            "満足して、心が温かくなる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は母が来たことを、とてもうれしがった。",
+            "彼らはよい知らせを聞いて、とてもうれしそうだった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人の成功や幸せを祝う。"
+          ],
+          "notes": [],
+          "example_ja": "友達の合格を一緒に喜ぶ。",
+          "example_paraphrases": [
+            "友達が試験に受かったことを、一緒に祝う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人の意見や提案を、よいものとして受け入れる。"
+          ],
+          "notes": [],
+          "example_ja": "みんな提案を喜んで受け入れた。",
+          "example_paraphrases": [
+            "みんな、その提案をよいものとして受け入れた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "自分から進んで、うれしい気持ちで行う。"
+          ],
+          "notes": [
+            "「よろこんで…」の形で使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "進んで質問に答えましょう。"
+          ],
+          "info": [],
+          "xrefs": [
+            "進んで引き受ける気持ちを表す言葉。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1207240,
+      "term": "楽しい",
+      "senses": [
+        {
+          "defs": [
+            "心が明るくなり、満足して過ごせる様子だ。",
+            "するのが好きで、時間を忘れるほどよいと感じる様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あなたと一緒にいて、とてもよい気分だった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1579260,
+      "term": "昨日",
+      "senses": [
+        {
+          "defs": [
+            "今日の前の日。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "きのう、彼が何気なく訪ねて来た。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1589500,
+      "term": "降りる",
+      "senses": [
+        {
+          "defs": [
+            "高い所から低い所へ移動する。",
+            "山や坂を下って行く。"
+          ],
+          "notes": [
+            "特に「下りる」と書く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あのプロのスキーヤーは、難しい技をしながら山を下るのが好きだった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "乗り物から外へ出る。",
+            "馬や自転車などの上から離れる。"
+          ],
+          "notes": [
+            "特に「降りる」と書く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この場所で乗り物から出ましょう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "役職や地位を離れて、その場から退く。",
+            "勝負や計画などを途中でやめる。"
+          ],
+          "notes": [],
+          "example_ja": "彼は社長の座を降りる。",
+          "example_paraphrases": [
+            "彼は社長という地位をやめて、その場を離れる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "上の立場から、許可や命令などが与えられる。"
+          ],
+          "notes": [
+            "特に「下りる」と書く。"
+          ],
+          "example_ja": "やっと許可が降りた。",
+          "example_paraphrases": [
+            "ようやく上の人から許可が出た。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "露や霜などが物の表面に付く。"
+          ],
+          "notes": [
+            "特に「下りる」と書く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "今朝、草などに露が付いた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "虫などが体の外へ出てくる。"
+          ],
+          "notes": [
+            "特に「下りる」と書く。"
+          ],
+          "example_ja": "検査で虫が降りることが分かった。",
+          "example_paraphrases": [
+            "検査して、体の中にいた虫が出てきたと分かった。"
+          ],
+          "info": [],
+          "xrefs": [
+            "女性の体から出る分泌物。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2651980,
+      "term": "香",
+      "senses": [
+        {
+          "defs": [
+            "花や食品などから感じる、よい匂い。",
+            "かすかに漂ってくる快い匂い。"
+          ],
+          "notes": [
+            "特に「〜の香」の形で使う。"
+          ],
+          "example_ja": "花の香が部屋に広がる。",
+          "example_paraphrases": [
+            "花のよい匂いが部屋いっぱいに広がる。"
+          ],
+          "info": [],
+          "xrefs": [
+            "花から漂うよい匂い。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1184450,
+      "term": "下る",
+      "senses": [
+        {
+          "defs": [
+            "高い所から低い所へ進む。",
+            "山や坂を低い方へ移動する。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "山を下りた場所に学校がある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "上の立場から、命令や判決などが伝えられる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼には10年の刑、妻には3年の刑が決まった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "月日が過ぎていく。"
+          ],
+          "notes": [],
+          "example_ja": "時代が下るにつれ言葉が変わる。",
+          "example_paraphrases": [
+            "時代が過ぎるにつれて、言葉が変わる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "敵に負けを認めて、相手に従う。"
+          ],
+          "notes": [],
+          "example_ja": "城の兵は敵に下った。",
+          "example_paraphrases": [
+            "城の兵士たちは敵に負けを認めて従った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "あるものと比べて、程度が低い。"
+          ],
+          "notes": [
+            "多く、打ち消しの形で使って、劣らないことを表す。"
+          ],
+          "example_ja": "味では他店に下らない。",
+          "example_paraphrases": [
+            "味の点では、ほかの店に負けていない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "おなかの調子が悪く、ゆるい便が何度も出る。"
+          ],
+          "notes": [
+            "「瀉る」とも書く。"
+          ],
+          "example_ja": "冷たい物を飲んで腹が下った。",
+          "example_paraphrases": [
+            "冷たい飲み物を飲んで、おなかを壊した。"
+          ],
+          "info": [],
+          "xrefs": [
+            "おなかを壊して、ゆるい便が出ること。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "体の中の物が、便などとして外へ出る。"
+          ],
+          "notes": [],
+          "example_ja": "薬を飲むと便が下る。",
+          "example_paraphrases": [
+            "薬を飲むと、便として体の外へ出る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "自分を低く見せて、控えめな態度を取る。"
+          ],
+          "notes": [],
+          "example_ja": "彼は自分を下って話す。",
+          "example_paraphrases": [
+            "彼は自分を低く見せて、控えめに話す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1049180,
+      "term": "コーヒー",
+      "senses": [
+        {
+          "defs": [
+            "炒った豆から作る、濃い茶色の飲み物。",
+            "苦みと香りがあり、目を覚ますためにも飲む。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は熱いコーヒーを少しずつゆっくり飲んだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1246700,
+      "term": "靴",
+      "senses": [
+        {
+          "defs": [
+            "外出のときに足に履く、革や布でできたもの。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その靴は革で作られている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1360930,
+      "term": "心配",
+      "senses": [
+        {
+          "defs": [
+            "悪いことが起きないかと気にかけ、落ち着かない気持ち。",
+            "先のことを考えて、不安になること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その男の子は不安のせいで病気になった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人を気にかけて、世話をしたり助けたりすること。",
+            "古い言い方で、気遣いや助けのこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "自分を気にかけて助けてくれる人がいて、幸せだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1477950,
+      "term": "髪",
+      "senses": [
+        {
+          "defs": [
+            "人の頭に生える細い毛。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その服は彼女の赤い髪の色によく似合う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2843553,
+      "term": "髪",
+      "senses": [
+        {
+          "defs": [
+            "古い言い方で、一本の毛。"
+          ],
+          "notes": [],
+          "example_ja": "髪を短く切った。",
+          "example_paraphrases": [
+            "頭の毛を短く切った。"
+          ],
+          "info": [],
+          "xrefs": [
+            "少しの間も置かず、すぐにすること。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2873068,
+      "term": "鹿",
+      "senses": [
+        {
+          "defs": [
+            "古い言い方で、山や野原にすむ四つ足の動物。",
+            "雄には枝分かれした角がある。"
+          ],
+          "notes": [],
+          "example_ja": "森で鹿の群れを見た。",
+          "example_paraphrases": [
+            "森の中で、角のある動物の集まりを見つけた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1184170,
+      "term": "下げる",
+      "senses": [
+        {
+          "defs": [
+            "物を高い所からつるして垂らす。",
+            "飾りなどを身に付ける。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ラジオの音量を小さくしてくれませんか。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "位置や程度を低くする。",
+            "量や金額を少なくする。"
+          ],
+          "notes": [],
+          "example_ja": "値段を下げてもらった。",
+          "example_paraphrases": [
+            "店の人に、値段を安くしてもらった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "役職や地位を低いものに変える。",
+            "物を後ろの方へ移す。"
+          ],
+          "notes": [],
+          "example_ja": "彼は係長に下げられた。",
+          "example_paraphrases": [
+            "彼はもっと低い役職へ移された。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "食卓や祭壇から、皿や供え物を片付ける。"
+          ],
+          "notes": [],
+          "example_ja": "食べ終わった皿を下げる。",
+          "example_paraphrases": [
+            "食事が終わった皿を食卓から片付ける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "取った札で得点になる組み合わせを作った後、そのまま遊び続けること。"
+          ],
+          "notes": [],
+          "example_ja": "花札で役ができてからも下げる。",
+          "example_paraphrases": [
+            "札で点になる組み合わせを作っても、そのまま続ける。"
+          ],
+          "info": [],
+          "xrefs": [
+            "取った札で作る、点になる組み合わせ。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1508550,
+      "term": "閉じる",
+      "senses": [
+        {
+          "defs": [
+            "開いている物を合わせて、開かないようにする。",
+            "本や目、会合などを終わりにする。"
+          ],
+          "notes": [],
+          "example_ja": "本を静かに閉じる。",
+          "example_paraphrases": [
+            "読んでいた本を、開かないように合わせる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1500940,
+      "term": "服",
+      "senses": [
+        {
+          "defs": [
+            "体に着るもの。",
+            "特に、洋式の衣類を指す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼はぬれた衣類を火に当てて乾かした。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "薬を飲む回数や、お茶を飲む口数、たばこを吸う回などを数える言葉。"
+          ],
+          "notes": [],
+          "example_ja": "食後に薬を一服飲む。",
+          "example_paraphrases": [
+            "食事の後に、薬を1回分飲む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2245830,
+      "term": "服",
+      "senses": [
+        {
+          "defs": [
+            "古い言い方で、死んだ人を悼んで着る黒い着物などのこと。"
+          ],
+          "notes": [],
+          "example_ja": "葬式では服を着る。",
+          "example_paraphrases": [
+            "お葬式のときは、決められた黒い衣類を身に着ける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "古い言い方で、近い人が死んでから悲しみを表す期間。"
+          ],
+          "notes": [],
+          "example_ja": "服の間は静かに過ごす。",
+          "example_paraphrases": [
+            "身内が死んで悲しむ間は、静かに過ごす。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1304400,
+      "term": "斬る",
+      "senses": [
+        {
+          "defs": [
+            "刃物で人を殺す。",
+            "刀などで切り落とす。",
+            "切り裂くようにして相手を倒す。"
+          ],
+          "notes": [],
+          "example_ja": "侍が刀で敵を斬る。",
+          "example_paraphrases": [
+            "武士が刀を使って相手を殺す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1486720,
+      "term": "鼻",
+      "senses": [
+        {
+          "defs": [
+            "顔の真ん中にある、息をしたり匂いを嗅いだりする所。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "鼻水が出ているよ。かみなさい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1229840,
+      "term": "泣く",
+      "senses": [
+        {
+          "defs": [
+            "悲しみや痛みなどで、目から涙を流す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ビルは何時間も涙を流し続けた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある問題や苦しみに悩まされる。"
+          ],
+          "notes": [
+            "多く「…に泣く」の形で使う。"
+          ],
+          "example_ja": "小さな店が物価高に泣く。",
+          "example_paraphrases": [
+            "小さな店が、高い物価に苦しんでいる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "無理な要求や損を、いやいやながら引き受ける。"
+          ],
+          "notes": [],
+          "example_ja": "彼は一人だけ残業に泣いた。",
+          "example_paraphrases": [
+            "彼は一人だけ、いやいや残業を引き受けた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "名前にふさわしい働きができず、評判を落とす。"
+          ],
+          "notes": [],
+          "example_ja": "試合に負けて名に泣く。",
+          "example_paraphrases": [
+            "試合で負けて、評判を落とす。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある物事について、悲しみや不満を強く表す。"
+          ],
+          "notes": [],
+          "example_ja": "彼は自分の不運を泣いた。",
+          "example_paraphrases": [
+            "彼は自分の運の悪さを嘆いて悲しんだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1414340,
+      "term": "大切",
+      "senses": [
+        {
+          "defs": [
+            "価値が高く、おろそかにできない様子だ。",
+            "よい結果を得るために、欠かせないこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "柔道では、力よりも技の方が大事だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "値打ちが高く、心から愛している様子だ。",
+            "失いたくないほど、いとおしく思うこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "大事な物はここに置かないでください。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物を壊さないように、丁寧に扱う様子だ。"
+          ],
+          "notes": [
+            "多く「大切に」のように副詞的に使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私は古い本を丁寧にしまって、長く残している。"
+          ],
+          "info": [],
+          "xrefs": [
+            "物を壊さないように、丁寧に扱うこと。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1643470,
+      "term": "大切",
+      "senses": [
+        {
+          "defs": [
+            "野菜などを大きく切ること。",
+            "大きく切ったものを指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": "大切に切ったキャベツを煮る。",
+          "example_paraphrases": [
+            "キャベツを大きく切って煮る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1593190,
+      "term": "個々",
+      "senses": [
+        {
+          "defs": [
+            "一つ一つのもの。",
+            "別々のものとして扱うこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "クラスの一人一人は、数学が苦手な子のせいで遅れたくないと思っている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1451160,
+      "term": "動",
+      "senses": [
+        {
+          "defs": [
+            "物や体が、位置や形を変えること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私たちは車で、景色のよいスペリオル湖までドライブした。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "動かずにじっとしていること。"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1351360,
+      "term": "笑う",
+      "senses": [
+        {
+          "defs": [
+            "面白いことや楽しいことがあって、声を出して喜ぶ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "クラスのみんなが、彼のおかしな話に声を出して喜んだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "うれしいときや人に親しみを感じるときに、口元をほころばせる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "しかし、彼はめったに顔をほころばせなかった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人を見下してばかにし、あざける。"
+          ],
+          "notes": [
+            "特に「嗤う」と書く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あっかんべー！少女をばかにした罰だよ！"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "予想外のことに驚いて、あきれる。"
+          ],
+          "notes": [
+            "「笑ってしまう」「笑っちゃう」の形で使う。"
+          ],
+          "example_ja": "あまりの変さに笑ってしまう。",
+          "example_paraphrases": [
+            "変すぎて、驚いてあきれてしまう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1438690,
+      "term": "天気",
+      "senses": [
+        {
+          "defs": [
+            "空の様子。晴れや雨、風の具合などのこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は晴れた日を選んで、壁を塗った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "雲が少なく、晴れているよい空模様。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "今日が晴れたよい日ならいいのに。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1153670,
+      "term": "安い",
+      "senses": [
+        {
+          "defs": [
+            "値段が低く、お金があまりかからない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "これは特売の品だから、いつもの値段より低いのではないですか。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "心が落ち着いていて、穏やかな様子だ。",
+            "争いがなく、静かであること。"
+          ],
+          "notes": [],
+          "example_ja": "故郷では安い気持ちになれる。",
+          "example_paraphrases": [
+            "故郷では、落ち着いた穏やかな気分になれる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1006980,
+      "term": "それから",
+      "senses": [
+        {
+          "defs": [
+            "前のことに続いて、次に起こることを示す言葉。",
+            "また、時間がたってその後であることを表す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その後、長い間だれも何も言わなかった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1419370,
+      "term": "弾く",
+      "senses": [
+        {
+          "defs": [
+            "ピアノやギターなどの楽器を演奏する。",
+            "鍵盤や弦を指で押さえて音を出す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "だれかがピアノを演奏している。"
+          ],
+          "info": [],
+          "xrefs": [
+            "楽器を演奏するという意味の「引く」の用法。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1084810,
+      "term": "トイレ",
+      "senses": [
+        {
+          "defs": [
+            "大小便をするための部屋や設備。",
+            "便器のある場所。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "便器の水が流れ続けて止まらない。"
+          ],
+          "info": [],
+          "xrefs": [
+            "便器や手洗い所のこと。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "用を足しに行くこと。",
+            "大小便を出すこと。"
+          ],
+          "notes": [],
+          "example_ja": "子供がトイレに行きたがる。",
+          "example_paraphrases": [
+            "子供が小便か大便をしに行きたそうにしている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1537370,
+      "term": "野菜",
+      "senses": [
+        {
+          "defs": [
+            "畑などで育てて、主に草の部分を食べる作物。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その店は畑で採れた作物を売っている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "俗語で、大麻のこと。",
+            "麻の葉などから作る、禁止されている薬物。"
+          ],
+          "notes": [],
+          "example_ja": "仲間内では麻の葉を野菜と呼ぶ。",
+          "example_paraphrases": [
+            "仲のよい者の間では、大麻の葉のことを隠語でそう呼ぶ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1295350,
+      "term": "斎",
+      "senses": [
+        {
+          "defs": [
+            "寺に通う家と坊さんが、食べ物を交換すること。"
+          ],
+          "notes": [],
+          "example_ja": "地域の斎に参加した。",
+          "example_paraphrases": [
+            "その地方の、寺と家が食べ物をやり取りする行事に出た。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1597045,
+      "term": "建つ",
+      "senses": [
+        {
+          "defs": [
+            "建物などが作られて、そこにできる。",
+            "地面の上に立って存在する。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その2軒の家は、背中合わせに立っている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1210360,
+      "term": "寒い",
+      "senses": [
+        {
+          "defs": [
+            "気温が低くて、体が冷たく感じる様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "気温が低いから、コートを着た方がよい。",
+            "この冷たさには、もう我慢できない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "気温が高くて、体が暑く感じること。"
+          ]
+        },
+        {
+          "defs": [
+            "冗談などがおかしくなく、つまらない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "彼の冗談は寒い。",
+          "example_paraphrases": [
+            "彼の話す冗談は、おかしくもつまらない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1260720,
+      "term": "元気",
+      "senses": [
+        {
+          "defs": [
+            "体と心に力があり、明るく活動的な様子だ。",
+            "やる気にあふれていること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "こんにちは、ロジャー。とても調子がよいわ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "体に悪い所がなく、丈夫な様子だ。",
+            "病気が治って、普段どおりに動けること。"
+          ],
+          "notes": [],
+          "example_ja": "おかげさまで元気です。",
+          "example_paraphrases": [
+            "心配はいりません、体は丈夫で健康です。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2174450,
+      "term": "己",
+      "senses": [
+        {
+          "defs": [
+            "古い言い方で、話し手が自分を指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": "己はこれから旅に出る。",
+          "example_paraphrases": [
+            "私はこれから旅に出る、という古い言い方。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "古い言い方で、相手を指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": "己は何を求めている。",
+          "example_paraphrases": [
+            "相手に向かって、何が欲しいのかと尋ねる古い言い方。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1381820,
+      "term": "静か",
+      "senses": [
+        {
+          "defs": [
+            "音がほとんど聞こえず、落ち着いている様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "キャプテンは、声を出さないように命じた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動きや物事の進み方がゆっくりしている様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "川の流れが静かだ。",
+          "example_paraphrases": [
+            "川の水が、ゆっくりと流れている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "心や世の中が落ち着いていて、穏やかな様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "今日は心が静かだ。",
+          "example_paraphrases": [
+            "今日は気持ちが落ち着いて、穏やかだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1251100,
+      "term": "経つ",
+      "senses": [
+        {
+          "defs": [
+            "時が過ぎていく。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "時間がどんどん過ぎていく。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1333070,
+      "term": "習う",
+      "senses": [
+        {
+          "defs": [
+            "先生について、技術や知識を身に付ける。",
+            "繰り返し練習して覚える。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "車の運転の仕方を、先生に教わっている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2147 @@
+{
+  "batch": "batch-007",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1597890,
+      "term": "作る",
+      "reading": "つくる",
+      "variants": [
+        "創る（つくる）",
+        "造る（つくる）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to make",
+            "to produce",
+            "to manufacture",
+            "to build",
+            "to construct"
+          ],
+          "notes": [
+            "造る usu. for large-scale building, manufacturing, etc.; 創る usu. for creating"
+          ],
+          "examples": [
+            {
+              "ja": "どこへ行っても、彼は必ず友達を作る。",
+              "en": "Wherever he may go, he is sure to make friends."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to prepare (food)",
+            "to brew (alcohol)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "たまごを割らずにオムレツは作れない。",
+              "en": "You can't make an omelet without breaking eggs."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to raise",
+            "to grow",
+            "to cultivate",
+            "to train"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたの菜園で作れる穀物や野菜を食べて生活する方がずっと安上がりだ。",
+              "en": "It's much cheaper to live on grains and vegetables you can grow in your garden."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to grow vegetables",
+              "query": "野菜を作る",
+              "text": "野菜を作る"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to till"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to draw up (a document)",
+            "to make out",
+            "to prepare",
+            "to write"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "文法的に正しい文章を作るよう心がけるべきだ。",
+              "en": "You should try to produce grammatical sentences."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to create (an artistic work, etc.)",
+            "to compose"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ＤＴＰで本を作れば、安いし早いし、まさに一挙両得だ。",
+              "en": "Desktop publishing lets you produce books quickly and cheaply. It's like killing two birds with one stone."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to coin (a phrase)",
+            "to organize",
+            "to organise",
+            "to establish",
+            "to found"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to have (a child)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to make up (one's face, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to fabricate (an excuse, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to give a (false) appearance",
+            "to feign (a smile, etc.)",
+            "to put on a show of emotion"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to form (a line, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "例外は作るべきではないと思います。",
+              "en": "I insist that exceptions not be made."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to set (a record)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to commit (a sin, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1376070,
+      "term": "政府",
+      "reading": "せいふ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "government",
+            "administration",
+            "ministry"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "政府は倒された。",
+              "en": "The government was overthrown."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1166510,
+      "term": "一方",
+      "reading": "いっぽう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "one (esp. of two)",
+            "the other",
+            "one way",
+            "the other way",
+            "one direction",
+            "the other direction",
+            "one side",
+            "the other side",
+            "one party",
+            "the other party"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "床は緑色に塗られていたが、一方壁は黄色だった。",
+              "en": "The floor was painted green, while the walls were yellow."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "conj"
+          ],
+          "defs": [
+            "on the one hand",
+            "on the other hand"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "しかし、その一方、ラテン語はそのときまでに「死語」となっていた。",
+              "en": "But, then again, Latin was already a \"dead language\" by that time."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② on the other hand",
+              "query": "他方",
+              "text": "他方"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "conj"
+          ],
+          "defs": [
+            "whereas",
+            "although",
+            "but at the same time",
+            "meanwhile",
+            "in turn"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "n-suf",
+            "adv"
+          ],
+          "defs": [
+            "just keeps",
+            "being inclined to ...",
+            "tending to be ...",
+            "tending to do ...",
+            "continuously ...",
+            "just keeps on ...ing",
+            "only"
+          ],
+          "notes": [
+            "after noun, adjective-stem or plain verb"
+          ],
+          "examples": [
+            {
+              "ja": "本屋で英語関係の本を見つけると、次々に買ってしまって、読まずにいるので、たまる一方です。",
+              "en": "I always buy the English-language books I come across at bookstores. But since I never read them, all they do is pile up."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1318000,
+      "term": "自身",
+      "reading": "じしん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "(one's) self",
+            "oneself",
+            "yourself",
+            "himself",
+            "herself"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ジェーン自身がこの手紙を書いた。",
+              "en": "Jane wrote the letter herself."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1338290,
+      "term": "出演",
+      "reading": "しゅつえん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "appearance (in a film, play, TV show, etc.)",
+            "performance"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "我々は丸一ヶ月間、ブロードウェーで出演予定です。",
+              "en": "We're booked for the whole month on Broadway."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1405890,
+      "term": "卒業",
+      "reading": "そつぎょう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "graduation",
+            "completion (of a course)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は学校を卒業したあと、ロンドンへ行った。",
+              "en": "After he left school, he went to London."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "moving on (from)",
+            "outgrowing (something)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私はポップ・ミュージックはそろそろ卒業しようと思っているの。",
+              "en": "I feel I'm growing out of pop music."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "leaving (a group, company, etc.)",
+            "quitting"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1322700,
+      "term": "社会",
+      "reading": "しゃかい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "society",
+            "public",
+            "community",
+            "the world"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼の一生は社会の下積みで終わった。",
+              "en": "He lived and died in obscurity."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "social studies"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "social studies (school subject)",
+              "query": "社会科",
+              "text": "社会科"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1318610,
+      "term": "自分",
+      "reading": "じぶん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "pn"
+          ],
+          "defs": [
+            "myself",
+            "yourself",
+            "oneself",
+            "himself",
+            "herself"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "矛盾する報告を受けて、その役員は自分の立場を考え直した。",
+              "en": "Conflicting reports prompted the director to reconsider her position."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pn"
+          ],
+          "defs": [
+            "I",
+            "me"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "スミスさんは、自分はニューヨークの生まれだが妻は日本だと言う。",
+              "en": "Mr Smith says he was born in New York, but that his wife comes from Japan."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pn"
+          ],
+          "defs": [
+            "you"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1173660,
+      "term": "影響",
+      "reading": "えいきょう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "influence",
+            "effect",
+            "impact"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "多くのテレビ番組が子供たちに悪い影響を与えている。",
+              "en": "Many TV programs have a bad influence on children."
+            },
+            {
+              "ja": "このデザインには中国の影響がみられる。",
+              "en": "This design shows Chinese influence."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1006730,
+      "term": "そして",
+      "reading": "そして",
+      "variants": [
+        "しかして（しかして）",
+        "然して（そして）",
+        "而して（そして）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "conj",
+            "uk"
+          ],
+          "defs": [
+            "and",
+            "and then",
+            "thus",
+            "and now",
+            "and finally"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は京都と、そして奈良にも訪れる計画を立てている。",
+              "en": "I am planning to visit Kyoto, and Nara as well."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1390360,
+      "term": "戦争",
+      "reading": "せんそう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "war"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その国は戦争で荒廃してしまった。",
+              "en": "The country was wasted by war."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "fighting",
+            "fierce competition"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1313830,
+      "term": "事件",
+      "reading": "じけん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "event",
+            "affair",
+            "incident",
+            "case",
+            "plot",
+            "trouble",
+            "scandal"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この事件に手を貸してください。",
+              "en": "Give me a hand with this case."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1421450,
+      "term": "地方",
+      "reading": "ちほう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "district",
+            "region",
+            "area",
+            "locality"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は今年の夏、東北地方を旅行した。",
+              "en": "He traveled through the Tohoku district this summer."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "the country",
+            "countryside",
+            "the provinces",
+            "rural area"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その地方は大規模に開発されるだろう。",
+              "en": "It seems the rural area will be developed on a large scale."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② capital; seat of government",
+              "query": "中央",
+              "text": "中央"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "civilian society"
+          ],
+          "notes": [
+            "Imperial Japanese Army jargon"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1326980,
+      "term": "取る",
+      "reading": "とる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to take",
+            "to pick up",
+            "to grab",
+            "to catch",
+            "to hold"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "先生はノートを取ることの大切さを強調した。",
+              "en": "The teacher stressed the importance of taking notes."
+            },
+            {
+              "ja": "お皿に取ったものは全部食べなさい。",
+              "en": "You'd better eat everything that's on your plate."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to pass",
+            "to hand",
+            "to give"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "塩をとっていただけますか。",
+              "en": "Could you pass me the salt, please?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to get",
+            "to obtain",
+            "to acquire",
+            "to win",
+            "to receive",
+            "to earn",
+            "to take (e.g. a vacation)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は数学で満点を取った。",
+              "en": "He got full marks in mathematics."
+            },
+            {
+              "ja": "昨日休みを取ってピクニックにいきました。",
+              "en": "I took a day off yesterday and went on a picnic."
+            },
+            {
+              "ja": "高給をとっていたので、彼は安楽に暮らすことができた。",
+              "en": "His high salary enabled him to live in comfort."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to adopt (a method, proposal, etc.)",
+            "to take (a measure, attitude, etc.)",
+            "to choose"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "どういう処置を取るかはあなたに任せます。",
+              "en": "I leave it in your hands what course of action to take."
+            },
+            {
+              "ja": "老人はごう慢な態度をとった。",
+              "en": "The old man assumed an impudent attitude."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to remove",
+            "to get rid of",
+            "to take off"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "肉から脂身を取りなさい。",
+              "en": "Trim the fat off the meat."
+            },
+            {
+              "ja": "コーヒーの染みは拭い取るのが難しい。",
+              "en": "The coffee stain was difficult to remove."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to take away",
+            "to steal",
+            "to rob"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to eat",
+            "to have (e.g. lunch)",
+            "to take (e.g. vitamins)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "水分をたくさん取ってください。",
+              "en": "You should drink a lot of liquid."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to have (e.g. lunch); to take (e.g. vitamins)",
+              "query": "摂る",
+              "text": "摂る"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to pick (e.g. flowers)",
+            "to gather",
+            "to extract (e.g. juice)",
+            "to catch (e.g. fish)",
+            "to harvest (a crop)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to take up (time, space)",
+            "to occupy",
+            "to spare",
+            "to set aside"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "このソファーは場所を取りすぎる。",
+              "en": "This sofa takes too much room."
+            },
+            {
+              "ja": "彼は仕事に自分の時間の全てを取られている。",
+              "en": "Business absorbs all his time."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to secure",
+            "to reserve",
+            "to save",
+            "to put aside",
+            "to keep"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "そのお金はいざというときのために取っておくよ。",
+              "en": "I'm going to lay aside that money for emergencies."
+            },
+            {
+              "ja": "座席をとっておいてください。",
+              "en": "Please save my place."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to take (e.g. a joke)",
+            "to interpret",
+            "to understand",
+            "to make out",
+            "to grasp"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to record",
+            "to take down"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ケイトは歴史の講義を丹念にノートにとった。",
+              "en": "Kate took careful notes on the history lecture."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to subscribe to (e.g. a newspaper)",
+            "to take",
+            "to buy",
+            "to get"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "どんな雑誌をとっていますか。",
+              "en": "What magazines do you subscribe to?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to order",
+            "to have delivered"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to charge",
+            "to fine",
+            "to take (tax)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to take (e.g. a wife)",
+            "to take on (e.g. an apprentice)",
+            "to adopt",
+            "to accept"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to take control of",
+            "to take (the rudder)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to compete (in sumo, cards, etc.)",
+            "to play"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1454670,
+      "term": "特に",
+      "reading": "とくに",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adv"
+          ],
+          "defs": [
+            "particularly",
+            "especially",
+            "in particular",
+            "expressly"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は音楽、特にロックが大好きだ。",
+              "en": "I love music, especially rock."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1405790,
+      "term": "続く",
+      "reading": "つづく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to continue",
+            "to last",
+            "to go on"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "どれくらいこの寒い天気は続きますか。",
+              "en": "How long will this cold weather go on?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to continue (without a break)",
+            "to be unbroken"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "延々と続く車の列があった。",
+              "en": "There was a continuous line of cars."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to occur again and again"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "このところ飛行機事故が続く。",
+              "en": "There have been a lot of airplane accidents recently."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to lead to",
+            "to connect to",
+            "to adjoin"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ホテルに続く道は狭い。",
+              "en": "The road which leads to the hotel is narrow."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to come after",
+            "to follow",
+            "to succeed",
+            "to rank next to"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to hold out",
+            "to keep",
+            "to last"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1236950,
+      "term": "教育",
+      "reading": "きょういく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "education",
+            "schooling",
+            "training",
+            "instruction",
+            "teaching",
+            "upbringing"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "教育は重大な要素である。",
+              "en": "Education is a critical element."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "culture",
+            "cultivation",
+            "education"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1392190,
+      "term": "選挙",
+      "reading": "せんきょ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "election"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その県知事は７月の選挙で勝利をおさめました。",
+              "en": "The prefectural governor got the upper hand in the July elections."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1418160,
+      "term": "担当",
+      "reading": "たんとう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "being in charge (of an area of responsibility)",
+            "being responsible (e.g. for a work role)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ジョンは関東地区、そして太郎は関西地区を担当している。",
+              "en": "John covers the Kanto area and Taro covers the Kansai area."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "person in charge",
+            "person responsible"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "person in charge (e.g. of an area of work); person responsible; contact (person)",
+              "query": "担当者",
+              "text": "担当者"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1220870,
+      "term": "機関",
+      "reading": "きかん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "engine"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "agency",
+            "organisation",
+            "organization",
+            "institution",
+            "organ",
+            "body"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この三つの機関とは国際通貨基金、国際復興開発銀行、関税・貿易一般協定である。",
+              "en": "The three organizations are the International Monetary Fund, the International Bank for Reconstruction and Development, and the General Agreement on Tariffs and Trade."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "system",
+            "facility",
+            "facilities"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2864818,
+      "term": "挙げる",
+      "reading": "あげる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to give (an example)",
+            "to list",
+            "to enumerate",
+            "to show",
+            "to display",
+            "to cite"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は実例をあげてその問題を説明した。",
+              "en": "He illustrated the problem with an example."
+            },
+            {
+              "ja": "記者：例を１つあげてくださいますか。",
+              "en": "Reporter: Can you give me an example?"
+            },
+            {
+              "ja": "日本にしかない植物の名を幾つか挙げられますか。",
+              "en": "Can you name any plants peculiar to Japan?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to summon up (e.g. all of one's energy)",
+            "to gather"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "全力をあげてたたかえ。",
+              "en": "Fight with all your might."
+            },
+            {
+              "ja": "それ以来彼は全力をあげて自分の仕事に没頭した。",
+              "en": "Since then he has put his soul into his work."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to arrest (a criminal)",
+            "to capture",
+            "to seize",
+            "to apprehend"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "盗人は今朝あげられた。",
+              "en": "The robber was nabbed this morning."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to nominate (e.g. for a position)",
+            "to recommend",
+            "to propose (something)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は考えられる候補者としてポールの名を挙げた。",
+              "en": "I put Paul's name forward as a possible candidate."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to hold (an event, ceremony, etc.)",
+            "to conduct (a wedding)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は先月結婚式を挙げました。",
+              "en": "I held a wedding ceremony last month."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to raise (an army)",
+            "to take up arms (against something)",
+            "to rise up"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to make known",
+            "to inform",
+            "to spread word",
+            "to win fame"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は科学者として名声をあげた。",
+              "en": "He won eminence as a scientist."
+            },
+            {
+              "ja": "彼女は歌手として名を挙げた。",
+              "en": "She made a name for herself as a singer."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to have (a child)",
+            "to bear (a child)",
+            "to raise (children)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to raise",
+            "to elevate"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "質問があれば右手を挙げて下さい。",
+              "en": "If you have a question, please raise your right hand."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① to raise one's hand",
+              "query": "手を挙げる",
+              "text": "手を挙げる"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to make (a loud sound)",
+            "to raise (one's voice)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① to raise one's voice; to shout; to yell",
+              "query": "声を上げる",
+              "text": "声を上げる"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to earn (something desirable)",
+            "to achieve (e.g. a good result)",
+            "to obtain"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は実業家として良い実績をあげている。",
+              "en": "He has a good record as a businessman."
+            },
+            {
+              "ja": "彼が得点を挙げると群集は大声を上げた。",
+              "en": "The crowd yelled when he scored a goal."
+            },
+            {
+              "ja": "そのような国際協力が素晴らしい成果を挙げた。",
+              "en": "Such international cooperation produced great results."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1447440,
+      "term": "東",
+      "reading": "ひがし",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "east"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "名古屋は京都の東の方にある。",
+              "en": "Nagoya is to the east of Kyoto."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1201330,
+      "term": "海軍",
+      "reading": "かいぐん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "navy",
+            "naval force"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼らはパイロットに海軍のヘリコプターを操縦させた。",
+              "en": "They made the pilot fly the Navy helicopter."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1356370,
+      "term": "情報",
+      "reading": "じょうほう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "information",
+            "news",
+            "report",
+            "intelligence"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この情報は正しいか。",
+              "en": "Is this information right?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "information (data contained in characters, signals, code, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "informatics (as a subject)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1293700,
+      "term": "最も",
+      "reading": "もっとも",
+      "variants": [
+        "尤も（もっとも）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adv"
+          ],
+          "defs": [
+            "most",
+            "extremely"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ケンは三人のなかでもっとも速く走ります。",
+              "en": "Ken runs fastest of the three."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1535810,
+      "term": "もっとも",
+      "reading": "もっとも",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "conj",
+            "uk"
+          ],
+          "defs": [
+            "but then",
+            "although",
+            "though"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na",
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "reasonable",
+            "natural",
+            "just"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼がその画家を尊敬するのはもっともだ。",
+              "en": "He may well respect the artist."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1499430,
+      "term": "部隊",
+      "reading": "ぶたい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "force",
+            "unit",
+            "corps",
+            "squad",
+            "troops",
+            "party"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その大尉はうまく部隊を指揮している。",
+              "en": "That captain handles his troops well."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1588880,
+      "term": "大きい",
+      "reading": "おおきい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "big",
+            "large",
+            "great"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "きみは何と大きい家を持っているんだろう。",
+              "en": "What a big house you have!"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "loud"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "もっと大きい声で言ってください。",
+              "en": "Louder, please."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "extensive",
+            "spacious"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "important",
+            "decisive",
+            "valuable"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "older",
+            "grown-up"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1594 @@
+{
+  "batch": "batch-074",
+  "entries": [
+    {
+      "sequence": 1587610,
+      "term": "嫌",
+      "senses": [
+        {
+          "defs": [
+            "ある物事を好ましく思わず、したくないと感じる様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼の話し方が気に入らない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "不快な感じがして、そばにいたくない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この卵は不快な匂いがする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相手の行動を止めたいときに言う言葉。"
+          ],
+          "notes": [],
+          "example_ja": "嫌、そんなことしないで。",
+          "example_paraphrases": [
+            "そんなことはやめてほしい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1444840,
+      "term": "賭ける",
+      "senses": [
+        {
+          "defs": [
+            "勝負の結果を予想して、金や品物を出す。",
+            "また、失敗するかもしれないのに物事を行う。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その馬が勝つと思って、5ポンドを賭けた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2837668,
+      "term": "凍つ",
+      "senses": [
+        {
+          "defs": [
+            "寒さで水などが固まる。"
+          ],
+          "notes": [],
+          "example_ja": "水たまりが凍つ。",
+          "example_paraphrases": [
+            "水たまりの水が凍って固まる。"
+          ],
+          "info": [],
+          "xrefs": [
+            "水などが凍って固まる。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1295830,
+      "term": "菜",
+      "senses": [
+        {
+          "defs": [
+            "主に葉や茎を食べる野菜。"
+          ],
+          "notes": [],
+          "example_ja": "畑で菜を育てる。",
+          "example_paraphrases": [
+            "畑で野菜を育てる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "黄色い花が咲き、種から油を取る植物。"
+          ],
+          "notes": [],
+          "example_ja": "菜の種から油を取る。",
+          "example_paraphrases": [
+            "植物の種から油を作る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1337270,
+      "term": "宿題",
+      "senses": [
+        {
+          "defs": [
+            "学校で出され、家でする勉強や課題。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "今日は家でする課題がない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "まだ解決していない、これからの問題。"
+          ],
+          "notes": [],
+          "example_ja": "その問題はまだ宿題だ。",
+          "example_paraphrases": [
+            "その問題はまだ解決していない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1358760,
+      "term": "尻",
+      "senses": [
+        {
+          "defs": [
+            "人や動物の体の後ろにある、座るときに使う部分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は女の子にばかり夢中になっている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物の下側や、いちばん低い部分。"
+          ],
+          "notes": [],
+          "example_ja": "皿の尻に傷がある。",
+          "example_paraphrases": [
+            "皿の下側に傷がある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "順番や行列の最後の位置。"
+          ],
+          "notes": [],
+          "example_ja": "彼はレースで尻になった。",
+          "example_paraphrases": [
+            "彼はレースで最後になった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある物事の結果として後から起こること。"
+          ],
+          "notes": [],
+          "example_ja": "問題の尻を拭う。",
+          "example_paraphrases": [
+            "問題の後始末をする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1453640,
+      "term": "堂",
+      "senses": [
+        {
+          "defs": [
+            "神や仏を祭り、礼拝する建物。"
+          ],
+          "notes": [],
+          "example_ja": "山の上に堂がある。",
+          "example_paraphrases": [
+            "山の上に寺の建物がある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人が集まって行事を行う大きな部屋。"
+          ],
+          "notes": [],
+          "example_ja": "広い堂で式が行われる。",
+          "example_paraphrases": [
+            "広い部屋で式が行われる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "会社や店の名前に付ける言葉。"
+          ],
+          "notes": [
+            "会社名や店名などに付ける接尾語。"
+          ],
+          "example_ja": "店の名前に堂を付ける。",
+          "example_paraphrases": [
+            "店の名前にその言葉を付ける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "家の表側にある部屋。客を迎える所。"
+          ],
+          "notes": [],
+          "example_ja": "古い堂に客を通す。",
+          "example_paraphrases": [
+            "古い表の部屋に客を通す。"
+          ],
+          "info": [],
+          "xrefs": [
+            "客を迎える表の部屋。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1002430,
+      "term": "お茶",
+      "senses": [
+        {
+          "defs": [
+            "茶の葉をお湯に入れて作る飲み物。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "都合のよいときに、茶を飲みに来てください。"
+          ],
+          "info": [],
+          "xrefs": [
+            "茶という飲み物。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "仕事や勉強の間に、飲み物を飲んで休む時間。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "3時になったら、休憩して飲み物を飲もう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "決まった作法で茶をたて、客をもてなす行事。"
+          ],
+          "notes": [],
+          "example_ja": "週に一度、お茶を習う。",
+          "example_paraphrases": [
+            "週に一度、茶道を習う。"
+          ],
+          "info": [],
+          "xrefs": [
+            "茶をたてて客をもてなす行事。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1607260,
+      "term": "履く",
+      "senses": [
+        {
+          "defs": [
+            "靴やズボンなどを足から身に付ける。"
+          ],
+          "notes": [
+            "ふつう「履く」か「穿く」と書く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この靴はきつくて、足に入らない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "刀を腰に付ける。"
+          ],
+          "notes": [
+            "ふつう「佩く」か「帯く」と書く。"
+          ],
+          "example_ja": "武士は腰に刀を履く。",
+          "example_paraphrases": [
+            "武士は腰に刀を付ける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "弓に弦を付ける。"
+          ],
+          "notes": [],
+          "example_ja": "弓に新しい弦を履く。",
+          "example_paraphrases": [
+            "弓に新しい弦を付ける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2233520,
+      "term": "尼",
+      "senses": [
+        {
+          "defs": [
+            "仏教で、髪を切って修行する女性。"
+          ],
+          "notes": [],
+          "example_ja": "寺で尼が経を読む。",
+          "example_paraphrases": [
+            "寺で髪を切った女性が経を読む。"
+          ],
+          "info": [],
+          "xrefs": [
+            "仏教で正式に出家した女性。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "インドネシアを短くした言い方。"
+          ],
+          "notes": [],
+          "example_ja": "尼はインドネシアの略だ。",
+          "example_paraphrases": [
+            "尼は東南アジアの国の略称だ。"
+          ],
+          "info": [],
+          "xrefs": [
+            "東南アジアにある島国の名前。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1157000,
+      "term": "易しい",
+      "senses": [
+        {
+          "defs": [
+            "分かりやすく、難しくない様子だ。",
+            "手間が少なく、すぐできる様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この仕事は少しも簡単ではない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "難しくて、うまくできない様子。"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1483180,
+      "term": "彼方",
+      "senses": [
+        {
+          "defs": [
+            "目の届く範囲の、ずっと遠い所。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "船は水平線の向こう側へ消えた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1414150,
+      "term": "大丈夫",
+      "senses": [
+        {
+          "defs": [
+            "問題がなく、安心できる様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼女は今のところ問題ない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "きっとそうなると強く思う様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "大丈夫、間に合う。",
+          "example_paraphrases": [
+            "きっと間に合う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相手の申し出をやんわり断るときに言う言葉。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "いいえ、遠慮しておきます。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "体が大きく、立派な男性。"
+          ],
+          "notes": [],
+          "example_ja": "彼は大丈夫と呼ばれた。",
+          "example_paraphrases": [
+            "彼は立派な男性と呼ばれた。"
+          ],
+          "info": [],
+          "xrefs": [
+            "体が大きく立派な男。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2825470,
+      "term": "大丈夫",
+      "senses": [
+        {
+          "defs": [
+            "体が大きく、立派な男性。"
+          ],
+          "notes": [],
+          "example_ja": "昔の大丈夫は強い男だった。",
+          "example_paraphrases": [
+            "昔の立派な男性は体が強かった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2858914,
+      "term": "辛",
+      "senses": [
+        {
+          "defs": [
+            "料理の刺激の強さを数える言葉。"
+          ],
+          "notes": [],
+          "example_ja": "このカレーは3辛だ。",
+          "example_paraphrases": [
+            "このカレーは辛さが3段階だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1444150,
+      "term": "吐く",
+      "senses": [
+        {
+          "defs": [
+            "息を口から外へ出す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "深く息を吸って、そして出してください。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "うそや悪い言葉を口にする。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "そんな悪い言葉を言ったことを後悔するだろう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "食べた物を口から出す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "3回、胃の中の物を出した。"
+          ],
+          "info": [],
+          "xrefs": [
+            "胃の中の物を口から出す。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223615,
+      "term": "貴方",
+      "senses": [
+        {
+          "defs": [
+            "話し手が、目の前にいる相手を指す言葉。"
+          ],
+          "notes": [
+            "以前は丁寧な言い方だったが、今は失礼や距離を置く感じになることが多い。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "毎晩よく眠れば、気分がずっとよくなるだろう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "妻が夫を呼ぶときの親しみのある言い方。"
+          ],
+          "notes": [
+            "妻が夫に呼びかけるときに使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ねえ、みんな行かないで。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1244720,
+      "term": "駆ける",
+      "senses": [
+        {
+          "defs": [
+            "足を速く動かして進む。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "足音を立てて、入口へ走って行く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "馬に乗って速く走る。"
+          ],
+          "notes": [],
+          "example_ja": "馬が野原を駆ける。",
+          "example_paraphrases": [
+            "馬が野原を速く走る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "敵に向かって勢いよく進む。"
+          ],
+          "notes": [],
+          "example_ja": "兵士が敵陣へ駆ける。",
+          "example_paraphrases": [
+            "兵士が敵の陣地へ進む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1402240,
+      "term": "藻",
+      "senses": [
+        {
+          "defs": [
+            "水の中で育つ、細長い草のような植物。"
+          ],
+          "notes": [],
+          "example_ja": "池に藻が浮かぶ。",
+          "example_paraphrases": [
+            "池に水草が浮かぶ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1442500,
+      "term": "殿",
+      "senses": [
+        {
+          "defs": [
+            "手紙などで、相手の名前に付ける敬称。"
+          ],
+          "notes": [
+            "公文書や会社の手紙、目下の人への手紙で使う。"
+          ],
+          "example_ja": "社長殿に手紙を出す。",
+          "example_paraphrases": [
+            "社長の名前の後に付けて手紙を出す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1195250,
+      "term": "荷",
+      "senses": [
+        {
+          "defs": [
+            "人や車で運ぶ物。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "船は港で積んでいた物を下ろした。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "負担になる仕事や責任。"
+          ],
+          "notes": [],
+          "example_ja": "責任という荷を背負う。",
+          "example_paraphrases": [
+            "責任の重さを感じて引き受ける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2423290,
+      "term": "荷",
+      "senses": [
+        {
+          "defs": [
+            "肩に載せて運ぶ量を数える言葉。"
+          ],
+          "notes": [],
+          "example_ja": "米を2荷、店まで運ぶ。",
+          "example_paraphrases": [
+            "米を2つの荷にして店まで運ぶ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1007310,
+      "term": "だから",
+      "senses": [
+        {
+          "defs": [
+            "前の文の理由を受けて、後の文に結果を導く言葉。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "一日中テニスをしていたのが理由だ。"
+          ],
+          "info": [],
+          "xrefs": [
+            "前の内容が理由で、後の内容が結果になることを示す。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "前に言ったことと同じだと、相手に念を押すときに言う言葉。"
+          ],
+          "notes": [
+            "文の始めに置いて使う。"
+          ],
+          "example_ja": "だから言ったでしょう。",
+          "example_paraphrases": [
+            "前にも言ったとおりでしょう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1412640,
+      "term": "台所",
+      "senses": [
+        {
+          "defs": [
+            "料理を作ったり、食器を洗ったりする所。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "メアリーは階段を下りて料理をする部屋へ行った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "家の収入と支出の状態。"
+          ],
+          "notes": [],
+          "example_ja": "家の台所事情は苦しい。",
+          "example_paraphrases": [
+            "家の暮らし向きは苦しい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2425530,
+      "term": "輪姦す",
+      "senses": [
+        {
+          "defs": [
+            "複数の人が集団で、一人に性的な暴力を行う。"
+          ],
+          "notes": [
+            "「回す」をもとにした俗語。"
+          ],
+          "example_ja": "輪姦す行為は犯罪だ。",
+          "example_paraphrases": [
+            "集団で性的な暴力をすることは犯罪だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1219680,
+      "term": "寄る",
+      "senses": [
+        {
+          "defs": [
+            "人や物の近くへ移動する。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "少し近くに来ませんか。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "一つの所に集まる。"
+          ],
+          "notes": [],
+          "example_ja": "公園に人が寄る。",
+          "example_paraphrases": [
+            "公園に人が集まる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "別の場所へ行く途中で、少しの間そこにいる。"
+          ],
+          "notes": [],
+          "example_ja": "帰りに店へ寄る。",
+          "example_paraphrases": [
+            "帰る途中で店に立ち寄る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "年を取る。また、数が多くなる。"
+          ],
+          "notes": [],
+          "example_ja": "祖父は年が寄った。",
+          "example_paraphrases": [
+            "祖父は年を取った。"
+          ],
+          "info": [],
+          "xrefs": [
+            "年を取る。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "しわができる。"
+          ],
+          "notes": [
+            "「しわが寄る」の形で使う。"
+          ],
+          "example_ja": "顔にしわが寄る。",
+          "example_paraphrases": [
+            "顔にしわができる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物にもたれて体を支える。"
+          ],
+          "notes": [
+            "「倚る」「凭る」とも書く。"
+          ],
+          "example_ja": "柱に寄って休む。",
+          "example_paraphrases": [
+            "柱にもたれて休む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相手の帯を持って押す。"
+          ],
+          "notes": [],
+          "example_ja": "相手の帯を持って寄る。",
+          "example_paraphrases": [
+            "相手の帯をつかんで前へ押す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "値段を決めて、売買の話をまとめる。"
+          ],
+          "notes": [],
+          "example_ja": "店主と値段で寄る。",
+          "example_paraphrases": [
+            "店主と値段を決めて取引する。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相手の意見や態度に影響される。"
+          ],
+          "notes": [],
+          "example_ja": "人の意見に寄る。",
+          "example_paraphrases": [
+            "人の意見に流される。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2207740,
+      "term": "掛絡",
+      "senses": [
+        {
+          "defs": [
+            "禅宗の僧が着る、短い上着。"
+          ],
+          "notes": [],
+          "example_ja": "僧が掛絡を着る。",
+          "example_paraphrases": [
+            "僧が短い上着を着る。"
+          ],
+          "info": [],
+          "xrefs": [
+            "僧が着る法衣。",
+            "禅宗の僧が着る短い上着。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "その上着に付ける、主に象牙で作る輪。"
+          ],
+          "notes": [],
+          "example_ja": "掛絡に輪を付ける。",
+          "example_paraphrases": [
+            "上着に輪を付ける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "その輪に付ける小さな飾り。"
+          ],
+          "notes": [],
+          "example_ja": "掛絡に飾りを付ける。",
+          "example_paraphrases": [
+            "上着に小さな飾りを付ける。"
+          ],
+          "info": [],
+          "xrefs": [
+            "帯に付ける小さな飾り。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2855871,
+      "term": "加羅",
+      "senses": [
+        {
+          "defs": [
+            "古代の朝鮮半島南部にあった小国の集まり。"
+          ],
+          "notes": [],
+          "example_ja": "加羅は古代の国だ。",
+          "example_paraphrases": [
+            "加羅は昔、朝鮮半島にあった国だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1546300,
+      "term": "用事",
+      "senses": [
+        {
+          "defs": [
+            "しなければならない用向きや仕事のこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私は町でしなければならないことがある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1387870,
+      "term": "先週",
+      "senses": [
+        {
+          "defs": [
+            "今週の一つ前の週。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この本は前の週にいちばん売れた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1601340,
+      "term": "晩御飯",
+      "senses": [
+        {
+          "defs": [
+            "夜に食べる食事。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "母は夜の食事の準備で忙しい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2821440,
+      "term": "一",
+      "senses": [
+        {
+          "defs": [
+            "多くの中で最も優れていること。"
+          ],
+          "notes": [],
+          "example_ja": "彼は一の成績だ。",
+          "example_paraphrases": [
+            "彼は最もよい成績だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1002610,
+      "term": "お腹",
+      "senses": [
+        {
+          "defs": [
+            "体の前側、胸の下にある部分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "いいえ、十分です。もう満腹だからです。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1296970,
+      "term": "財布",
+      "senses": [
+        {
+          "defs": [
+            "お金やカードを入れて持ち歩く物。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あなたの財布は私のとよく似ている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1579840,
+      "term": "十",
+      "senses": [
+        {
+          "defs": [
+            "9の次に来る数。10。"
+          ],
+          "notes": [
+            "「拾」は法律の文書で使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その集まりは10時に終わった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "年齢が10歳であること。"
+          ],
+          "notes": [],
+          "example_ja": "息子は十になった。",
+          "example_paraphrases": [
+            "息子は10歳になった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "和歌を集めた古い書物。"
+          ],
+          "notes": [],
+          "example_ja": "古い十の書物を読む。",
+          "example_paraphrases": [
+            "昔の歌を集めた本を読む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1490430,
+      "term": "秒",
+      "senses": [
+        {
+          "defs": [
+            "時間の単位で、1分を60に分けた1つ分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私の時計は1日で5秒進む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "角度の単位で、1度を3600に分けた1つ分。"
+          ],
+          "notes": [],
+          "example_ja": "星の位置を秒で測る。",
+          "example_paraphrases": [
+            "星の位置を細かな角度の単位で測る。"
+          ],
+          "info": [],
+          "xrefs": [
+            "角度を表す小さな単位。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1524700,
+      "term": "毎朝",
+      "senses": [
+        {
+          "defs": [
+            "どの日も、朝の時間を指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私は毎日、朝6時に起きる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1289220,
+      "term": "今週",
+      "senses": [
+        {
+          "defs": [
+            "今日を含む、この一週間。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この一週間、どこにいましたか。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1178940,
+      "term": "汚い",
+      "senses": [
+        {
+          "defs": [
+            "ほこりや汚れが付いていて、清潔でない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ジャックは私に不快ないたずらをした。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物が整理されず、乱れている様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "彼の字はとても汚い。",
+          "example_paraphrases": [
+            "彼の字はとても乱れている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "言葉づかいが下品で、聞いていて不快な様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "汚い言葉を言う。",
+          "example_paraphrases": [
+            "下品な言葉を言う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人の弱みにつけ込むような、ずるい様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "それは汚いやり方だ。",
+          "example_paraphrases": [
+            "それはずるいやり方だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "お金や物を出し惜しみする様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "お金に汚い人だ。",
+          "example_paraphrases": [
+            "お金を出し惜しみする人だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1578150,
+      "term": "九",
+      "senses": [
+        {
+          "defs": [
+            "8の次に来る数。9。"
+          ],
+          "notes": [
+            "「玖」は法律の文書で使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は9時だと言った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1008190,
+      "term": "詰らない",
+      "senses": [
+        {
+          "defs": [
+            "興味が持てず、面白くない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あの新しい映画は面白くなかった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "小さなことで、大した価値がない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あの男は小さなことでよく人に言いがかりをつける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ばかげていて、道理に合わない様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "つまらないことを言うな。",
+          "example_paraphrases": [
+            "ばかげたことを言うな。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "しても意味がなく、期待外れな様子だ。"
+          ],
+          "notes": [],
+          "example_ja": "つまらない一日だった。",
+          "example_paraphrases": [
+            "期待外れの一日だった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1185190,
+      "term": "下手",
+      "senses": [
+        {
+          "defs": [
+            "人より低い、へりくだった立場。"
+          ],
+          "notes": [],
+          "example_ja": "いつも下手に置かれる。",
+          "example_paraphrases": [
+            "いつも低い立場に置かれる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相手の帯を下から持つ組み方。"
+          ],
+          "notes": [],
+          "example_ja": "相手の帯を下手で持つ。",
+          "example_paraphrases": [
+            "相手の帯を下から持つ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1548010,
+      "term": "来週",
+      "senses": [
+        {
+          "defs": [
+            "今週の次の週。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "次の週にヨーロッパへ行く予定だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1586330,
+      "term": "朝ごはん",
+      "senses": [
+        {
+          "defs": [
+            "朝に食べる食事。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "朝の食事は何がいいですか。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1463480,
+      "term": "賑やか",
+      "senses": [
+        {
+          "defs": [
+            "人や物が多く、活気がある様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私の家は人通りの多い通りに面している。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "音や声が大きく、明るく楽しい様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "幕が上がると、声の大きい楽しいパーティーの場面になった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1000320,
+      "term": "あそこ",
+      "senses": [
+        {
+          "defs": [
+            "話し手からも聞き手からも遠い場所。"
+          ],
+          "notes": [
+            "話し手と聞き手の両方から遠い場所を指す。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "遠い所から人の姿が見えた。"
+          ],
+          "info": [],
+          "xrefs": [
+            "場所を尋ねる言葉。",
+            "話し手の近くの場所。",
+            "聞き手の近くの場所。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "性器を遠回しに言う言葉。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "先生、体の隠れた部分がかゆいのです。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "話し手にも聞き手にも遠く感じられる程度。"
+          ],
+          "notes": [
+            "気持ちの上で、話し手と聞き手の両方から遠いことを指す。"
+          ],
+          "example_ja": "あそこまで言う必要はない。",
+          "example_paraphrases": [
+            "その程度まで言う必要はない。"
+          ],
+          "info": [],
+          "xrefs": [
+            "それと同じくらいの程度。"
+          ],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

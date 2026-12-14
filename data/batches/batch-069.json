@@ -1,0 +1,2159 @@
+{
+  "batch": "batch-069",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1252560,
+      "term": "軽い",
+      "reading": "かるい",
+      "variants": [
+        "軽い（かろい）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "light (i.e. not heavy)",
+            "feeling light (i.e. offering little resistance, moving easily)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "えりのスーツケースは重たそうだが、実際はとても軽い。",
+              "en": "Although Eri's suitcase looks heavy, it's actually very light."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "① heavy; weighty",
+              "query": "重い",
+              "text": "重い"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "light (i.e. of foot)",
+            "effortless",
+            "nimble",
+            "agile"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "終わったあとも足が軽い感じがしました。",
+              "en": "I felt very light on my feet afterwards."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "non-serious",
+            "minor",
+            "unimportant",
+            "trivial"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "しかし彼に大きなけがはなく、軽い打撲傷で済んだ。",
+              "en": "However he wasn't seriously hurt and got away with light bruising."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "slight",
+            "small",
+            "gentle",
+            "soft",
+            "easy",
+            "lighthearted (e.g. joke)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は軽く肩を触れられるのを感じた。",
+              "en": "I felt a light touch on my shoulder."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "easy",
+            "simple"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "indiscriminate"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は気が短いし、口も軽い男だ。",
+              "en": "I'm short-tempered, and a loose-tongued man."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "having a loose tongue; being talkative; speaking without thinking; being unable to keep a secret",
+              "query": "口が軽い",
+              "text": "口が軽い"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "light (shape or stones)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [
+            "stones that are not solid but can be used to sacrifice to gain something elsewhere"
+          ],
+          "xrefs": [
+            {
+              "gloss": "⑦ heavy (shape or stones)",
+              "query": "重い",
+              "text": "重い"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i",
+            "comp"
+          ],
+          "defs": [
+            "fast",
+            "responsive (of a computer, software, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1533580,
+      "term": "面白い",
+      "reading": "おもしろい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "interesting",
+            "fascinating",
+            "intriguing",
+            "enthralling"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "新聞には何も面白いことは載っていない。",
+              "en": "There is nothing interesting in the newspaper."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "amusing",
+            "funny",
+            "comical"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "これは私が読んだ中で一番面白い本です。",
+              "en": "This is the funniest book in my reading."
+            },
+            {
+              "ja": "彼女は子供たちに面白い話をしてあげた。",
+              "en": "She told her children an amusing story."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "enjoyable",
+            "fun",
+            "entertaining",
+            "pleasant",
+            "agreeable"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この本は面白い読み物です。",
+              "en": "This book makes pleasant reading."
+            },
+            {
+              "ja": "野鳥を観察するのはとても面白い。",
+              "en": "Watching wild birds is great fun."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "good",
+            "satisfactory",
+            "favourable",
+            "desirable",
+            "encouraging"
+          ],
+          "notes": [
+            "usu. in the negative"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1009330,
+      "term": "どんな",
+      "reading": "どんな",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-pn"
+          ],
+          "defs": [
+            "what kind of",
+            "what sort of",
+            "what"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "どんな所がお好きですか。",
+              "en": "What kind of places do you like?"
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "this sort of; this kind of; like this; such",
+              "query": "こんな",
+              "text": "こんな"
+            },
+            {
+              "gloss": "① such; that sort of; that kind of; like that",
+              "query": "そんな",
+              "text": "そんな"
+            },
+            {
+              "gloss": "that sort of; that kind of; like that; such; so",
+              "query": "あんな",
+              "text": "あんな"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-pn"
+          ],
+          "defs": [
+            "no matter what (kind of)",
+            "whatever",
+            "any",
+            "all"
+          ],
+          "notes": [
+            "as どんな...でも, どんな...も, etc."
+          ],
+          "examples": [
+            {
+              "ja": "私はどんな戦争にも反対だ。",
+              "en": "I'm opposed to any type of war."
+            },
+            {
+              "ja": "どんな事が起こっても私は心を変えません。",
+              "en": "Come what may, I won't change my mind."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1218760,
+      "term": "喜ぶ",
+      "reading": "よろこぶ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5b",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "to be delighted",
+            "to be glad",
+            "to be pleased",
+            "to rejoice"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は母親の到着を喜んだ。",
+              "en": "He rejoiced at his mother's arrival."
+            },
+            {
+              "ja": "彼らは良い知らせを聞いて喜んだ。",
+              "en": "They were delighted at the good news."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5b",
+            "vt"
+          ],
+          "defs": [
+            "to congratulate"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5b",
+            "vt"
+          ],
+          "defs": [
+            "to welcome (a proposal, advice, etc.)",
+            "to take kindly to"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5b",
+            "vi"
+          ],
+          "defs": [
+            "to do with pleasure",
+            "to do gladly",
+            "to be happy (to do)"
+          ],
+          "notes": [
+            "as よろこんで..."
+          ],
+          "examples": [
+            {
+              "ja": "喜んで質問に答えましょう。",
+              "en": "I'll be happy to answer your question."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "with pleasure; gladly; willingly; certainly",
+              "query": "喜んで",
+              "text": "喜んで"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1207240,
+      "term": "楽しい",
+      "reading": "たのしい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "enjoyable",
+            "fun",
+            "pleasant",
+            "happy",
+            "delightful"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたと一緒にいて楽しかった。",
+              "en": "I really enjoyed your company."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1579260,
+      "term": "昨日",
+      "reading": "さくじつ",
+      "variants": [
+        "昨日（きのう）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adv"
+          ],
+          "defs": [
+            "yesterday"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "昨日彼がぶらっと立ち寄った。",
+              "en": "He dropped in on me yesterday."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1589500,
+      "term": "降りる",
+      "reading": "おりる",
+      "variants": [
+        "下りる（おりる）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to descend (e.g. a mountain)",
+            "to go down",
+            "to come down"
+          ],
+          "notes": [
+            "esp. 下りる"
+          ],
+          "examples": [
+            {
+              "ja": "あのプロのスキーヤーは離れ業をしながら山をおりるのが好きだった。",
+              "en": "The professional skier liked to \"hot-dog\" down the mountain."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to alight (e.g. from bus)",
+            "to get off",
+            "to disembark",
+            "to dismount"
+          ],
+          "notes": [
+            "esp. 降りる"
+          ],
+          "examples": [
+            {
+              "ja": "ここで降りましょう。",
+              "en": "Let's get off here."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to step down",
+            "to retire",
+            "to give up",
+            "to quit",
+            "to fold"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to be granted",
+            "to be issued",
+            "to be given"
+          ],
+          "notes": [
+            "esp. 下りる"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to form (of frost, dew, mist, etc.)"
+          ],
+          "notes": [
+            "esp. 降りる"
+          ],
+          "examples": [
+            {
+              "ja": "今朝は露が降りた。",
+              "en": "The dew fell this morning."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to be passed (from the body; e.g. of a roundworm)"
+          ],
+          "notes": [
+            "esp. 下りる"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① vaginal discharge",
+              "query": "下り物",
+              "text": "下り物"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2651980,
+      "term": "香",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "smell (esp. a good smell)",
+            "fragrance",
+            "scent",
+            "aroma",
+            "perfume"
+          ],
+          "notes": [
+            "esp. 〜の香"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "fragrance of flowers",
+              "query": "花の香",
+              "text": "花の香"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1184450,
+      "term": "下る",
+      "reading": "くだる",
+      "variants": [
+        "降る（くだる）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to descend",
+            "to go down",
+            "to come down"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "山を下ったところに学校がある。",
+              "en": "There is a school down the mountain."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be handed down (of an order, judgment, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は懲役十年で、女房には三年の刑が下った。",
+              "en": "He was given ten years and his wife three."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to pass (of time)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to surrender",
+            "to capitulate"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be less than",
+            "to be inferior to"
+          ],
+          "notes": [
+            "often in neg. form"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to have the runs",
+            "to have diarrhea"
+          ],
+          "notes": [
+            "also written as 瀉る"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to have loose bowels",
+              "query": "腹が下る",
+              "text": "腹が下る"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to pass (in stool)",
+            "to be discharged from the body"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to depreciate oneself",
+            "to be humble"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1049180,
+      "term": "コーヒー",
+      "reading": "コーヒー",
+      "variants": [
+        "珈琲（コーヒー）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "coffee"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は熱いコーヒーをゆっくりすすった。",
+              "en": "He sipped the hot coffee slowly."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1246700,
+      "term": "靴",
+      "reading": "くつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "shoe",
+            "shoes",
+            "boots",
+            "footwear",
+            "footgear"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "くつは革でつくられている。",
+              "en": "The shoes are made of leather."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1360930,
+      "term": "心配",
+      "reading": "しんぱい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "adj-na"
+          ],
+          "defs": [
+            "worry",
+            "concern",
+            "anxiety",
+            "uneasiness",
+            "fear"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その男の子は心配して病気になった。",
+              "en": "The boy got sick from anxiety."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "dated"
+          ],
+          "defs": [
+            "care",
+            "help",
+            "aid",
+            "assistance"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "心配してくれる人がいて幸せだ。",
+              "en": "I'm so lucky to have someone who cares."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1477950,
+      "term": "髪",
+      "reading": "かみ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "hair (on the head)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その洋服は彼女の赤い髪に合う。",
+              "en": "That dress matches her red hair."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2843553,
+      "term": "髪",
+      "reading": "はつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(a) hair"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "immediately; instantly; with nary a pause; without a moment's delay",
+              "query": "間髪を入れず",
+              "text": "間髪を入れず"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2873068,
+      "term": "鹿",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "deer"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1184170,
+      "term": "下げる",
+      "reading": "さげる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to hang",
+            "to suspend",
+            "to wear (e.g. decoration)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ラジオの音を下げてくれませんか。",
+              "en": "Could you turn down the radio?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to lower",
+            "to reduce",
+            "to bring down"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to demote",
+            "to move back",
+            "to pull back"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to clear (plates)",
+            "to remove (food, etc. from table or altar)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to keep on playing after one has formed a scoring combination with captured cards"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "scoring combination made with captured cards; meld",
+              "query": "出来役",
+              "text": "出来役"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1508550,
+      "term": "閉じる",
+      "reading": "とじる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "to close (e.g. book, eyes, meeting, etc.)",
+            "to shut"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1500940,
+      "term": "服",
+      "reading": "ふく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "clothes (esp. Western clothes)",
+            "clothing",
+            "dress",
+            "costume",
+            "suit",
+            "outfit"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は濡れた服を火にあぶってかわかした。",
+              "en": "He dried his wet clothes by the fire."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "ctr"
+          ],
+          "defs": [
+            "counter for doses of medicine, gulps of tea, puffs of a cigarette, etc."
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2245830,
+      "term": "服",
+      "reading": "ぶく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "mourning clothes"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "mourning",
+            "period of mourning"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1304400,
+      "term": "斬る",
+      "reading": "きる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to kill (a human) using a blade (sword, machete, knife, etc.)",
+            "to slice (off)",
+            "to lop (off)",
+            "to cut (off)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1486720,
+      "term": "鼻",
+      "reading": "はな",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "nose"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "鼻が出ているよ。かみなさい。",
+              "en": "Your nose is running. Blow it."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1229840,
+      "term": "泣く",
+      "reading": "なく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to cry",
+            "to shed tears",
+            "to weep",
+            "to sob"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ビルは何時間も泣き続けた。",
+              "en": "Bill kept on crying for hours."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to suffer (from)",
+            "to be troubled (by)",
+            "to face hardship"
+          ],
+          "notes": [
+            "usu. as ...に泣く"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to accept (an unreasonable request, loss, etc.)",
+            "to do reluctantly",
+            "to make sacrifices"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to be not worth the name",
+            "to suffer (of a reputation)",
+            "to be spoiled",
+            "to be put to shame"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to lament",
+            "to bemoan",
+            "to bewail"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1414340,
+      "term": "大切",
+      "reading": "たいせつ",
+      "variants": [
+        "大切（たいせち）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "important",
+            "significant",
+            "serious",
+            "crucial"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "柔道では力より技のほうが大切である。",
+              "en": "In judo, technique is more important than strength."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "precious",
+            "valuable",
+            "dear",
+            "cherished",
+            "beloved"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "大切なものはここに置かないで下さい。",
+              "en": "Please don't leave valuable things here."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "careful"
+          ],
+          "notes": [
+            "usu. adverbially as ～に"
+          ],
+          "examples": [
+            {
+              "ja": "私は古い本を大切に保存している。",
+              "en": "I keep old books with care."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "carefully; with (great) care; with caution",
+              "query": "大切に",
+              "text": "大切に"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1643470,
+      "term": "大切",
+      "reading": "おおぎり",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-no",
+            "n"
+          ],
+          "defs": [
+            "largely cut (e.g. of cabbage)",
+            "cut into large pieces"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1593190,
+      "term": "個々",
+      "reading": "ここ",
+      "variants": [
+        "個個（ここ）",
+        "箇々（ここ）",
+        "箇箇（ここ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "individual",
+            "one by one",
+            "separate",
+            "each"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "そのクラスの個々のメンバーは数学のあまり得意でない生徒によって足を引っ張られたくないと思っているのです。",
+              "en": "Those individual members of the class do not want to be held back by others not so good at math."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1451160,
+      "term": "動",
+      "reading": "どう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "motion"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私たちはスペリオル湖まで景色のよい自動車動をドライブした。",
+              "en": "We went for a scenic drive as far as Lake Superior."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "① stillness",
+              "query": "静",
+              "text": "静"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1351360,
+      "term": "笑う",
+      "reading": "わらう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5u",
+            "vi"
+          ],
+          "defs": [
+            "to laugh"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "クラスのもの皆が彼の冗談に笑った。",
+              "en": "The whole class laughed at his joke."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5u",
+            "vi"
+          ],
+          "defs": [
+            "to smile"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "しかし、彼はめったに笑いませんでした。",
+              "en": "But he did not often smile."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5u",
+            "vt"
+          ],
+          "defs": [
+            "to sneer",
+            "to ridicule"
+          ],
+          "notes": [
+            "esp. 嗤う"
+          ],
+          "examples": [
+            {
+              "ja": "ベェーだっ！乙女のことを嗤った罰よ！",
+              "en": "Pfft! That's what you get for laughing at a girl!"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5u",
+            "vi"
+          ],
+          "defs": [
+            "to be dumbfounded",
+            "to be flabbergasted"
+          ],
+          "notes": [
+            "as 笑ってしまう or 笑っちゃう"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1438690,
+      "term": "天気",
+      "reading": "てんき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "weather"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は天気のよい日を利用して壁を塗った。",
+              "en": "He took advantage of the fine weather to paint the wall."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "fair weather",
+            "fine weather"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "今日が天気ならいいのに。",
+              "en": "I wish it were fine today."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1153670,
+      "term": "安い",
+      "reading": "やすい",
+      "variants": [
+        "廉い（やすい）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "cheap",
+            "inexpensive"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "これはバーゲン商品なので定価よりやすくなっているんじゃないですか。",
+              "en": "Aren't you selling this at a discount price?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "calm",
+            "peaceful",
+            "quiet"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1006980,
+      "term": "それから",
+      "reading": "それから",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "exp"
+          ],
+          "defs": [
+            "and then",
+            "after that"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "それから長い沈黙が続いた。",
+              "en": "There followed a long silence."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1419370,
+      "term": "弾く",
+      "reading": "ひく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to play (a stringed or keyboard instrument)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "誰かがピアノを弾いている。",
+              "en": "Somebody is playing the piano."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "⑦ to play (a stringed or keyboard instrument)",
+              "query": "引く",
+              "text": "引く"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1084810,
+      "term": "トイレ",
+      "reading": "トイレ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "toilet",
+            "restroom",
+            "bathroom",
+            "lavatory"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "トイレの水が止まりません。",
+              "en": "The toilet won't stop running."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "toilet",
+              "query": "トイレット",
+              "text": "トイレット"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "going to the toilet",
+            "relieving oneself"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1537370,
+      "term": "野菜",
+      "reading": "やさい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "vegetable"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その店は野菜を売っている。",
+              "en": "The store deals in vegetables."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "marijuana",
+            "cannabis"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1295350,
+      "term": "斎",
+      "reading": "とき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "meals exchanged by parishioners and priests"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1597045,
+      "term": "建つ",
+      "reading": "たつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5t",
+            "vi"
+          ],
+          "defs": [
+            "to be erected",
+            "to be built"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その２軒の家は背中向かいにたっている。",
+              "en": "The two houses stand back to back."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1210360,
+      "term": "寒い",
+      "reading": "さむい",
+      "variants": [
+        "寒い（さぶい）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "cold (e.g. weather)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "寒いからコートを着るべきだ。",
+              "en": "It's cold so you should wear a coat."
+            },
+            {
+              "ja": "この寒さにはもう耐えられない。",
+              "en": "I can no longer stand the cold."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "① hot; warm; sultry; heated",
+              "query": "暑い",
+              "text": "暑い"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "uninteresting (esp. joke)",
+            "lame",
+            "dull",
+            "weak",
+            "corny"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1260720,
+      "term": "元気",
+      "reading": "げんき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-na",
+            "n"
+          ],
+          "defs": [
+            "lively",
+            "full of spirit",
+            "energetic",
+            "vigorous",
+            "vital",
+            "spirited"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "こんにちは、ロジャー。とっても元気よ。",
+              "en": "Hi, Roger. I'm pretty good!"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na",
+            "n"
+          ],
+          "defs": [
+            "healthy",
+            "well",
+            "fit",
+            "in good health"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2174450,
+      "term": "己",
+      "reading": "な",
+      "variants": [
+        "汝（な）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "pn",
+            "arch"
+          ],
+          "defs": [
+            "I"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pn",
+            "arch"
+          ],
+          "defs": [
+            "you"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1381820,
+      "term": "静か",
+      "reading": "しずか",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "quiet",
+            "silent"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "キャプテンは静かにするように命じた。",
+              "en": "The captain commanded silence."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "slow",
+            "unhurried"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "calm",
+            "peaceful"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1251100,
+      "term": "経つ",
+      "reading": "たつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5t",
+            "vi"
+          ],
+          "defs": [
+            "to pass (of time)",
+            "to elapse"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "時がどんどんたってゆく。",
+              "en": "Time is going by very quickly."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1333070,
+      "term": "習う",
+      "reading": "ならう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5u",
+            "vt"
+          ],
+          "defs": [
+            "to take lessons in",
+            "to be taught",
+            "to learn (from a teacher)",
+            "to study (under a teacher)",
+            "to get training in"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "車の運転を習っています。",
+              "en": "I've been learning to drive."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

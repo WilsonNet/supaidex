@@ -1,0 +1,1255 @@
+{
+ "batch": "batch-014",
+ "entries": [
+  {
+   "sequence": 1472100,
+   "term": "廃止",
+   "senses": [
+    {
+     "defs": [
+      "使われている制度や決まりを、やめてなくすこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "アメリカは、奴隷を認める制度をやめた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1600260,
+   "term": "残す",
+   "senses": [
+    {
+     "defs": [
+      "物をその場に置いて、自分は離れる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "袋を一つ運び、もう一つは置いてきた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "仕事の一部を、まだしないでおく。",
+      "終わらせずに、あとに回す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "論文は結論の部分だけ、まだ書いていない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "あとで使うために、一部を取っておく。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは彼のためにケーキを取っておいた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "死んだ人が、財産などを後の人に与える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これは亡くなった父が私にくれた物の一つだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手に押し出されないで、土俵の中にいる。"
+     ],
+     "notes": [],
+     "example_ja": "力士は最後まで土俵に残った。",
+     "example_paraphrases": [
+      "力士は押し出されずに土俵にいた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1361510,
+   "term": "新た",
+   "senses": [
+    {
+     "defs": [
+      "それまでなかった、初めての状態だ。",
+      "これまでと違う、改まった状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は写真を見て、昔の記憶を呼び起こそうとした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1229350,
+   "term": "求める",
+   "senses": [
+    {
+     "defs": [
+      "心からほしいと思い、強く望む。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは平和を強く望んでいる。",
+      "助けられた難民は自由を望んでいた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手に、物や助けを出してほしいと頼む。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は私に助けてほしいと頼んできた。",
+      "いつでも彼の助けを頼むことができる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ほしい物や、必要な答えを探し回る。",
+      "目的のために、あちこちを回る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は仕事を探すために東京へ来た。",
+      "彼はもっとよい暮らしを目指してブラジルへ移った。",
+      "次の式の答えを計算して出せ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "代金を払って、品物を手に入れる。"
+     ],
+     "notes": [],
+     "example_ja": "店で果物を求めた。",
+     "example_paraphrases": [
+      "店で果物を買った。"
+     ],
+     "info": [],
+     "xrefs": [
+      "品物を金で手に入れること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1044310,
+   "term": "クラブ",
+   "senses": [
+    {
+     "defs": [
+      "酒を飲んだり音楽を聞いたりして、夜に楽しむ店。"
+     ],
+     "notes": [],
+     "example_ja": "駅の近くのクラブで飲んだ。",
+     "example_paraphrases": [
+      "駅の近くの夜の店で酒を飲んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ競技をする人が集まった団体。"
+     ],
+     "notes": [],
+     "example_ja": "学校のクラブに入った。",
+     "example_paraphrases": [
+      "学校のスポーツの集まりに入った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ゴルフでボールを打つための道具。"
+     ],
+     "notes": [],
+     "example_ja": "新しいクラブを買った。",
+     "example_paraphrases": [
+      "ゴルフの道具を新しく買った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "トランプの4組の一つ。黒い三つ葉の形の印。"
+     ],
+     "notes": [],
+     "example_ja": "クラブのカードを出した。",
+     "example_paraphrases": [
+      "トランプの黒い印の札を出した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1652350,
+   "term": "京都",
+   "senses": [
+    {
+     "defs": [
+      "近畿地方にある都市。昔、都が置かれた土地。",
+      "その都市を中心とする府の名前。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これまでに何度、その都市へ行ったか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1310800,
+   "term": "死去",
+   "senses": [
+    {
+     "defs": [
+      "人が命を終えること。",
+      "特に、よく知られている人が亡くなったときに使う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ノーベル賞を受けた湯川博士は、1981年に亡くなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1342630,
+   "term": "初期",
+   "senses": [
+    {
+     "defs": [
+      "物事が始まって間もない、早い時期。",
+      "始まりの段階。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "幼い子どもの教育は、たいてい家庭で始まる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1192700,
+   "term": "科学",
+   "senses": [
+    {
+     "defs": [
+      "観察や実験で、物事の仕組みを明らかにする学問。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "学問は、よく見て確かめることを土台にしている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事を、観察や実験の方法で筋道立てて考える。"
+     ],
+     "notes": [],
+     "example_ja": "科学する心が大切だ。",
+     "example_paraphrases": [
+      "物事を筋道立てて考える心が大切だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1361490,
+   "term": "新しい",
+   "senses": [
+    {
+     "defs": [
+      "作られてから、まだ時間がたっていない状態だ。",
+      "それまでなかった、初めてのものごとだ。",
+      "今の時代に合った、進んだ状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "買ったばかりの車は、よく走っていますか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1559610,
+   "term": "連続",
+   "senses": [
+    {
+     "defs": [
+      "同じことが、間を置かずに続くこと。",
+      "続けて起こる、一まとまりの物事。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ある賢い人が、人生はがっかりすることの繰り返しだと言った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "数学で、数の値が途中で飛ばずにつながっていること。"
+     ],
+     "notes": [],
+     "example_ja": "グラフの線は連続している。",
+     "example_paraphrases": [
+      "グラフの線は、途中で切れずにつながっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1310100,
+   "term": "支援",
+   "senses": [
+    {
+     "defs": [
+      "力を貸して、物事がうまく進むように助けること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは助けを求めて呼びかけた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1175140,
+   "term": "駅",
+   "senses": [
+    {
+     "defs": [
+      "電車や汽車が止まり、人が乗り降りする所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "グランド・セントラル駅まで行ってください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の街道にあり、馬を休ませたり旅人が泊まったりした所。"
+     ],
+     "notes": [],
+     "example_ja": "昔の駅には馬がいた。",
+     "example_paraphrases": [
+      "昔の街道の休み所には馬がいた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "電車が止まる所の数を数える言葉。「2駅」のように使う。"
+     ],
+     "notes": [],
+     "example_ja": "家まで電車で2駅だ。",
+     "example_paraphrases": [
+      "家まで、電車の止まる所を二つ過ぎた所にある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1293850,
+   "term": "最高",
+   "senses": [
+    {
+     "defs": [
+      "ほかと比べて、いちばんすぐれている様子だ。",
+      "とてもすばらしいと感じる様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は今生きている芸術家の中で、いちばんすぐれている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "いちばん悪いこと。"
+     ]
+    },
+    {
+     "defs": [
+      "数や程度が、いちばん高いこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "株の値段の目安が、これまででいちばん高くなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "いちばん低いこと。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1340030,
+   "term": "出版",
+   "senses": [
+    {
+     "defs": [
+      "本や雑誌を作って、世に出すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "とうとうその本を世に出した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1410120,
+   "term": "対象",
+   "senses": [
+    {
+     "defs": [
+      "考えや行動が向けられる相手や物。",
+      "ある目的のために選ばれたもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この歴史の本は、高校生に向けて書かれている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1389880,
+   "term": "専門",
+   "senses": [
+    {
+     "defs": [
+      "ある人が特に深く学び、得意としている分野。"
+     ],
+     "notes": [],
+     "example_ja": "私の専門は数学だ。",
+     "example_paraphrases": [
+      "私が特に深く学んでいる分野は数学だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "一つのことだけに集中して行うこと。"
+     ],
+     "notes": [],
+     "example_ja": "彼は英語を専門に教えている。",
+     "example_paraphrases": [
+      "彼は英語だけを教えている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1137570,
+   "term": "ヨーロッパ",
+   "senses": [
+    {
+     "defs": [
+      "アジアの西にある、多くの国からなる地域。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ヨーロッパにいた間に、私はパリへ行った。"
+     ],
+     "info": [],
+     "xrefs": [
+      "同じ地域を指す、改まった言い方。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1198360,
+   "term": "会議",
+   "senses": [
+    {
+     "defs": [
+      "人が集まって話し合い、物事を決めること。",
+      "そのための集まり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "話し合いの場に、彼は来ましたか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1535880,
+   "term": "戻る",
+   "senses": [
+    {
+     "defs": [
+      "行き先の途中で、来た方へ引き返す。"
+     ],
+     "notes": [],
+     "example_ja": "途中で家に戻った。",
+     "example_paraphrases": [
+      "出かけたが、途中で家へ引き返した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "もといた場所や、前の状態に帰る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "してしまったことは、前の状態にはできない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "なくした物や、失った状態が再び手に入る。"
+     ],
+     "notes": [],
+     "example_ja": "なくした鍵が戻ってきた。",
+     "example_paraphrases": [
+      "なくした鍵が再び手に入った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "押された物が、元の位置へはね返る。"
+     ],
+     "notes": [],
+     "example_ja": "押されたばねがすぐ戻る。",
+     "example_paraphrases": [
+      "押されたばねが、元の形にはね返る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1543240,
+   "term": "予定",
+   "senses": [
+    {
+     "defs": [
+      "前もって決めておいた、これからの計画。",
+      "そうなる見込み。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "飛行機に乗るのは、6時40分からになる見込みです。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1364440,
+   "term": "神",
+   "senses": [
+    {
+     "defs": [
+      "人を超えた力を持ち、人々が敬う存在。",
+      "宗教で、世界や自然を支配するとされるもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "人は、それほど何でもできるわけではない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ほかの物より、はるかにすぐれている様子。若い人の言い方。"
+     ],
+     "notes": [],
+     "example_ja": "あの選手のプレーは神だ。",
+     "example_paraphrases": [
+      "あの選手の動きは、とてもすごい。"
+     ],
+     "info": [],
+     "xrefs": [
+      "会社や有名人が、期待を超えて親切に対応すること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の、天皇の呼び方。"
+     ],
+     "notes": [],
+     "example_ja": "昔は天皇を神と言った。",
+     "example_paraphrases": [
+      "昔の人は天皇を、人を超えた存在として呼んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の言い方で、雷のこと。"
+     ],
+     "notes": [],
+     "example_ja": "遠くで神が鳴った。",
+     "example_paraphrases": [
+      "遠くで雷の音がした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1171010,
+   "term": "右",
+   "senses": [
+    {
+     "defs": [
+      "人が正面を向いたとき、心臓から遠い側。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "2つ目の角で、右へ曲がりなさい。"
+     ],
+     "info": [],
+     "xrefs": [
+      "左の側。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "心臓から遠いほうの手。"
+     ],
+     "notes": [],
+     "example_ja": "右の手で持った。",
+     "example_paraphrases": [
+      "心臓から遠いほうの手で持った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "縦書きの文で、前の部分。",
+      "前に書いた内容を指す言い方。"
+     ],
+     "notes": [],
+     "example_ja": "縦書きでは右が前だ。",
+     "example_paraphrases": [
+      "縦に書く文では、こちら側が前の部分だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "政治で、保守的な考えの側。"
+     ],
+     "notes": [],
+     "example_ja": "彼は右の考えの人だ。",
+     "example_paraphrases": [
+      "彼は保守的な考えの人だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二つを比べて、すぐれているほう。"
+     ],
+     "notes": [],
+     "example_ja": "右の案を選んだ。",
+     "example_paraphrases": [
+      "二つの中で、よいほうの案を選んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1531190,
+   "term": "娘",
+   "senses": [
+    {
+     "defs": [
+      "親から見て、生まれた女の子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は自分の子どもの着がえを手伝った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "若くて、まだ結婚していない女性。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は、若い女性の濃い化粧は好きではない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1588730,
+   "term": "選ぶ",
+   "senses": [
+    {
+     "defs": [
+      "いくつかの中から、よいと思うものを取り出す。",
+      "決めて、それにする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "新鮮な魚を、どうやって見分けて取るのですか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1604890,
+   "term": "目",
+   "senses": [
+    {
+     "defs": [
+      "物を見るための器官。顔に二つあり、光を感じる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は、物を見る部分がきれいだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物を見る力。見えるかどうか。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ヘレン・ケラーは、見る・聞く・話すことができなかった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "物がよく見えること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人や物へ向ける視線。見る様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は、あこがれの気持ちを込めた視線で彼女を見た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "世間の関心。多くの人が向ける注意。"
+     ],
+     "notes": [],
+     "example_ja": "世間の目が気になる。",
+     "example_paraphrases": [
+      "世間の注目が気になる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "実際に体験して、つらい思いをすること。"
+     ],
+     "notes": [],
+     "example_ja": "昨日はひどい目にあった。",
+     "example_paraphrases": [
+      "昨日は、つらい体験をした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事を見る立場や考え方。"
+     ],
+     "notes": [],
+     "example_ja": "物事を広い目で見る。",
+     "example_paraphrases": [
+      "物事を広い立場から見る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "よい物と悪い物を見分ける力。"
+     ],
+     "notes": [],
+     "example_ja": "彼は人を見る目がある。",
+     "example_paraphrases": [
+      "彼は人を見分ける力がある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "外から見た、その人の様子。"
+     ],
+     "notes": [],
+     "example_ja": "見た目より中身が大事だ。",
+     "example_paraphrases": [
+      "外から見た様子より、中身が大切だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "うまくいく見込み。成功する可能性。"
+     ],
+     "notes": [],
+     "example_ja": "この試合に勝てる目はない。",
+     "example_paraphrases": [
+      "この試合に勝つ見込みはない。"
+     ],
+     "info": [],
+     "xrefs": [
+      "うまくいく見込みが全くないこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "網や編み物の、糸と糸の間のすき間。"
+     ],
+     "notes": [],
+     "example_ja": "網の目が細かい。",
+     "example_paraphrases": [
+      "網の糸の間が細かい。"
+     ],
+     "info": [],
+     "xrefs": [
+      "編み物の糸と糸の間。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "木や紙の表面に見える、筋の模様。"
+     ],
+     "notes": [],
+     "example_ja": "木の目がきれいだ。",
+     "example_paraphrases": [
+      "木の表面の筋が美しい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "台風の中心や、針の穴など、物の真ん中の部分。"
+     ],
+     "notes": [],
+     "example_ja": "台風の目に入った。",
+     "example_paraphrases": [
+      "台風の中心に入った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "碁盤の線が交わる点。",
+      "将棋盤で駒を置く区画。"
+     ],
+     "notes": [],
+     "example_ja": "碁盤の目に石を置く。",
+     "example_paraphrases": [
+      "碁盤の線が交わる点に石を置く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "さいころの面にある点。出た数。"
+     ],
+     "notes": [],
+     "example_ja": "さいころの目は3だ。",
+     "example_paraphrases": [
+      "さいころの点の数は3だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "はかりや物差しの、区切りの印。"
+     ],
+     "notes": [],
+     "example_ja": "はかりの目を読む。",
+     "example_paraphrases": [
+      "はかりの区切りの印を読む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "のこぎりやくしの、ぎざぎざの一つ一つ。"
+     ],
+     "notes": [],
+     "example_ja": "くしの目が細かい。",
+     "example_paraphrases": [
+      "くしの歯の間が細かい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "数字の後に付けて、順番を表す言葉。「2つ目」のように使う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "2番目の角を曲がりなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "形容詞の語幹に付けて、程度が少しそうであることを表す。"
+     ],
+     "notes": [
+      "形容詞の語幹に付く。"
+     ],
+     "example_ja": "少し大きめの箱だ。",
+     "example_paraphrases": [
+      "少し大きいほうの箱だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "少し大きいほうであること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形の語幹に付けて、区切りや移り変わる時の意味を表す。"
+     ],
+     "notes": [
+      "動詞のます形の語幹に付く。"
+     ],
+     "example_ja": "季節の変わり目だ。",
+     "example_paraphrases": [
+      "季節が変わる境目だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "物事が変わる、その区切り。",
+      "紙などを折ったときにできる筋。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "囲碁で、石に囲まれた中の空いた点。"
+     ],
+     "notes": [],
+     "example_ja": "石に囲まれた目ができた。",
+     "example_paraphrases": [
+      "石に囲まれた空いた点ができた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2021500,
+   "term": "目",
+   "senses": [
+    {
+     "defs": [
+      "物事の順序や、並びの番号。"
+     ],
+     "notes": [],
+     "example_ja": "本の目次を開く。",
+     "example_paraphrases": [
+      "本の、内容の順番を示した一覧を開く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "予算の変更などで、一つずつ数える区分。"
+     ],
+     "notes": [],
+     "example_ja": "費目の見直しをする。",
+     "example_paraphrases": [
+      "予算の項目の見直しをする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "囲碁で打った石や、囲んだ点の数を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "黒が5目リードしている。",
+     "example_paraphrases": [
+      "黒の石が5点分だけ多い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1367010,
+   "term": "人気",
+   "senses": [
+    {
+     "defs": [
+      "多くの人に好かれ、注目されること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "多くの人に好かれるようになって、彼女はいい気になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "景気や物事の、そのときの様子。",
+      "品物や市場が持つ、その場の調子。"
+     ],
+     "notes": [],
+     "example_ja": "相場の人気が上がった。",
+     "example_paraphrases": [
+      "市場の調子がよくなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1380650,
+   "term": "製作",
+   "senses": [
+    {
+     "defs": [
+      "機械や道具を使って、品物を作ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この工場では、車の部品を作っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "映画や演劇、番組などを作ること。"
+     ],
+     "notes": [],
+     "example_ja": "新しい映画を製作する。",
+     "example_paraphrases": [
+      "新しい映画を作る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1172 @@
+{
+ "batch": "batch-066",
+ "entries": [
+  {
+   "sequence": 1621470,
+   "term": "都",
+   "senses": [
+    {
+     "defs": [
+      "東京を中心にした、特別区や市から成る行政区。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "係員が、都庁舎でもらえると付け加えた場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "東京都。また、東京を中心とする地域。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "市や町の数を数える語。一個の市、二個の市のように使う。"
+     ],
+     "notes": [],
+     "example_ja": "日本には一つの都しかない。",
+     "example_paraphrases": [
+      "日本で「都」と呼ばれる行政区は一つだけだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "国や地域の政治の中心地。古い時代の日本の中心の町を指す場合が多い。"
+     ],
+     "notes": [],
+     "example_ja": "古い時代の都を散歩する。",
+     "example_paraphrases": [
+      "昔、政治の中心だった町を歩いて見て回る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "国や地域の政治の中心。特に、古い時代の日本の都だった京都。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1290020,
+   "term": "根",
+   "senses": [
+    {
+     "defs": [
+      "植物の体を支え、土から水を吸う部分。"
+     ],
+     "notes": [],
+     "example_ja": "木の根が地面に広がる。",
+     "example_paraphrases": [
+      "木の下の部分が土の中で広がっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "歯や髪などが皮膚の中に埋まっている部分。また、にきびなどの中心。"
+     ],
+     "notes": [],
+     "example_ja": "歯の根が深く埋まっている。",
+     "example_paraphrases": [
+      "歯の下の部分が、歯ぐきの中に深く入っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "悪いことや問題が生まれる、もとの原因や始まり。"
+     ],
+     "notes": [],
+     "example_ja": "悪事の根を断つ。",
+     "example_paraphrases": [
+      "悪い行いの原因を完全になくす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人や物の、表面には見えない本当の性質。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らはみな、本来は心の優しい男性たちだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "魚釣りで、水中にある岩や岩場。"
+     ],
+     "notes": [],
+     "example_ja": "釣り船が根の近くに止まる。",
+     "example_paraphrases": [
+      "魚を釣る船が、水中の岩場のそばで止まる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1202450,
+   "term": "開ける",
+   "senses": [
+    {
+     "defs": [
+      "扉やふたを動かして、中が見える状態にする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あなたの手紙を間違って開けてしまったと謝る場面。",
+      "3人の少年がその建物のドアを開けた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "店や会社が商売を始める。"
+     ],
+     "notes": [],
+     "example_ja": "来月、新しい店を開ける。",
+     "example_paraphrases": [
+      "来月、新しい店を開いて商売を始める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "中に入っている物を出し、空にする。また、場所を片付けて広くする。"
+     ],
+     "notes": [
+      "特に「空ける」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "財布に入っている物を、この袋に全部移しなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "住んでいた場所から別の所へ移る。また、物を全部運び出す。"
+     ],
+     "notes": [
+      "特に「空ける」と書く。"
+     ],
+     "example_ja": "古い部屋を空けて引っ越す。",
+     "example_paraphrases": [
+      "住んでいた古い部屋を片付けて、別の所へ移る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "家を離れて、しばらく別の場所にいる。また、留守にする。"
+     ],
+     "notes": [
+      "特に「空ける」と書く。"
+     ],
+     "example_ja": "しばらく家を開けて旅行する。",
+     "example_paraphrases": [
+      "しばらくの間、家を離れて旅行に出かける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "夜が終わり、空が明るくなる。"
+     ],
+     "notes": [
+      "特に「明ける」と書く。"
+     ],
+     "example_ja": "東の空が明けてきた。",
+     "example_paraphrases": [
+      "東の空が明るくなって、朝になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある期間や季節が終わる。"
+     ],
+     "notes": [
+      "特に「明ける」と書く。"
+     ],
+     "example_ja": "梅雨が明けて暑い夏が来た。",
+     "example_paraphrases": [
+      "雨の多い時期が終わって、暑い夏になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "新しい年が始まる。"
+     ],
+     "notes": [
+      "特に「明ける」と書く。"
+     ],
+     "example_ja": "新しい年が明けた。",
+     "example_paraphrases": [
+      "新しい年になって、正月が始まった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "予定を入れずに、時間を自由に使えるようにしておく。"
+     ],
+     "notes": [
+      "特に「明ける」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "次の土曜日の午後は予定を入れず、自由にしておいてほしい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物に穴を作る。また、穴を広げる。"
+     ],
+     "notes": [],
+     "example_ja": "壁に大きな穴を開ける。",
+     "example_paraphrases": [
+      "壁に大きな穴を作る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1202460,
+   "term": "開ける",
+   "senses": [
+    {
+     "defs": [
+      "見える範囲が広がり、遠くまでよく見えるようになる。",
+      "道や視界がふさがれず、先まで通れるようになる。"
+     ],
+     "notes": [],
+     "example_ja": "トンネルを抜けると景色が開けた。",
+     "example_paraphrases": [
+      "トンネルの外に出ると、広い景色が見えるようになった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "運や将来の見通しが良くなる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そうすれば、そのうち運が向いてくるだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "町や社会が発展して、豊かで便利になる。",
+      "知識や考え方が進歩する。"
+     ],
+     "notes": [],
+     "example_ja": "駅の周りが急速に開けてきた。",
+     "example_paraphrases": [
+      "駅の周辺がどんどん発展してきた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の道理をよく理解し、考えが広く深い。"
+     ],
+     "notes": [],
+     "example_ja": "彼は年を取って考えが開けた。",
+     "example_paraphrases": [
+      "彼は年を重ねて、物の考え方が広くなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "新しい道路や鉄道などが完成し、利用できるようになる。"
+     ],
+     "notes": [],
+     "example_ja": "来月、新しい道路が開ける。",
+     "example_paraphrases": [
+      "来月、新しい道路が完成して通れるようになる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が増えて、建物が多く建ち、にぎやかになる。"
+     ],
+     "notes": [],
+     "example_ja": "港の周りが開けてにぎやかになる。",
+     "example_paraphrases": [
+      "港の周辺に人が増え、活気が出てくる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2413170,
+   "term": "開ける",
+   "senses": [
+    {
+     "defs": [
+      "着物の前を広げて、胸や肌を外に見せる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "和子が胸を出して、赤ん坊に乳を飲ませた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "着物や袖がめくれて、中身が見える状態になる。"
+     ],
+     "notes": [],
+     "example_ja": "着物の襟がはだけて肌が見える。",
+     "example_paraphrases": [
+      "着物の襟が開いて、肌が見えている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、足や目、口などを大きく開く。"
+     ],
+     "notes": [],
+     "example_ja": "驚いて目をはだける。",
+     "example_paraphrases": [
+      "驚いて、目を大きく見開く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1316140,
+   "term": "時計",
+   "senses": [
+    {
+     "defs": [
+      "時刻を示す道具。針や数字で時を知らせるもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あなたの持っている時計では、今何時か尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1103090,
+   "term": "パン",
+   "senses": [
+    {
+     "defs": [
+      "小麦粉を練って発酵させ、焼いた食べ物。",
+      "甘い生地を焼いた菓子も指す。"
+     ],
+     "notes": [
+      "もとは「麺麭」や「麪包」と書いた。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今朝、バターを塗ったパンを食べた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "生活を支える必要な食べ物。また、暮らしの糧となるもの。"
+     ],
+     "notes": [],
+     "example_ja": "家族を養う収入が私のパンだ。",
+     "example_paraphrases": [
+      "家族を養う収入が、私の生活を支える糧だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2827858,
+   "term": "パン",
+   "senses": [
+    {
+     "defs": [
+      "ギリシャ神話に登場する、羊飼いや家畜を守る神。"
+     ],
+     "notes": [],
+     "example_ja": "パンはギリシャ神話の神だ。",
+     "example_paraphrases": [
+      "パンはギリシャ神話にいる牧羊の神様だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2850596,
+   "term": "パン",
+   "senses": [
+    {
+     "defs": [
+      "料理で物を焼いたり炒めたりする、浅くて平らななべ。"
+     ],
+     "notes": [],
+     "example_ja": "鉄のパンで肉を焼く。",
+     "example_paraphrases": [
+      "鉄の平らななべで肉を焼く。"
+     ],
+     "info": [],
+     "xrefs": [
+      "料理用の浅いなべ。フライパン。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "映画やテレビで、カメラを左右に動かして撮る技法。"
+     ],
+     "notes": [],
+     "example_ja": "カメラを横にパンして撮る。",
+     "example_paraphrases": [
+      "カメラを左右に動かしながら撮影する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2850597,
+   "term": "パン",
+   "senses": [
+    {
+     "defs": [
+      "「すべて」や「全体」という意味を表す接頭辞。"
+     ],
+     "notes": [],
+     "example_ja": "パンアジアの会議を開く。",
+     "example_paraphrases": [
+      "アジア全体を対象にした会議を開く。"
+     ],
+     "info": [],
+     "xrefs": [
+      "すべての地域や分野に当てはまること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1429700,
+   "term": "飛ぶ",
+   "senses": [
+    {
+     "defs": [
+      "鳥や航空機などが、翼を使って空を進む。"
+     ],
+     "notes": [
+      "特に「飛ぶ」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "飛行機が山の上空を進んだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "地面を強く蹴って、体を上や前へ勢いよく動かす。"
+     ],
+     "notes": [
+      "特に「跳ぶ」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "どのくらい高い所まで跳ね上がれるか尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "液体や火花などが、周りに散らばる。"
+     ],
+     "notes": [],
+     "example_ja": "火花が四方に飛ぶ。",
+     "example_paraphrases": [
+      "火花が周りに散らばる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "急いで、その場所へ向かう。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "リレー選手に選ばれた秋の日、知らせを持って急いで帰宅したことを思い出した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "危険な場所から逃げる。"
+     ],
+     "notes": [],
+     "example_ja": "悪い人が裏口から飛び出した。",
+     "example_paraphrases": [
+      "悪い人が裏口から急いで逃げ出した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "見えなくなる。また、物の数や勢いが少なくなる。"
+     ],
+     "notes": [],
+     "example_ja": "色が飛んで白くなる。",
+     "example_paraphrases": [
+      "色があせて、白っぽくなる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "途中で切れて外れる。また、電気のヒューズが切れる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "電気のヒューズが切れた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "命令や指示がすぐに出される。また、うわさや声が広く伝わる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "首相が重い病気だといううわさが広まっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "拳や蹴りが勢いよく相手の所へ向かう。"
+     ],
+     "notes": [],
+     "example_ja": "ボクサーの拳が相手に飛ぶ。",
+     "example_paraphrases": [
+      "ボクサーの拳が勢いよく相手に向かう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "一部が抜けて欠けている。また、話の内容が別の話題へ移る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の話は次々に別の話題へ移る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2844141,
+   "term": "波",
+   "senses": [
+    {
+     "defs": [
+      "同じような出来事が繰り返し起こる回を数える言葉。一度目、二度目と数える。"
+     ],
+     "notes": [],
+     "example_ja": "災害の第二波に備える。",
+     "example_paraphrases": [
+      "災害が再び起きる次の局面に備える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1463520,
+   "term": "肉",
+   "senses": [
+    {
+     "defs": [
+      "動物の体を作る、やわらかい部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その動物は、ふだんから肉を主食にしている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "食用にする動物の体の部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その魚と肉を冷凍庫で凍らせてほしい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "果物の種を包む、やわらかい部分。"
+     ],
+     "notes": [],
+     "example_ja": "桃の肉はやわらかく甘い。",
+     "example_paraphrases": [
+      "桃の実の中のやわらかい部分は甘い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "霊や心に対して、実際の体。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "体から生まれたものは体であり、霊から生まれたものは霊だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の厚み。"
+     ],
+     "notes": [],
+     "example_ja": "この板は肉が厚い。",
+     "example_paraphrases": [
+      "この板は厚みがある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "中の実質的な内容。"
+     ],
+     "notes": [],
+     "example_ja": "その話には肉がない。",
+     "example_paraphrases": [
+      "その話には中身がなく、薄っぺらい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "印を押すときに使う、朱色のインクを含んだ物。"
+     ],
+     "notes": [],
+     "example_ja": "朱色の肉に印を押し付ける。",
+     "example_paraphrases": [
+      "朱色のインクを含んだ台に印を押し付ける。"
+     ],
+     "info": [],
+     "xrefs": [
+      "印を押すためのインク台。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2849347,
+   "term": "肉",
+   "senses": [
+    {
+     "defs": [
+      "食べるための動物の体の部分。"
+     ],
+     "notes": [],
+     "example_ja": "猟師が獲った肉を焼いて食べる。",
+     "example_paraphrases": [
+      "猟師が捕ったけものを焼いて食べる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "食用にする動物の体の部分。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1457200,
+   "term": "届く",
+   "senses": [
+    {
+     "defs": [
+      "物や音が、ある場所や相手の所まで行き着く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "騒音のせいで、彼女の声がよく聞こえなかった。",
+      "姉の髪は肩の所まで伸びている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "手紙や荷物が、送った相手の所に着く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私に宛てた手紙がもう着いているか尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "細かい所までよく気が付く。注意が行き渡っている。"
+     ],
+     "notes": [
+      "「目が届く」「神経が届く」などの形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ここからでも声がよく聞こえる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "願いや思いが実現する。相手に気持ちが伝わり、理解される。"
+     ],
+     "notes": [],
+     "example_ja": "長年の思いがついに届いた。",
+     "example_paraphrases": [
+      "ずっと願っていたことが、とうとう実現した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1629170,
+   "term": "竜",
+   "senses": [
+    {
+     "defs": [
+      "中国の伝説に出てくる、体が長く、水や雲を操る動物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ずっと竜を見たかったが、竜は実際にはいない生き物だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "西洋の神話に出てくる、翼のある竜。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "インドや仏教の神話に出てくる、人の体にコブラの頭を持つ生き物。"
+     ],
+     "notes": [],
+     "example_ja": "仏教の竜は蛇の神様だ。",
+     "example_paraphrases": [
+      "仏教には、蛇の姿をした神の生き物がいる。"
+     ],
+     "info": [
+      "インドと仏教の神話に出てくる、人の体とコブラの頭を持つ半神の生き物。"
+     ],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "将棋で、飛車が成って強くなった駒。略した言い方。"
+     ],
+     "notes": [],
+     "example_ja": "将棋で飛車を竜にする。",
+     "example_paraphrases": [
+      "将棋で、飛車の駒を成らせて強くする。"
+     ],
+     "info": [],
+     "xrefs": [
+      "将棋で、飛車が成って強くなった駒。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1313000,
+   "term": "歯",
+   "senses": [
+    {
+     "defs": [
+      "口の中にあり、食べ物をかんだりかみ砕いたりする白い硬い器官。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その赤ちゃんに歯が生え始めている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "櫛やのこぎりの縁に並ぶ、細かく尖った部分。"
+     ],
+     "notes": [],
+     "example_ja": "のこぎりの歯が鋭い。",
+     "example_paraphrases": [
+      "のこぎりの縁にある細かい部分がよく切れる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "下駄の底を支える、足に接する部分。"
+     ],
+     "notes": [],
+     "example_ja": "下駄の歯がすり減った。",
+     "example_paraphrases": [
+      "下駄の底の支えが削れて小さくなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2842986,
+   "term": "歯",
+   "senses": [
+    {
+     "defs": [
+      "口の中にあって、物をかみ砕く硬い器官。"
+     ],
+     "notes": [],
+     "example_ja": "歯科で定期検査を受ける。",
+     "example_paraphrases": [
+      "歯医者で決まった時期に検査してもらう。"
+     ],
+     "info": [],
+     "xrefs": [
+      "食べ物をかみ砕く器官。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "年齢。生まれてから現在までの年数。"
+     ],
+     "notes": [],
+     "example_ja": "年歯を重ねて経験を積む。",
+     "example_paraphrases": [
+      "年を取って経験を積む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1324520,
+   "term": "弱い",
+   "senses": [
+    {
+     "defs": [
+      "力が小さく、物を支えたり押したりできない様子だ。",
+      "体が丈夫でなく、病気になりやすい様子だ。",
+      "技術が未熟だ。また、酒の味が薄く、アルコール分が少ない状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そう言われると反論できず困る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1179320,
+   "term": "奥",
+   "senses": [
+    {
+     "defs": [
+      "物の内側や、手前から遠い方の部分。",
+      "部屋や引き出しの、入り口から遠い所。",
+      "道や庭の、入り口からずっと先の所。"
+     ],
+     "notes": [],
+     "example_ja": "引き出しの奥に鍵がある。",
+     "example_paraphrases": [
+      "引き出しの内側の、手前から遠い所に鍵がある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "家の後ろの方にある、人が暮らす部屋。"
+     ],
+     "notes": [],
+     "example_ja": "家の奥に静かな部屋がある。",
+     "example_paraphrases": [
+      "家の後ろの方にある、静かな室内。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "心の深い所。言葉の裏に隠された本当の気持ち。",
+      "芸道などの、簡単にはわからない深い秘密。"
+     ],
+     "notes": [],
+     "example_ja": "言葉の奥にある気持ちを読む。",
+     "example_paraphrases": [
+      "表面上の言葉ではなく、その裏にある本当の気持ちを理解する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "身分の高い人の妻を指す古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "殿様の奥は静かに暮らした。",
+     "example_paraphrases": [
+      "身分の高い人の妻は、静かに暮らした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1485470,
+   "term": "飛行機",
+   "senses": [
+    {
+     "defs": [
+      "空を飛ぶ乗り物で、翼とエンジンを持ち、人や荷物を遠くまで運ぶもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あなたは飛行機で旅行したことがあるか尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1160570,
+   "term": "育てる",
+   "senses": [
+    {
+     "defs": [
+      "子どもや動物に食べ物や世話を与え、大人になるまで成長させる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "叔父が、今の私になるまで面倒を見てくれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人に知識や技能を教え、能力を伸ばす。"
+     ],
+     "notes": [],
+     "example_ja": "後輩を一人前に育てる。",
+     "example_paraphrases": [
+      "年下の仲間を立派な人に教育する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "植物や産業などを大きくし、発展させる。"
+     ],
+     "notes": [],
+     "example_ja": "地域の新しい産業を育てる。",
+     "example_paraphrases": [
+      "その土地で生まれた新しい仕事を発展させる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1101570,
+   "term": "パソコン",
+   "senses": [
+    {
+     "defs": [
+      "個人が家庭や仕事で使う小型の電子計算機。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "自分のせいでコンピューターを壊してしまった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "個人用の電子計算機。パーソナルコンピューター。"
+     ],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

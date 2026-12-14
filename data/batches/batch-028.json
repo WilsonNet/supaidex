@@ -1,0 +1,2155 @@
+{
+  "batch": "batch-028",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1455810,
+      "term": "独自",
+      "reading": "どくじ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-no",
+            "adj-na",
+            "n"
+          ],
+          "defs": [
+            "original",
+            "unique",
+            "distinctive",
+            "characteristic",
+            "peculiar"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "どの民族も独自の神話を持っている。",
+              "en": "Every nation has its own myths."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-no",
+            "adj-na",
+            "n"
+          ],
+          "defs": [
+            "independent",
+            "one's own",
+            "personal"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1424040,
+      "term": "中継",
+      "reading": "ちゅうけい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "relay",
+            "hook-up"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "relay broadcasting"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "relay broadcasting",
+              "query": "中継放送",
+              "text": "中継放送"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1596240,
+      "term": "専用",
+      "reading": "せんよう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "n-suf",
+            "adj-no"
+          ],
+          "defs": [
+            "(one's) exclusive use",
+            "private use",
+            "personal use"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ドアにいちばん近い駐車場所は重役専用です。",
+              "en": "The parking spaces nearest the door are reserved for executives."
+            },
+            {
+              "ja": "そう、専用浴室付きのシングルにしてください。",
+              "en": "Yes, I'd like a single room with a private bath, please."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "n-suf",
+            "adj-no"
+          ],
+          "defs": [
+            "dedicated use",
+            "use for a particular purpose"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "exclusive use (of particular products)",
+            "using only (e.g. a certain brand)",
+            "using solely"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1206500,
+      "term": "革命",
+      "reading": "かくめい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "revolution"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "鉄道はある種の革命を引き起こした。",
+              "en": "The railroad provoked a kind of revolution."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "58th year of the sexagenary cycle (in Onmyōdō)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② kakurei, kakuun and kakumei (first, fifth and fifty-eighth years of the sexagenary cycle; times of civil unrest according to Onmyōdō)",
+              "query": "三革",
+              "text": "三革"
+            },
+            {
+              "gloss": "Metal Rooster (58th term of the sexagenary cycle, e.g. 1921, 1981, 2041)",
+              "query": "辛酉",
+              "text": "辛酉"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1239540,
+      "term": "業務",
+      "reading": "ぎょうむ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "business",
+            "work",
+            "operations",
+            "service",
+            "duties"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "乙が受託業務の実施により得た成果は、甲乙双方に帰属するものとする。",
+              "en": "Any result obtained through the execution of the Commissioned Business shall belong to each party hereto."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1281830,
+      "term": "行為",
+      "reading": "こうい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "act",
+            "deed",
+            "conduct"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は自分の行為を正当化しようとしている。",
+              "en": "He is trying to justify his act."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1482290,
+      "term": "番号",
+      "reading": "ばんごう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "number",
+            "series of digits"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ええ、じゃあ私の電話番号教えるね。",
+              "en": "OK. Let me give you my number."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1257480,
+      "term": "建造",
+      "reading": "けんぞう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "building",
+            "construction"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "これはわが国で建造された最大のタンカーです。",
+              "en": "This is the largest tanker that has ever been constructed in our country."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1517480,
+      "term": "法律",
+      "reading": "ほうりつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "law",
+            "legislation",
+            "act"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この法律はすべての人に適用される。",
+              "en": "This law applies to everybody."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1255430,
+      "term": "月",
+      "reading": "つき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Moon"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "宇宙船は月を回る軌道を外れている。",
+              "en": "The spaceship is out of orbit around the moon."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "month"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は月に３０万円稼ぐ。",
+              "en": "He earns 300,000 yen a month."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "moonlight"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(a) moon",
+            "natural satellite"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① (natural) satellite; moon",
+              "query": "衛星",
+              "text": "衛星"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2153740,
+      "term": "月",
+      "reading": "げつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "abbr"
+          ],
+          "defs": [
+            "Monday"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は、月・水・金と一日おきに仕事をします。",
+              "en": "I work every other day: Monday, Wednesday, and Friday."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "Monday",
+              "query": "月曜",
+              "text": "月曜"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2871532,
+      "term": "月",
+      "reading": "がつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n-suf"
+          ],
+          "defs": [
+            "month (of the year)"
+          ],
+          "notes": [
+            "as in 四月"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1309940,
+      "term": "指摘",
+      "reading": "してき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "pointing out",
+            "identification"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "印刷ミスはすぐに指摘されなければならない。",
+              "en": "Mistakes in the printing should be pointed out at once."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1375150,
+      "term": "勢力",
+      "reading": "せいりょく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "influence",
+            "power",
+            "might",
+            "strength",
+            "potency",
+            "force",
+            "energy"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "地球側の圧政に苦しむコロニーの人々の中で、テロによる現状打破を目論む勢力が誕生。",
+              "en": "Among the people of the colonies suffering under Earth's tyranny a force emerges intending to overthrow the status quo through terrorism."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "influence (of stones)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "influence (of stones)",
+              "query": "外勢",
+              "text": "外勢"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1219110,
+      "term": "基地",
+      "reading": "きち",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "base (military, expedition, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この近くに軍の基地がある。",
+              "en": "There is a military base near here."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n-suf",
+            "net-sl",
+            "joc"
+          ],
+          "defs": [
+            "enthusiast",
+            "maniac",
+            "fanatic",
+            "nut",
+            "freak"
+          ],
+          "notes": [
+            "from キチガイ"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "enthusiast; maniac; fanatic; nut; freak",
+              "query": "キチ",
+              "text": "キチ"
+            },
+            {
+              "gloss": "② mania; craze; obsession; enthusiast; maniac; fanatic; nut; freak",
+              "query": "キチガイ",
+              "text": "キチガイ"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1314600,
+      "term": "似る",
+      "reading": "にる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to resemble",
+            "to look like",
+            "to be like",
+            "to be alike",
+            "to be similar",
+            "to take after"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私も似た話を聞いたことがある。",
+              "en": "I also heard a similar story."
+            },
+            {
+              "ja": "私の妹は、祖母に似ている。",
+              "en": "My sister resembles my grandmother."
+            },
+            {
+              "ja": "ニュージーランドの気候は日本のと似ている。",
+              "en": "The climate of New Zealand is similar to that of Japan."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1310000,
+      "term": "指名",
+      "reading": "しめい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "naming",
+            "nominating",
+            "designating"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "どの美容師をご指名ですか。",
+              "en": "Which beautician would you like?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "calling on",
+            "asking for",
+            "requesting"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1119210,
+      "term": "ベース",
+      "reading": "ベース",
+      "variants": [
+        "ベイス（ベイス）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "base",
+            "basis",
+            "theme",
+            "basic ingredient"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "キューバリブレはラム酒をベースにしたカクテルです。",
+              "en": "A Cuba Libre is a cocktail with a rum base."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "base (e.g. military)",
+            "depot"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "base",
+            "base bag"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223240,
+      "term": "記事",
+      "reading": "きじ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "article",
+            "news story",
+            "report",
+            "account"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ニュース記事を書くのが彼の仕事だ。",
+              "en": "Writing news stories is his job."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1596960,
+      "term": "戦う",
+      "reading": "たたかう",
+      "variants": [
+        "闘う（たたかう）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5u",
+            "vi"
+          ],
+          "defs": [
+            "to make war (on)",
+            "to wage war (against)",
+            "to go to war (with)",
+            "to fight (with)",
+            "to do battle (against)"
+          ],
+          "notes": [
+            "esp. 戦う"
+          ],
+          "examples": [
+            {
+              "ja": "おまえも決して戦う拳を忘れるな。",
+              "en": "Never lose your fighting fists."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5u",
+            "vi"
+          ],
+          "defs": [
+            "to compete (against)"
+          ],
+          "notes": [
+            "esp. 戦う"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5u",
+            "vi"
+          ],
+          "defs": [
+            "to struggle (against adversities, etc.)",
+            "to fight",
+            "to contend",
+            "to resist"
+          ],
+          "notes": [
+            "esp. 闘う"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1443000,
+      "term": "電気",
+      "reading": "でんき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "electricity"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "このエアコンは電気を多量に消費する。",
+              "en": "This air conditioner consumes a lot of electricity."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(electric) light"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "電気を消すのを忘れないで。",
+              "en": "Don't forget to turn the light off."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1031680,
+      "term": "オーストラリア",
+      "reading": "オーストラリア",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "Australia"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "オーストラリアに行きたくてたまらない。",
+              "en": "I'm aching to go to Australia."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1352320,
+      "term": "上げる",
+      "reading": "あげる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to raise",
+            "to elevate"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "両手をあげろ！",
+              "en": "Hands up!"
+            },
+            {
+              "ja": "左手を上げなさい。",
+              "en": "Raise your left hand."
+            },
+            {
+              "ja": "右腕を上げられません。",
+              "en": "I can't lift my right arm."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① to raise one's hand",
+              "query": "手を挙げる",
+              "text": "手を上げる"
+            },
+            {
+              "gloss": "⑨ to raise; to elevate",
+              "query": "挙げる",
+              "text": "挙げる"
+            }
+          ],
+          "antonyms": [
+            {
+              "gloss": "② to lower; to reduce; to bring down",
+              "query": "下げる",
+              "text": "下げる"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to move something (to a higher place)",
+            "to put onto (e.g. a shelf)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "これ荷物を上にあげてもよろしい。",
+              "en": "Can I put this up for you?"
+            },
+            {
+              "ja": "彼らは冷蔵庫を階段の上まで運び上げた。",
+              "en": "They lugged the refrigerator up the stairs."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to increase (price, quality, status, etc.)",
+            "to raise (a wage)"
+          ],
+          "notes": [
+            "occ. 騰げる in ref. to price"
+          ],
+          "examples": [
+            {
+              "ja": "彼は給料をすぐにあげてくれと要求した。",
+              "en": "He demanded that his salary should be increased right away."
+            },
+            {
+              "ja": "彼はスピードを上げた。",
+              "en": "He accelerated."
+            },
+            {
+              "ja": "その店は値段を全部上げた。",
+              "en": "The store raised all the prices."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to show someone (into a room)",
+            "to let in (e.g. a guest)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to give"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼に本をあげたの。",
+              "en": "I gave him the book."
+            },
+            {
+              "ja": "私は妹に辞書をあげた。",
+              "en": "I gave my sister a dictionary."
+            },
+            {
+              "ja": "あなたは時には妹さんにおこづかいをあげますか。",
+              "en": "Do you sometimes give your sister money?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to enrol (one's child in school)",
+            "to enroll",
+            "to send (one's child; e.g. to college)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は息子を大学に上げた。",
+              "en": "I put my son through college."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to develop (talent, skill, etc.)",
+            "to improve"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "生産性をあげるため新たなツールを探してます。",
+              "en": "We'll employ a new tool to increase productivity."
+            },
+            {
+              "ja": "彼は成績を上げなければ、卒業するのが大変になるでしょう。",
+              "en": "He will struggle to graduate if he does not make progress."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to earn (something desirable)",
+            "to achieve (e.g. a good result)",
+            "to obtain"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼はその販売で１万ドルの利益をあげた。",
+              "en": "He made a profit of ten thousand dollars on the sale."
+            },
+            {
+              "ja": "試合が始まるとすぐに、彼らは先制点をあげた。",
+              "en": "The game had hardly started when they scored the first point."
+            },
+            {
+              "ja": "彼は立派な成績を上げた。",
+              "en": "He got wonderful results."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "⑪ to earn (something desirable); to achieve (e.g. a good result); to obtain",
+              "query": "挙げる",
+              "text": "挙げる"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to promote (someone)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は質問するために手を挙げた。",
+              "en": "He raised his hand to ask a question."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to complete",
+            "to finish"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to make (a loud sound)",
+            "to raise (one's voice)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は悲鳴をあげて逃げて行った。",
+              "en": "He cried out and ran away."
+            },
+            {
+              "ja": "学生はみな歓声をあげた。",
+              "en": "All the students shouted with joy."
+            },
+            {
+              "ja": "彼は痛くて大声を上げた。",
+              "en": "He cried out in pain."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① to raise one's voice; to shout; to yell",
+              "query": "声を上げる",
+              "text": "声を上げる"
+            },
+            {
+              "gloss": "⑩ to make (a loud sound); to raise (one's voice)",
+              "query": "挙げる",
+              "text": "挙げる"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to raise (one's gaze)",
+            "to lift up (one's face)",
+            "to look up"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "少女はまだ涙でぬれている顔を上げた。",
+              "en": "The girl lifted her face, still wet with tears."
+            },
+            {
+              "ja": "母は、新聞から目を上げて私を見た。",
+              "en": "Mother looked up from her paper and saw me."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to do up (one's hair)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "髪も上げたほうが私は好きだ。",
+              "en": "I also prefer it with the hair worn up."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to put up one's hair",
+              "query": "髪を上げる",
+              "text": "髪を上げる"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to offer up (incense, a prayer, etc.) to the gods (or Buddha, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to praise",
+            "to commend",
+            "to flatter"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to make do (with less expenses than expected)",
+            "to cover expenses (with a given amount)",
+            "to set costs"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to finish (one's studies)",
+            "to complete (a lesson)",
+            "to pass (e.g. a class)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to upload (e.g. an image)",
+            "to publish (on the internet)",
+            "to post"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to raise someone's spirits",
+            "to cheer someone up",
+            "to enhance a mood"
+          ],
+          "notes": [
+            "esp. as アゲる"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "(of the tide) to come in",
+            "to rise"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to increase (of market price)",
+            "to rise (of stock prices)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi",
+            "vt"
+          ],
+          "defs": [
+            "to vomit",
+            "to throw up"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "aux-v",
+            "v1",
+            "uk",
+            "pol"
+          ],
+          "defs": [
+            "to do for (the sake of someone else)"
+          ],
+          "notes": [
+            "after the -te form of a verb"
+          ],
+          "examples": [
+            {
+              "ja": "待ってあげる。",
+              "en": "I'll wait for you."
+            },
+            {
+              "ja": "彼に雑誌を買ってあげた。",
+              "en": "I bought him a magazine."
+            },
+            {
+              "ja": "解き方を教えてあげるよ。",
+              "en": "I will show you how to solve it."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf",
+            "v1"
+          ],
+          "defs": [
+            "to complete ..."
+          ],
+          "notes": [
+            "after the -masu stem of a verb"
+          ],
+          "examples": [
+            {
+              "ja": "彼はその手紙を声高らかに読みあげた。",
+              "en": "He read the letter in a loud voice."
+            },
+            {
+              "ja": "真昼の太陽がテニスコートを目も眩むほどに照らしあげた。",
+              "en": "The noonday sun beat down with dazzling brightness on the tennis court."
+            },
+            {
+              "ja": "彼は立派な商売を築きあげた。",
+              "en": "He has built up an excellent business."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① to build up; to complete; to construct; to create; to put together",
+              "query": "作り上げる",
+              "text": "作り上げる"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf",
+            "v1"
+          ],
+          "defs": [
+            "to humbly do ..."
+          ],
+          "notes": [
+            "after the -masu stem of a humble verb to increase the level of humility"
+          ],
+          "examples": [
+            {
+              "ja": "反対申し上げるつもりは全然なかったのです。",
+              "en": "I had no desire to say anything against you."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② to do",
+              "query": "申し上げる",
+              "text": "申し上げる"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1392290,
+      "term": "選択",
+      "reading": "せんたく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "choice",
+            "selection",
+            "option"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "選択は全く君次第だ。",
+              "en": "The choice is all up to you."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1308930,
+      "term": "師団",
+      "reading": "しだん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(army) division"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "絶望的な戦いの中、貴君の師団が善戦したことは高く評価されている。",
+              "en": "Your division was highly praised for fighting well in the midst of a hopeless conflict."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1202600,
+      "term": "開業",
+      "reading": "かいぎょう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "opening a business",
+            "opening a practice"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その病院は先月開業した。",
+              "en": "The hospital opened last month."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1277450,
+      "term": "好き",
+      "reading": "すき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-na",
+            "n"
+          ],
+          "defs": [
+            "liking",
+            "being fond of",
+            "to one's liking",
+            "to one's taste",
+            "preferred",
+            "favourite"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "「ケーキはお好きですか」「はい、好きです」",
+              "en": "\"Do you like cake?\" \"Yes, I do.\""
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "① disliking; hating; detesting",
+              "query": "嫌い",
+              "text": "嫌い"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "adj-na",
+            "n"
+          ],
+          "defs": [
+            "liking (romantically)",
+            "being in love with",
+            "beloved"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "実を言うと、私は彼が好きでないのです。",
+              "en": "To tell you the truth, I don't love him."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "adj-na"
+          ],
+          "defs": [
+            "faddism",
+            "eccentricity"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na",
+            "n"
+          ],
+          "defs": [
+            "as one likes",
+            "as it suits one"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na",
+            "n"
+          ],
+          "defs": [
+            "lecherous",
+            "lustful",
+            "salacious"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2146440,
+      "term": "好き",
+      "reading": "ずき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "love of",
+            "affection for",
+            "enthusiast for",
+            "lover of",
+            "fan",
+            "-phile"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私の父は大の旅行好きです。",
+              "en": "My father is a great traveler."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "being attractive to",
+            "being liked by"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1593070,
+      "term": "超える",
+      "reading": "こえる",
+      "variants": [
+        "越える（こえる）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to cross over",
+            "to cross",
+            "to pass through",
+            "to pass over (out of)",
+            "to go beyond",
+            "to go past"
+          ],
+          "notes": [
+            "esp. 越える"
+          ],
+          "examples": [
+            {
+              "ja": "地球人の一人として、私は文化の壁を越える方法を知っています。",
+              "en": "As a citizen of the world, I know ways of overcoming cultural barriers."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to exceed",
+            "to surpass",
+            "to be more (than)"
+          ],
+          "notes": [
+            "esp. 超える"
+          ],
+          "examples": [
+            {
+              "ja": "６５歳を超えるアメリカ人は全人口の１２．５％を構成している。",
+              "en": "Americans who are over sixty-five make up 12.5% of the total population."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1158450,
+      "term": "維持",
+      "reading": "いじ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "maintenance",
+            "preservation",
+            "improvement"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この車の維持は高くつく。",
+              "en": "It is expensive running this car."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1144940,
+      "term": "レコード",
+      "reading": "レコード",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(phonograph) record"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ＣＤはすっかりレコードに取って代わった。",
+              "en": "Compact discs have entirely taken the place of phonograph records."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "record (esp. in sports)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "record (data structure)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1323080,
+      "term": "車",
+      "reading": "くるま",
+      "variants": [
+        "クルマ（クルマ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "car",
+            "automobile",
+            "vehicle"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "車を運転する時はいくら注意してもしすぎることはない。",
+              "en": "You cannot be too careful when you drive a car."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "wheel",
+            "castor",
+            "caster"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2773260,
+      "term": "車",
+      "reading": "しゃ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "car",
+            "vehicle",
+            "van",
+            "truck",
+            "wagon",
+            "lorry"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf",
+            "ctr"
+          ],
+          "defs": [
+            "(train) car",
+            "carriage"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1434920,
+      "term": "停止",
+      "reading": "ていし",
+      "variants": [
+        "停止（ちょうじ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "stoppage",
+            "coming to a stop",
+            "halt",
+            "standstill"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "列車は滑らかに停止した。",
+              "en": "The train came to a smooth stop."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "ceasing (movement, activity, etc.)",
+            "suspension (of operations)",
+            "interruption (e.g. of electricity supply)",
+            "cutting off"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "コンピューター・システムは午後８時に自動的に停止する。",
+              "en": "The computer system shuts down automatically at 8pm."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "suspension (of payment, a licence, etc.)",
+            "(temporary) prohibition",
+            "ban"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "大統領は憲法を停止し、戒厳令をしきました。",
+              "en": "The President suspended the constitution and imposed martial law."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "arch"
+          ],
+          "defs": [
+            "suspension of music, dance, etc. as a sign of mourning for a prominent person"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1334210,
+      "term": "住民",
+      "reading": "じゅうみん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "inhabitant",
+            "resident",
+            "citizen",
+            "population"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ウェストハンプトン州住民によって、議会の構成員として選出されるのです。",
+              "en": "We're chosen by the people of Westhamptonshire County to be members of the council."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1538000,
+      "term": "役割",
+      "reading": "やくわり",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "part",
+            "assigning (allotment of) parts",
+            "role",
+            "duties"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は自分の役割を十二分に生かしていますよ。",
+              "en": "He's living his role to the hilt."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

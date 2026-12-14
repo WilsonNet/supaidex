@@ -1,0 +1,2081 @@
+{
+  "batch": "batch-015",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1207610,
+      "term": "掛ける",
+      "reading": "かける",
+      "variants": [
+        "懸ける（かける）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to hang up (e.g. a coat, a picture on the wall)",
+            "to let hang",
+            "to suspend (from)",
+            "to hoist (e.g. sail)",
+            "to raise (e.g. flag)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "コートをハンガーに掛けておきなさい。",
+              "en": "Put your coat on a hanger."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to hang (something) on the wall",
+              "query": "壁にかける",
+              "text": "壁にかける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to put on (e.g. a blanket)",
+            "to put on top of",
+            "to cover",
+            "to lay",
+            "to spread"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ウエートレスはテーブルの上に白いテーブルクロスをかけた。",
+              "en": "The waitress spread a white cloth over the table."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to put on (glasses, etc.)",
+            "to wear (a necklace, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その婦人は真珠のネックレスをかけていた。",
+              "en": "The lady wore a necklace of pearls."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to wear glasses; to put on glasses",
+              "query": "メガネをかける",
+              "text": "眼鏡を掛ける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to make (a call)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "１０円で電話がかけられますか。",
+              "en": "Can I make a phone call for ten yen?"
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to telephone; to make a phone call",
+              "query": "電話をかける",
+              "text": "電話を掛ける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to spend (time, money)",
+            "to expend",
+            "to use"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "スーツにそんなにお金をかけるにはためらいがある。",
+              "en": "I hesitate to pay so much for a suit."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to spend time (on doing something)",
+              "query": "時間を掛ける",
+              "text": "時間を掛ける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to pour (liquid) onto",
+            "to sprinkle (powder or spices) onto",
+            "to splash",
+            "to throw (e.g. water) onto"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "コックさんは少しもかけていない。",
+              "en": "The cook hasn't put any on it."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to sprinkle salt on; to salt",
+              "query": "塩をかける",
+              "text": "塩をかける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to turn on (an engine, radio, etc.)",
+            "to set (a dial, alarm clock, etc.)",
+            "to put on (a DVD, song, etc.)",
+            "to use (a device, implement, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to cause (someone inconvenience, trouble, etc.)",
+            "to burden (someone)",
+            "to impose"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "大変ご迷惑をおかけして申し訳ありません。",
+              "en": "I am sorry to trouble you so much."
+            },
+            {
+              "ja": "ご迷惑をおかけして、本当に申し訳ありません。",
+              "en": "I really appreciate all the trouble you've gone to."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to cause trouble (for someone); to annoy; to bother; to inconvenience",
+              "query": "迷惑をかける",
+              "text": "迷惑を掛ける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to multiply (arithmetic operation)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "４掛ける２は８だ。",
+              "en": "Four multiplied by two is eight."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to secure (e.g. lock)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to lock (a door, etc.); to lock up",
+              "query": "鍵をかける",
+              "text": "鍵を掛ける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to take a seat",
+            "to sit",
+            "to rest (something on something else)",
+            "to support (something on something else)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "どうぞおかけ下さい。",
+              "en": "Please have a seat."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to sit down; to take a seat",
+              "query": "腰を掛ける",
+              "text": "腰を掛ける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to bind"
+          ],
+          "notes": [
+            "also as 繋ける"
+          ],
+          "examples": [
+            {
+              "ja": "その箱に飾りのテープをかけてください。",
+              "en": "Do up the box with decorative tape."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to wager",
+            "to bet",
+            "to risk",
+            "to stake",
+            "to gamble"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to wager; to bet; to risk; to stake; to gamble",
+              "query": "賭ける",
+              "text": "賭ける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to put an effect (spell, anaesthetic, etc.) on"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あいつに魔法をかけてカエルにしてやろう。",
+              "en": "I'll bewitch him into a frog!"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to hold (a play, festival, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to hold an emotion for (pity, hope, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "だれもがその囚人に情けをかけた。",
+              "en": "Everybody showed sympathy toward the prisoner."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to argue (in court)",
+            "to deliberate (in a meeting)",
+            "to present (e.g. idea to a conference, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その問題は委員会にかけられている。",
+              "en": "The question is before the committee."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to put to trial; to argue in court",
+              "query": "裁判にかける",
+              "text": "裁判に掛ける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to increase further"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to catch (in a trap, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to set atop"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to erect (a makeshift building)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to apply (insurance)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その貨物にはあらゆる危険に対する保険が掛けられた。",
+              "en": "The freight was insured against all risks."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① to insure (something)",
+              "query": "保険をかける",
+              "text": "保険を掛ける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to pun (on a word)",
+            "to use (a word) as a pivot word",
+            "to play on words"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "kakekotoba; pivot word; play on words (esp. in poetry); pun",
+              "query": "掛詞",
+              "text": "掛詞"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf",
+            "v1",
+            "uk"
+          ],
+          "defs": [
+            "to be partway doing ...",
+            "to begin (but not complete) ...",
+            "to be about to ..."
+          ],
+          "notes": [
+            "after -masu stem of verb"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② to begin to talk; to start a conversation",
+              "query": "話しかける",
+              "text": "話し掛ける"
+            },
+            {
+              "gloss": "to start recuperating; to start healing",
+              "query": "治りかける",
+              "text": "治りかける"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf",
+            "v1",
+            "uk"
+          ],
+          "defs": [
+            "to address (someone)",
+            "to direct (something, to someone)",
+            "to do (something, to someone)"
+          ],
+          "notes": [
+            "after -masu stem of verb; indicates an action is being directed to someone"
+          ],
+          "examples": [
+            {
+              "ja": "しかし、農園主は彼に微笑みかけました。",
+              "en": "But the farmer smiled at him."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① to address (someone); to accost a person; to talk (to someone)",
+              "query": "話しかける",
+              "text": "話し掛ける"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1407860,
+      "term": "多数",
+      "reading": "たすう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "large number (of)",
+            "many"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "会議は出席者多数だった。",
+              "en": "The meeting was attended by many."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "small number; few; minority",
+              "query": "少数",
+              "text": "少数"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "majority"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "多数が彼に賛成だった。",
+              "en": "The majority was for him."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1436360,
+      "term": "提供",
+      "reading": "ていきょう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "offer",
+            "tender",
+            "providing",
+            "supplying",
+            "making available",
+            "donating (blood, organs, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "Microsoftがβ版をランチするのは「NetShow streaming server」で動画や音声をオンデマンドで提供する。",
+              "en": "What Microsoft is launching is a beta version of its \"NetShow streaming server\"; it supplies video and audio on demand."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "sponsoring (a TV program)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1191730,
+      "term": "家",
+      "reading": "いえ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "house",
+            "residence",
+            "dwelling",
+            "home"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "木立の間に家が見える。",
+              "en": "I see a house among the trees."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "family",
+            "household"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あの家の繁栄は大戦中からのことだ。",
+              "en": "The prosperity of the family dates from the Great War."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "lineage",
+            "family name"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1191740,
+      "term": "家",
+      "reading": "うち",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "one's house",
+            "one's home",
+            "one's family",
+            "one's household"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "家へついたら電話が鳴っていた。",
+              "en": "The telephone was ringing when I got home."
+            },
+            {
+              "ja": "うちには十頭の牛がいる。",
+              "en": "We have ten cattle."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "⑦ one's home; one's family",
+              "query": "内",
+              "text": "内"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "house"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1191750,
+      "term": "家",
+      "reading": "け",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "house",
+            "family"
+          ],
+          "notes": [
+            "after a surname"
+          ],
+          "examples": [
+            {
+              "ja": "その社会奉仕家はスチブンソン家に関する情報をあくまでも追跡するよう求められた。",
+              "en": "The social worker was asked to follow up the information about the Stevenson family."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1583250,
+      "term": "いえ",
+      "reading": "いえ",
+      "variants": [
+        "いいえ（いいえ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "int"
+          ],
+          "defs": [
+            "no"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "「机の中に本がありますか」「いいえ、ありません」",
+              "en": "\"Is there a book in the desk?\" \"No, there isn't.\""
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "int"
+          ],
+          "defs": [
+            "you're welcome",
+            "not at all",
+            "don't mention it"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2082160,
+      "term": "家",
+      "reading": "や",
+      "variants": [
+        "屋（や）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "shop",
+            "store",
+            "restaurant"
+          ],
+          "notes": [
+            "usu. 屋"
+          ],
+          "examples": [
+            {
+              "ja": "日本にあるインドカレー屋のカレーって、やっぱり日本人の口に合わせて本場よりマイルドに作られてるよね。",
+              "en": "The curry they serve in Japan is milder than real Indian curry. They adapt it to Japanese tastes."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "bakery; baker",
+              "query": "パン屋",
+              "text": "パン屋"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "someone who sells (something) or works as (something)"
+          ],
+          "notes": [
+            "usu. 屋, can be derog."
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "professional killer; hit man",
+              "query": "殺し屋",
+              "text": "殺し屋"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "someone with a (certain) personality trait"
+          ],
+          "notes": [
+            "usu. 屋"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "very shy person; bashful person",
+              "query": "照れ屋",
+              "text": "照れ屋"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "house"
+          ],
+          "notes": [
+            "usu. 家"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "roof"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2220280,
+      "term": "家",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "-ist",
+            "-er"
+          ],
+          "notes": [
+            "used after a noun indicating someone's occupation, pursuits, disposition, etc."
+          ],
+          "examples": [
+            {
+              "ja": "だが実際は、すべての大発見家は夢想家とみなされてきた。",
+              "en": "As a matter of fact, all great discoverers have been regarded as dreamers."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "politician; statesman",
+              "query": "政治家",
+              "text": "政治家"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2220300,
+      "term": "家",
+      "reading": "んち",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "exp",
+            "suf",
+            "col",
+            "uk"
+          ],
+          "defs": [
+            "'s house",
+            "'s home"
+          ],
+          "notes": [
+            "from 〜のうち"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2858378,
+      "term": "家",
+      "reading": "ち",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf",
+            "col",
+            "uk"
+          ],
+          "defs": [
+            "'s house",
+            "'s home"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "'s house; 's home",
+              "query": "ん家",
+              "text": "ん家"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1304510,
+      "term": "残る",
+      "reading": "のこる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to remain",
+            "to be left"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "もう３ページ残っている。",
+              "en": "I have three more pages to go."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1445980,
+      "term": "党",
+      "reading": "とう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "party (political)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼女はその党の指導的任務につくことを承認した。",
+              "en": "She has consented to take the leadership of the party."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n-suf"
+          ],
+          "defs": [
+            "person who is fond of",
+            "fan of"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼女は根っからのコーヒー党です。",
+              "en": "She's die-hard coffee drinker."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "person who prefers sweet things to alcoholic drinks; person with a sweet tooth",
+              "query": "甘党",
+              "text": "甘党"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1340820,
+      "term": "述べる",
+      "reading": "のべる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to state",
+            "to express",
+            "to say",
+            "to tell",
+            "to mention"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は客に別れのあいさつを述べた。",
+              "en": "I bade farewell to the guests."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1365980,
+      "term": "進む",
+      "reading": "すすむ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5m",
+            "vi"
+          ],
+          "defs": [
+            "to advance (spatially)",
+            "to go forward",
+            "to move forward"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は人混みをかき分けて進んだ。",
+              "en": "He made his way through the crowd."
+            },
+            {
+              "ja": "彼は１歩前へ進んだ。",
+              "en": "He took a step forward."
+            },
+            {
+              "ja": "船は目的地に向かって進んだ。",
+              "en": "The ship proceeded to her destination."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5m",
+            "vi"
+          ],
+          "defs": [
+            "to precede",
+            "to go ahead (of)",
+            "to be ahead (e.g. of the times)",
+            "to advance (to the next stage)",
+            "to move on (e.g. to the next grade)",
+            "to enter (e.g. university)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたは理科系の大学に進んだほうがいいよ。",
+              "en": "You should go on to a technical college."
+            },
+            {
+              "ja": "彼は他の学生よりずっと進んでいる。",
+              "en": "He is far in advance of the other students."
+            },
+            {
+              "ja": "彼の考え方は彼の生きていた時代より、はるかに進んでいた。",
+              "en": "His ideas were far in advance of the age in which he lived."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5m",
+            "vi"
+          ],
+          "defs": [
+            "to make progress",
+            "to move ahead (e.g. of work)",
+            "to continue",
+            "to progress",
+            "to advance",
+            "to get on (with)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "仕事は着々と進んでいる。",
+              "en": "The work is progressing steadily."
+            },
+            {
+              "ja": "１ヶ月がたったが、仕事はほとんど進んでいない。",
+              "en": "A month has passed and the work has made little progress."
+            },
+            {
+              "ja": "英語の勉強は進んでいますか？",
+              "en": "How are you getting along with your English study?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5m",
+            "vi"
+          ],
+          "defs": [
+            "to intensify",
+            "to heighten",
+            "to grow",
+            "to deepen",
+            "to worsen (e.g. of an illness)",
+            "to advance (e.g. of a condition)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "インフレの程度が進むにつれてドルの価値は下がる。",
+              "en": "The value of the dollar declines as the rate of inflation rises."
+            },
+            {
+              "ja": "その国はさらに工業化が進んでいる。",
+              "en": "The country is well on the way to industrialization."
+            },
+            {
+              "ja": "環境破壊は驚くほどすすんでいる。",
+              "en": "The destruction of the environment is appalling."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5m",
+            "vi"
+          ],
+          "defs": [
+            "to do of one's own free will",
+            "to be willing (to)",
+            "to become enthusiastic"
+          ],
+          "notes": [
+            "oft. adverbially as 進んで"
+          ],
+          "examples": [
+            {
+              "ja": "彼は進んで他人のために働いた。",
+              "en": "He was willing to work for others."
+            },
+            {
+              "ja": "彼女は進んで母親の手伝いをした。",
+              "en": "She helped her mother of her own accord."
+            },
+            {
+              "ja": "パーティーに行くことにしたものの、気が進まない。",
+              "en": "Though I have decided to go to the party, I'm not looking forward to it."
+            },
+            {
+              "ja": "彼女は秘密を打ち明けるのに気が進まなかった。",
+              "en": "She was reluctant to reveal her secret."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "voluntarily; willingly; of one's own free will",
+              "query": "進んで",
+              "text": "進んで"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5m",
+            "vi"
+          ],
+          "defs": [
+            "to be fast (of a clock)",
+            "to gain (time)",
+            "to be ahead"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私の時計は一日に一分進む。",
+              "en": "My watch gains one minute a day."
+            },
+            {
+              "ja": "この時計は１０分進んでいる。",
+              "en": "This watch is ten minutes fast."
+            },
+            {
+              "ja": "あの時計は１分進んでいます。",
+              "en": "That clock is one minute fast."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5m",
+            "vi"
+          ],
+          "defs": [
+            "to grow (of appetite)",
+            "to become hungry (for)"
+          ],
+          "notes": [
+            "e.g. as（食／ご飯）が～"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1234080,
+      "term": "競技",
+      "reading": "きょうぎ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "game",
+            "match",
+            "contest",
+            "competition",
+            "sport",
+            "(sporting) event"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたは競技に参加しましたか。",
+              "en": "Did you take part in the game?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1273820,
+      "term": "公式",
+      "reading": "こうしき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-no",
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "official",
+            "formal"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ここでの事故の数が公式に記録されているものの２倍あると仮定してみよう。",
+              "en": "Let us suppose that the number of incidents is twice that of those officially recorded."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "formula (e.g. mathematical)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "これらの要素をすべて包含するような最良の公式はこれまでのところ提案されていない。",
+              "en": "The optimal formula which would encompass all these factors has not been proposed."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "official (social media) account (of a company, organization, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1559790,
+      "term": "連邦",
+      "reading": "れんぽう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "federation (of states)",
+            "confederation",
+            "commonwealth",
+            "union"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "アメリカ人は連邦税と州税の両方を払っている。",
+              "en": "Americans pay both federal taxes and state taxes."
+            },
+            {
+              "ja": "米国連邦準備銀行は銀行の取り付け騒ぎを食い止めようとしています。",
+              "en": "The Fed is trying to stave off a run on the banks."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1435920,
+      "term": "帝国",
+      "reading": "ていこく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "empire"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "イギリス式の朝食はイギリス帝国の建設者たちによって流行らせたものだ。",
+              "en": "The English breakfast was made popular by the architects of the British Empire."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Empire of Japan"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "Empire of Japan (Japan's official name under the Meiji Constitution)",
+              "query": "大日本帝国",
+              "text": "大日本帝国"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1184140,
+      "term": "下",
+      "reading": "した",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "below",
+            "down",
+            "under",
+            "younger (e.g. daughter)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "「ところでよ、そのおめーのお父さんはどこにいんのさ？」「横転したトラックの下なんよ」",
+              "en": "\"By the way, where's your old man?\" \"Under that over-turned truck.\""
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "bottom"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "下に署名してください。",
+              "en": "Sign at the bottom, please."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "beneath",
+            "underneath"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "雨が私のレインコートの下までしみとおった。",
+              "en": "The rain penetrated my raincoat."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "just after",
+            "right after"
+          ],
+          "notes": [
+            "as 下から, 下より, etc."
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "inferiority",
+            "one's inferior (i.e. one's junior)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私はダンテをミルトンのしたに置く。",
+              "en": "I put Milton after Dante."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "trade-in"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "trade-in; part exchange",
+              "query": "下取り",
+              "text": "下取り"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n-pref"
+          ],
+          "defs": [
+            "preliminary",
+            "preparatory"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "preparations; preliminary arrangements; spade work; mise en place; groundwork",
+              "query": "下準備",
+              "text": "下準備"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2004390,
+      "term": "下",
+      "reading": "もと",
+      "variants": [
+        "許（もと）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "under (guidance, supervision, rules, the law, etc.)"
+          ],
+          "notes": [
+            "oft. as ...の下に or ...の下で"
+          ],
+          "examples": [
+            {
+              "ja": "法のもとではすべての人は平等だ。",
+              "en": "All men are equal under the law."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "under (a flag, the sun, etc.)",
+            "beneath"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "with (e.g. one blow)",
+            "on (the promise, condition, assumption, etc. that ...)",
+            "in (e.g. the name of ...)"
+          ],
+          "notes": [
+            "as ...の下に"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(someone's) side",
+            "(someone's) location"
+          ],
+          "notes": [
+            "usu. written as 元"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "⑤ (one's) side",
+              "query": "元",
+              "text": "元"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2080200,
+      "term": "下",
+      "reading": "げ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "lowness (of degree, value, etc.)",
+            "inferiority"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "second volume (of two)",
+            "third volume (of three)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "④ first volume (of a two or three-volume set); first book",
+              "query": "上",
+              "text": "上"
+            },
+            {
+              "gloss": "⑥ second volume (of three)",
+              "query": "中",
+              "text": "中"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2080210,
+      "term": "下",
+      "reading": "しも",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "lower reaches (of a river)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "① upper reaches (of a river); upper stream",
+              "query": "上",
+              "text": "上"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "bottom",
+            "lower part"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "lower half (of the body, esp. the privates)",
+            "feces (faeces)",
+            "urine",
+            "menses"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "end",
+            "far from the imperial palace (i.e. far from Kyoto, esp. of western Japan)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-no"
+          ],
+          "defs": [
+            "dirty (e.g. dirty jokes, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2159100,
+      "term": "下",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "under (influence, control, conditions, etc. of)",
+            "during (war, occupation, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2867124,
+      "term": "下",
+      "reading": "さがる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "below",
+            "south of"
+          ],
+          "notes": [
+            "in the Kyoto address system"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1342540,
+      "term": "初め",
+      "reading": "はじめ",
+      "variants": [
+        "始め（はじめ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adv"
+          ],
+          "defs": [
+            "beginning",
+            "start",
+            "outset",
+            "opening"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "旅行の初めの二日間は雨降りだった。",
+              "en": "The first two days of my trip were rainy."
+            },
+            {
+              "ja": "会うは別れの始め。",
+              "en": "To meet is to part."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "first (in line, etc.)"
+          ],
+          "notes": [
+            "esp. 初め"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "origin"
+          ],
+          "notes": [
+            "esp. 始め"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "such as ...",
+            "not to mention ..."
+          ],
+          "notes": [
+            "esp. 始め; as 〜を始め, 〜を始めとして, etc."
+          ],
+          "examples": [
+            {
+              "ja": "この語学センターでは、英語をはじめ世界１５か国の外国語が学べる。",
+              "en": "At this language centre, about 15 international languages are taught, including English."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2063 @@
+{
+  "batch": "batch-001",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1157170,
+      "term": "する",
+      "reading": "する",
+      "variants": [
+        "為る（する）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "vs-i",
+            "uk"
+          ],
+          "defs": [
+            "to do",
+            "to carry out",
+            "to perform"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "「これ以上何も言うことはありません、いいわけをするのはいやですから」と彼は言った。",
+              "en": "He said, \"I will say nothing more, because I hate making excuses.\""
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "uk"
+          ],
+          "defs": [
+            "to cause to become",
+            "to make (into)",
+            "to turn (into)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "それらはあなたを暖かくするのに役立つでしょう。",
+              "en": "They will help you to get warm."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "uk"
+          ],
+          "defs": [
+            "to serve as",
+            "to act as",
+            "to work as"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "頭痛を言い訳にして、彼は早く帰った。",
+              "en": "He used a headache as an excuse for leaving early."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "uk"
+          ],
+          "defs": [
+            "to wear (clothes, a facial expression, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "そんな苦虫を噛みつぶしたような顔するなよ。",
+              "en": "Don't make such a sour face."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "uk"
+          ],
+          "defs": [
+            "to judge as being",
+            "to view as being",
+            "to think of as",
+            "to treat as",
+            "to use as"
+          ],
+          "notes": [
+            "as 〜にする,〜とする"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "uk"
+          ],
+          "defs": [
+            "to decide on",
+            "to choose"
+          ],
+          "notes": [
+            "as 〜にする"
+          ],
+          "examples": [
+            {
+              "ja": "結構です。それにしましょう。",
+              "en": "All right. I'll take it."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "vi",
+            "uk"
+          ],
+          "defs": [
+            "to be sensed (of a smell, noise, etc.)"
+          ],
+          "notes": [
+            "as 〜がする"
+          ],
+          "examples": [
+            {
+              "ja": "このスープはいやなにおいがする。腐っているでしょう？",
+              "en": "This soup smells horrible. Do you think it's gone off?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "vi",
+            "uk"
+          ],
+          "defs": [
+            "to be (in a state, condition, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "vi",
+            "uk"
+          ],
+          "defs": [
+            "to be worth",
+            "to cost"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "vi",
+            "uk"
+          ],
+          "defs": [
+            "to pass (of time)",
+            "to elapse"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は三日したら出発する。",
+              "en": "He is leaving in three days."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to place, or raise, person A to a post or status B"
+          ],
+          "notes": [
+            "as AをBにする"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to transform A to B",
+            "to make A into B",
+            "to exchange A for B"
+          ],
+          "notes": [
+            "as AをBにする"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to make use of A for B",
+            "to view A as B",
+            "to handle A as if it were B"
+          ],
+          "notes": [
+            "as AをBにする"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs-i",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to feel A about B"
+          ],
+          "notes": [
+            "as AをBにする"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf",
+            "vs-i",
+            "uk"
+          ],
+          "defs": [
+            "verbalizing suffix (applies to nouns noted in this dictionary with the part of speech \"vs\")"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "aux-v",
+            "vs-i",
+            "uk"
+          ],
+          "defs": [
+            "creates a humble verb (after a noun prefixed with \"o\" or \"go\")"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "please",
+              "query": "お願いします",
+              "text": "お願いします"
+            },
+            {
+              "gloss": "① honorific/polite/humble prefix",
+              "query": "御",
+              "text": "御"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "aux-v",
+            "vs-i",
+            "uk"
+          ],
+          "defs": [
+            "to be just about to",
+            "to be just starting to",
+            "to try to",
+            "to attempt to"
+          ],
+          "notes": [
+            "as 〜うとする,〜ようとする"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① to try to ...; to be about to do ...",
+              "query": "とする",
+              "text": "とする"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1577980,
+      "term": "いる",
+      "reading": "いる",
+      "variants": [
+        "居る（いる）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vi",
+            "uk"
+          ],
+          "defs": [
+            "to be (of animate objects)",
+            "to exist"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "民主主義に対する信頼をなくした者もいる。",
+              "en": "Some have lost faith in democracy."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① to be; to exist; to live",
+              "query": "有る",
+              "text": "ある"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi",
+            "uk"
+          ],
+          "defs": [
+            "to stay"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "映画に行くのと家にいるの、どっちがいい？",
+              "en": "Which would you rather do, go to the cinema or stay at home?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "aux-v",
+            "v1",
+            "uk"
+          ],
+          "defs": [
+            "to be ...-ing"
+          ],
+          "notes": [
+            "after the -te form of a verb; indicates continuing action"
+          ],
+          "examples": [
+            {
+              "ja": "すっかり食べ終わってはいない。",
+              "en": "I haven't quite finished eating."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "aux-v",
+            "v1",
+            "uk"
+          ],
+          "defs": [
+            "to have ...-ed",
+            "to be ...-ed"
+          ],
+          "notes": [
+            "after the -te form of a verb; indicates continuing state"
+          ],
+          "examples": [
+            {
+              "ja": "彼はずっと前に死んでいることが分かった。",
+              "en": "It turned out that he had long been dead."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2138260,
+      "term": "なる",
+      "reading": "なる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf",
+            "adj-f"
+          ],
+          "defs": [
+            "that is in"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② to be (at a location)",
+              "query": "也",
+              "text": "也"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf",
+            "adj-f"
+          ],
+          "defs": [
+            "who is called",
+            "that is called"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ちまたではインターネットなるものがはやっています。",
+              "en": "People are talking about this Internet phenomenon."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf",
+            "adj-f"
+          ],
+          "defs": [
+            "that is"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "いかにも敬虔なるクリスチャンが送る、礼節重き言葉です。",
+              "en": "So characteristic of what a pious Christian would say, this courteous phrase."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "int",
+            "sl",
+            "abbr"
+          ],
+          "defs": [
+            "I see"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① I see; that's right!; indeed; fair enough",
+              "query": "なるほど",
+              "text": "なるほど"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2524270,
+      "term": "こと",
+      "reading": "こと",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "particle indicating a command"
+          ],
+          "notes": [
+            "particle always used at sentence-end"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "particle indicating mild enthusiasm"
+          ],
+          "notes": [
+            "often as ことね"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "particle indicating a gentle interrogative"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "particle used to soften a judgment or conclusion"
+          ],
+          "notes": [
+            "at sentence end as ことよ"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1582920,
+      "term": "この",
+      "reading": "この",
+      "variants": [
+        "こん（こん）",
+        "斯の（この）",
+        "此の（この）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adj-pn",
+            "uk"
+          ],
+          "defs": [
+            "this"
+          ],
+          "notes": [
+            "something or someone close to the speaker (including the speaker), or ideas expressed by the speaker"
+          ],
+          "examples": [
+            {
+              "ja": "このコップをミルクで満たした。",
+              "en": "I filled this glass with milk."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① that; the",
+              "query": "その",
+              "text": "その"
+            },
+            {
+              "gloss": "that; those; the",
+              "query": "あの",
+              "text": "あの"
+            },
+            {
+              "gloss": "which; what (way)",
+              "query": "どの",
+              "text": "どの"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-pn",
+            "uk"
+          ],
+          "defs": [
+            "last (couple of years, etc.)",
+            "these",
+            "past",
+            "this"
+          ],
+          "notes": [
+            "in ref. to a stretch of time or date"
+          ],
+          "examples": [
+            {
+              "ja": "この数年間に彼は不朽の名詩を書いた。",
+              "en": "During these years he wrote immortal poems."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-pn",
+            "uk"
+          ],
+          "defs": [
+            "you (as in \"you liar\")"
+          ],
+          "notes": [
+            "emphatic, accusatory, insulting"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2615440,
+      "term": "ため",
+      "reading": "ため",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "col"
+          ],
+          "defs": [
+            "the same (age, social status)",
+            "peer"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "専門ガッコのタメだよ。",
+              "en": "They're buddies from my technical school."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1006830,
+      "term": "その",
+      "reading": "その",
+      "variants": [
+        "そん（そん）",
+        "其の（その）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adj-pn",
+            "uk"
+          ],
+          "defs": [
+            "that",
+            "the"
+          ],
+          "notes": [
+            "something or someone distant from the speaker, close to the listener; actions of the listener, or ideas expressed or understood by the listener"
+          ],
+          "examples": [
+            {
+              "ja": "毎日、放課後に私はその本屋で彼女を待った。",
+              "en": "Every day I waited for her at the bookstore after school."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① this",
+              "query": "この",
+              "text": "この"
+            },
+            {
+              "gloss": "that; those; the",
+              "query": "あの",
+              "text": "あの"
+            },
+            {
+              "gloss": "which; what (way)",
+              "query": "どの",
+              "text": "どの"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-pn",
+            "uk"
+          ],
+          "defs": [
+            "part (as in \"part two\")"
+          ],
+          "notes": [
+            "preceding a number"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "int"
+          ],
+          "defs": [
+            "um ...",
+            "er ...",
+            "uh ..."
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1582710,
+      "term": "日本",
+      "reading": "にほん",
+      "variants": [
+        "日本（にっぽん）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Japan"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "日本は中国の東方にある。",
+              "en": "Japan is to the east of China."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1524930,
+      "term": "また",
+      "reading": "また",
+      "variants": [
+        "亦（また）",
+        "又（また）",
+        "復（また）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adv",
+            "uk"
+          ],
+          "defs": [
+            "again",
+            "once more",
+            "once again",
+            "another time",
+            "some other time"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "また会えて嬉しいよ。",
+              "en": "Nice to see you again!"
+            },
+            {
+              "ja": "またの機会にしましょう。",
+              "en": "Let's make it some other time."
+            },
+            {
+              "ja": "ありがとう。また、次の日にくるようにします。",
+              "en": "Thanks. Maybe we'll come back."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adv",
+            "uk"
+          ],
+          "defs": [
+            "also",
+            "too",
+            "as well",
+            "likewise"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ジムもまたパーティーに来ます。",
+              "en": "Jim is coming to the party, too."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adv",
+            "uk"
+          ],
+          "defs": [
+            "on the other hand",
+            "while"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私には彼女の気持ちもわかるが、また一面では彼女が正しいとも思わない。",
+              "en": "I understand her, but on the other hand I don't think she's right."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "conj",
+            "uk"
+          ],
+          "defs": [
+            "and",
+            "in addition",
+            "besides",
+            "moreover",
+            "furthermore"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は行けない。また、行きたいとも思わない。",
+              "en": "I cannot go, nor do I want to."
+            },
+            {
+              "ja": "あの人は医者でありまた大学の先生でもある。",
+              "en": "He is a doctor and a university professor."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "conj",
+            "uk"
+          ],
+          "defs": [
+            "or",
+            "otherwise"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "情報を得るにはどこに行けばいいか、また誰に聞けばいいか、ご存じですか。",
+              "en": "Do you know where to go or whom to ask for information?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adv",
+            "uk"
+          ],
+          "defs": [
+            "really",
+            "how",
+            "(what, why) on earth"
+          ],
+          "notes": [
+            "expresses surprise, shock, doubt, etc."
+          ],
+          "examples": [
+            {
+              "ja": "暑い日の生ビールの味はまた格別だ。",
+              "en": "Draft beer tastes especially good on a hot day."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adv",
+            "uk"
+          ],
+          "defs": [
+            "some time (in the future)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pref"
+          ],
+          "defs": [
+            "indirect"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "hearsay; learning by hearsay",
+              "query": "また聞き",
+              "text": "又聞き"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1589060,
+      "term": "行う",
+      "reading": "おこなう",
+      "variants": [
+        "行なう（おこなう）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5u",
+            "vt"
+          ],
+          "defs": [
+            "to perform",
+            "to do",
+            "to conduct oneself",
+            "to carry out"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "自分の責任において何でも行いなさい。",
+              "en": "Do everything at your own risk."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2780660,
+      "term": "もの",
+      "reading": "もの",
+      "variants": [
+        "もん（もん）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates reason or excuse"
+          ],
+          "notes": [
+            "used as a conjunction or at sentence-end, often as 〜ものな, 〜ものね"
+          ],
+          "examples": [
+            {
+              "ja": "ねえ蓮、お姉さんが手をつないであげようか？キミは毎年すぐにはぐれちゃうもんね。",
+              "en": "By the way, Ren. Should I take your hand? Every year you wander off."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates dissatisfaction",
+            "indicates desire to be pampered or indulged"
+          ],
+          "notes": [
+            "at sentence-end"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1628530,
+      "term": "これ",
+      "reading": "これ",
+      "variants": [
+        "之（これ）",
+        "惟（これ）",
+        "是（これ）",
+        "此れ（これ）",
+        "維（これ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "pn",
+            "uk"
+          ],
+          "defs": [
+            "this",
+            "this one"
+          ],
+          "notes": [
+            "indicating an item near the speaker, the action of the speaker, or the current topic"
+          ],
+          "examples": [
+            {
+              "ja": "これは面白い本だよ。",
+              "en": "This is an interesting book."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① that; it",
+              "query": "それ",
+              "text": "それ"
+            },
+            {
+              "gloss": "① that; that thing",
+              "query": "あれ",
+              "text": "あれ"
+            },
+            {
+              "gloss": "① which (of three or more)",
+              "query": "どれ",
+              "text": "どれ"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pn",
+            "uk"
+          ],
+          "defs": [
+            "this person"
+          ],
+          "notes": [
+            "usu. indicating someone in one's in-group"
+          ],
+          "examples": [
+            {
+              "ja": "これは兄です。かっこいいですね。",
+              "en": "This is my brother. Handsome, isn't he?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pn",
+            "uk"
+          ],
+          "defs": [
+            "now",
+            "this point (in time)"
+          ],
+          "notes": [
+            "as これから, これまで, etc."
+          ],
+          "examples": [
+            {
+              "ja": "私はこれからは英語を一生懸命勉強します。",
+              "en": "I will study English hard from now on."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pn",
+            "uk"
+          ],
+          "defs": [
+            "here"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adv",
+            "form",
+            "uk"
+          ],
+          "defs": [
+            "used to stress the subject of a sentence"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pn",
+            "arch"
+          ],
+          "defs": [
+            "I",
+            "me"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2216120,
+      "term": "これ",
+      "reading": "これ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "int"
+          ],
+          "defs": [
+            "hey",
+            "oi",
+            "come on",
+            "look",
+            "listen"
+          ],
+          "notes": [
+            "used to get the attention of one's equals or inferiors"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1587040,
+      "term": "言う",
+      "reading": "いう",
+      "variants": [
+        "言う（ゆう）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5u",
+            "vt"
+          ],
+          "defs": [
+            "to say",
+            "to utter",
+            "to declare"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "「みんなひと休みしようぜ」とジョンは言った。",
+              "en": "John said, \"Hey guys, let's take a break.\""
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5u",
+            "vt"
+          ],
+          "defs": [
+            "to name",
+            "to call"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この動物は日本語で何と言いますか。",
+              "en": "What do you call this animal in Japanese?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5u",
+            "vi"
+          ],
+          "defs": [
+            "to go (e.g. \"the alarm went ping\")",
+            "to make a noise"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1423310,
+      "term": "中",
+      "reading": "なか",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "inside",
+            "interior"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は自分のお金を全部箱の中に入れた。",
+              "en": "He put all his money in the box."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "adv"
+          ],
+          "defs": [
+            "among",
+            "within"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "これらの商品の中から１つ選びなさい。",
+              "en": "Choose one from among these products."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "middle",
+            "center",
+            "centre"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "adv"
+          ],
+          "defs": [
+            "during",
+            "while",
+            "middle",
+            "midst",
+            "amid"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "身を切るような寒い中でわざわざ遊ばなくてもいいじゃない。",
+              "en": "You don't have to play outside in the biting wind."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "interval",
+            "gap"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "mean",
+            "average"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-no",
+            "n"
+          ],
+          "defs": [
+            "second (of three, e.g. sons, volumes)",
+            "middle"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "medium grade",
+            "medium quality"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "red-light district"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1620400,
+      "term": "中",
+      "reading": "ちゅう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "medium (size)",
+            "average (grade, level, etc.)",
+            "middle"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "in",
+            "within",
+            "out of (e.g. ten people)",
+            "among"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "空気中のごく小さい粒子がガンのもとになり得る。",
+              "en": "Tiny particles in the air can cause cancer."
+            },
+            {
+              "ja": "ある調査によると、今日では５人中３人が外交問題には無関心のようだ。",
+              "en": "According to a survey, three in five people today are indifferent to foreign affairs."
+            },
+            {
+              "ja": "１０人中３人はビデオを持っている。",
+              "en": "Three out of ten persons have a video."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "during",
+            "while",
+            "in (the course of)",
+            "within (a period)",
+            "throughout"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は旅行中に病気になった。",
+              "en": "He got sick during the trip."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "currently (doing)",
+            "in the process of",
+            "in the middle of",
+            "under (e.g. construction, investigation)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "隣の部屋では会議中です。",
+              "en": "There is a conference going on in the next room."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "middle way",
+            "moderation"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "second volume (of three)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "④ first volume (of a two or three-volume set); first book",
+              "query": "上",
+              "text": "上"
+            },
+            {
+              "gloss": "② second volume (of two); third volume (of three)",
+              "query": "下",
+              "text": "下"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "junior high school",
+            "middle school"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "junior high school; middle school; lower secondary school",
+              "query": "中学校",
+              "text": "中学校"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "China"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① China",
+              "query": "中国",
+              "text": "中国"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2083570,
+      "term": "中",
+      "reading": "じゅう",
+      "variants": [
+        "中（ぢゅう）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "(all) through (e.g. the night)",
+            "throughout (e.g. the year)",
+            "all ... long"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は夏中ずっと長野にいた。",
+              "en": "He stayed in Nagano throughout the summer."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "within (e.g. the week)",
+            "in the course of (e.g. today)",
+            "by the end of"
+          ],
+          "notes": [
+            "as 〜に"
+          ],
+          "examples": [
+            {
+              "ja": "最終提案は来週中に発表されます。",
+              "en": "The final proposal will be announced sometime next week."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "all over",
+            "throughout (e.g. the world)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その知らせは村中に不安をまき起こした。",
+              "en": "The news caused alarm throughout the village."
+            },
+            {
+              "ja": "うわさの正体をつきとめるために、会社中を調べ回っているんだ。",
+              "en": "I've been nosing around the office trying to find out the news."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "all (of a group)",
+            "the whole (family, school, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その事件は学校中にショックを与えた。",
+              "en": "The incident gave a shock to the whole school."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2754230,
+      "term": "中",
+      "reading": "チュン",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "mahj"
+          ],
+          "defs": [
+            "red dragon tile"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "red dragon tile",
+              "query": "紅中",
+              "text": "紅中"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "mahj"
+          ],
+          "defs": [
+            "winning hand with a pung (or kong) of red dragon tiles"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2257550,
+      "term": "ない",
+      "reading": "ない",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "aux-adj",
+            "suf"
+          ],
+          "defs": [
+            "not"
+          ],
+          "notes": [
+            "verb-negating suffix; may indicate question or invitation with rising intonation"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2861097,
+      "term": "ない",
+      "reading": "ない",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf",
+            "adj-i"
+          ],
+          "defs": [
+            "emphatic suffix"
+          ],
+          "notes": [
+            "after the root of an adjective"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "restless; fidgety; in a hurry",
+              "query": "忙しない",
+              "text": "忙しない"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1483070,
+      "term": "彼",
+      "reading": "かれ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "pn"
+          ],
+          "defs": [
+            "he",
+            "him"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼のスイングは実に見事だ。",
+              "en": "He has a perfect swing."
+            },
+            {
+              "ja": "毎朝朝食をとっている間、彼の犬は彼をじっと見つめていた。",
+              "en": "His dog stared at him every morning while he had his breakfast."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① she; her",
+              "query": "彼女",
+              "text": "彼女"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "boyfriend"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私の前の彼はポルトガル育ちでした。",
+              "en": "My ex-boyfriend was brought up in Portugal."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① boyfriend",
+              "query": "彼氏",
+              "text": "彼氏"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2845746,
+      "term": "彼",
+      "reading": "かの",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-pn",
+            "uk"
+          ],
+          "defs": [
+            "that well-known ...",
+            "the one and only ..."
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-pn",
+            "uk"
+          ],
+          "defs": [
+            "that",
+            "those",
+            "the"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "that; those; the",
+              "query": "あの",
+              "text": "あの"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1263650,
+      "term": "現在",
+      "reading": "げんざい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adv",
+            "adj-no"
+          ],
+          "defs": [
+            "the present",
+            "present time",
+            "now"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は現在の地位に満足している。",
+              "en": "I am content with my current position."
+            },
+            {
+              "ja": "現在、通常のサービスの早急な復旧に努めています。",
+              "en": "We are currently working to restore normal service as soon as possible."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n-suf"
+          ],
+          "defs": [
+            "as of"
+          ],
+          "notes": [
+            "after a time, date, etc."
+          ],
+          "examples": [
+            {
+              "ja": "与党は５時現在で５０議席確保している。",
+              "en": "The ruling party has secured 50 seats as of 5 o'clock."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "present tense"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "this world",
+            "this life"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① this world; this life",
+              "query": "現世",
+              "text": "現世"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "to actually exist",
+            "to exist right now",
+            "to exist right in front of one"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1377 @@
+{
+  "batch": "batch-008",
+  "entries": [
+    {
+      "sequence": 1307550,
+      "term": "始める",
+      "senses": [
+        {
+          "defs": [
+            "それまでしていなかった物事に取りかかる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ゴルフをし始めたのがいつか尋ねている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "店や会社などを新しく作り、活動を起こす。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "３人の姉妹で一緒に喫茶店を開いた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞のます形の語幹に付き、その動作が新しく起こることを表す。"
+          ],
+          "notes": [
+            "動詞のます形の語幹に付く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "飲みすぎて、部屋が回るように感じ始めた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1157510,
+      "term": "異なる",
+      "senses": [
+        {
+          "defs": [
+            "二つ以上の物事の間に差がある。",
+            "同じでない点を持つ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼らの考えは私の考えと違っている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1343100,
+      "term": "所",
+      "senses": [
+        {
+          "defs": [
+            "物や人が存在する、ある決まった位置。",
+            "物事が行われる、ある一定の地点。"
+          ],
+          "notes": [
+            "接尾辞として使うときは「どころ」とも読む。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "水をくんで、宴会を仕切る人のもとへ持って行く場面。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "家や建物がどこにあるかを示す、土地の位置。"
+          ],
+          "notes": [],
+          "example_ja": "お所はどちらですか。",
+          "example_paraphrases": [
+            "住んでいる場所を尋ねる言い方。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "区切られた、ある範囲の土地。"
+          ],
+          "notes": [],
+          "example_ja": "近所に店ができた。",
+          "example_paraphrases": [
+            "家の近くに店が開いた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "自分や相手が住んでいる家。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "相手の家を訪ねてもよいか尋ね、相手が快く答える場面。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事のある一面。部分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "驚かない様子から、前から知っていたと分かる場面。"
+          ],
+          "info": [],
+          "xrefs": [
+            "すぐれている点や、よい部分。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "文章の中の、ある一続きの部分。"
+          ],
+          "notes": [],
+          "example_ja": "大事な所に線を引く。",
+          "example_paraphrases": [
+            "重要な部分に線を引く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物を置いたり、人が入ったりできる空き。"
+          ],
+          "notes": [],
+          "example_ja": "机を置く所がない。",
+          "example_paraphrases": [
+            "机を置くための空きがない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある事柄や出来事。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "おじを見送るために駅へ行って、今帰ってきた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞のた形に付き、前の事がきっかけで次が起こることを表す。"
+          ],
+          "notes": [
+            "動詞のた形に付く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "もう少しで忘れると気づいて驚く場面。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞の辞書形に付き、もう少しでそうなるという意味を表す。"
+          ],
+          "notes": [
+            "動詞の辞書形に付く。"
+          ],
+          "example_ja": "今にも泣く所だった。",
+          "example_paraphrases": [
+            "もう少しで泣きそうだった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞のた形に付き、その動作を終えたすぐ後であることを表す。"
+          ],
+          "notes": [
+            "動詞のた形に付く。"
+          ],
+          "example_ja": "今、帰ってきた所だ。",
+          "example_paraphrases": [
+            "ちょうど今、戻ったばかりだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "数量の後に「が」を付けて、おおよその数を表す。"
+          ],
+          "notes": [
+            "数量と「が」の後に付く。"
+          ],
+          "example_ja": "駅まで十分という所だ。",
+          "example_paraphrases": [
+            "駅まではおよそ十分くらいだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1021360,
+      "term": "イタリア",
+      "senses": [
+        {
+          "defs": [
+            "ヨーロッパの南部にある国の名前。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この靴はイタリアで作られた物だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1544730,
+      "term": "与える",
+      "senses": [
+        {
+          "defs": [
+            "自分より弱い立場の人や動物に、物を渡す。",
+            "上の立場から、何かを差し出す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "人は天からもらうのでなければ、何も受け取れない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相手が使えるように、物や機会を用意する。"
+          ],
+          "notes": [],
+          "example_ja": "学生に宿題を与える。",
+          "example_paraphrases": [
+            "学生に宿題を出す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "仕事や役目を、ある人に割り当てる。"
+          ],
+          "notes": [],
+          "example_ja": "新しい役目を与えられた。",
+          "example_paraphrases": [
+            "新しい仕事を任された。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある結果や影響を引き起こす。"
+          ],
+          "notes": [],
+          "example_ja": "人に勇気を与える。",
+          "example_paraphrases": [
+            "人を元気づける。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "プログラムで、関数に値を渡す。"
+          ],
+          "notes": [],
+          "example_ja": "関数に値を与える。",
+          "example_paraphrases": [
+            "関数に値を渡す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1250220,
+      "term": "形",
+      "senses": [
+        {
+          "defs": [
+            "物の外から見たときの姿。",
+            "物の輪郭や、全体の見え方。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "物は温度によってその姿を変える。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人の顔の様子や、見た目の格好。"
+          ],
+          "notes": [
+            "「貌」と書くこともある。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "神は自分と同じ姿で人を作った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "中身に対して、外に表れた様子ややり方。",
+            "物事の表し方や、決まった型。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "自然は環境の危険から身を守る別の方法も与えている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事が落ち着いた、ある状態。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "地方の党員が、自分の党に都合よく選挙区を分けようとしている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人に対する態度や、振る舞い方。"
+          ],
+          "notes": [],
+          "example_ja": "人の前での形を気にする。",
+          "example_paraphrases": [
+            "人から見た自分の態度を気にする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "囲碁で、石の並びが作る勢いや働き。"
+          ],
+          "notes": [],
+          "example_ja": "囲碁では石の形が大切だ。",
+          "example_paraphrases": [
+            "囲碁では石の並びのよしあしが重要だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1423430,
+      "term": "中央",
+      "senses": [
+        {
+          "defs": [
+            "ある範囲の、まんなかの部分。",
+            "両側から同じくらい離れた位置。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "部屋のまんなかに皆で座った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "国の政治の中心となる都市。"
+          ],
+          "notes": [],
+          "example_ja": "中央で決まった方針だ。",
+          "example_paraphrases": [
+            "国の中心で決められた方針だ。"
+          ],
+          "info": [],
+          "xrefs": [
+            "都市から離れた、人の少ない土地。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1386090,
+      "term": "設立",
+      "senses": [
+        {
+          "defs": [
+            "会社や学校、団体などを新しく作ること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私たちの学校は１９００年に作られた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "会社を作り、法律の上で正式な法人にすること。"
+          ],
+          "notes": [],
+          "example_ja": "新しい会社を設立する。",
+          "example_paraphrases": [
+            "新しい会社を作る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1317110,
+      "term": "示す",
+      "senses": [
+        {
+          "defs": [
+            "物や事を、相手に見えるように表す。",
+            "証拠などで、はっきり分からせる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "すべての事が、彼が罪を犯したことを表している。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "指や針などが、ある方向や場所を指す。"
+          ],
+          "notes": [],
+          "example_ja": "時計の針が三時を示す。",
+          "example_paraphrases": [
+            "時計の針が三時の位置を指している。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "記号や数字が、ある内容を表す。",
+            "ある状態や意味を、はっきり見せる。"
+          ],
+          "notes": [],
+          "example_ja": "数字は温度を示している。",
+          "example_paraphrases": [
+            "数字が温度の値として表れている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1449110,
+      "term": "当初",
+      "senses": [
+        {
+          "defs": [
+            "物事が進み出した、一番初めの時。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "会合は最初に決めた予定どおりに行われた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事が始まったころ。最初のうち。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "初めのうちに抗議した人はごく少なかったが、今はあちこちで広がっている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1583460,
+      "term": "描く",
+      "senses": [
+        {
+          "defs": [
+            "絵の具や鉛筆などで、物の姿を絵に表す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "長い時間をかけて、やっと絵が完成した。"
+          ],
+          "info": [],
+          "xrefs": [
+            "絵や図をかく。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "文章や絵で、物事の様子を表す。"
+          ],
+          "notes": [],
+          "example_ja": "小説は町の暮らしを描く。",
+          "example_paraphrases": [
+            "小説が町の人々の生活を表している。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "心の中に、物の姿や場面を思い浮かべる。"
+          ],
+          "notes": [],
+          "example_ja": "未来の自分を描く。",
+          "example_paraphrases": [
+            "将来の自分の姿を思い浮かべる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動きや物の見え方が、ある線や形を作る。"
+          ],
+          "notes": [],
+          "example_ja": "ボールは放物線を描く。",
+          "example_paraphrases": [
+            "ボールが曲線をえがいて飛んでいく。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1315920,
+      "term": "時間",
+      "senses": [
+        {
+          "defs": [
+            "過去から未来へと続く流れ。",
+            "ある事をするのに必要な、時の長さ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "本を読むための時は、いつでも作れる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "時を数える単位。60分を1とする。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は毎日3時間勉強する、よく勉強する生徒だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "学校で、ある教科を教える一区切りの時。"
+          ],
+          "notes": [],
+          "example_ja": "次の時間は算数だ。",
+          "example_paraphrases": [
+            "次の授業は算数だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1421020,
+      "term": "地区",
+      "senses": [
+        {
+          "defs": [
+            "ある目的や決まりで区切られた、土地の範囲。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この辺りをよく知っているか尋ねている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1405800,
+      "term": "続ける",
+      "senses": [
+        {
+          "defs": [
+            "途中でやめずに、そのまま行う。",
+            "同じ事を長く行う。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "少し休んでから、また仕事をした。",
+            "敵は一日中、攻撃をやめなかった。",
+            "話を変えようとしたが、彼らは政治の話をやめなかった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "二つの物や場所を、切れ目なくつなげる。"
+          ],
+          "notes": [],
+          "example_ja": "二つの部屋を続けて広くする。",
+          "example_paraphrases": [
+            "二つの部屋をつなげて、広い一部屋にする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "同じ事を、間を置かずに何度も行う。"
+          ],
+          "notes": [
+            "ふつう「続けて」の形で使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ツグミは同じ歌を2回、間を置かずに歌う。",
+            "その生徒は3回、間を空けずに授業を休んだ。",
+            "優勝するには7回、間を置かずに勝つ必要がある。",
+            "3日間、毎日雨が降った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞のます形の語幹に付き、その動作が長く続くことを表す。"
+          ],
+          "notes": [
+            "動詞のます形の語幹に付く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は何もなかったように、本を読み進めた。",
+            "雨が3日の間、やまずに降った。",
+            "ケンはその歌をずっと歌っていた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1338240,
+      "term": "出る",
+      "senses": [
+        {
+          "defs": [
+            "今いる場所から外へ移る。"
+          ],
+          "notes": [],
+          "example_ja": "七時に家を出る。",
+          "example_paraphrases": [
+            "7時に家から外へ行く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "外から中へ移ること。"
+          ]
+        },
+        {
+          "defs": [
+            "旅や仕事のために、ある場所から離れる。"
+          ],
+          "notes": [],
+          "example_ja": "明日、旅に出る。",
+          "example_paraphrases": [
+            "明日、旅行へ向けて家を離れる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "前の方へ進む。"
+          ],
+          "notes": [],
+          "example_ja": "列から一歩前に出る。",
+          "example_paraphrases": [
+            "列から離れて、前へ一歩進む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある場所や状態にまで行き着く。"
+          ],
+          "notes": [],
+          "example_ja": "この道は駅に出る。",
+          "example_paraphrases": [
+            "この道を行くと駅に着く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "隠れている物や人が、見える所に現れる。",
+            "ある場所に、ふと姿を現す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私の家に化け物が現れたのは本当だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "本や記事として、世の中に発表される。"
+          ],
+          "notes": [],
+          "example_ja": "来月、新しい本が出る。",
+          "example_paraphrases": [
+            "来月、新しい本が出版される。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "試合や行事に参加する。"
+          ],
+          "notes": [],
+          "example_ja": "次の試合に出る。",
+          "example_paraphrases": [
+            "次の試合に参加する。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "話や文章の中に、ある内容が現れる。"
+          ],
+          "notes": [],
+          "example_ja": "会議で意見が出る。",
+          "example_paraphrases": [
+            "会議の場で意見が言われる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "店で商品として売られる。"
+          ],
+          "notes": [],
+          "example_ja": "この店では新商品が出る。",
+          "example_paraphrases": [
+            "この店で新しい商品が売り出される。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "決まった数を超える。"
+          ],
+          "notes": [],
+          "example_ja": "人数が百を出る。",
+          "example_paraphrases": [
+            "人数が100人を超える。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "一部が外側へはみ出す。"
+          ],
+          "notes": [],
+          "example_ja": "棚から本が出ている。",
+          "example_paraphrases": [
+            "棚から本がはみ出している。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "火事や事件などが新しく起こる。"
+          ],
+          "notes": [],
+          "example_ja": "近所で火事が出る。",
+          "example_paraphrases": [
+            "近くの家で火事が起こる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある土地や工場で作られる。"
+          ],
+          "notes": [],
+          "example_ja": "この県から米が出る。",
+          "example_paraphrases": [
+            "この県で米が作られる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある物や事が、もとから生じる。"
+          ],
+          "notes": [],
+          "example_ja": "この話は昔から出たものだ。",
+          "example_paraphrases": [
+            "この話は昔から伝わるものだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "金や品物が自分のものになる。",
+            "申し込みの結果や返事が届く。"
+          ],
+          "notes": [],
+          "example_ja": "今月の給料が出る。",
+          "example_paraphrases": [
+            "今月分の給料を受け取る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "電話や呼び鈴に応じる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "電話に出なかったので、メールを送っておいた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある態度をとって振る舞う。"
+          ],
+          "notes": [],
+          "example_ja": "彼は強気に出る。",
+          "example_paraphrases": [
+            "彼は強く押す態度をとる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "速さや勢いが増す。"
+          ],
+          "notes": [],
+          "example_ja": "やっとスピードが出る。",
+          "example_paraphrases": [
+            "やっと速さが増してきた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "血や涙などが、体の外へ流れる。"
+          ],
+          "notes": [],
+          "example_ja": "転んで血が出る。",
+          "example_paraphrases": [
+            "転んで体から血が流れる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "学校の課程を終えて、そこを離れる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "アメリカでは、働きながら大学を卒業する学生が多い。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "精液が体の外へ放出される。"
+          ],
+          "notes": [],
+          "example_ja": "男性の体から液が出る。",
+          "example_paraphrases": [
+            "医学で、男性の体から液が外へ放出されることを指す。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1307770,
+      "term": "子",
+      "senses": [
+        {
+          "defs": [
+            "年が幼い人。大人になる前の者。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その幼い者は、母親に甘えた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "親のもとに生まれた、自分の血を引く者。"
+          ],
+          "notes": [],
+          "example_ja": "二人の子を育てる。",
+          "example_paraphrases": [
+            "二人の子どもを育てる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "若い女の人。"
+          ],
+          "notes": [
+            "「娘」とも書く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その人は人間ではなくロボットだと説明する場面。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動物の、生まれて間もない幼いもの。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "鯨はほ乳動物で、幼いものに乳を与える。"
+          ],
+          "info": [],
+          "xrefs": [
+            "動物の幼いもの。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "もとから分かれてできた、小さな組織や枝。"
+          ],
+          "notes": [],
+          "example_ja": "子会社が新しくできる。",
+          "example_paraphrases": [
+            "もとの会社から分かれた会社ができる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "元手に付いて増える金。"
+          ],
+          "notes": [],
+          "example_ja": "預けた金の子が増える。",
+          "example_paraphrases": [
+            "預けた金につく利子が増える。"
+          ],
+          "info": [],
+          "xrefs": [
+            "すべてを失うこと。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "会社が新しく発行する株。"
+          ],
+          "notes": [],
+          "example_ja": "子株が市場に出る。",
+          "example_paraphrases": [
+            "新しく発行された株が市場で売られる。"
+          ],
+          "info": [],
+          "xrefs": [
+            "新しく発行される株。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "札を配る人ではない、遊ぶ側の人。"
+          ],
+          "notes": [],
+          "example_ja": "親と子に分かれる。",
+          "example_paraphrases": [
+            "札を配る人と、遊ぶ側の人に分かれる。"
+          ],
+          "info": [],
+          "xrefs": [
+            "札を配る人。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "若い芸者。また、若い遊女。"
+          ],
+          "notes": [
+            "「姑」とも書く。"
+          ],
+          "example_ja": "昔は子と呼ばれる若い芸者がいた。",
+          "example_paraphrases": [
+            "昔は、若い芸者をこの言葉で呼んだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "鳥が産む卵。"
+          ],
+          "notes": [],
+          "example_ja": "巣に鳥の子がある。",
+          "example_paraphrases": [
+            "巣の中に鳥の卵がある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "名詞に付いて、その土地や仲間に属する人を表す。"
+          ],
+          "notes": [
+            "名詞や動詞のます形の語幹に付く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は生まれも育ちもロンドンの人だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1307780,
+      "term": "子",
+      "senses": [
+        {
+          "defs": [
+            "十二支の1番目。ねずみを当てた呼び名。"
+          ],
+          "notes": [],
+          "example_ja": "今年は子の年だ。",
+          "example_paraphrases": [
+            "今年は十二支でねずみに当たる年だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昔の時法で、真夜中ごろの時刻。"
+          ],
+          "notes": [],
+          "example_ja": "子の時に起きた。",
+          "example_paraphrases": [
+            "真夜中ごろに目を覚ました。"
+          ],
+          "info": [],
+          "xrefs": [
+            "真夜中ごろの時刻。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "方角の名。北を指す。"
+          ],
+          "notes": [],
+          "example_ja": "子の方角へ進む。",
+          "example_paraphrases": [
+            "北の方へ進む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昔の暦で、11番目の月。"
+          ],
+          "notes": [],
+          "example_ja": "子の月に雪が降る。",
+          "example_paraphrases": [
+            "昔の暦の11月に雪が降る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1481800,
+      "term": "販売",
+      "senses": [
+        {
+          "defs": [
+            "商品を客に売ること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "新人の営業員が一番の売上を出した方法に、指導役が驚いた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1453550,
+      "term": "同様",
+      "senses": [
+        {
+          "defs": [
+            "二つの物事がほとんど同じである様子。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この車は新品と同じくらいきれいだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1581210,
+      "term": "かつて",
+      "senses": [
+        {
+          "defs": [
+            "今より前の、昔の時を指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "日本人は一般に、昔より暮らしが豊かになったと考えている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "打ち消しの言葉と一緒に使い、今まで一度もないことを表す。"
+          ],
+          "notes": [
+            "打ち消しの言葉と一緒に使う。"
+          ],
+          "example_ja": "かつて見たことのない景色だ。",
+          "example_paraphrases": [
+            "今まで一度も見たことがない景色だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1345250,
+      "term": "女性",
+      "senses": [
+        {
+          "defs": [
+            "女の人。おとなの女。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その少女は成長して、ほっそりした女の人になった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "文法で、名詞の性を分ける組の一つ。女の組。"
+          ],
+          "notes": [],
+          "example_ja": "この名詞は女性として扱う。",
+          "example_paraphrases": [
+            "この名詞は文法で女の組に入る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

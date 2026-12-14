@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentdex"
+version = "0.1.0"
+description = "AI-generated monolingual Japanese dictionary in Yomitan format"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT (code); CC BY-SA 4.0 (dictionary data)" }
+authors = [{ name = "Wilson Neto", email = "wilsonpsn@hotmail.com" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-cov>=5", "jsonschema>=4", "fastjsonschema>=2"]
+
+[project.scripts]
+agentdex = "agentdex.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agentdex*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

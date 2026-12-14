@@ -1,0 +1,1609 @@
+{
+ "batch": "batch-006",
+ "entries": [
+  {
+   "sequence": 1324960,
+   "term": "主",
+   "senses": [
+    {
+     "defs": [
+      "家や一族をまとめる、いちばん上の人。",
+      "集団の中心となり、人を率いる人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "悪い行いをすれば、した人に同じ災いが返ってくる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物や家を自分のものとして持つ人。"
+     ],
+     "notes": [],
+     "example_ja": "この家の主は父だ。",
+     "example_paraphrases": [
+      "この家を持っているのは父だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話やうわさの中心になっている人。",
+      "ある行いをした人。話題になっている人。"
+     ],
+     "notes": [],
+     "example_ja": "うわさの主は彼だった。",
+     "example_paraphrases": [
+      "うわさの中心にいるのは彼だった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "長くその場所に住み、不思議な力を持つとされる動物。",
+      "また、長く同じ所で働く人。"
+     ],
+     "notes": [],
+     "example_ja": "この森には古い主がいる。",
+     "example_paraphrases": [
+      "この森には長く住む不思議な動物がいると言われる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "夫。結婚している相手の男性。"
+     ],
+     "notes": [],
+     "example_ja": "主は今、出かけている。",
+     "example_paraphrases": [
+      "夫は今、出かけている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "目下や同等の人を指す、古い言い方の二人称。"
+     ],
+     "notes": [],
+     "example_ja": "主、どこへ行くのだ。",
+     "example_paraphrases": [
+      "目下の人に、どこへ行くのかと尋ねる場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "自分と同じか下の立場の人を指す言い方。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2427550,
+   "term": "主",
+   "senses": [
+    {
+     "defs": [
+      "家や店を構え、それを支配する人。",
+      "雇っている人を使う立場の人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この家のいちばん上の人は私だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、客を家に招いて食事などでもてなすこと。"
+     ],
+     "notes": [],
+     "example_ja": "あるじは客をもてなした。",
+     "example_paraphrases": [
+      "家の人が客に食事を出してもてなした。"
+     ],
+     "info": [],
+     "xrefs": [
+      "客を招いて、食事などでもてなすこと。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1080510,
+   "term": "テレビ",
+   "senses": [
+    {
+     "defs": [
+      "放送の電波を受けて、映像と音を出す機械。",
+      "また、その放送の仕組み。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "どの場所で放送を見るか尋ねている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "放送を受けて映像を映す機械の、正式な呼び名。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "放送で流れる番組。"
+     ],
+     "notes": [],
+     "example_ja": "今夜のテレビは面白い。",
+     "example_paraphrases": [
+      "今夜の放送番組は面白い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1019450,
+   "term": "アルバム",
+   "senses": [
+    {
+     "defs": [
+      "写真を貼ったり入れたりして保存する冊子。",
+      "また、曲をまとめて収めた作品。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "棚の上に、写真をまとめた冊子がある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1421850,
+   "term": "置く",
+   "senses": [
+    {
+     "defs": [
+      "物をある場所に移して、そこに留める。",
+      "手に持った物を台などの表面に載せる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その物を机の上に載せなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人や物をその場に残して、自分は別の所へ行く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "残念ながら、カメラを家に残してきた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "会社や施設を新しく作り、仕事ができるようにする。"
+     ],
+     "notes": [],
+     "example_ja": "駅前に支店を置いた。",
+     "example_paraphrases": [
+      "駅の前に新しい店を作った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある役目に人を選んで、その仕事をさせる。"
+     ],
+     "notes": [],
+     "example_ja": "部長を一人置くことにした。",
+     "example_paraphrases": [
+      "部長の役目に人を一人選ぶことにした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "心の中に、信頼や覚悟などを保つ。"
+     ],
+     "notes": [],
+     "example_ja": "彼に信頼を置いている。",
+     "example_paraphrases": [
+      "彼を信じて、心から頼りにしている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "筆や道具を手から離し、その仕事をやめる。"
+     ],
+     "notes": [],
+     "example_ja": "筆を置いて話を聞いた。",
+     "example_paraphrases": [
+      "書くのをやめて、相手の話を聞いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人を家に住まわせて、食事などを世話する。"
+     ],
+     "notes": [],
+     "example_ja": "学生を家に置いている。",
+     "example_paraphrases": [
+      "学生を家に住まわせて世話している。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "間を空けて、離れた所や時にする。"
+     ],
+     "notes": [],
+     "example_ja": "一日置いて再び訪ねた。",
+     "example_paraphrases": [
+      "間を一日空けて、もう一度訪ねた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のて形に付き、前もって行うことを表す。",
+      "後のために、先に済ませる意を添える。"
+     ],
+     "notes": [
+      "動詞のて形の後ろに付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女はいつも、前もって部屋をきれいにしている。",
+      "遊ぶ前に、先にルールを決めなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のて形に付き、その状態のままにする意を表す。",
+      "手を加えずに残すことを示す。"
+     ],
+     "notes": [
+      "動詞のて形の後ろに付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "宿題を途中までやって、そのままにした。",
+      "問題を解かないまま残してはいけない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1373990,
+   "term": "世紀",
+   "senses": [
+    {
+     "defs": [
+      "100年をひとまとめにした、年の数え方。",
+      "西暦1年から100年までを1とする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼が生まれたのは19番目の100年の間だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある特色を持つ、長い時代の区切り。"
+     ],
+     "notes": [],
+     "example_ja": "その発明は新しい世紀を開いた。",
+     "example_paraphrases": [
+      "その発明で、新しい時代が始まった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "その時代で最も大きい、という意味を添える言い方。"
+     ],
+     "notes": [],
+     "example_ja": "世紀の大事件が起きた。",
+     "example_paraphrases": [
+      "その時代で最も大きな事件が起きた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1198550,
+   "term": "会社",
+   "senses": [
+    {
+     "defs": [
+      "人が集まって、商売や仕事をする組織。",
+      "利益を得るために事業を行う団体。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼のがんばりで、勤め先の組織が大きくなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分が働いている職場。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "父は今朝、いつもより遅く勤め先に着いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1459870,
+   "term": "南",
+   "senses": [
+    {
+     "defs": [
+      "方角の一つ。地図では下側にあたる。",
+      "太陽が最も高くなる方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "フランスはイギリスより下の方角にある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1313580,
+   "term": "事",
+   "senses": [
+    {
+     "defs": [
+      "目の前の物や、起きた現象をまとめて指す語。",
+      "話や考えの内容。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "未確認飛行物体を指す、という答え。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "予想外に起きた、大変な問題。",
+      "けがや争いなど、慌ただしい状況。"
+     ],
+     "notes": [],
+     "example_ja": "大変な事になった。",
+     "example_paraphrases": [
+      "困った問題が起きた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "周囲の様子や、置かれた立場。"
+     ],
+     "notes": [],
+     "example_ja": "そういう事なら行く。",
+     "example_paraphrases": [
+      "そのような状況なら行く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "引き受けて行う、用や役目。"
+     ],
+     "notes": [],
+     "example_ja": "今日は話す事がある。",
+     "example_paraphrases": [
+      "今日は話したい用がある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞や形容詞の後ろに付いて名詞を作る語。",
+      "話し手が身近に感じない、客観的な言い方になる。"
+     ],
+     "notes": [],
+     "example_ja": "明日行く事にした。",
+     "example_paraphrases": [
+      "明日行くと決めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞や形容詞の後ろに付き、名詞として使えるようにする語。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は、住んでいる人がいる家に昼間でも入り込んで貴重品を盗む人として有名だった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "動詞や形容詞を名詞に変える接尾語。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "あるふりをする、という意味を表す言い方。",
+      "何かになったつもりで演じる、子どもの遊び。"
+     ],
+     "notes": [],
+     "example_ja": "食べた事にして寝る。",
+     "example_paraphrases": [
+      "食べたふりをして寝る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "何かになったつもりで演じる遊び。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "別の呼び名と本当の名をつなぐ言い方。"
+     ],
+     "notes": [
+      "「AことB」の形で使う。Aは別名、Bは本当の名。"
+     ],
+     "example_ja": "山田こと田中さんが来た。",
+     "example_paraphrases": [
+      "山田という別名を持つ田中さんが来た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "必要がない、という意味を表す言い方。"
+     ],
+     "notes": [
+      "「〜ことはない」の形で使う。"
+     ],
+     "example_ja": "心配する事はない。",
+     "example_paraphrases": [
+      "心配する必要はない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手に助言したり、勧めたりする言い方。"
+     ],
+     "notes": [
+      "「〜ことだ」の形で使う。"
+     ],
+     "example_ja": "もっと早く寝る事だ。",
+     "example_paraphrases": [
+      "もっと早く寝たほうがいい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1313670,
+   "term": "事業",
+   "senses": [
+    {
+     "defs": [
+      "利益を得るために行う、商売や仕事。",
+      "会社などが続けて行う活動。"
+     ],
+     "notes": [],
+     "example_ja": "父は新しい事業を始めた。",
+     "example_paraphrases": [
+      "父は新しい商売を始めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "社会のために行う、まとまった活動。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は、お年寄りや体の不自由な人を助ける仕事をしている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1520670,
+   "term": "北",
+   "senses": [
+    {
+     "defs": [
+      "方角の一つ。地図では上側にあたる。",
+      "太陽が最も高くなる方と反対の側。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "船はまっすぐ、地図で上の方角へ進んでいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "寒い地方。また、その地方の領土。"
+     ],
+     "notes": [],
+     "example_ja": "北の地方は寒い。",
+     "example_paraphrases": [
+      "寒い側の地方は気温が低い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "朝鮮半島の半分を占める国を、略して言う語。"
+     ],
+     "notes": [],
+     "example_ja": "北の国から手紙が来た。",
+     "example_paraphrases": [
+      "朝鮮半島の寒い側の国から手紙が来た。"
+     ],
+     "info": [],
+     "xrefs": [
+      "朝鮮半島の上半分にある国。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "寒い側から吹いてくる風。"
+     ],
+     "notes": [],
+     "example_ja": "今日は北風が強い。",
+     "example_paraphrases": [
+      "今日は冷たい風が強い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1286400,
+   "term": "国際",
+   "senses": [
+    {
+     "defs": [
+      "国と国との間に関係する様子。",
+      "多くの国が関わることを表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今月は、国と国との間で行う取引の展示会が開かれている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、国と国とが交わること。"
+     ],
+     "notes": [],
+     "example_ja": "その時代、国際は重んじられた。",
+     "example_paraphrases": [
+      "その時代、国と国との付き合いは大切にされた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1445150,
+   "term": "度",
+   "senses": [
+    {
+     "defs": [
+      "物事が繰り返されるときの、1回1回。",
+      "動詞の辞書形に付いて、その回ごとに、という意味を表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は東京に来る回ごとに、私を訪ねてきた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1445160,
+   "term": "度",
+   "senses": [
+    {
+     "defs": [
+      "気温や傾きの大きさ、割合を表す単位。",
+      "円を360に分けた1つ分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "水は気温が0になると凍る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "繰り返し起こる物事を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は2回続けて早く動いたため、失格した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "眼鏡のレンズの強さを表す数値。"
+     ],
+     "notes": [],
+     "example_ja": "この眼鏡は度が強い。",
+     "example_paraphrases": [
+      "この眼鏡はレンズの力が強い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "酒に含まれるアルコールの割合。"
+     ],
+     "notes": [],
+     "example_ja": "この酒は度が高い。",
+     "example_paraphrases": [
+      "この酒はアルコールの割合が高い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の進み方や量の、適切な線。",
+      "行き過ぎないための境目。"
+     ],
+     "notes": [],
+     "example_ja": "冗談も度が過ぎる。",
+     "example_paraphrases": [
+      "冗談でも、やり過ぎるとよくない。"
+     ],
+     "info": [],
+     "xrefs": [
+      "行き過ぎる。適切な線を越える。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "驚いても、落ち着きを失わない心の状態。"
+     ],
+     "notes": [],
+     "example_ja": "彼は度を失わなかった。",
+     "example_paraphrases": [
+      "彼は慌てずに落ち着いていた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "驚いて、落ち着きをなくす。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1156100,
+   "term": "委員",
+   "senses": [
+    {
+     "defs": [
+      "集団の中で、話し合いや仕事を任された人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "集まりの役を引き受けた人が、全員そろっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1511040,
+   "term": "変更",
+   "senses": [
+    {
+     "defs": [
+      "決めた内容を、別のものに改めること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その決まりは、どうしても改められない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1352130,
+   "term": "上",
+   "senses": [
+    {
+     "defs": [
+      "物より高い位置。",
+      "地面から離れた、高い所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "飛行機が山より高い所を飛んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物のいちばん高い所。",
+      "頂点や、高い側の部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "本棚のいちばん高い所まで手が届くか尋ねている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の表面。物と接している所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "机の表面に本が置いてある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "文章で、前に書いた部分。"
+     ],
+     "notes": [],
+     "example_ja": "上の段落をもう一度読む。",
+     "example_paraphrases": [
+      "前に書かれた部分をもう一度読む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "力や技術が、ほかより優れていること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は私よりずっとスキーがうまい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "年齢が高いこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は私の兄より年を取って見える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある事柄に関して、という意味を表す言い方。"
+     ],
+     "notes": [
+      "「〜うえで（は）」「〜うえの」の形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "仕事の面では、彼のほうが私より先に働いている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前に述べたことに、さらに付け加える言い方。"
+     ],
+     "notes": [
+      "「〜うえ（に）」の形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "寒いだけでなく、風も強かった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前のことが済んでから、という意味を表す言い方。"
+     ],
+     "notes": [
+      "「〜うえ（で）」の形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らは話し合って決めてから、すぐに動いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前のことが決まったからには、という意味を表す言い方。"
+     ],
+     "notes": [
+      "「〜うえは」の形で使う。"
+     ],
+     "example_ja": "やると言った上は、最後までやる。",
+     "example_paraphrases": [
+      "やると言ったからには、最後までやる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人の名の後ろに付けて、敬意を添える語。"
+     ],
+     "notes": [
+      "自分より立場が高い人の名の後ろに付く。"
+     ],
+     "example_ja": "父上はお元気ですか。",
+     "example_paraphrases": [
+      "お父さんは元気ですか。"
+     ],
+     "info": [],
+     "xrefs": [
+      "父親を敬って言う語。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、天皇や将軍など、高い地位の人。"
+     ],
+     "notes": [],
+     "example_ja": "上は都におられる。",
+     "example_paraphrases": [
+      "天皇は都にいらっしゃる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1352140,
+   "term": "上",
+   "senses": [
+    {
+     "defs": [
+      "ほかの語の前に付き、外側や表面、高い側を表す語。"
+     ],
+     "notes": [],
+     "example_ja": "上着を脱いで掛ける。",
+     "example_paraphrases": [
+      "外に着る服を脱いで掛ける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1352150,
+   "term": "上",
+   "senses": [
+    {
+     "defs": [
+      "川の、水が流れてくる側。"
+     ],
+     "notes": [],
+     "example_ja": "川の上で釣りをする。",
+     "example_paraphrases": [
+      "川の流れの始まりに近い所で釣りをする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "川の、水が流れていく側。"
+     ]
+    },
+    {
+     "defs": [
+      "物の高い側の部分。",
+      "体の、腰より高い部分。"
+     ],
+     "notes": [],
+     "example_ja": "上だけを着替える。",
+     "example_paraphrases": [
+      "体の高い側の服だけを着替える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ずっと前の時代。昔。"
+     ],
+     "notes": [],
+     "example_ja": "上は昔の出来事だ。",
+     "example_paraphrases": [
+      "それはずっと昔の話だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の初めの部分。"
+     ],
+     "notes": [],
+     "example_ja": "上を最初に読む。",
+     "example_paraphrases": [
+      "初めの部分から読み始める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "地位の高い人。特に天皇を指す言い方。"
+     ],
+     "notes": [],
+     "example_ja": "上のお言葉を聞く。",
+     "example_paraphrases": [
+      "天皇の言葉を聞く。"
+     ],
+     "info": [],
+     "xrefs": [
+      "天皇を敬って言う語。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "政治を行う所。昔の朝廷。"
+     ],
+     "notes": [],
+     "example_ja": "上に願いを出す。",
+     "example_paraphrases": [
+      "政府に願いを出す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "都があった土地。京都やその周辺。"
+     ],
+     "notes": [],
+     "example_ja": "上から下へ旅をする。",
+     "example_paraphrases": [
+      "都から地方へ旅をする。"
+     ],
+     "info": [],
+     "xrefs": [
+      "京都とその近くの地方。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "食卓などで、いちばん高い地位の人が座る場所。"
+     ],
+     "notes": [],
+     "example_ja": "上に座ってください。",
+     "example_paraphrases": [
+      "食卓のいちばん上の席に座ってください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "家の妻。また、店を切り盛りする女性。"
+     ],
+     "notes": [],
+     "example_ja": "この店の上さんは元気だ。",
+     "example_paraphrases": [
+      "この店を切り盛りする妻は元気だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1352170,
+   "term": "上",
+   "senses": [
+    {
+     "defs": [
+      "語の後ろに付き、その面から見て、という意味を表す語。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はお金の面を理由に、計画をやめた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "語の後ろに付き、その物の表面や乗り物の中を表す語。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "地図の表面に描かれた青い線は、川を表している。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "等級や品質がいちばん高いこと。"
+     ],
+     "notes": [],
+     "example_ja": "この品は上の等級だ。",
+     "example_paraphrases": [
+      "この品は、いちばん高い等級だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "2冊か3冊に分けた本の、1冊目。"
+     ],
+     "notes": [],
+     "example_ja": "上の巻から読む。",
+     "example_paraphrases": [
+      "1冊目の巻から読む。"
+     ],
+     "info": [],
+     "xrefs": [
+      "2巻目や3巻目の本。",
+      "3巻の本の2巻目。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "贈り物に添えて、相手への気持ちを表す言葉。"
+     ],
+     "notes": [
+      "贈り物の包み紙に書く。"
+     ],
+     "example_ja": "包みに上と書く。",
+     "example_paraphrases": [
+      "包み紙に、贈り物のしるしとして書く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2097680,
+   "term": "だい",
+   "senses": [
+    {
+     "defs": [
+      "疑問の言葉に付けて、やわらかく問いかける助詞。"
+     ],
+     "notes": [
+      "「何」「どこ」「だれ」などの疑問の言葉に付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その仕事に申し込んだらどうか、と尋ねている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "文の終わりに付き、言い切りを強める助詞。"
+     ],
+     "notes": [
+      "自分の判断や結論を強く言うときに付く。"
+     ],
+     "example_ja": "これでいいのだい。",
+     "example_paraphrases": [
+      "これでよい、と強く言い切る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1254690,
+   "term": "結果",
+   "senses": [
+    {
+     "defs": [
+      "ある行いや出来事から生まれた、最後の状態。",
+      "物事が進んだ後に残る、結末。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは息を止めて、実験がどうなるか待った。",
+      "終わったことを気にするな。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前の話を受けて、そのために、と続ける言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そのため、計算の間違いが多い。",
+      "そのため、雨の日は部屋の中でボールで遊んでいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前のことが原因で、後に何が起きたかを示す言い方。"
+     ],
+     "notes": [
+      "動詞や形容詞の連体形、または「の」の後ろに付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "大雪のため、彼女は遅れた。",
+      "よく考えたうえで、申し出を受けることにした。",
+      "汚れのため、その湖には生き物が一匹もいない。",
+      "議会が法案を可決したため、前より多くの国旗が焼かれたはずだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "木に実がなること。"
+     ],
+     "notes": [],
+     "example_ja": "庭の柿が結果した。",
+     "example_paraphrases": [
+      "庭の柿の木に実がなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1579080,
+   "term": "頃",
+   "senses": [
+    {
+     "defs": [
+      "だいたいその時分、という意味を表す語。"
+     ],
+     "notes": [
+      "後に付けるときは「ごろ」と読む。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "たいていの夕食会は11時くらいに終わる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "何かをするのに、ちょうどよい時。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そろそろ結婚してもよい年齢だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "食べるのにちょうどよい時。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "一年のうちの、ある時分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は夏くらいから調子が悪かった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1386050,
+   "term": "設置",
+   "senses": [
+    {
+     "defs": [
+      "新しい組織や施設を作ること。"
+     ],
+     "notes": [],
+     "example_ja": "会社に新しい部を設置した。",
+     "example_paraphrases": [
+      "会社に新しい仕事の区分を作った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "機械や設備を、使える場所に取り付けること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "やっとどの店にも、防犯のためのカメラが付けられることになった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1424270,
+   "term": "中国",
+   "senses": [
+    {
+     "defs": [
+      "アジアの東にある、大きな国。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "アジアの大きな国の山やチベットに住む、白と黒の熊はパンダと呼ばれる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "アジアにある大きな国の正式な名。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "本州の西に広がる地方。5つの県がある。"
+     ],
+     "notes": [],
+     "example_ja": "中国地方を列車で回る。",
+     "example_paraphrases": [
+      "本州の西の地方を列車で旅する。"
+     ],
+     "info": [],
+     "xrefs": [
+      "本州の西側にある地方。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "国の中央にある地方。"
+     ],
+     "notes": [],
+     "example_ja": "その地は中国と呼ばれた。",
+     "example_paraphrases": [
+      "その土地は、国の中央の地方と呼ばれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の日本の、地方の等級の一つ。"
+     ],
+     "notes": [
+      "「ちゅうこく」とも読む。"
+     ],
+     "example_ja": "その国は中国に定められた。",
+     "example_paraphrases": [
+      "その地方は、低い等級の国とされた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "昔の法律による政治の仕組み。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1205750,
+   "term": "獲得",
+   "senses": [
+    {
+     "defs": [
+      "力や努力で、自分のものにすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その子どもの2人が、賞を手に入れた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1293990,
+   "term": "最初",
+   "senses": [
+    {
+     "defs": [
+      "物事が始まる、いちばん初め。",
+      "始まりの時や段階。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その考えは、始めの間は馬鹿げて見えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1444990,
+   "term": "都市",
+   "senses": [
+    {
+     "defs": [
+      "人が多く集まり、建物が並ぶ大きな町。",
+      "政治や経済の中心になることも多い。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この町の広さはどのくらいか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1279170,
+   "term": "攻撃",
+   "senses": [
+    {
+     "defs": [
+      "相手を傷つけたり、負かしたりしようと攻めること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "敵が夜、私たちを襲った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "相手の攻めを防ぐこと。"
+     ]
+    },
+    {
+     "defs": [
+      "人や考えを強く責めること。"
+     ],
+     "notes": [],
+     "example_ja": "彼の発言を攻撃する。",
+     "example_paraphrases": [
+      "彼の意見を強く責める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "コンピューターの仕組みを、外から壊そうとすること。"
+     ],
+     "notes": [],
+     "example_ja": "会社のサーバーが攻撃を受けた。",
+     "example_paraphrases": [
+      "会社のコンピューターが外から壊されそうになった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

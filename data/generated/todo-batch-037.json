@@ -1,0 +1,1004 @@
+{
+  "batch": "batch-037",
+  "entries": [
+    {
+      "sequence": 1352290,
+      "term": "上がる",
+      "senses": [
+        {
+          "defs": ["低い所から高い所へ移る。", "上の方へ進む。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["2階に移ると、赤城山がよく見える。", "私たちはエレベーターで上ったり下りたりした。"],
+          "info": [],
+          "xrefs": ["上へ移る意味でも使う。"],
+          "antonyms": ["下へ移る。落ちる。"]
+        },
+        {
+          "defs": ["家の中へ入る。", "外から室内へ移る。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["家に入る前に靴を脱げば、泥を家の中に持ち込まずに済む。", "彼は私の部屋へ入ってきた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["学校に入る。", "次の学年へ進む。"],
+          "notes": [],
+          "example_ja": "来年、上の学校に上がる。",
+          "example_paraphrases": ["来年、次の学校へ進む。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["水から陸へ出る。", "泳ぎを終えて岸へ移る。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["父はちょうど風呂から出たところだ。", "少し泳いだ僕は、水から出てプールサイドに座る。"],
+          "info": [],
+          "xrefs": ["水から出る意味でも使う。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["水の上に浮かぶ。", "海や川の底から浮いてくる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["水に沈んだ遺体は、まだ浮かんでこない。"],
+          "info": [],
+          "xrefs": ["水に浮く意味でも使う。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["数や金額が増える。", "給料などが高くなる。"],
+          "notes": ["お金の意味では「騰る」とも書く。"],
+          "example_ja": null,
+          "example_paraphrases": ["4月に給料が増えた。", "来月、タクシーの料金が高くなる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["前より良くなる。", "技術や成績が伸びる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["僕は学校の成績が良くなった。", "彼は技能が伸びた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["役職や地位が高くなる。"],
+          "notes": [],
+          "example_ja": "彼は来月、課長に上がる。",
+          "example_paraphrases": ["彼は来月、課長の地位に進む。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["利益や収入が生まれる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ここから得られる収入には税がかからない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["よい結果が出る。"],
+          "notes": [],
+          "example_ja": "いい結果が上がった。",
+          "example_paraphrases": ["良い成果が出た、という意味。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["費用がその範囲で足りる。"],
+          "notes": ["費用がその額で足りる、という形でよく使う。"],
+          "example_ja": "費用は千円で上がる。",
+          "example_paraphrases": ["千円あれば費用が足りる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["仕事や用事が終わる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["「何時に仕事が終わりますか」「八時までかかる」という会話。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["雨がやむ。", "天気が良くなる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["「雨はすぐやむでしょうか」「やまないと思うよ」", "やがて雨はやむと思う。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["機械が動かなくなる。", "電池が切れる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["車のバッテリーが切れている。", "翌日もまたバッテリーが切れていた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["札遊びで勝つ。"],
+          "notes": [],
+          "example_ja": "最後の札で上がった。",
+          "example_paraphrases": ["最後の札を出して勝った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["声が大きく響く。", "あちこちから声が起こる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["人々から叫び声が起こった。", "動議が出され、賛成の声も起こっている。"],
+          "info": [],
+          "xrefs": ["声が大きく響く意味でも使う。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["人前で緊張する。", "舞台で体がこわばる。"],
+          "notes": ["よくカタカナで「アガる」と書く。"],
+          "example_ja": null,
+          "example_paraphrases": ["私は演説のたびに必ず緊張する。", "僕は舞台の上で緊張した。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["神や仏に物をささげる。"],
+          "notes": [],
+          "example_ja": "供え物が神前に上がる。",
+          "example_paraphrases": ["お供え物が神様の前に置かれる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["へりくだって、行く。", "相手の所へ伺う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["6時にお迎えに行きます。", "明日それを取りに行きます。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["「食べる」「飲む」の尊敬語。"],
+          "notes": [],
+          "example_ja": "どうぞ、温かいうちに上がってください。",
+          "example_paraphrases": ["どうぞ、温かいうちに召し上がってください。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["主人の家に仕える。"],
+          "notes": [],
+          "example_ja": "昔は武家に上がって働いた。",
+          "example_paraphrases": ["昔は武家に仕えて働いた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["夜の町の遊び場へ行く。"],
+          "notes": [],
+          "example_ja": "夜の町へ上がる。",
+          "example_paraphrases": ["夜の遊び場へ行く。"],
+          "info": [],
+          "xrefs": ["遊び場へ行く意味でも使う。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["声や歓声が勢いよく起こる。", "その場が大いに興奮する。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["聴衆から大きな喜びの声が起こった。"],
+          "info": [],
+          "xrefs": ["勢いよく声が起こる意味でも使う。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["動詞に付いて、やり終える意味を表す。"],
+          "notes": ["動詞のます形の後に付く。"],
+          "example_ja": "ケーキが焼き上がった。",
+          "example_paraphrases": ["ケーキを焼き終えた。"],
+          "info": [],
+          "xrefs": ["すっかり完成することを指す。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["動詞に付いて、勢いが強い意味を加える。"],
+          "notes": ["動詞のます形の後に付く。"],
+          "example_ja": "大波が打ち上がる。",
+          "example_paraphrases": ["大きな波が勢いよく立つ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["京都の住所で、上や北の方角を表す言葉。"],
+          "notes": ["京都の住所で「〜上ル」と書く。"],
+          "example_ja": "京都では住所に上ルを付ける。",
+          "example_paraphrases": ["京都の住所では、北の方角をそう書く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1376310,
+      "term": "星",
+      "senses": [
+        {
+          "defs": ["夜空に光る点。", "太陽以外の天体を指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["昨夜、屋上から夜空の光る点を観察した。", "その天体は、必ずしも肉眼で見えるとは限らない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["とがった角が五つある形。", "記号や飾りにも使う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ドアには大きな金色の五角の形が付いていた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人気のある役者や選手を指す。"],
+          "notes": [],
+          "example_ja": "彼はチームの星だ。",
+          "example_paraphrases": ["彼はチームで一番の人気者だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["小さな点やしみのこと。"],
+          "notes": [],
+          "example_ja": "袖に小さな星のしみがある。",
+          "example_paraphrases": ["袖に小さな点のしみがある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["的の中心にある小さな点を指す。"],
+          "notes": [],
+          "example_ja": "的の星に矢が当たった。",
+          "example_paraphrases": ["的に描いた点の真ん中に矢が当たった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["警察が使う言葉で、事件を起こした人を指す。"],
+          "notes": ["警察の隠語。よく「ホシ」と書く。"],
+          "example_ja": "警察は星を追っている。",
+          "example_paraphrases": ["警察は犯人を追っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["生まれた年に決まる、その人の運命を指す。"],
+          "notes": [],
+          "example_ja": "自分の星を占ってもらう。",
+          "example_paraphrases": ["自分に決まった運命を占ってもらう。"],
+          "info": [],
+          "xrefs": ["生まれた年から運勢を見る、九つの区分。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["勝負の点や点数を指す。"],
+          "notes": [],
+          "example_ja": "ゲームで星を三つ取った。",
+          "example_paraphrases": ["ゲームで点を三つ取った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["碁盤に打った、目印の点を指す。"],
+          "notes": [],
+          "example_ja": "碁盤の星に石を置く。",
+          "example_paraphrases": ["碁盤の点に石を置く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["花火の中に入れる火薬の粒を指す。"],
+          "notes": [],
+          "example_ja": "花火の星を一つずつ詰める。",
+          "example_paraphrases": ["花火の中の火薬の粒を詰める。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1202150,
+      "term": "皆",
+      "senses": [
+        {
+          "defs": ["その場にいる人すべてを指す。"],
+          "notes": ["「みんな」はもっとくだけた、強い言い方。"],
+          "example_ja": null,
+          "example_paraphrases": ["生徒たちは全員家に帰った。", "彼女は誰からも愛されている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物事すべてを指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["木の葉は全部落ちてしまった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1252140,
+      "term": "計算",
+      "senses": [
+        {
+          "defs": ["数を使って答えを出すこと。", "足し算や引き算などを行うこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["旅行の総費用を出してくれますか。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["先のことを見越して考えること。", "損か得かを心の中で測ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は自分の行いの結果がどうなるか考えた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1522750,
+      "term": "本人",
+      "senses": [
+        {
+          "defs": ["話題になっている、その人自身を指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたが直接、彼女に話さなければならない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1218560,
+      "term": "危険",
+      "senses": [
+        {
+          "defs": ["事故やけがをする恐れがある状態。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["トムは恐ろしい場面に直面して勇気を示した。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": ["害がなく、安心できる状態。"]
+        },
+        {
+          "defs": ["悪い結果になる恐れがあること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その時になって、私は初めて事態の恐ろしさに気づいた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1122650,
+      "term": "ホテル",
+      "senses": [
+        {
+          "defs": ["旅の人が泊まる所。", "部屋と食事を用意する所。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたはこの宿の客ですか。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1230010,
+      "term": "球団",
+      "senses": [
+        {
+          "defs": ["野球の選手を集めた団体。"],
+          "notes": [],
+          "example_ja": "新しい球団が生まれた。",
+          "example_paraphrases": ["新しい野球の団体ができた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1205920,
+      "term": "確保",
+      "senses": [
+        {
+          "defs": ["必要なものを手に入れて、自分のものにすること。", "しっかり保っておくこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["庭にも腰掛けを並べれば、座る場所をかなり増やせそうだと思った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["登山で、ロープを固定して体を支えること。"],
+          "notes": [],
+          "example_ja": "体をロープで確保する。",
+          "example_paraphrases": ["体をロープで支える。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1520330,
+      "term": "防御",
+      "senses": [
+        {
+          "defs": ["外から来る害や攻撃を防ぐこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その市の守りはとても堅い。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1559680,
+      "term": "連隊",
+      "senses": [
+        {
+          "defs": ["軍隊のまとまりの一つ。", "いくつかの大隊を合わせたもの。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この犬は私たちの部隊のマスコットだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1583840,
+      "term": "文書",
+      "senses": [
+        {
+          "defs": ["文字で書いた記録。", "手紙や書類などを指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この書類はあなただけに見てほしい。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["特定の相手に宛てて書いた記録を指す。"],
+          "notes": ["古い記録を読む学問の用語。"],
+          "example_ja": "古い文書を読み解く。",
+          "example_paraphrases": ["昔の記録を解読する。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1048830,
+      "term": "コース",
+      "senses": [
+        {
+          "defs": ["進むために決められた道筋を指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["車は決められた道から外れた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["学校などで、一定の期間に学ぶまとまりを指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["どの学習の組がおすすめですか。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["競技で、選手がそれぞれ進む道を指す。"],
+          "notes": [],
+          "example_ja": "自分のコースを泳ぐ。",
+          "example_paraphrases": ["自分の走路を泳ぐ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物事を進める方針や道筋を指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["日本人は安全な人生の道を選び、アメリカ人は挑戦を好むという違い。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["食事で、一品ずつ順に出される料理を指す。"],
+          "notes": [],
+          "example_ja": "料理は三つのコースで出る。",
+          "example_paraphrases": ["料理が三品、順に出される。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["前菜からデザートまでそろった食事を指す。"],
+          "notes": [],
+          "example_ja": "今夜はコースにする。",
+          "example_paraphrases": ["今夜は何品も出る食事にする。"],
+          "info": [],
+          "xrefs": ["何品も続く、決まった組み合わせの食事。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["サービスで選べる、料金と内容の組み合わせを指す。"],
+          "notes": [],
+          "example_ja": "安いコースを選ぶ。",
+          "example_paraphrases": ["料金の安い組み合わせを選ぶ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["野球で、投げたボールが進む道筋を指す。"],
+          "notes": [],
+          "example_ja": "投げた球のコースを見る。",
+          "example_paraphrases": ["投げたボールの進む道を見る。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1600720,
+      "term": "激しい",
+      "senses": [
+        {
+          "defs": ["力や勢いがとても強い状態だ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その二つのチームは力強く戦った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["程度が普通を大きく超えている状態だ。"],
+          "notes": [],
+          "example_ja": "激しい雨が降っている。",
+          "example_paraphrases": ["とても強い雨が降っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["気持ちが強く燃えている状態だ。"],
+          "notes": [],
+          "example_ja": "激しい恋に落ちる。",
+          "example_paraphrases": ["強い恋心を持つ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["同じことが休みなく続く状態だ。"],
+          "notes": [],
+          "example_ja": "雨が激しく降り続く。",
+          "example_paraphrases": ["雨が休みなく降り続く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["傾きが急で、登るのが難しい状態だ。"],
+          "notes": [],
+          "example_ja": "この坂は傾きが激しい。",
+          "example_paraphrases": ["この坂は傾きが急だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2013900,
+      "term": "赤",
+      "senses": [
+        {
+          "defs": ["血や火のような色を指す。", "りんごの実のような色も指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["信号が止まれの色の間は、道路を渡ってはいけない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["茶色や桃色など、その色みを含む色を指す。"],
+          "notes": [],
+          "example_ja": "赤みのある茶色の服を買う。",
+          "example_paraphrases": ["少し赤い色が入った茶色の服を買う。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["共産主義の人や考えを指す言葉。", "古い言い方。"],
+          "notes": ["よくカタカナで書く。"],
+          "example_ja": null,
+          "example_paraphrases": ["サダムは脅威でないと言うのは、共産主義に近い反戦の人たちだけだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["信号の、止まれを意味する色を指す。"],
+          "notes": [],
+          "example_ja": "赤は止まれの合図だ。",
+          "example_paraphrases": ["止まれを意味する色の合図だ。"],
+          "info": [],
+          "xrefs": ["止まれを指す信号。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["帳簿で不足や損を書く色を指す。", "転じて、損の状態。"],
+          "notes": [],
+          "example_ja": "今月の家計は赤だ。",
+          "example_paraphrases": ["今月の暮らし向きは損だ。"],
+          "info": [],
+          "xrefs": ["収入より支出が多い状態。", "色を付けて書いた文字。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["まったくその通りで、疑いがない様子だ。"],
+          "notes": [],
+          "example_ja": "赤の他人に道を聞く。",
+          "example_paraphrases": ["まったく知らない人に道を聞く。"],
+          "info": [],
+          "xrefs": ["まったく縁のない人。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["銅という金属を指す。", "元素の一つ。"],
+          "notes": [],
+          "example_ja": "赤は銅のことだ。",
+          "example_paraphrases": ["銅という金属を指す。"],
+          "info": [],
+          "xrefs": ["金属の一種で、電気をよく通す。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["花札の五点札で、短冊の付いたものを指す。"],
+          "notes": [],
+          "example_ja": "花札の赤を集める。",
+          "example_paraphrases": ["花札の短冊の五点札を集める。"],
+          "info": [],
+          "xrefs": ["色の付いた短冊の五点札。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1226880,
+      "term": "脚本",
+      "senses": [
+        {
+          "defs": ["映画や劇のために書いた台本を指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["台本を書いていて、先へ進めなくなったらどうする？"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1348850,
+      "term": "小惑星",
+      "senses": [
+        {
+          "defs": ["太陽の周りを回る小さな天体を指す。", "火星と木星の間に多い。"],
+          "notes": [],
+          "example_ja": "小惑星が地球の近くを通る。",
+          "example_paraphrases": ["小さな天体が地球の近くを通る。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1204570,
+      "term": "街",
+      "senses": [
+        {
+          "defs": ["名詞に付いて、その地区や通りを表す言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ここは東京の会社が多い地区だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1116540,
+      "term": "プレイヤー",
+      "senses": [
+        {
+          "defs": ["遊びや競技をする人を指す。", "音楽や映像を再生する機械も指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["いつも一人で仕事をするので、僕は仲間と協力するのが苦手だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1333400,
+      "term": "蹴る",
+      "senses": [
+        {
+          "defs": ["足で物を強く打つ。"],
+          "notes": ["もとは一段動詞だった。"],
+          "example_ja": null,
+          "example_paraphrases": ["足でドアを打って開くな。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["相手の申し出を強く断る。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は私たちの要求をきっぱり断った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["地面を足で強く踏む。"],
+          "notes": [],
+          "example_ja": "土を蹴って走り出す。",
+          "example_paraphrases": ["地面を足で踏んで走り出す。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1221520,
+      "term": "気",
+      "senses": [
+        {
+          "defs": ["心の持ち方。感情や意志のもとになるもの。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は年を取っているが、心は若い。"],
+          "info": [],
+          "xrefs": ["心が広く、太っ腹なこと。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["持って生まれた性質。人ごとに違う性格を指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は親切というより、むしろ心が優しい。"],
+          "info": [],
+          "xrefs": ["すぐに怒る性格。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["何かをしようと思う心。やろうとする意欲。"],
+          "notes": ["よく動詞の後に付く。"],
+          "example_ja": null,
+          "example_paraphrases": ["もう待つつもりはなくなった。"],
+          "info": [],
+          "xrefs": ["進んでやろうとする意欲。", "そのことをするつもりがないこと。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["その時の心の状態。物事の感じ方。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["人にほめられて、悪い気持ちはしない。"],
+          "info": [],
+          "xrefs": ["考えや気持ちが変わること。", "気持ちが沈んで、つらいこと。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["目が覚めていて、自分と周りが分かる状態。"],
+          "notes": [],
+          "example_ja": "気を失って倒れた。",
+          "example_paraphrases": ["意識を失って倒れた。"],
+          "info": [],
+          "xrefs": ["意識を失って倒れること。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["周りに配ること。相手を思う心づかい。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼女は自分の見た目をとても気にしている。"],
+          "info": [],
+          "xrefs": ["相手のことを考えて、遠慮すること。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある物事に心を引かれること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼はいろいろなことに興味を持つ人だ。"],
+          "info": [],
+          "xrefs": ["相手の関心を引き付けること。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["物の周りを満たす、目に見えないもの。"],
+          "notes": [],
+          "example_ja": "ひんやりした気が流れる。",
+          "example_paraphrases": ["冷たい空気が流れてくる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["その場に漂う、何となくの感じ。", "その場の様子や感じを指す。"],
+          "notes": [],
+          "example_ja": "この店の気が好きだ。",
+          "example_paraphrases": ["この店の雰囲気が好きだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["香りや味を指す。", "食べ物や飲み物の、鼻に抜ける感じ。"],
+          "notes": [],
+          "example_ja": "花の気が部屋に漂う。",
+          "example_paraphrases": ["花の香りが部屋に広がる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["中国の考え方で、体や物を動かす力。", "東洋医学で使う言葉。"],
+          "notes": [],
+          "example_ja": "気を体に巡らせる。",
+          "example_paraphrases": ["体の中の力を巡らせる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1523270,
+      "term": "本来",
+      "senses": [
+        {
+          "defs": ["初めからそうである様子。", "元のままであること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この詩はもともとフランス語で書かれていた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["そのものの性質として、備わっている様子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["競争は、それ自体が悪いものではない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["決まりにかなった、正しい様子。"],
+          "notes": [],
+          "example_ja": "本来の姿に戻る。",
+          "example_paraphrases": ["あるべき元の姿に戻る。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1220800,
+      "term": "機会",
+      "senses": [
+        {
+          "defs": ["何かをするのにちょうどよい時を指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["別の時にしましょう。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1583130,
+      "term": "発足",
+      "senses": [
+        {
+          "defs": ["団体や組織が活動を始めること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["安倍内閣は、2006年9月26日に活動を始めた内閣だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

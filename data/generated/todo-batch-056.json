@@ -1,0 +1,944 @@
+{
+  "batch": "batch-056",
+  "entries": [
+    {
+      "sequence": 1379750,
+      "term": "盛ん",
+      "senses": [
+        {
+          "defs": ["物事がよく行われ、勢いがある様子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["日本では英語の教育がよく行われている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["多くの人に広く行われている様子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちの国では冬のスポーツが人気だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["力や動きが強く、活発な様子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼はまだ元気で、力が強い。", "役に立たない植物ほど、成長が速くて元気だということ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["何度も繰り返し、熱心に行う様子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["医師たちはたばこを吸う危険について、何度も警告している。", "彼らは熱心に麻雀を楽しんでいた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1497060,
+      "term": "敷地",
+      "senses": [
+        {
+          "defs": ["家や建物を建てるための土地。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その土地は軍の目的で使われている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1270100,
+      "term": "後方",
+      "senses": [
+        {
+          "defs": ["前の反対側。物のうしろの部分。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["牧師は首を撃たれて、うしろへ倒れた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": ["前に進む方向。前の側。"]
+        }
+      ]
+    },
+    {
+      "sequence": 1503630,
+      "term": "分子",
+      "senses": [
+        {
+          "defs": ["いくつかの原子が結び付いてできた、物質の小さな単位。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["水の粒は、水素2個と酸素1個からできている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["分数の線の上に書く数。"],
+          "notes": [],
+          "example_ja": "分数の分子は上の数だ。",
+          "example_paraphrases": ["分数では、線の上の数をそう呼ぶ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["集団を作っている、一人ひとりの人や一つ一つの物。"],
+          "notes": [],
+          "example_ja": "集団の分子として働く。",
+          "example_paraphrases": ["集団を形作る一人ひとりのこと。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物質を作る、非常に小さな粒。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この二つの粒が別の速さで動くだけでは、説明にならない。"],
+          "info": [],
+          "xrefs": ["ごく小さな粒。原子などのこと。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223150,
+      "term": "記憶",
+      "senses": [
+        {
+          "defs": ["見たり聞いたりしたことを、心にとどめておくこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私はその日のことを思い出そうとした。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["機械や装置が情報を残しておくこと。"],
+          "notes": [],
+          "example_ja": "この機械は記憶の量が多い。",
+          "example_paraphrases": ["装置が情報をたくさん残せるということ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1279780,
+      "term": "構想",
+      "senses": [
+        {
+          "defs": ["これから作る物の形や進め方を、前もって考えること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼女は役に立つ考えを持っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1550770,
+      "term": "里",
+      "senses": [
+        {
+          "defs": ["昔の長さの単位。", "1つはおよそ4キロメートルにあたる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["長い道のりでも、終わり近くが大切だというたとえ。"],
+          "info": ["昔の日本で使われた距離の単位。1つはおよそ3927メートル。"],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["律令制で、50戸をまとめた地域の単位。"],
+          "notes": [],
+          "example_ja": "里は昔の地域のまとまりだ。",
+          "example_paraphrases": ["昔の行政では、家をまとめた区域をこう呼んだ。"],
+          "info": [],
+          "xrefs": ["古代の地域をまとめる制度。", "古代の行政区分を三段階に分けた制度。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["土地の広さを測る昔の単位。約654メートル四方。"],
+          "notes": [],
+          "example_ja": "里で畑の広さを測った。",
+          "example_paraphrases": ["昔は土地の広さをこの単位で表した。"],
+          "info": [],
+          "xrefs": ["古代の土地を区切る制度。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1026740,
+      "term": "ウクライナ",
+      "senses": [
+        {
+          "defs": ["ヨーロッパの東にある国。"],
+          "notes": [],
+          "example_ja": "ウクライナは東ヨーロッパの国だ。",
+          "example_paraphrases": ["ヨーロッパの東側に位置する国。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1350340,
+      "term": "消防",
+      "senses": [
+        {
+          "defs": ["火事を消し、火事を防ぐこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼の話では、火を消す仕事は、とても忙しいか、まったく暇かのどちらかだそうだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["火事を消す仕事をする組織や人。"],
+          "notes": [],
+          "example_ja": "消防に電話で助けを求める。",
+          "example_paraphrases": ["火事のときに連絡して助けてもらうところ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1372980,
+      "term": "数学",
+      "senses": [
+        {
+          "defs": ["数や図形の性質を調べる学問。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼女は数の計算や図形が苦手だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1310090,
+      "term": "支える",
+      "senses": [
+        {
+          "defs": ["物の下に手や棒を入れて、倒れないようにする。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["これだけの収穫では、その土地の暮らしを保つのに足りない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["相手の動きを止めて、それ以上進ませない。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["そこを何とか守れ。町に入れるな。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1234320,
+      "term": "共演",
+      "senses": [
+        {
+          "defs": ["同じ舞台や作品に、何人かが一緒に出ること。"],
+          "notes": [],
+          "example_ja": "二人は同じ映画で共演した。",
+          "example_paraphrases": ["二人が同じ作品に一緒に出た。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1279810,
+      "term": "構築",
+      "senses": [
+        {
+          "defs": ["物や関係を組み立てて作ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちは人とのつながりを作り、保っていく。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1514590,
+      "term": "補助",
+      "senses": [
+        {
+          "defs": ["足りない部分を助けること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["飛行機は追加のロケットの力で飛び立った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["お金を出して助けること。また、そのお金のこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたのお金は、子どもの病院を建てるのに大いに役立つ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["重い物を持ち上げる練習で、横から支えて安全を守ること。"],
+          "notes": [],
+          "example_ja": "練習中は補助の人が横に立つ。",
+          "example_paraphrases": ["練習のとき、安全のために横で支える人が立つ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1398320,
+      "term": "創刊",
+      "senses": [
+        {
+          "defs": ["新聞や雑誌を初めて出すこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["イギリスで始まった雑誌が日本で初めて出たことを紹介する場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1491520,
+      "term": "不可能",
+      "senses": [
+        {
+          "defs": ["しようとしても、できない状態だ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["元の状態に戻るのは、ほぼ無理だった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1091340,
+      "term": "ニュー",
+      "senses": [
+        {
+          "defs": ["新しいという意味で、名詞の前に付く言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その歌手の新しいアルバムはありますか。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": ["古いという意味で、名詞の前に付く言葉。"]
+        }
+      ]
+    },
+    {
+      "sequence": 1293240,
+      "term": "再度",
+      "senses": [
+        {
+          "defs": ["もう一度、同じことをすること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その後、正しいかどうかをもう一度確かめた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1062240,
+      "term": "ショー",
+      "senses": [
+        {
+          "defs": ["人に見せるための舞台や演技。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["これから始まる舞台を、ゆっくり楽しんでください。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["多くの物を集めて見せる催し。"],
+          "notes": [],
+          "example_ja": "秋に車のショーが開かれる。",
+          "example_paraphrases": ["たくさんの車を並べて見せる催し。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["テレビで放送する番組。"],
+          "notes": [],
+          "example_ja": "夜のショーを家族で見る。",
+          "example_paraphrases": ["テレビの番組を家族で見るということ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1547510,
+      "term": "翌日",
+      "senses": [
+        {
+          "defs": ["ある日の次の日。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちは次の日に日光へ行った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1559290,
+      "term": "連れる",
+      "senses": [
+        {
+          "defs": ["自分と一緒に人や動物を行かせる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["しかし、母を一緒に行かせなくてはならない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1398640,
+      "term": "創立",
+      "senses": [
+        {
+          "defs": ["学校や会社などを新しく作ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちの学校はできてから50年になる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1425390,
+      "term": "中部",
+      "senses": [
+        {
+          "defs": ["ある場所の真ん中の部分。"],
+          "notes": [],
+          "example_ja": "島の中部に山がある。",
+          "example_paraphrases": ["島の真ん中のあたりに山がある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["本州の真ん中にある地方。愛知・長野など9県を含む。"],
+          "notes": [],
+          "example_ja": "中部の冬は雪が多い。",
+          "example_paraphrases": ["本州の真ん中の地方では、冬に雪が多く降る。"],
+          "info": [],
+          "xrefs": ["愛知・長野など9県を含む地方。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1595480,
+      "term": "徐々に",
+      "senses": [
+        {
+          "defs": ["少しずつ、時間をかけて変わる様子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["単語は少しずつ増えるので、よく確認してください。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1422230,
+      "term": "竹",
+      "senses": [
+        {
+          "defs": ["節のある細い茎がまっすぐ伸びる植物。", "林に群れて生える。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["林の中で、まっすぐな茎の植物が目につく。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["三つの段階のうち、真ん中のもの。"],
+          "notes": [],
+          "example_ja": "この店では竹が真ん中の等級だ。",
+          "example_paraphrases": ["三つの等級のうち、真ん中のものを指す。"],
+          "info": [],
+          "xrefs": ["三つの段階のうち、いちばん下のもの。", "三つの段階のうち、いちばん上のもの。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1246020,
+      "term": "空母",
+      "senses": [
+        {
+          "defs": ["飛行機を載せ、海の上で発着させる大きな船。"],
+          "notes": [],
+          "example_ja": "空母が港を出て行く。",
+          "example_paraphrases": ["飛行機を載せた大きな船が港から出る。"],
+          "info": [],
+          "xrefs": ["飛行機を載せて戦う大きな船。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1256750,
+      "term": "剣",
+      "senses": [
+        {
+          "defs": ["長い刃と柄を持つ、人を切るための武器。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["武器を持つ者は、武器でほろびるというたとえ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["銃の先に付ける、突くための刃物。"],
+          "notes": [],
+          "example_ja": "兵士は剣を銃に付けた。",
+          "example_paraphrases": ["軍の人が、突くための刃を銃の先に付けた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["刀を使って戦う技術。"],
+          "notes": [],
+          "example_ja": "毎日剣の練習をする。",
+          "example_paraphrases": ["毎日、刀で戦う技を練習する。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["昆虫などが持つ、針のような器官。"],
+          "notes": [],
+          "example_ja": "昆虫の剣は身を守る道具だ。",
+          "example_paraphrases": ["虫が持つ、針のような部分。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1067770,
+      "term": "スキー",
+      "senses": [
+        {
+          "defs": ["雪の上を板に乗ってすべるスポーツ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたは一年に何回、雪のスポーツをしに行きますか。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["雪の上をすべるために足に付ける板。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["板の先を外側に開きなさい。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1593670,
+      "term": "探す",
+      "senses": [
+        {
+          "defs": ["欲しい物や人を見つけようとする。"],
+          "notes": ["欲しい物には「探す」、なくした物には「捜す」を多く使う。"],
+          "example_ja": null,
+          "example_paraphrases": ["私は眠る場所を求めた。", "警察は行方が分からない少年を捜した。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["家や机の中など、物の中を調べて回る。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["鍵を求めて、机の中をくまなく調べた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1291070,
+      "term": "差",
+      "senses": [
+        {
+          "defs": ["二つの物を比べたときのちがい。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼の馬は、3馬身ほど先にいて勝った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["引き算の答え。二つの数のちがい。"],
+          "notes": [],
+          "example_ja": "二つの数の差を求める。",
+          "example_paraphrases": ["大きい数から小さい数を引いて、残りを出す。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1403720,
+      "term": "造船",
+      "senses": [
+        {
+          "defs": ["船を作ること。"],
+          "notes": [],
+          "example_ja": "この町は造船で有名だ。",
+          "example_paraphrases": ["この町は船を作る仕事で知られている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1263710,
+      "term": "現実",
+      "senses": [
+        {
+          "defs": ["今、実際に目の前にある物や状況。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["そろそろ本当のことを見なさい。"],
+          "info": [],
+          "xrefs": ["頭の中で思い描く、望ましい状態。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1216050,
+      "term": "関与",
+      "senses": [
+        {
+          "defs": ["ある物事に何らかの形で関係すること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あの人がこの事件に関係していても、おかしくない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1553650,
+      "term": "両者",
+      "senses": [
+        {
+          "defs": ["二つのもの、または二人の人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["二つの間の隔たりが小さくなった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1286240,
+      "term": "国会",
+      "senses": [
+        {
+          "defs": ["国の法律を決める議会。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["火曜日に議会が開かれる。"],
+          "info": ["1947年から続く日本の立法機関。"],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["戦前にあった日本の議会。"],
+          "notes": [],
+          "example_ja": "昔の国会はここで開かれた。",
+          "example_paraphrases": ["古い時代の議会がこの場所で開かれた。"],
+          "info": ["1889年から1947年までの日本の立法機関。"],
+          "xrefs": ["戦前の日本の議会。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["国を治めるために話し合う議会。"],
+          "notes": [],
+          "example_ja": "国会には多くの人が集まる。",
+          "example_paraphrases": ["法律を決める場に、たくさんの人が集まる。"],
+          "info": [],
+          "xrefs": ["国ごとの立法機関。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1197120,
+      "term": "画家",
+      "senses": [
+        {
+          "defs": ["絵をかくことを仕事にする人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その人は、たとえるならいつまでも少年のような人だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1335230,
+      "term": "従って",
+      "senses": [
+        {
+          "defs": ["前の内容が理由で、後の内容がその結果であることを示す言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["だから、すべての政治の理想の中で、人を幸せにするものが最も危険だと言える。"],
+          "info": [],
+          "xrefs": ["ある物事が進むにつれて、それに合わせて変わる様子。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1221300,
+      "term": "帰還",
+      "senses": [
+        {
+          "defs": ["自分の国や家に戻ること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["そのうち3機はまだ戻ったという知らせがない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["電子回路などで、出力の一部を入力側に戻すこと。"],
+          "notes": [],
+          "example_ja": "装置の帰還の回路を調べる。",
+          "example_paraphrases": ["機械の中で、出た信号を元に返す部分を調べる。"],
+          "info": [],
+          "xrefs": ["出た結果を元の場所に返すこと。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1333340,
+      "term": "襲撃",
+      "senses": [
+        {
+          "defs": ["相手を急に攻めること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼はそこで反乱の人たちに攻められた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1387990,
+      "term": "先生",
+      "senses": [
+        {
+          "defs": ["学校などで、生徒に学問や技を教える人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちの教師は、本当の意味で立派な人だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["教師や医師などを、敬意をこめて呼ぶ言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私はジョーンズさんという教師に作文を直してもらった。"],
+          "info": ["教師・師匠・医師・弁護士などを呼ぶときの敬称。"],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["親しい人や目上の人を、親しみやからかいをこめて呼ぶ言葉。"],
+          "notes": [],
+          "example_ja": "先生、ちょっと来てください。",
+          "example_paraphrases": ["親しみをこめて、相手を呼び止める場面。"],
+          "info": ["親しみやからかいの気持ちで人を呼ぶ言い方。"],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["自分より年上の人。古い意味。"],
+          "notes": ["もとの意味。"],
+          "example_ja": "昔は先生を年上の人に使った。",
+          "example_paraphrases": ["昔は、年上の人をこう呼んだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2727400,
+      "term": "先生",
+      "senses": [
+        {
+          "defs": ["男性や男の子を、敬意をこめて呼ぶ古い言葉。"],
+          "notes": [],
+          "example_ja": "シーサン、こちらへどうぞ。",
+          "example_paraphrases": ["古い言い方で、男性を敬って呼びかける場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2841735,
+      "term": "先生",
+      "senses": [
+        {
+          "defs": ["学問や技を教える人。古い言い方。"],
+          "notes": [],
+          "example_ja": "昔は師を先生と呼んだ。",
+          "example_paraphrases": ["古い時代には、師匠をこの言葉で呼んだ。"],
+          "info": [],
+          "xrefs": ["学問や技を教える人。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["生まれる前の人生。仏教で使う言葉。"],
+          "notes": [],
+          "example_ja": "先生とは前世のことだ。",
+          "example_paraphrases": ["この世に生まれる前の人生を指す古い言葉。"],
+          "info": [],
+          "xrefs": ["生まれる前のいのち。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1293780,
+      "term": "最近",
+      "senses": [
+        {
+          "defs": ["今から少し前の、近い過去の時。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["このごろ、彼の話を聞かない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["いくつかの中で、いちばん近いこと。"],
+          "notes": [],
+          "example_ja": "最近の駅まで歩く。",
+          "example_paraphrases": ["いちばん近い駅まで歩いて行く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1344090,
+      "term": "書籍",
+      "senses": [
+        {
+          "defs": ["本や雑誌など、読んで学ぶための印刷物。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["このごろ、本の値段が上がっている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

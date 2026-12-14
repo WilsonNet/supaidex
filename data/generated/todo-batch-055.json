@@ -1,0 +1,1505 @@
+{
+ "batch": "batch-055",
+ "entries": [
+  {
+   "sequence": 1556100,
+   "term": "類似",
+   "senses": [
+    {
+     "defs": [
+      "よく似ていて、同じではないが共通する点が多いこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "三角形の代わりに四角を使っても、同じような問題が起きる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1454510,
+   "term": "得意",
+   "senses": [
+    {
+     "defs": [
+      "うまくできたと感じて、誇らしく思うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は自分の先を見る力を誇りに思っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "うまくできる分野。自信を持っていること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "数学がよくできるかを尋ねている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "いつも来てくれる決まった客。"
+     ],
+     "notes": [],
+     "example_ja": "あの店の得意先だ。",
+     "example_paraphrases": [
+      "あの店にいつも来る決まった客だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1139720,
+   "term": "ラベル",
+   "senses": [
+    {
+     "defs": [
+      "物に貼って、中身や名前を示す小さな紙。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この札はすぐに貼れる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "レコードや音楽の商品に付いた、会社や題名を示す印。"
+     ],
+     "notes": [],
+     "example_ja": "古いレコードのラベルを見る。",
+     "example_paraphrases": [
+      "昔の音楽の盤に付いた印を見る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1472600,
+   "term": "敗退",
+   "senses": [
+    {
+     "defs": [
+      "試合や戦いに負けて、次へ進めなくなること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "有名な選手が初戦で負けた大きな驚き。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1284550,
+   "term": "合意",
+   "senses": [
+    {
+     "defs": [
+      "複数の人が話し合い、同じ意見になること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "戦いをやめる条件で話がまとまった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1014340,
+   "term": "アイドル",
+   "senses": [
+    {
+     "defs": [
+      "歌や踊りで人気を集め、熱心なファンを持つ芸能人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "歌手の公演に熱心なファンが大勢集まっていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "多くの人に尊敬され、あこがれの対象になる人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は私たちのあこがれの人だった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "神や仏を形にした像。"
+     ],
+     "notes": [],
+     "example_ja": "古い像をアイドルと呼んだ。",
+     "example_paraphrases": [
+      "古い像を礼拝の対象と呼んだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "像。祈りの対象となる形。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1536000,
+   "term": "問う",
+   "senses": [
+    {
+     "defs": [
+      "相手に尋ねる。答えを求める。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼にもう一杯どうかと尋ねる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "罪や責任を追及する。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この男は盗みの罪で裁かれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "気に留める。大切なこととして扱う。"
+     ],
+     "notes": [
+      "打ち消しの形で使うことが多い。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あなたの人種や年齢、宗教は関係ない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "関係なく。区別しないで。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "本当に正しいかと疑う。不審に思う。"
+     ],
+     "notes": [
+      "受け身の形で使うことが多い。"
+     ],
+     "example_ja": "その判断は問われるだろう。",
+     "example_paraphrases": [
+      "その判断が疑われるだろう、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1400560,
+   "term": "争い",
+   "senses": [
+    {
+     "defs": [
+      "意見が合わず、相手と戦うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "お金のことで彼ともめた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ物や地位を取ろうとして競うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "地位をめぐる競争は激しい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1427140,
+   "term": "著書",
+   "senses": [
+    {
+     "defs": [
+      "その人が書いた本。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これはミラー氏の新しい本で、最後の本にならないことを願う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1193610,
+   "term": "火",
+   "senses": [
+    {
+     "defs": [
+      "物が燃えるときに生じる、明るく熱いもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "いすをもっと炎のそばへ動かしなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2248560,
+   "term": "火",
+   "senses": [
+    {
+     "defs": [
+      "曜日の一つ。月曜日の次の日。"
+     ],
+     "notes": [],
+     "example_ja": "火曜に会議がある。",
+     "example_paraphrases": [
+      "次の週の2日目に話し合いがある。"
+     ],
+     "info": [],
+     "xrefs": [
+      "週の2番目の曜日。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "五行の一つで、燃える性質を表すもの。"
+     ],
+     "notes": [],
+     "example_ja": "五行の火は熱を表す。",
+     "example_paraphrases": [
+      "五つの要素のうち、熱を表すものだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "古代中国で、世界を作る五つの要素。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1562400,
+   "term": "話題",
+   "senses": [
+    {
+     "defs": [
+      "人々が話している事柄。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その話は相談する値打ちがある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "多くの人が関心を持ち、よく話している様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "話題の新商品を買う。",
+     "example_paraphrases": [
+      "多くの人がうわさする新しい品を買う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1252490,
+   "term": "警備",
+   "senses": [
+    {
+     "defs": [
+      "事故や犯罪を防ぐため、見張りをすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "500人の警察官が厳しく見張る体制をしいた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1501930,
+   "term": "仏教",
+   "senses": [
+    {
+     "defs": [
+      "インドで生まれた宗教。",
+      "教えを信じ、修行を通して心の安らぎを求める。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この宗教はインドで始まった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1497930,
+   "term": "負う",
+   "senses": [
+    {
+     "defs": [
+      "背中にのせて支える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "背負った子に教わりながら浅い川を渡る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "責任や仕事を引き受ける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この件の責任は私が全部引き受ける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "傷や損害を受ける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は死につながる大きな傷を受けた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "恩や借りを受ける。"
+     ],
+     "notes": [
+      "「〜に負う」の形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私が受けた少しの教えは、若い人のおかげだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "後ろに支えや背景がある。"
+     ],
+     "notes": [],
+     "example_ja": "この計画は多くの支援に負うところがある。",
+     "example_paraphrases": [
+      "この計画は多くの人の助けに支えられている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1307820,
+   "term": "子会社",
+   "senses": [
+    {
+     "defs": [
+      "親会社が出資し、支配している会社。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その会社は私たちがすべての株を持つ下の会社だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1581960,
+   "term": "弟子",
+   "senses": [
+    {
+     "defs": [
+      "師匠について教えを受ける人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "イエスとその教え子たちも結婚の祝いに招かれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1216120,
+   "term": "陥る",
+   "senses": [
+    {
+     "defs": [
+      "穴や悪い場所に落ちる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このために多くの町の風呂屋が苦しい状態になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "病気や苦しい状態になる。"
+     ],
+     "notes": [],
+     "example_ja": "病気に陥る人が増えた。",
+     "example_paraphrases": [
+      "病にかかる人が増えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "わなにかかる。"
+     ],
+     "notes": [],
+     "example_ja": "動物がわなに陥った。",
+     "example_paraphrases": [
+      "動物がしかけにかかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "戦いに負けて相手に従う。"
+     ],
+     "notes": [],
+     "example_ja": "敵の城が陥った。",
+     "example_paraphrases": [
+      "敵の城が攻め落とされた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1582120,
+   "term": "店",
+   "senses": [
+    {
+     "defs": [
+      "物を売ったり、食べ物を出したりする所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの売り場は客の扱いがよい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1582125,
+   "term": "店",
+   "senses": [
+    {
+     "defs": [
+      "他の言葉に付いて、売り場や飲食の場所を表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このペンは近くの文房具の売り場で買った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2409230,
+   "term": "店",
+   "senses": [
+    {
+     "defs": [
+      "商人が住み、商売をする家。"
+     ],
+     "notes": [],
+     "example_ja": "昔の商家の店に住み込んだ。",
+     "example_paraphrases": [
+      "昔の商人の家に住み込んだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "商人の家。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "借りて住む家。"
+     ],
+     "notes": [],
+     "example_ja": "店を借りて家族で住む。",
+     "example_paraphrases": [
+      "借りた家に家族で住む。"
+     ],
+     "info": [],
+     "xrefs": [
+      "借りて住む家。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "商品を並べて売る所。"
+     ],
+     "notes": [
+      "もとの意味。「棚」とも書く。"
+     ],
+     "example_ja": "店を開いて商売を始めた。",
+     "example_paraphrases": [
+      "売り場を開いて商売を始めた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "商品を売る所。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1479770,
+   "term": "半島",
+   "senses": [
+    {
+     "defs": [
+      "海に三方を囲まれた、細長く突き出た陸地。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "湿った気候がその陸地の特徴だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "朝鮮のことを指す言い方。"
+     ],
+     "notes": [],
+     "example_ja": "昔は半島の国をこう呼んだ。",
+     "example_paraphrases": [
+      "昔は朝鮮の国を指した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1269060,
+   "term": "午前",
+   "senses": [
+    {
+     "defs": [
+      "夜中12時から昼12時までの時間。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その列車は朝9時にここを出る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1390340,
+   "term": "戦線",
+   "senses": [
+    {
+     "defs": [
+      "戦争で、敵と向かい合っている場所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その部隊は前線から下がらされた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1549140,
+   "term": "卵",
+   "senses": [
+    {
+     "defs": [
+      "鶏などが産む、殻に包まれた丸いもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "鶏の卵を12個ずつ箱に入れなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "鶏が産む、白や茶色の殻の食べ物。"
+     ],
+     "notes": [
+      "料理では「玉子」と書くことが多い。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "鶏の卵を固くなるまでゆでてください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "まだ一人前でないが、その道を目指して学ぶ人。"
+     ],
+     "notes": [
+      "「〜の卵」の形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はまだ医者になる前の修行中の人だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事が始まったばかりの段階。"
+     ],
+     "notes": [],
+     "example_ja": "計画はまだ卵の段階だ。",
+     "example_paraphrases": [
+      "計画はまだ始まったばかりだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2647520,
+   "term": "卵",
+   "senses": [
+    {
+     "defs": [
+      "古い言い方で、鳥が産む物、またはその殻。"
+     ],
+     "notes": [],
+     "example_ja": "卵と書いて殻を指した。",
+     "example_paraphrases": [
+      "古い本では、鳥の殻をこの字で表した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2647530,
+   "term": "卵",
+   "senses": [
+    {
+     "defs": [
+      "生物学の言葉で、動物の雌が持つ、子どもを作るための細胞。"
+     ],
+     "notes": [],
+     "example_ja": "卵を作る器官を調べる。",
+     "example_paraphrases": [
+      "雌が子どもを作るための細胞を作る所を調べる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1235870,
+   "term": "卿",
+   "senses": [
+    {
+     "defs": [
+      "名前の後に付け、貴族の男性を敬って呼ぶ言葉。"
+     ],
+     "notes": [
+      "名前の後に付ける。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "壁にピアノの前に座る貴族の男性の大きな写真があった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "律令の時代や明治の初めにあった高い役職。"
+     ],
+     "notes": [],
+     "example_ja": "昔の大臣は卿と呼ばれた。",
+     "example_paraphrases": [
+      "昔の高い役職の人はこの名で呼ばれた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "古代の法律と政治の決まり。",
+      "明治時代の初めにあった最高の政治の役所。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1414140,
+   "term": "大賞",
+   "senses": [
+    {
+     "defs": [
+      "一番すぐれた作品や人に与える大きな賞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "薫、今のところお前の反応が一番で、最高の賞だよ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1134920,
+   "term": "モスクワ",
+   "senses": [
+    {
+     "defs": [
+      "ロシアの首都。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ナポレオンの軍がモスクワへ向かって進んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1396840,
+   "term": "祖父",
+   "senses": [
+    {
+     "defs": [
+      "父や母の父。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは息子に、父の父の名前を付けた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "年を取った男性。"
+     ],
+     "notes": [],
+     "example_ja": "祖父と呼ばれる年寄りに会った。",
+     "example_paraphrases": [
+      "年を取った男性に会った。"
+     ],
+     "info": [],
+     "xrefs": [
+      "年を取った男性。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "狂言で、老人の役に使う面。"
+     ],
+     "notes": [],
+     "example_ja": "能や狂言の祖父の面を見る。",
+     "example_paraphrases": [
+      "古い劇で使う老人の仮面を見る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1224110,
+   "term": "騎士",
+   "senses": [
+    {
+     "defs": [
+      "中世のヨーロッパで、馬に乗って戦った兵士。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "馬に乗った兵士を見なさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "馬に乗って戦う武士。"
+     ],
+     "notes": [],
+     "example_ja": "昔の武士は騎士のように戦った。",
+     "example_paraphrases": [
+      "昔の武士は馬に乗って戦った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1211630,
+   "term": "完了",
+   "senses": [
+    {
+     "defs": [
+      "物事がすっかり終わること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "屋根が壊れた家も、今は直し終わっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動作が終わったことを表す文法の形。"
+     ],
+     "notes": [],
+     "example_ja": "英語の完了形を習う。",
+     "example_paraphrases": [
+      "英語で動作が終わったことを表す形を習う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1177800,
+   "term": "遠い",
+   "senses": [
+    {
+     "defs": [
+      "距離が長く、離れている状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の家はここから近い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "時間が大きく離れている状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "君の夢がかなう日ももうすぐだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "血のつながりや関係が薄い状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は彼女と血のつながりが薄い親戚だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "性質や程度に大きな差がある状態だ。"
+     ],
+     "notes": [],
+     "example_ja": "二人の実力は遠い。",
+     "example_paraphrases": [
+      "二人の力の差は大きい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "音が聞こえにくい状態だ。"
+     ],
+     "notes": [
+      "「耳が遠い」の形で使う。"
+     ],
+     "example_ja": "祖父は耳が遠くなった。",
+     "example_paraphrases": [
+      "祖父は音が聞こえにくくなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "近くの物が見えにくい状態だ。"
+     ],
+     "notes": [
+      "「目が遠い」の形で使う。"
+     ],
+     "example_ja": "父は目が遠いと言う。",
+     "example_paraphrases": [
+      "父は近くの物が見えにくいと言う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1253130,
+   "term": "芸能",
+   "senses": [
+    {
+     "defs": [
+      "歌や踊り、演劇など、人に見せる芸。"
+     ],
+     "notes": [],
+     "example_ja": "芸能の世界で活躍する。",
+     "example_paraphrases": [
+      "歌や踊りなどの世界で活躍する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "身につけた技や教養。"
+     ],
+     "notes": [],
+     "example_ja": "彼は芸能に優れている。",
+     "example_paraphrases": [
+      "彼は学問や技にすぐれている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1239440,
+   "term": "業者",
+   "senses": [
+    {
+     "defs": [
+      "物を売り買いする商売の人や会社。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "すぐに大きなもうけを取ろうとする開発の会社だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ商売をする人たち。"
+     ],
+     "notes": [],
+     "example_ja": "業者どうしで値段を相談した。",
+     "example_paraphrases": [
+      "同じ商売の人たちと値段を話し合った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1060700,
+   "term": "シティ",
+   "senses": [
+    {
+     "defs": [
+      "大きな町。都会。"
+     ],
+     "notes": [],
+     "example_ja": "シティの中心を歩く。",
+     "example_paraphrases": [
+      "都会の中心を歩く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1514840,
+   "term": "墓",
+   "senses": [
+    {
+     "defs": [
+      "死んだ人を埋めたり、遺骨を納めたりする所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は彼の墓から離れにくかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1457730,
+   "term": "内",
+   "senses": [
+    {
+     "defs": [
+      "ある範囲の中。外と区別される側。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私が生きている間にこの病気が治ってほしいと願っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある時間や状態が続いている間。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの少年は店を回る間に、物を盗む癖がついた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "いくつかある中の一つ。また、二つの間。"
+     ],
+     "notes": [
+      "「〜のうち」の形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "二人の息子の一人は教師で、もう一人は医者だ。",
+      "教会は私の家とあなたの家の間にある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある状態が続いている中で。"
+     ],
+     "notes": [
+      "「〜のうちに」の形で使う。「裡」「裏」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ウッドさんが、私の所で働きたいかと尋ねた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "心の中。表に出さない気持ち。"
+     ],
+     "notes": [],
+     "example_ja": "内に秘めた思いを語る。",
+     "example_paraphrases": [
+      "心の中に隠した気持ちを話す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分が属する家や会社。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "我が社の一番できる交渉役は、いつも強く出て得をする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "自分の家や会社の外にある場所。",
+      "自分の家や会社の外の人。"
+     ]
+    },
+    {
+     "defs": [
+      "自分の家。また、自分の家族。"
+     ],
+     "notes": [
+      "「家」とも書く。"
+     ],
+     "example_ja": "内の家族は皆元気だ。",
+     "example_paraphrases": [
+      "私の家の家族はみんな元気だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "住むための建物。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分の夫や妻。"
+     ],
+     "notes": [],
+     "example_ja": "内の者によろしく伝えてくれ。",
+     "example_paraphrases": [
+      "私の夫や妻によろしく伝えてほしい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "手紙で、夫の名の後に付けて妻が代わりに書く印。"
+     ],
+     "notes": [
+      "夫の名前の後に書く。"
+     ],
+     "example_ja": "夫の名の横に内と添えた。",
+     "example_paraphrases": [
+      "夫の名前のそばに妻の印を書いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分や身内を指す、くだけた言い方。"
+     ],
+     "notes": [
+      "主に女性や子どもが使う。"
+     ],
+     "example_ja": "うちも一緒に行くよ。",
+     "example_paraphrases": [
+      "私も一緒に行くよ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、天皇の住まいの土地。"
+     ],
+     "notes": [],
+     "example_ja": "昔の内は広い庭だった。",
+     "example_paraphrases": [
+      "昔の天皇の住まいは広い庭だった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、天皇のこと。"
+     ],
+     "notes": [],
+     "example_ja": "古い書物に内とある。",
+     "example_paraphrases": [
+      "古い本に天皇を指す語として出てくる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2098290,
+   "term": "内",
+   "senses": [
+    {
+     "defs": [
+      "他の言葉に付いて、その範囲の中にとどまることを表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "収入の範囲で暮らすようにしなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "範囲の外。含まれないこと。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 2859852,
+   "term": "うち",
+   "senses": [
+    {
+     "defs": [
+      "動詞の前に付いて、動作を強める言い方。"
+     ],
+     "notes": [],
+     "example_ja": "ボールを打ち返す。",
+     "example_paraphrases": [
+      "ボールを強く打って返す。"
+     ],
+     "info": [],
+     "xrefs": [
+      "動詞の前に付いて、動作を強める言い方。",
+      "たたいて壊す。強く打ってこわす。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1297710,
+   "term": "作者",
+   "senses": [
+    {
+     "defs": [
+      "作品を作った人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その小説を書いた人は誰か。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1408870,
+   "term": "打撃",
+   "senses": [
+    {
+     "defs": [
+      "強い衝撃。また、大きな損害。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この数か月、ひどい損害を受けた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "野球でボールを打つこと。"
+     ],
+     "notes": [],
+     "example_ja": "打撃の成績が上がった。",
+     "example_paraphrases": [
+      "野球で打つ成績がよくなった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

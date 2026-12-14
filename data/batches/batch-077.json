@@ -1,0 +1,335 @@
+{
+  "batch": "batch-077",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 2844205,
+      "term": "盲",
+      "reading": "もう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "blindness"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2844355,
+      "term": "で",
+      "reading": "で",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "conj",
+            "aux",
+            "arch"
+          ],
+          "defs": [
+            "without doing ..."
+          ],
+          "notes": [
+            "after a -nai stem"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① without doing ...",
+              "query": "ないで",
+              "text": "ないで"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2844706,
+      "term": "予",
+      "reading": "よ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "pn",
+            "form"
+          ],
+          "defs": [
+            "I",
+            "me",
+            "(royal) we"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "③ I; me; (royal) we",
+              "query": "余",
+              "text": "余"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2844799,
+      "term": "闥",
+      "reading": "たつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "obs"
+          ],
+          "defs": [
+            "side gate (of the imperial court)",
+            "imperial court"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "obs"
+          ],
+          "defs": [
+            "gate",
+            "door"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2847612,
+      "term": "あれ",
+      "reading": "あれ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "int"
+          ],
+          "defs": [
+            "huh?",
+            "eh?",
+            "what?",
+            "oh",
+            "hey!",
+            "look!",
+            "listen!"
+          ],
+          "notes": [
+            "indicates surprise, suspicion, etc."
+          ],
+          "examples": [
+            {
+              "ja": "あれ、そんなに近いとは知りませんでした。",
+              "en": "Oh, I didn't know it was that close."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "int",
+            "fem"
+          ],
+          "defs": [
+            "help!"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2850990,
+      "term": "百",
+      "reading": "もも",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num",
+            "poet"
+          ],
+          "defs": [
+            "hundred",
+            "100"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n-pref",
+            "poet"
+          ],
+          "defs": [
+            "(a great) many"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2856372,
+      "term": "屁",
+      "reading": "へ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "fart",
+            "gas",
+            "wind"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "おばあさんは必ずおならをする。",
+              "en": "The old lady is bound to fart."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "worthless thing",
+            "insignificant thing"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "of no concern; nothing; trivial",
+              "query": "屁でもない",
+              "text": "屁でもない"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2858788,
+      "term": "二",
+      "reading": "リャン",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "two"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2859257,
+      "term": "あれ",
+      "reading": "あれ",
+      "variants": [
+        "在れ（あれ）",
+        "有れ（あれ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "exp",
+            "uk",
+            "dated"
+          ],
+          "defs": [
+            "let there be ...",
+            "may it be ..."
+          ],
+          "notes": [
+            "imperative form of ある"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "aux",
+            "uk",
+            "dated"
+          ],
+          "defs": [
+            "please do ..."
+          ],
+          "notes": [
+            "after a verb stem or verbal noun prefixed with the honorific 御"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "give it a try!",
+              "query": "お試しあれ",
+              "text": "お試しあれ"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

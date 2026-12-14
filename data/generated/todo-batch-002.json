@@ -1,0 +1,1088 @@
+{
+  "batch": "batch-002",
+  "entries": [
+    {
+      "sequence": 1203260,
+      "term": "他",
+      "senses": [
+        {
+          "defs": ["別の場所。今いる所ではない所。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は別の所で情報を集めることにした。",
+            "日本で琵琶湖ほど大きい湖は一つもない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["別の人や物。それ以外のもの。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "地球は水がある点で、別の星と異なる。",
+            "私の仕事は、別の人にはできないだろう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["予想や想像を超えていること。"],
+          "notes": ["「外」と書くことが多い。"],
+          "example_ja": "思いのほか早く着いた。",
+          "example_paraphrases": ["予想より早く着いた。"],
+          "info": [],
+          "xrefs": ["予想に反して、意外なさま。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["それ以外のものを除く意を表す。打ち消しと共に使うことが多い。"],
+          "notes": ["打ち消しの文で使う。「…のほかに…ない」「…するほかない」などの形になる。"],
+          "example_ja": null,
+          "example_paraphrases": ["ここにいるのは私だけだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["あるものに加えて、もう一方も、という意味を表す。"],
+          "notes": ["「…のほか（に）」「…するほか（に）」などの形で使う。"],
+          "example_ja": null,
+          "example_paraphrases": [
+            "図書館は本を貸す以外にも、いろいろな仕事をする。",
+            "彼女はギターもピアノも弾く。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1949190,
+      "term": "他",
+      "senses": [
+        {
+          "defs": ["別の人や物を指す言葉。多く、人について使う。"],
+          "notes": [],
+          "example_ja": "他の意見も聞いてみる。",
+          "example_paraphrases": ["別の人の考えも聞いてみる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1316300,
+      "term": "時代",
+      "senses": [
+        {
+          "defs": ["ある特色を持つ長い年月の一区切り。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["今はもう、時間との競争になった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["今の社会の様子や、人々の考え方の流れ。"],
+          "notes": [],
+          "example_ja": "時代の流れには逆らえない。",
+          "example_paraphrases": ["社会の変化には逆らえない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["古い感じ。長い年月がたっていること。"],
+          "notes": [],
+          "example_ja": "時代を感じさせる古い家だ。",
+          "example_paraphrases": ["長い年月を感じさせる古い家だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["古い品物。その頃の様子を伝える物。"],
+          "notes": [],
+          "example_ja": "この壺は時代ものだ。",
+          "example_paraphrases": ["この壺は昔の品物だ。"],
+          "info": [],
+          "xrefs": ["古い品物。昔の様子を伝える物。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1315720,
+      "term": "持つ",
+      "senses": [
+        {
+          "defs": ["手に取って支える。また、運ぶ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "花瓶は両手で支えなさい。",
+            "コートを運びましょうか。",
+            "彼は手にペンを握っていた。",
+            "彼はリンゴの入った袋を運んでいた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["自分の物にする。手元に置く。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼には人を楽しませる力がある。",
+            "彼はかなりの財産を所有している。",
+            "彼は車を所有している。",
+            "海外旅行の保険に入っている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある状態を保ち続ける。手放さない。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は亡くなるまでユーモアを失わなかった。",
+            "広い視野を保って仕事をしなさい。",
+            "その本は君にあげる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["使っても壊れずに残る。長く効果が続く。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この牛乳は二日は大丈夫だ。",
+            "この靴は一年使えた。",
+            "その病人は夏の間は生きられないだろう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["仕事や役目を引き受けて責任を負う。"],
+          "notes": [],
+          "example_ja": "彼は大事な役目を持つ。",
+          "example_paraphrases": ["彼は大切な仕事を任される。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["会や式を行う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私たちは明日ここで集まりを開く予定だ。",
+            "すべての子が同じ教育を受ける機会を得るべきだ。",
+            "私たちは何度か集まりを開いた。",
+            "内緒の集まりを開いた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["費用を自分が出す。払う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "代金を払ってもらうつもりはなかった。",
+            "代金は私が払いましょう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人を引きつける特別な力があること。軽い言い方で表す。"],
+          "notes": ["「持ってる」の形で使うことが多い。"],
+          "example_ja": "彼はやっぱり持ってる。",
+          "example_paraphrases": ["彼にはやはり特別な力がある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1373860,
+      "term": "世界",
+      "senses": [
+        {
+          "defs": ["地球上のすべての国と人をまとめた呼び方。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["愛の力は世の中を動かす。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある分野や、ある人だけの範囲。"],
+          "notes": [],
+          "example_ja": "彼は音楽の世界で有名だ。",
+          "example_paraphrases": ["彼は音楽の分野で知られている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["地球のすべての国で知られているさま。"],
+          "notes": [],
+          "example_ja": "世界に知られた歌だ。",
+          "example_paraphrases": ["多くの国で知られている歌だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["仏教で、一人の仏が治める範囲。"],
+          "notes": ["元の意味。"],
+          "example_ja": "仏の世界を描いた絵だ。",
+          "example_paraphrases": ["仏が治める範囲を描いた絵だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1329590,
+      "term": "受ける",
+      "senses": [
+        {
+          "defs": ["人から物や行為を渡される。もらう。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["65歳以上の人は政府から年金をもらっている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["飛んでくるボールなどを、手でとらえる。"],
+          "notes": [],
+          "example_ja": "ボールを上手に受ける。",
+          "example_paraphrases": ["ボールを上手にとらえる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["風や光などを身に浴びる。"],
+          "notes": [],
+          "example_ja": "日光をまともに受ける。",
+          "example_paraphrases": ["日光を体に当てられる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["被害や損、打撃などを身に負う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["立ち退きを求められた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["手術や試験など、負担のあることを自分から行う。", "申し出や挑戦に応じる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["喜んでその申し出を引き受けます。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["生まれつき、能力や命を与えられている。"],
+          "notes": ["「享ける」とも書く。"],
+          "example_ja": "命を受けて生まれる。",
+          "example_paraphrases": ["命を与えられて生まれる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["おかしいと感じて笑う。"],
+          "notes": ["「ウケる」と書くことが多い。"],
+          "example_ja": "その話にはウケる。",
+          "example_paraphrases": ["その話がおかしくて笑う。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["家や血筋を引き継ぐ。"],
+          "notes": ["「享ける」とも書く。"],
+          "example_ja": "祖父の家業を受ける。",
+          "example_paraphrases": ["祖父の仕事を引き継ぐ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["方角が南などを向いている。"],
+          "notes": [],
+          "example_ja": "この部屋は南を受ける。",
+          "example_paraphrases": ["この部屋は南の方を向いている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["文法で、前の語から修飾される。"],
+          "notes": ["「承ける」とも書く。"],
+          "example_ja": "名詞が形容詞を受ける。",
+          "example_paraphrases": ["名詞が形容詞に修飾される。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["質に入れた物を、代金を払って取り戻す。"],
+          "notes": ["「請ける」と書き、今は複合語で使うことが多い。"],
+          "example_ja": "質に入れた品を請ける。",
+          "example_paraphrases": ["質に入れた品を代金を払って取り戻す。"],
+          "info": [],
+          "xrefs": ["質に入れた物を代金を払って取り戻す。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["人々に喜ばれ、評判がよい。"],
+          "notes": ["「ウケる」「うける」と書くことが多い。"],
+          "example_ja": null,
+          "example_paraphrases": ["冗談がとても喜ばれた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["相手の出方に対して、こちらの手を返す。"],
+          "notes": [],
+          "example_ja": "相手の手を受けて返す。",
+          "example_paraphrases": ["相手の動きに応じて手を返す。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1228140,
+      "term": "及び",
+      "senses": [
+        {
+          "defs": ["二つのものを対等に並べてつなぐ言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この犯罪は、罰金か入獄、またはその両方で罰せられる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1266440,
+      "term": "呼ぶ",
+      "senses": [
+        {
+          "defs": ["相手に声をかけて、こちらへ来させる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたが声をかければ、彼は来るだろう。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人に来てもらうよう求める。医者や警察に来てもらう。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["「本当に警察を頼むのか」と、僕は彼女に聞いた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人を集まりや会に誘う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["パーティーに誘われたが、今回は行けない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある名前で指す。名づける。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたをケパと名づけることにする。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人々の関心や支持を集める。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この映画はとても人気を集めた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある反応や結果を引き起こす。"],
+          "notes": [],
+          "example_ja": "皆の笑いを呼ぶ話だ。",
+          "example_paraphrases": ["笑いを引き起こす話だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["女性を妻として迎える。"],
+          "notes": [],
+          "example_ja": "彼は遠国の姫を妻に呼んだ。",
+          "example_paraphrases": ["彼は遠くの国の姫を妻に迎えた。"],
+          "info": [],
+          "xrefs": ["女性を妻として迎える。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1006970,
+      "term": "それ",
+      "senses": [
+        {
+          "defs": ["相手のそばにある物を指す言葉。相手の動作や考えも指す。"],
+          "notes": ["相手の近くにある物や人、相手の動作や考えを指す。"],
+          "example_ja": null,
+          "example_paraphrases": ["万一そうなったら、君はどうするか。"],
+          "info": [],
+          "xrefs": [
+            "話し手の近くにある物を指す言葉。",
+            "話し手からも相手からも遠い物を指す言葉。",
+            "三つ以上の中から一つを選ぶときに使う言葉。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": ["話に出た、ある時点を指す言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["高校1年の時だったので、17年たった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["相手の近くの場所を指す言葉。"],
+          "notes": ["相手の近くの場所を指す。"],
+          "example_ja": "それに置いておいて。",
+          "example_paraphrases": ["相手の近くの場所に置いておいて。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["相手を指す言葉。親しい間柄で使う。"],
+          "notes": [],
+          "example_ja": "それは何をしている。",
+          "example_paraphrases": ["君は何をしているのか。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2216210,
+      "term": "それ",
+      "senses": [
+        {
+          "defs": ["物を指して、相手の注意を引くときに言う言葉。"],
+          "notes": ["相手の注意を物に向けさせるときに使う。"],
+          "example_ja": "それ、あそこを見て。",
+          "example_paraphrases": ["あそこを見て、と注意を引く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["動作を始めるときや、気合を入れるときに言う言葉。"],
+          "notes": ["相手を促したり、自分を奮い立たせたりするときに使う。"],
+          "example_ja": "それ、今から行くぞ。",
+          "example_paraphrases": ["今から始めるぞ、と気合を入れる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1315840,
+      "term": "時",
+      "senses": [
+        {
+          "defs": ["出来事が起きる、流れの中のある一点。"],
+          "notes": ["「刻」は一日の中の時刻を、「秋」は大切な時期を表す。"],
+          "example_ja": null,
+          "example_paraphrases": ["12歳のころ、彼の声は低くなった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["あることが行われる場面や事情。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["車を運転する際は、いくら注意しても足りない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["何かをするのに適した機会や季節。"],
+          "notes": [],
+          "example_ja": "今こそ学ぶときだ。",
+          "example_paraphrases": ["今が学ぶのに良い機会だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["世の中の流れや、人々が生きる年代。"],
+          "notes": [],
+          "example_ja": "ときの流れは速い。",
+          "example_paraphrases": ["世の中の変化は速い。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["文法で、動作がいつ起きるかを示す形。"],
+          "notes": [],
+          "example_ja": "過去のときを表す形だ。",
+          "example_paraphrases": ["過去を表す文法の形だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2020680,
+      "term": "時",
+      "senses": [
+        {
+          "defs": ["「3」などの数の後ろに付けて、一日の中の位置を示す言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私は10時ごろ眠った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["あることが起きる、決まった頃を示す。"],
+          "notes": [],
+          "example_ja": "緊急の時に備える。",
+          "example_paraphrases": ["急な事態に備える。"],
+          "info": [],
+          "xrefs": ["急を要する場面。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2869425,
+      "term": "とき",
+      "senses": [
+        {
+          "defs": ["関西地方で、相手に丁寧に頼む言い方。「〜ておき」が変化したもの。"],
+          "notes": ["「…ておく」から変化した、丁寧な命令の言い方。"],
+          "example_ja": "窓を開けときなよ。",
+          "example_paraphrases": ["窓を開けておいてください。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1505990,
+      "term": "しかし",
+      "senses": [
+        {
+          "defs": ["前の内容と反対のことを続ける言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["だが、息子をとても欲しがっていた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1355810,
+      "term": "場合",
+      "senses": [
+        {
+          "defs": ["あることが起きる状況や条件。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この決まりは、どのような状況にも当てはまる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1547720,
+      "term": "来る",
+      "senses": [
+        {
+          "defs": ["話し手のいる方へ近づく。また、ある場所に着く。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["10時までに着きます。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["…してから戻る意を表す。"],
+          "notes": ["動詞の「て」の形に付く。"],
+          "example_ja": null,
+          "example_paraphrases": ["父は、ぜひその場所を見て戻るようにと言った。"],
+          "info": [],
+          "xrefs": ["行って、また戻る。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["だんだんある状態になる。変化の進み方を表す。"],
+          "notes": ["動詞の「て」の形に付く。"],
+          "example_ja": "だんだん寒くなってくる。",
+          "example_paraphrases": ["少しずつ寒くなる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある物事が原因や出所として生じる。"],
+          "notes": [],
+          "example_ja": "この話は実話から来る。",
+          "example_paraphrases": ["この話は実際の出来事がもとだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["話題をある物に限って取り上げるときに使う。"],
+          "notes": [],
+          "example_ja": "スポーツと来れば彼だ。",
+          "example_paraphrases": ["スポーツの話になれば、彼が一番だ。"],
+          "info": [],
+          "xrefs": ["ある話題になると。…と言えば。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["体や心に働きかけて、ある感じを起こさせる。"],
+          "notes": [],
+          "example_ja": "寒さが体に来る。",
+          "example_paraphrases": ["寒さが体にこたえる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1591270,
+      "term": "来る",
+      "senses": [
+        {
+          "defs": ["これから先に訪れる。次の、という意味だ。"],
+          "notes": [],
+          "example_ja": "きたる日曜に会う。",
+          "example_paraphrases": ["次の日曜日に会う。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": ["前の。この前の。"]
+        },
+        {
+          "defs": ["ある場所に着く。また、ある日が近づく。"],
+          "notes": ["元の意味。"],
+          "example_ja": "やがて春が来るだろう。",
+          "example_paraphrases": ["まもなく春になるだろう。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1259290,
+      "term": "見る",
+      "senses": [
+        {
+          "defs": ["目でとらえる。意識して視線を向ける。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["10ページの5行目を見なさい。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["内容を調べて判断する。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["頭がぼんやりするので、深く考えずに適当なことを書いてみる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人の世話をする。状態に気を配る。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私も親の世話などはできない。"],
+          "info": [],
+          "xrefs": ["病人などの世話をする。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある経験をする。ある目に遭う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["映画を見に行こうと誘う場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["動作を試しに行う意を表す。"],
+          "notes": ["動詞の「て」の形に付く。"],
+          "example_ja": null,
+          "example_paraphrases": ["私たちは互いを理解しようと努めるべきだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["…して確かめると、ある結果になる意を表す。"],
+          "notes": ["「〜てみると」「〜てみたら」などの形で使う。"],
+          "example_ja": "開けてみると空だった。",
+          "example_paraphrases": ["開けたら、中は空だった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1578850,
+      "term": "行く",
+      "senses": [
+        {
+          "defs": ["今いる所から別の場所へ移る。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["お母さん、泳ぎに出かけてもいい？"],
+          "info": [],
+          "xrefs": ["話し手のいる方へ近づく。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある道や区域を通って先へ進む。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["探検家は山の中の道のない所を進んだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物事が順調に、または思わしく進む。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたのおかげで仕事が順調に進んだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある選び方で物事をする。どれにするかを決める場面で使う。"],
+          "notes": ["「で〜」の形で使うことが多い。"],
+          "example_ja": "今日はビールで行こう。",
+          "example_paraphrases": ["今日はビールにしよう。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["月日や季節が過ぎる。"],
+          "notes": [],
+          "example_ja": "春が過ぎて夏が行く。",
+          "example_paraphrases": ["春が終わり、夏が過ぎる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["水などが流れて進む。"],
+          "notes": [],
+          "example_ja": "川の水が海へ行く。",
+          "example_paraphrases": ["川の水が海へ流れる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人が亡くなる。この世から去る。"],
+          "notes": ["「逝く」と書くことが多い。"],
+          "example_ja": "祖父は静かに行った。",
+          "example_paraphrases": ["祖父は静かに亡くなった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある段階や年齢に達する。"],
+          "notes": [],
+          "example_ja": "話は最後まで行った。",
+          "example_paraphrases": ["話は最後まで進んだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["知らせや風などが相手の所に届く。"],
+          "notes": [],
+          "example_ja": "手紙が無事に行く。",
+          "example_paraphrases": ["手紙が無事に届く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["…し続ける意を表す。変化が進む様子を示す。"],
+          "notes": ["動詞の「て」の形に付く。話し言葉では「い」を省くことがある。"],
+          "example_ja": null,
+          "example_paraphrases": ["その音はだんだん小さくなった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["性的な快感の頂点に達する。"],
+          "notes": ["「イク」と書くことが多い。"],
+          "example_ja": "彼はもう行きそうだ。",
+          "example_paraphrases": ["彼はもう頂点に達しそうだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["薬の影響で、幻覚を見たり気分が高ぶったりする。"],
+          "notes": [],
+          "example_ja": "薬で頭が行ってしまう。",
+          "example_paraphrases": ["薬のせいで幻覚を見る。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1269320,
+      "term": "後",
+      "senses": [
+        {
+          "defs": ["前の反対側。物の向こう側。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["少女たちの一人が取り残された。"],
+          "info": [],
+          "xrefs": ["後ろへ下がること。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["あることが済んだ、その先の時間。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["雨の後には晴れが来る。"],
+          "info": [],
+          "xrefs": ["それから先。その時より遅い時。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["使った残り。まだ処理していない部分。"],
+          "notes": [],
+          "example_ja": "あとのことは任せた。",
+          "example_paraphrases": ["残りのことは任せた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["必要な量まで、まだ足りない分。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["まだ手紙を2通書かなくてはならない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["前のことに加えて、さらに。"],
+          "notes": [],
+          "example_ja": "あと一つだけ教えて。",
+          "example_paraphrases": ["もう一つ教えてほしい。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["血筋を受け継ぐ人。子や孫。"],
+          "notes": [],
+          "example_ja": "あとを継ぐ者はいない。",
+          "example_paraphrases": ["家を継ぐ者はもういない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["死んでから先の時間や、残された人に関わること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["藤さんは4人の子を残して亡くなった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["過ぎた時間。前の出来事。"],
+          "notes": [],
+          "example_ja": "あとの話は聞いた。",
+          "example_paraphrases": ["前の出来事については聞いた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1269330,
+      "term": "後",
+      "senses": [
+        {
+          "defs": ["ある時より先の時間。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["船が沈んだ後、残った部分が引き上げられた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["これから先の時間。"],
+          "notes": [],
+          "example_ja": "のちの世代に伝える。",
+          "example_paraphrases": ["未来の世代に伝える。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["死んでから先のこと。"],
+          "notes": [],
+          "example_ja": "彼ののちに家を継ぐ者が現れた。",
+          "example_paraphrases": ["彼の死後、家を継ぐ者が現れた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["血筋を受け継ぐ人。子孫。"],
+          "notes": [],
+          "example_ja": "のちの者に語り継ぐ。",
+          "example_paraphrases": ["子孫に伝えていく。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2147630,
+      "term": "後",
+      "senses": [
+        {
+          "defs": ["ある時や出来事より遅い時を示す。…の次に来る意。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["1週間後、その家は倒れた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2862495,
+      "term": "後",
+      "senses": [
+        {
+          "defs": ["古い言い方で、物のうしろ側。"],
+          "notes": [],
+          "example_ja": "しりえを振り返る。",
+          "example_paraphrases": ["後ろを振り返る。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1516750,
+      "term": "放送",
+      "senses": [
+        {
+          "defs": ["テレビやラジオで、音や映像を多くの人に届けること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ニュースは1時間ごとに放送している。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

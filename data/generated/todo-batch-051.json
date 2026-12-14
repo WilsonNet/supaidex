@@ -1,0 +1,1100 @@
+{
+  "batch": "batch-051",
+  "entries": [
+    {
+      "sequence": 1490230,
+      "term": "病気",
+      "senses": [
+        {
+          "defs": ["体の調子が悪くなり、痛みや熱などが出る状態。", "医者に診てもらって治す必要があるもの。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["体の具合が早く良くなるように願っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["直りにくい、よくない癖。", "繰り返しやってしまう悪い習慣。"],
+          "notes": [],
+          "example_ja": "すぐに怒るのは彼の病気だ。",
+          "example_paraphrases": ["すぐ怒るのが、彼の直らない悪い癖だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["考えや行いが普通から大きく外れている様子。", "冗談めかして「頭がおかしい」という意味で使う。"],
+          "notes": [],
+          "example_ja": "あの人の考えは病気だ。",
+          "example_paraphrases": ["あの人の考え方は、普通と大きく違う。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2839802,
+      "term": "病気",
+      "senses": [
+        {
+          "defs": ["体の具合が悪いと感じること。", "古い言い方。"],
+          "notes": [],
+          "example_ja": "体が重く、病気の気配がする。",
+          "example_paraphrases": ["体が重く、具合が悪くなる前ぶれを感じる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1023100,
+      "term": "インタビュー",
+      "senses": [
+        {
+          "defs": ["人に会って、仕事や考えについて直接話を聞くこと。", "新聞やテレビの取材で行う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼が取材で話した内容は、よく筋が通っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1451350,
+      "term": "動作",
+      "senses": [
+        {
+          "defs": ["体を動かすこと。", "また、その動き方。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼の体の動かし方は、どこか不自然だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人前に出たときの、体の動かし方や態度。"],
+          "notes": [],
+          "example_ja": "落ち着いた動作でお茶を出す。",
+          "example_paraphrases": ["静かで落ち着いた動きで、お茶を出す。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["機械やソフトが、決まった働きをすること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["人工衛星は打ち上げられたが、正しく働かなかった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1075630,
+      "term": "ソロ",
+      "senses": [
+        {
+          "defs": ["一人で演奏したり歌ったりすること。", "また、その曲。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼の一人での歌は音を外しそうで、聞いていてはらはらする。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1021120,
+      "term": "イオン",
+      "senses": [
+        {
+          "defs": ["電気を帯びた原子や原子の集まり。", "化学で使う言葉。"],
+          "notes": [],
+          "example_ja": "塩は水の中でイオンに分かれる。",
+          "example_paraphrases": ["塩は水に入れると、電気を帯びた粒に分かれる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1445770,
+      "term": "倒す",
+      "senses": [
+        {
+          "defs": ["立っているものや、置いてあるものを横にする。", "また、座席の背を後ろに傾ける。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["座席の横のノブを前に動かすと、背もたれが後ろに傾く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["相手を打ち負かす。", "また、命を奪う。"],
+          "notes": ["「斃す」「殪す」「仆す」とも書く。"],
+          "example_ja": null,
+          "example_paraphrases": ["そのボクサーは1回戦で相手を負かすつもりだと言った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["力のある人や組織を、その地位から下ろす。", "計画などを失敗させる。"],
+          "notes": [],
+          "example_ja": "政府を倒す計画が明らかになる。",
+          "example_paraphrases": ["政府を退陣させる計画が見つかる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["代金を払わずに立ち去る。", "また、人をだます。"],
+          "notes": [],
+          "example_ja": "あの客は代金を倒した。",
+          "example_paraphrases": ["あの客は食事の代金を払わずに帰った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["動詞のます形に付いて、その動作を徹底して行う意を表す。"],
+          "notes": ["動詞のます形の語幹に付く。"],
+          "example_ja": "彼は一日中走り倒した。",
+          "example_paraphrases": ["彼は一日中、走り続けた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1600740,
+      "term": "挟む",
+      "senses": [
+        {
+          "defs": ["物を両側から押さえて持つ。", "箸や指でつかむ。"],
+          "notes": [],
+          "example_ja": "箸で豆を挟むのは難しい。",
+          "example_paraphrases": ["箸で豆をつかむのは難しい。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["二つの物の間に、別の物を入れる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は耳と頭の間に鉛筆を入れた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["開閉する物の間に体の一部が入り、動けなくなる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ドアを閉めたとき、指を間に入れてしまった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["話の途中に、別の言葉や休みを入れる。"],
+          "notes": [],
+          "example_ja": "話の間に冗談を挟む。",
+          "example_paraphrases": ["話の途中に冗談を入れる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["二つの物の間に、道や机などを置いて向き合う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼らは机を間に置いて、顔を合わせて座った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["疑いや不安などの気持ちを、心に持つ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼の態度を見れば、疑う理由は何もない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["敵を両側から攻める。"],
+          "notes": ["ふつう「ハサむ」と書く。"],
+          "example_ja": "敵を左右から挟む作戦だ。",
+          "example_paraphrases": ["敵の両側から攻める作戦だ。"],
+          "info": [],
+          "xrefs": ["両側からはさんで攻めること。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1159810,
+      "term": "医学",
+      "senses": [
+        {
+          "defs": ["人の体と病気について研究し、治す方法を考える学問。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["二人の医者が、仕事の話をしていた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1017330,
+      "term": "アナウンサー",
+      "senses": [
+        {
+          "defs": ["テレビやラジオで、ニュースや番組の進行を伝える人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["放送で話す人は、速くしゃべることができる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["テレビ局の番組で、外からの中継や紹介をする人。"],
+          "notes": [],
+          "example_ja": "アナウンサーが町を歩いて紹介する。",
+          "example_paraphrases": ["局の人が町を歩きながら、店などを紹介する。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1372630,
+      "term": "遂に",
+      "senses": [
+        {
+          "defs": ["長い時間がかかった末に、ある状態になる様子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["病気で疲れた男たちが、やっと山の町に着いた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["期待したことが実現しないまま終わる様子。"],
+          "notes": ["否定の動詞と一緒に使う。"],
+          "example_ja": "ついに最後まで会えなかった。",
+          "example_paraphrases": ["最後まで一度も会うことができなかった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1036170,
+      "term": "カー",
+      "senses": [
+        {
+          "defs": ["自動車。", "英語から入った言葉で、車を指す。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あの人は車が大好きで、車のことは何でも知っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1098440,
+      "term": "バスケットボール",
+      "senses": [
+        {
+          "defs": ["五人のチームが、高い所にあるかごにボールを入れて点を競う競技。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["マイクはその競技をするのが好きだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1163170,
+      "term": "一種",
+      "senses": [
+        {
+          "defs": ["多くのものの中の、一つの種類。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["イルカは哺乳類の仲間の一つだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["あるものを、別のものの仲間としてたとえる言い方。"],
+          "notes": ["「一種の…」の形で使う。"],
+          "example_ja": null,
+          "example_paraphrases": ["怒りを抑えるのは、ある種の美徳だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["はっきりとは言えないが、少しそういう感じがある様子。"],
+          "notes": [],
+          "example_ja": "彼は一種変わった人だ。",
+          "example_paraphrases": ["どこか普通と違う人だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1508670,
+      "term": "閉鎖",
+      "senses": [
+        {
+          "defs": ["店や学校などを、使えなくしてしまうこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼らは学校をなくすことについて話し合った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["工場や会社が仕事を止めること。", "また、その状態。"],
+          "notes": [],
+          "example_ja": "工場が閉鎖される。",
+          "example_paraphrases": ["工場が仕事をやめて、門を閉じる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1013560,
+      "term": "アーティスト",
+      "senses": [
+        {
+          "defs": ["歌や絵など、芸術の作品を作る人。", "特に、音楽をする人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["トムはとても才能がある芸術家だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1338820,
+      "term": "出現",
+      "senses": [
+        {
+          "defs": ["今までなかったものが、急に現れること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["高いビルが建つ前は、町の建物がお互いに深く関係していた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1077810,
+      "term": "チャート",
+      "senses": [
+        {
+          "defs": ["数や割合の変化を、線や図で表したもの。"],
+          "notes": [],
+          "example_ja": "売上の変化をチャートで見る。",
+          "example_paraphrases": ["売り上げの移り変わりを図で確かめる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1584090,
+      "term": "抱く",
+      "senses": [
+        {
+          "defs": ["腕で包むようにして、大切に持つ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その子は母親に腕で包まれて、安心した。"],
+          "info": [],
+          "xrefs": ["両腕で包んで持ち上げること。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["心の中に、ある考えや気持ちを持つ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その経験から、彼女はその政党に良い印象を持つようになった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2844997,
+      "term": "抱く",
+      "senses": [
+        {
+          "defs": ["腕で包むようにして、体を近づける。"],
+          "notes": [],
+          "example_ja": "母親が赤ん坊を抱く。",
+          "example_paraphrases": ["母親が赤ん坊を腕で包む。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人と体を重ねる。", "性的な関係を持つことを表す、直接的な言い方。"],
+          "notes": [],
+          "example_ja": "彼は恋人を抱いた。",
+          "example_paraphrases": ["彼は恋人と体を重ねた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["鳥が卵の上に座り、温めてかえす。"],
+          "notes": [],
+          "example_ja": "鶏が卵を抱いている。",
+          "example_paraphrases": ["鶏が卵の上に座って温めている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1318260,
+      "term": "自宅",
+      "senses": [
+        {
+          "defs": ["自分が住んでいる家。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["家の電話番号は何番ですか。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1582620,
+      "term": "南東",
+      "senses": [
+        {
+          "defs": ["南と東の間の方角。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ディールはロンドンから約110キロ離れた、イングランドの南東にある町だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1478730,
+      "term": "判明",
+      "senses": [
+        {
+          "defs": ["分からなかった事実が、はっきり分かること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その秘書がスパイだと、はっきり分かった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1317410,
+      "term": "自衛隊",
+      "senses": [
+        {
+          "defs": ["日本の国を守るための組織。", "外国からの攻撃に備える。"],
+          "notes": [],
+          "example_ja": "自衛隊が災害の現場へ向かう。",
+          "example_paraphrases": ["国の守りをする組織が、災害の場所へ助けに行く。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["自分の身や国を守るための、武力の組織。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["政府が、災害の支援のために沖縄へ人を送るよう頼んだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1255060,
+      "term": "血",
+      "senses": [
+        {
+          "defs": ["体の中を流れる、赤い液体。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ナイフは赤い液体でぬれていた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["親子や兄弟など、家族としてのつながり。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちは家族としてつながっている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["激しい怒りや興奮など、心の奥からわく感情のこと。"],
+          "notes": [],
+          "example_ja": "試合の前に血が騒ぐ。",
+          "example_paraphrases": ["試合の前に、体の中から気持ちが高ぶる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1375190,
+      "term": "姓",
+      "senses": [
+        {
+          "defs": ["家を表す名前。代々受け継がれる呼び名。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その家の名前は、どう読むのですか。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["昔の日本で、家の地位や政治的な立場を示した称号。"],
+          "notes": [],
+          "example_ja": "古代の姓は家の地位を表した。",
+          "example_paraphrases": ["大昔の日本では、家の呼び名が地位を表していた。"],
+          "info": [],
+          "xrefs": ["昔の日本で、家の地位を示すために与えられた名。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1610040,
+      "term": "せい",
+      "senses": [
+        {
+          "defs": ["ある結果を生んだ原因。", "悪い結果について使うことが多い。"],
+          "notes": ["よく「…のせい」の形で使う。"],
+          "example_ja": null,
+          "example_paraphrases": ["頭が痛いのは、働きすぎが原因だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1351560,
+      "term": "衝突",
+      "senses": [
+        {
+          "defs": ["動いている物と物が、強い力でぶつかること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["車がトラックにぶつかった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["意見や利害が合わず、対立すること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["日本とアメリカの考えが、この点で合わずに対立した。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1516160,
+      "term": "宝",
+      "senses": [
+        {
+          "defs": ["とても大切で、価値のあるもの。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["お金は一生の大切なもの、知識は代々の大切なものだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1328110,
+      "term": "手段",
+      "senses": [
+        {
+          "defs": ["目的を達成するために使う方法。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["すべての方法が試されたわけではない。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1047880,
+      "term": "ケース",
+      "senses": [
+        {
+          "defs": ["物を入れて持ち運ぶための箱。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたの名前が、テープで箱に貼ってある。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["あることが起きた、一つの例や状況。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["これはめったに起きない例だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["名詞が文の中で果たす役割を表す、文法の区別。"],
+          "notes": [],
+          "example_ja": "この言語には3つのケースがある。",
+          "example_paraphrases": ["この言語では、名詞の役割を3つの形で区別する。"],
+          "info": [],
+          "xrefs": ["名詞が他の語とどう関わるかを示す区別。"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1004500,
+      "term": "こちら",
+      "senses": [
+        {
+          "defs": ["話し手がいる側を指す言葉。", "また、その方角。"],
+          "notes": ["話し手の近く、または話し手のいる方角。"],
+          "example_ja": null,
+          "example_paraphrases": ["こちらに来る少年と、その犬を見てください。"],
+          "info": [],
+          "xrefs": ["話し手から遠い方角。", "話し手からも相手からも遠い方角。", "どの方角かを尋ねる言葉。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["この場所。話し手がいる所。"],
+          "notes": ["話し手の近くの場所。"],
+          "example_ja": null,
+          "example_paraphrases": ["塩を私の近くへ取ってもらえますか。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["話し手の近くにある物を指す言葉。"],
+          "notes": ["話し手のすぐ近くにある物。"],
+          "example_ja": null,
+          "example_paraphrases": ["この物の方が、あの物より値段が高い。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["自分や自分の側の人を指す、丁寧な言い方。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["アヤです、アヤです、返事をしてください。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["話し手の近くにいる人を、丁寧に指す言葉。"],
+          "notes": ["話し手の近くにいる、同じか上の立場の人。"],
+          "example_ja": null,
+          "example_paraphrases": ["叔母さん、この人はトム君です。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1042520,
+      "term": "キリスト",
+      "senses": [
+        {
+          "defs": ["クリスチャンが神の子と信じる人物。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その人物は、すべての人のために一度亡くなった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1369280,
+      "term": "人民",
+      "senses": [
+        {
+          "defs": ["ある国に住む、多くの普通の人々。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["強い権力を持つ王が、多くの人々を苦しめた。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1235960,
+      "term": "境界",
+      "senses": [
+        {
+          "defs": ["二つの土地や物の、境目になる線。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼らは境目を越えて、スペインに入った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1546270,
+      "term": "用語",
+      "senses": [
+        {
+          "defs": ["ある分野で特別に使われる言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["「美しい」「醜い」は、比べて決まる言葉だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["話や文章で、言葉を選び使うこと。"],
+          "notes": [],
+          "example_ja": "法の用語は難しい。",
+          "example_paraphrases": ["法律で使う特別な言葉は、分かりにくい。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1513440,
+      "term": "保険",
+      "senses": [
+        {
+          "defs": ["事故や病気に備えて、前もってお金を払っておく制度。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この制度は、あらゆる場合を守ってくれる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["失敗したときに備えて、前もって用意しておく約束。"],
+          "notes": [],
+          "example_ja": "この約束は保険になる。",
+          "example_paraphrases": ["この約束があれば、何かあっても安心だ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1202850,
+      "term": "開通",
+      "senses": [
+        {
+          "defs": ["新しい道や線路ができ、通れるようになること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["橋ができて、通れるようになっている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["止まっていた道や通信が、また使えるようになること。"],
+          "notes": [],
+          "example_ja": "台風の後、道が開通した。",
+          "example_paraphrases": ["台風で通れなかった道が、また通れるようになった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1452400,
+      "term": "同士",
+      "senses": [
+        {
+          "defs": ["同じ立場や種類の者が、互いに組みになること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["10代の友だちが、夜を明かして話した。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1420490,
+      "term": "知れる",
+      "senses": [
+        {
+          "defs": ["隠れていたことが、人に分かるようになる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["どこにいるのか、まったく分からない。"],
+          "info": [],
+          "xrefs": ["育ちの悪さが、言葉や行いから分かってしまうこと。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["内容や理由を、理解できる。"],
+          "notes": ["ふつう、否定の形で使う。"],
+          "example_ja": "その理由は私には知れない。",
+          "example_paraphrases": ["その理由は、私には理解できない。"],
+          "info": [],
+          "xrefs": ["考えや気持ちが理解できないこと。", "正体が分からない、不思議な様子。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["大したものではないと、はっきり分かる。"],
+          "notes": [],
+          "example_ja": "たかが知れている。",
+          "example_paraphrases": ["どんなに頑張っても、大した結果にはならない。"],
+          "info": [],
+          "xrefs": ["その程度のことだと分かってしまうこと。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["言うまでもなく、はっきりしている。"],
+          "notes": ["「知れたこと」の形で使う。"],
+          "example_ja": "失敗するのは知れたことだ。",
+          "example_paraphrases": ["失敗するのは、見れば分かる当然のことだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["心配や願いの気持ちが、非常に強いことを表す。"],
+          "notes": ["「どんなに…か」と一緒に使う。"],
+          "example_ja": "どれほど心配か知れない。",
+          "example_paraphrases": ["どれだけ心配しているか、言葉にできないほどだ。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1496540,
+      "term": "夫人",
+      "senses": [
+        {
+          "defs": ["他人の妻を、敬意を込めて呼ぶ言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ヤングさんの奥さんは、急に訪ねても気にしないだろう。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["身分の高い人の妻。", "古い言い方。"],
+          "notes": [],
+          "example_ja": "殿様の夫人が屋敷に住む。",
+          "example_paraphrases": ["身分の高い人の妻が、大きな家に住んでいる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["昔の天皇の妻の一人で、三番目の位の人。"],
+          "notes": ["「ぶにん」とも読む。"],
+          "example_ja": "古い記録に夫人の名がある。",
+          "example_paraphrases": ["昔の書物に、天皇の妻の一人の名前が残っている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1296940,
+      "term": "財団",
+      "senses": [
+        {
+          "defs": ["お金を元にして、研究や福祉などを行う組織。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["何百人もの人が、その研究所に電話や手紙を送った。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1267180,
+      "term": "故障",
+      "senses": [
+        {
+          "defs": ["機械や道具が壊れて、正しく働かなくなること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["車が壊れて動かなくなり、遅れました。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["体の一部を傷めること。"],
+          "notes": [],
+          "example_ja": "足を故障して試合を休む。",
+          "example_paraphrases": ["足を傷めて、試合に出られなくなった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物事が進むのを邪魔する、困った事柄。"],
+          "notes": [],
+          "example_ja": "計画に故障が出る。",
+          "example_paraphrases": ["計画を進める上で、困った問題が起きる。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["反対の意見を述べること。"],
+          "notes": [],
+          "example_ja": "その案に故障を唱える。",
+          "example_paraphrases": ["その案に反対だと言う。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1286320,
+      "term": "国境",
+      "senses": [
+        {
+          "defs": ["国と国との境目の線。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["イングランドとスコットランドの間で続いた戦いが終わった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1518120,
+      "term": "訪問",
+      "senses": [
+        {
+          "defs": ["人を訪ねて、その家や会社へ行くこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたに会いに行くつもりだったが、行けなかった。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1237130,
+      "term": "教師",
+      "senses": [
+        {
+          "defs": ["学校などで、生徒に勉強を教える人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私の兄は、学校で勉強を教えている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

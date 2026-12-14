@@ -1,0 +1,1456 @@
+{
+ "batch": "batch-076",
+ "entries": [
+  {
+   "sequence": 1605940,
+   "term": "余所",
+   "senses": [
+    {
+     "defs": [
+      "自分が今いる所とは別の場所。",
+      "ほかの土地。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この土地の人は、ほかの所から来た人をみな嫌う。"
+     ],
+     "info": [],
+     "xrefs": [
+      "ほかの場所。別の土地。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分の家族や仲間の外にいる人。",
+      "関係のない他人。"
+     ],
+     "notes": [],
+     "example_ja": "余所の子と遊ぶ。",
+     "example_paraphrases": [
+      "家族ではない子と一緒に遊ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "自分たちの会社や組織。"
+     ]
+    },
+    {
+     "defs": [
+      "気にかけないこと。",
+      "関心を持たず、そのままにすること。"
+     ],
+     "notes": [
+      "「〜をよそに」「〜をよそにして」の形で使う。"
+     ],
+     "example_ja": "親の心配を余所に遊ぶ。",
+     "example_paraphrases": [
+      "親が心配しているのに、気にせず遊ぶ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "気にかけない。無視する。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1630250,
+   "term": "狭間",
+   "senses": [
+    {
+     "defs": [
+      "物と物の間の狭いすき間。"
+     ],
+     "notes": [],
+     "example_ja": "本棚と壁の狭間に落ちた。",
+     "example_paraphrases": [
+      "本棚と壁の間の狭い所に物が落ちた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "山と山の間の、深く狭い所。"
+     ],
+     "notes": [],
+     "example_ja": "山の狭間に川が流れる。",
+     "example_paraphrases": [
+      "山と山の間の谷を川が流れる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "城の壁に開けた、矢を射るための細い穴。"
+     ],
+     "notes": [],
+     "example_ja": "城壁の狭間から矢を射る。",
+     "example_paraphrases": [
+      "城の壁の穴から敵に向けて矢を放つ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事と物事の間の時間。",
+      "続く出来事の途中の短い時間。"
+     ],
+     "notes": [],
+     "example_ja": "会議と会議の狭間で休む。",
+     "example_paraphrases": [
+      "会議の合間の短い時間に体を休める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "囲碁で、斜めに離れた石と石の間。",
+      "その間を抜ける打ち方。"
+     ],
+     "notes": [
+      "ふつう「ハザマ」と書く。"
+     ],
+     "example_ja": "碁の狭間を狙う。",
+     "example_paraphrases": [
+      "囲碁で、斜めに離れた石の間を狙う。"
+     ],
+     "info": [
+      "斜めに離れた二つの石の間。"
+     ],
+     "xrefs": [
+      "斜めに跳ぶ手。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1642760,
+   "term": "寝",
+   "senses": [
+    {
+     "defs": [
+      "眠ること。",
+      "眠っている状態。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "眠る時間が足りないので、今夜は早めに床に入る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1857320,
+   "term": "荒れ",
+   "senses": [
+    {
+     "defs": [
+      "天気や海が激しく乱れること。",
+      "肌がかさついて、ざらざらになること。"
+     ],
+     "notes": [],
+     "example_ja": "海の荒れが続く。",
+     "example_paraphrases": [
+      "海が激しく波立つ日が続く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1863520,
+   "term": "戈",
+   "senses": [
+    {
+     "defs": [
+      "中国古代の武器。",
+      "長い柄の先に横に刃を付けたもの。"
+     ],
+     "notes": [],
+     "example_ja": "兵士が戈を手に戦う。",
+     "example_paraphrases": [
+      "兵士が、昔の中国の武器を持って戦う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1912240,
+   "term": "裳",
+   "senses": [
+    {
+     "defs": [
+      "昔の衣服で、腰から下を覆うもの。"
+     ],
+     "notes": [],
+     "example_ja": "巫女が裳を着けて舞う。",
+     "example_paraphrases": [
+      "神に仕える女が、腰から下を覆う衣を着けて舞う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1912250,
+   "term": "蒙",
+   "senses": [
+    {
+     "defs": [
+      "物事の道理を知らないこと。"
+     ],
+     "notes": [],
+     "example_ja": "師の教えで蒙を啓く。",
+     "example_paraphrases": [
+      "教えを受けて、分からなかったことが分かるようになる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "上からおおい隠すこと。"
+     ],
+     "notes": [],
+     "example_ja": "深い霧が町を蒙う。",
+     "example_paraphrases": [
+      "深い霧が町全体をおおい隠す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "モンゴルを指す、古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "蒙という字は昔のモンゴルを指す。",
+     "example_paraphrases": [
+      "「蒙」という字は、昔のモンゴルを表した。"
+     ],
+     "info": [],
+     "xrefs": [
+      "モンゴルとその周辺の地方。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1956720,
+   "term": "途",
+   "senses": [
+    {
+     "defs": [
+      "人や物が進む道筋。"
+     ],
+     "notes": [],
+     "example_ja": "帰り途で雨が降る。",
+     "example_paraphrases": [
+      "家へ帰る道で雨が降ってきた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2029000,
+   "term": "へ",
+   "senses": [
+    {
+     "defs": [
+      "動作の向かう方向や行き先を示す助詞。",
+      "「学校へ行く」のように使う。"
+     ],
+     "notes": [
+      "方向や行き先を表す。現代語では「え」と読む。「江」と書くこともある。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らはあちこちへと移っていく。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2056760,
+   "term": "化",
+   "senses": [
+    {
+     "defs": [
+      "あるものに変わること、または変えることを表す。"
+     ],
+     "notes": [
+      "名詞の後に付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その条件は、中身のない形だけのものになっている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "機械を使ってする形に変えること。",
+      "本などを映画にすること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2081490,
+   "term": "猛",
+   "senses": [
+    {
+     "defs": [
+      "勢いが強く、激しい様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "猛練習を続ける。",
+     "example_paraphrases": [
+      "強い勢いで練習を続ける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "荒々しく、恐ろしい様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "猛犬が庭を走る。",
+     "example_paraphrases": [
+      "荒々しい犬が庭を走り回る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "後に付く語に、程度が激しいという意味を添える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "非常に強い台風が、財産に大きな損害を与えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2100260,
+   "term": "顆",
+   "senses": [
+    {
+     "defs": [
+      "骨の先にある、丸く出っぱった部分。"
+     ],
+     "notes": [],
+     "example_ja": "膝の顆が腫れる。",
+     "example_paraphrases": [
+      "膝の骨の丸い出っぱりが腫れる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "穀物や小さな丸い物を数える、古い言葉。"
+     ],
+     "notes": [],
+     "example_ja": "米を一顆と数える。",
+     "example_paraphrases": [
+      "米を粒の単位で数える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2147200,
+   "term": "過",
+   "senses": [
+    {
+     "defs": [
+      "程度が度を越しているという意味を添える。"
+     ],
+     "notes": [],
+     "example_ja": "過保護な親が増える。",
+     "example_paraphrases": [
+      "子どもを守りすぎる親が増える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "化学で、同じ元素を普通より多く含むことを表す。"
+     ],
+     "notes": [],
+     "example_ja": "過酸化水素は消毒に使う。",
+     "example_paraphrases": [
+      "酸素を多く含む液体で、傷の消毒に使う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2180090,
+   "term": "輻",
+   "senses": [
+    {
+     "defs": [
+      "車輪の中心から外へ伸びる棒。"
+     ],
+     "notes": [],
+     "example_ja": "自転車の輻が曲がる。",
+     "example_paraphrases": [
+      "自転車の車輪の棒が曲がる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "車輪の骨組みになる棒。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2180310,
+   "term": "袍",
+   "senses": [
+    {
+     "defs": [
+      "昔の礼服で、首の周りが丸くあいた上着。"
+     ],
+     "notes": [],
+     "example_ja": "袍を着た役人が並ぶ。",
+     "example_paraphrases": [
+      "昔の礼服を着た役人が並ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2199740,
+   "term": "瓮",
+   "senses": [
+    {
+     "defs": [
+      "酒などを入れた陶器のつぼ。",
+      "古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "瓮に酒を入れて保存する。",
+     "example_paraphrases": [
+      "陶器のつぼに酒を入れて保存する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2202500,
+   "term": "柯",
+   "senses": [
+    {
+     "defs": [
+      "斧の柄。",
+      "古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "柯を握って斧を振る。",
+     "example_paraphrases": [
+      "斧の柄を握って振り下ろす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2220320,
+   "term": "箇",
+   "senses": [
+    {
+     "defs": [
+      "漢語の数を数える言葉。",
+      "数えた物の前に置く。"
+     ],
+     "notes": [
+      "「3か月」「5か所」のように書き、「ヶ」「ケ」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は3つの国の言葉を話せる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2229780,
+   "term": "異",
+   "senses": [
+    {
+     "defs": [
+      "ほかのものと違っている点。",
+      "別のもの。"
+     ],
+     "notes": [],
+     "example_ja": "異なる意見を聞く。",
+     "example_paraphrases": [
+      "自分と違う考えを聞く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "普通と違っていて、めずらしい様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "若い画家が異彩を放つ。",
+     "example_paraphrases": [
+      "若い画家が、ほかと違う目立つ魅力を見せる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2260970,
+   "term": "翳",
+   "senses": [
+    {
+     "defs": [
+      "昔、貴人の顔を隠すためにそばの人がかざした道具。",
+      "大きなうちわのような形をしている。"
+     ],
+     "notes": [],
+     "example_ja": "従者が翳で顔を隠す。",
+     "example_paraphrases": [
+      "お供の人が、大きなうちわ形の道具で顔を隠す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2267690,
+   "term": "鵬",
+   "senses": [
+    {
+     "defs": [
+      "中国の古い話に出てくる、大きな鳥。",
+      "魚から変わったという。"
+     ],
+     "notes": [],
+     "example_ja": "鵬は大空を飛ぶ。",
+     "example_paraphrases": [
+      "伝説の大きな鳥が、広い空を飛ぶ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "鳥に変わると言われる巨大な魚。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2271820,
+   "term": "幢",
+   "senses": [
+    {
+     "defs": [
+      "仏教の儀式で使う、小さい旗を付けた長い柄の矛。"
+     ],
+     "notes": [],
+     "example_ja": "幢を高く掲げて進む。",
+     "example_paraphrases": [
+      "旗を付けた矛を高く上げて進む。"
+     ],
+     "info": [],
+     "xrefs": [
+      "長い柄の先に刃を付けた武器。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "垂らして飾る旗。"
+     ],
+     "notes": [],
+     "example_ja": "寺の前に幢を飾る。",
+     "example_paraphrases": [
+      "寺の前に旗を垂らして飾る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2429460,
+   "term": "菓",
+   "senses": [
+    {
+     "defs": [
+      "果物。古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "菓を供えて神を祭る。",
+     "example_paraphrases": [
+      "果物を神に供えて祭る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "果物を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "果物を三菓と数える。",
+     "example_paraphrases": [
+      "果物を3つと数える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2525520,
+   "term": "破",
+   "senses": [
+    {
+     "defs": [
+      "雅楽や能の曲の、中の部分。",
+      "始めと終わりの間の、変化のある所。"
+     ],
+     "notes": [],
+     "example_ja": "能の破の部分を演じる。",
+     "example_paraphrases": [
+      "能の曲の中ほど、変化のある所を演じる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "始め・中・終わりの三つからなる構成。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2578110,
+   "term": "箆",
+   "senses": [
+    {
+     "defs": [
+      "矢の柄。",
+      "竹で作る。"
+     ],
+     "notes": [],
+     "example_ja": "箆を削って矢を作る。",
+     "example_paraphrases": [
+      "竹の柄を削って矢を作る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2580180,
+   "term": "弥",
+   "senses": [
+    {
+     "defs": [
+      "ますます。程度が強くなる様子。"
+     ],
+     "notes": [],
+     "example_ja": "弥よ寒さが増す。",
+     "example_paraphrases": [
+      "ますます寒くなる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "だんだん程度が強くなる。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "非常に。たいへん。"
+     ],
+     "notes": [],
+     "example_ja": "弥よ美しい花だ。",
+     "example_paraphrases": [
+      "たいへん美しい花だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2602070,
+   "term": "鬨",
+   "senses": [
+    {
+     "defs": [
+      "戦いで、味方の士気を高めるために上げる声。"
+     ],
+     "notes": [
+      "「時」とも書く。"
+     ],
+     "example_ja": "鬨の声を上げて進む。",
+     "example_paraphrases": [
+      "戦いの声を上げて敵に向かう。"
+     ],
+     "info": [],
+     "xrefs": [
+      "戦いで上げる声。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2648880,
+   "term": "駄",
+   "senses": [
+    {
+     "defs": [
+      "つまらない、値打ちが低いという意味を添える。"
+     ],
+     "notes": [],
+     "example_ja": "駄作ばかりで読む気がしない。",
+     "example_paraphrases": [
+      "つまらない作品ばかりで、読む気にならない。"
+     ],
+     "info": [],
+     "xrefs": [
+      "つまらない文章。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "馬に積んで運ぶ荷の量を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "荷を一駄ずつ運ぶ。",
+     "example_paraphrases": [
+      "荷物を馬に積む単位ごとに運ぶ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "馬に積む荷の単位。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "荷物を運ぶための馬。"
+     ],
+     "notes": [],
+     "example_ja": "山道を駄が荷を運ぶ。",
+     "example_paraphrases": [
+      "山の道で、荷物を運ぶ馬が歩く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2672300,
+   "term": "謂",
+   "senses": [
+    {
+     "defs": [
+      "言われてきた内容。",
+      "物事の意味や由来。"
+     ],
+     "notes": [
+      "「〜のいい」の形で使う。"
+     ],
+     "example_ja": "その寺の謂れを尋ねる。",
+     "example_paraphrases": [
+      "その寺の由来や言い伝えを尋ねる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2701430,
+   "term": "出洲",
+   "senses": [
+    {
+     "defs": [
+      "海や川に突き出た、砂が積もった所。"
+     ],
+     "notes": [],
+     "example_ja": "出洲に貝が集まる。",
+     "example_paraphrases": [
+      "海に突き出た砂の洲に貝が集まる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2728160,
+   "term": "二",
+   "senses": [
+    {
+     "defs": [
+      "数の2を表す。",
+      "中国語の読みとして使う。"
+     ],
+     "notes": [],
+     "example_ja": "中国語では二をアルと読む。",
+     "example_paraphrases": [
+      "中国語で、数の2を「アル」と発音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2747940,
+   "term": "一",
+   "senses": [
+    {
+     "defs": [
+      "数の1を表す。",
+      "中国語の読みとして使う。"
+     ],
+     "notes": [],
+     "example_ja": "中国語では一をイーと読む。",
+     "example_paraphrases": [
+      "中国語で、数の1を「イー」と発音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2747950,
+   "term": "三",
+   "senses": [
+    {
+     "defs": [
+      "数の3を表す。",
+      "中国語の読みとして使う。"
+     ],
+     "notes": [],
+     "example_ja": "中国語では三をサンと読む。",
+     "example_paraphrases": [
+      "中国語で、数の3を「サン」と発音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2747960,
+   "term": "四",
+   "senses": [
+    {
+     "defs": [
+      "数の4を表す。",
+      "中国語の読みとして使う。"
+     ],
+     "notes": [],
+     "example_ja": "中国語では四をスーと読む。",
+     "example_paraphrases": [
+      "中国語で、数の4を「スー」と発音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2747970,
+   "term": "五",
+   "senses": [
+    {
+     "defs": [
+      "数の5を表す。",
+      "中国語の読みとして使う。"
+     ],
+     "notes": [],
+     "example_ja": "中国語では五をウーと読む。",
+     "example_paraphrases": [
+      "中国語で、数の5を「ウー」と発音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2747980,
+   "term": "六",
+   "senses": [
+    {
+     "defs": [
+      "数の6を表す。",
+      "中国語の読みとして使う。"
+     ],
+     "notes": [
+      "麻雀では「ロー」と読む。"
+     ],
+     "example_ja": "中国語では六をリューと読む。",
+     "example_paraphrases": [
+      "中国語で、数の6を「リュー」と発音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2747990,
+   "term": "七",
+   "senses": [
+    {
+     "defs": [
+      "数の7を表す。",
+      "中国語の読みとして使う。"
+     ],
+     "notes": [],
+     "example_ja": "中国語では七をチーと読む。",
+     "example_paraphrases": [
+      "中国語で、数の7を「チー」と発音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2748000,
+   "term": "八",
+   "senses": [
+    {
+     "defs": [
+      "数の8を表す。",
+      "中国語の読みとして使う。"
+     ],
+     "notes": [],
+     "example_ja": "中国語では八をパーと読む。",
+     "example_paraphrases": [
+      "中国語で、数の8を「パー」と発音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2748010,
+   "term": "九",
+   "senses": [
+    {
+     "defs": [
+      "数の9を表す。",
+      "中国語の読みとして使う。"
+     ],
+     "notes": [
+      "麻雀では「クー」「キュー」「チュー」と読む。"
+     ],
+     "example_ja": "中国語では九をチューと読む。",
+     "example_paraphrases": [
+      "中国語で、数の9を「チュー」と発音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2748020,
+   "term": "十",
+   "senses": [
+    {
+     "defs": [
+      "数の10を表す。",
+      "中国語の読みとして使う。"
+     ],
+     "notes": [],
+     "example_ja": "中国語では十をシーと読む。",
+     "example_paraphrases": [
+      "中国語で、数の10を「シー」と発音する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2750580,
+   "term": "覇",
+   "senses": [
+    {
+     "defs": [
+      "国を支配し、他を従えること。",
+      "強い者が上に立つこと。"
+     ],
+     "notes": [],
+     "example_ja": "天下に覇を唱える。",
+     "example_paraphrases": [
+      "天下を支配し、自分が最も強いと示す。"
+     ],
+     "info": [],
+     "xrefs": [
+      "最も強い者として天下を治める。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "競技で優勝すること。",
+      "勝ち取った地位。"
+     ],
+     "notes": [],
+     "example_ja": "大会で覇を争う。",
+     "example_paraphrases": [
+      "大会で優勝を争う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2773810,
+   "term": "煮",
+   "senses": [
+    {
+     "defs": [
+      "ほかの材料と一緒に、汁で柔らかく火を通すことを表す。",
+      "名詞の後に付く。"
+     ],
+     "notes": [],
+     "example_ja": "昆布煮を夕飯に作る。",
+     "example_paraphrases": [
+      "昆布と一緒に煮た料理を夕食に作る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "汁で火を通した料理。"
+     ],
+     "notes": [],
+     "example_ja": "残った煮物を温める。",
+     "example_paraphrases": [
+      "残った煮た料理を温め直す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2815560,
+   "term": "寡",
+   "senses": [
+    {
+     "defs": [
+      "数が少ないこと。",
+      "少ない方の側。"
+     ],
+     "notes": [],
+     "example_ja": "その作家は寡作で知られる。",
+     "example_paraphrases": [
+      "その作家は作品の数が少ないことで知られる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "多くの人。数の多い側。"
+     ]
+    },
+    {
+     "defs": [
+      "結婚していない人。",
+      "夫や妻を亡くした人。"
+     ],
+     "notes": [],
+     "example_ja": "寡婦が一人で暮らす。",
+     "example_paraphrases": [
+      "夫を亡くした女が、一人で暮らす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2820490,
+   "term": "打",
+   "senses": [
+    {
+     "defs": [
+      "野球やゴルフなどで、球を打つこと。",
+      "その回数を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "今日は三打で終えた。",
+     "example_paraphrases": [
+      "今日は3回打ったところで終えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2821500,
+   "term": "一",
+   "senses": [
+    {
+     "defs": [
+      "数が1つであることを表す言葉。",
+      "ほかの語の前に付く。"
+     ],
+     "notes": [
+      "主に「ひと」と読む。"
+     ],
+     "example_ja": "一休みしてから出発する。",
+     "example_paraphrases": [
+      "少し休んでから出かける。"
+     ],
+     "info": [],
+     "xrefs": [
+      "数の1。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "声に出して数えるときの、1のこと。"
+     ],
+     "notes": [
+      "ふつう「ひ」や「ひい」と言う。"
+     ],
+     "example_ja": "一つ、二つと数える。",
+     "example_paraphrases": [
+      "指を折りながら、1、2と数える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2827787,
+   "term": "価",
+   "senses": [
+    {
+     "defs": [
+      "化学で、原子がほかの原子と結び付く力を数えた値。"
+     ],
+     "notes": [],
+     "example_ja": "水素の価は1だ。",
+     "example_paraphrases": [
+      "水素は、ほかの原子と1つ結び付く。"
+     ],
+     "info": [],
+     "xrefs": [
+      "原子が結び付く力の数。",
+      "イオンとしての結び付く力の数。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2832539,
+   "term": "砥",
+   "senses": [
+    {
+     "defs": [
+      "刃物の刃を鋭くするために使う石。"
+     ],
+     "notes": [],
+     "example_ja": "包丁を砥で研ぐ。",
+     "example_paraphrases": [
+      "包丁の刃を、研ぐための石で磨く。"
+     ],
+     "info": [],
+     "xrefs": [
+      "刃物を磨く石。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2834041,
+   "term": "駕",
+   "senses": [
+    {
+     "defs": [
+      "人を乗せて運ぶ車。",
+      "馬に引かせる車。"
+     ],
+     "notes": [],
+     "example_ja": "駕に乗って都へ行く。",
+     "example_paraphrases": [
+      "馬に引かせた車に乗って都へ向かう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2842591,
+   "term": "呆",
+   "senses": [
+    {
+     "defs": [
+      "驚いたときに、ネット上で使う言葉。",
+      "あきれた気持ちを表す。"
+     ],
+     "notes": [],
+     "example_ja": "呆、そんな馬鹿な。",
+     "example_paraphrases": [
+      "驚いて、そんなはずはないと書き込む場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2842899,
+   "term": "屋",
+   "senses": [
+    {
+     "defs": [
+      "住むための建物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "みんなで、好きなだけ食べられる焼き肉の店へ行こう。"
+     ],
+     "info": [],
+     "xrefs": [
+      "家。建物。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "建物の上部を覆う部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "文法に詳しい人に、英語の文法について尋ねる場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "建物の上をおおう部分。",
+      "屋根。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2843147,
+   "term": "一",
+   "senses": [
+    {
+     "defs": [
+      "数の1を表す。"
+     ],
+     "notes": [],
+     "example_ja": "全員が一つの意見にまとまる。",
+     "example_paraphrases": [
+      "意見が1つにそろう。"
+     ],
+     "info": [],
+     "xrefs": [
+      "数の1。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二つに分かれず、同じであること。"
+     ],
+     "notes": [],
+     "example_ja": "一に努力あるのみだ。",
+     "example_paraphrases": [
+      "ただ努力するだけだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "ただ一つに。もっぱら。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2843408,
+   "term": "朶",
+   "senses": [
+    {
+     "defs": [
+      "花の枝や雲のかたまりを数える言葉。",
+      "古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "雲が一朶浮かぶ。",
+     "example_paraphrases": [
+      "雲のかたまりが一つ浮かんでいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2843466,
+   "term": "堵",
+   "senses": [
+    {
+     "defs": [
+      "垣根や壁。",
+      "古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "古い庭を堵で囲む。",
+     "example_paraphrases": [
+      "古い庭を、垣根や壁で囲む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2844158,
+   "term": "禍",
+   "senses": [
+    {
+     "defs": [
+      "悪い出来事。",
+      "人に災いをもたらすもの。"
+     ],
+     "notes": [],
+     "example_ja": "戦争の禍を語る。",
+     "example_paraphrases": [
+      "戦争がもたらした災いについて話す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

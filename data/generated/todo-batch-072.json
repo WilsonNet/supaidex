@@ -1,0 +1,1215 @@
+{
+ "batch": "batch-072",
+ "entries": [
+  {
+   "sequence": 1253920,
+   "term": "欠ける",
+   "senses": [
+    {
+     "defs": [
+      "物の端や表面の一部が取れて、形が少し崩れる。",
+      "傷ができて、一部分が失われる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "奥の歯の一部が破れて取れた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "集まりや組の中で、あるはずの物や人がなくなる。",
+      "抜けて足りない状態になる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "夢に足りない大きな要素は、話の筋が一貫していることだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "必要な性質や量が足りない。",
+      "基準に達していない状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "メアリーは相手を思いやる気持ちが足りない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "月が少しずつ細くなっていく。",
+      "月の光が弱まる状態になる。"
+     ],
+     "notes": [
+      "「虧ける」とも書く。"
+     ],
+     "example_ja": "月が少しずつ欠けていく。",
+     "example_paraphrases": [
+      "月の見える部分がだんだん小さくなる様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "反対に、月の光が強まり満ちていくこと。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1483740,
+   "term": "疲れる",
+   "senses": [
+    {
+     "defs": [
+      "体や心を長く使って、力がなくなる。",
+      "休みたいと感じる状態になる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "そのとき彼らは、ブラックベリーの林の周りを走り回り、のどがかわくまで遊んでいた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物が長く使われて、傷んだり古くなったりする。",
+      "使い込んでぼろぼろになる。"
+     ],
+     "notes": [],
+     "example_ja": "この椅子はだいぶ疲れている。",
+     "example_paraphrases": [
+      "この椅子は長く使われて、すっかり傷んでいる様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "食べ物がなくて、おなかをすかせて弱る。",
+      "長く食べられず、命が危なくなる。"
+     ],
+     "notes": [],
+     "example_ja": "村人は食べ物に困り、疲れていた。",
+     "example_paraphrases": [
+      "村人は食べる物がなくて、とても弱っていた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1474850,
+   "term": "泊まる",
+   "senses": [
+    {
+     "defs": [
+      "ホテルや人の家などで、夜を過ごす。",
+      "その場所に滞在する。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "住所がまだ決まっていないので、しばらく友達の家に世話になる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "船が港に着いて、そこで休む。",
+      "岸につながれて止まる。"
+     ],
+     "notes": [],
+     "example_ja": "船が港に泊まっている。",
+     "example_paraphrases": [
+      "船が港に着いて、つながれている様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1411160,
+   "term": "貸す",
+   "senses": [
+    {
+     "defs": [
+      "物を、後で返してもらう約束で相手に渡す。",
+      "お金などを一時的に使わせる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "鞄が要るので、私に貸してほしい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "料金を取って、家や部屋を一定の間使わせる。",
+      "お金を取って物を利用させる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "夏の間、彼らは自分の家を人に有料で使わせた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物や力を相手に差し出す。",
+      "手渡しで与える。"
+     ],
+     "notes": [],
+     "example_ja": "どうか力を貸してほしい。",
+     "example_paraphrases": [
+      "相手を助けるために、自分の力を出すよう頼む様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1519290,
+   "term": "忙しい",
+   "senses": [
+    {
+     "defs": [
+      "やることが多くて、時間のゆとりがない。",
+      "休むひまがなく動き回る様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は仕事を怠けてばかりなのに、いかにも忙しそうにしている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "気持ちが落ち着かず、そわそわする様子だ。",
+      "せかせかして、じっとしていられない。"
+     ],
+     "notes": [],
+     "example_ja": "忙しい様子で席を立つ。",
+     "example_paraphrases": [
+      "落ち着かなくて、急いで席を立つ様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2835296,
+   "term": "忙しい",
+   "senses": [
+    {
+     "defs": [
+      "やることが次々にあって、休む間もなく動く様子だ。",
+      "慌ただしくて心が落ち着かない。"
+     ],
+     "notes": [],
+     "example_ja": "年末は誰もが忙しい。",
+     "example_paraphrases": [
+      "年の終わりは、みんなが慌ただしく動き回る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "気持ちが落ち着かず、そわそわする様子だ。",
+      "せかせかして、じっとしていられない。"
+     ],
+     "notes": [],
+     "example_ja": "忙しい性格で落ち着かない。",
+     "example_paraphrases": [
+      "落ち着きがなく、いつもそわそわしている性格だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1322180,
+   "term": "射る",
+   "senses": [
+    {
+     "defs": [
+      "弓で矢を飛ばして、的に向かわせる。",
+      "矢や吹き矢を放つ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あなたは私にとってヨーダのような存在で、的確な助言がなつかしくなります、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "矢で狙った所に当てる。",
+      "目標に向けて放つ。"
+     ],
+     "notes": [],
+     "example_ja": "矢で的の中心を射る。",
+     "example_paraphrases": [
+      "矢を放って、狙った的の中心に当てる様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "光や視線が、鋭く相手に届く。",
+      "強く差し込む。"
+     ],
+     "notes": [
+      "光や視線について使う。"
+     ],
+     "example_ja": "鋭い視線が私を射る。",
+     "example_paraphrases": [
+      "強い視線が私に鋭く向けられる様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2672310,
+   "term": "飯",
+   "senses": [
+    {
+     "defs": [
+      "米を炊いた食べ物。",
+      "古い時代の言葉。"
+     ],
+     "notes": [],
+     "example_ja": "昔の言葉で、飯はご飯のことだ。",
+     "example_paraphrases": [
+      "古い時代には、ご飯のことをこう呼んだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1358340,
+   "term": "食べ物",
+   "senses": [
+    {
+     "defs": [
+      "人が口に入れて、体の栄養にするもの。",
+      "料理や食材の総称。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "冷蔵庫の中に、食べる物がたくさんあるかと尋ねる言葉。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2187130,
+   "term": "果",
+   "senses": [
+    {
+     "defs": [
+      "仏教で、行いによって後から得られる報い。",
+      "修行で達する境地。"
+     ],
+     "notes": [],
+     "example_ja": "修行の結果として果を得る。",
+     "example_paraphrases": [
+      "修行の結果として、報いを得る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "直接の原因。間接的な条件と対になる言葉。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "仏教で、修行によって心が開け、真理を悟る境地。",
+      "迷いが晴れる状態。"
+     ],
+     "notes": [],
+     "example_ja": "長い修行の末、果を得た。",
+     "example_paraphrases": [
+      "長く修行して、ようやく悟りの境地に達した、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "心が目覚め、真理を悟ること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "草木が実らせた、食べられる実や種。",
+      "植物の実。"
+     ],
+     "notes": [],
+     "example_ja": "秋には木の果が実る。",
+     "example_paraphrases": [
+      "秋になると、木に実がなる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "草木が実らせる、食べられる実。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "果物の実を数える言葉。「〜果」の形で使う。"
+     ],
+     "notes": [],
+     "example_ja": "箱の中のりんごを三果と数える。",
+     "example_paraphrases": [
+      "りんごの実を3つと数える、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1456890,
+   "term": "突く",
+   "senses": [
+    {
+     "defs": [
+      "針などの細くて先の鋭い物を、体や物に深く差し込む。",
+      "先端で傷つける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "誤って針を親指に刺してしまった、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "棒や指などで、物を軽く押したり当てたりする。",
+      "先端で押して刺激を与える。"
+     ],
+     "notes": [],
+     "example_ja": "棒で地面を突いてみる。",
+     "example_paraphrases": [
+      "棒の先で地面を押してみる様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "杖などを体の支えにして立つ。",
+      "床や机にひじや手を当てて支える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "机にひじを置いて体を支えるのはやめなさい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "敵の弱点などを狙って攻める。",
+      "相手の急所に攻撃を加える。"
+     ],
+     "notes": [],
+     "example_ja": "相手のすきを突いて攻める。",
+     "example_paraphrases": [
+      "相手の弱い所をねらって攻撃する、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "雨や風などを我慢して、外を進む。",
+      "悪い条件に負けずに行動する。"
+     ],
+     "notes": [],
+     "example_ja": "大雨を突いて出かける。",
+     "example_paraphrases": [
+      "激しい雨の中を我慢して出かける、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1416890,
+   "term": "丹",
+   "senses": [
+    {
+     "defs": [
+      "赤くて鮮やかな土。",
+      "昔、塗料や薬に使われた赤い土。"
+     ],
+     "notes": [],
+     "example_ja": "丹は赤い色の土を表す。",
+     "example_paraphrases": [
+      "赤い色の土のことを指す言葉。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1508590,
+   "term": "閉める",
+   "senses": [
+    {
+     "defs": [
+      "開いている戸やふたを、隙間がなくなるように動かす。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ドアを閉めてくれるように頼む丁寧な言い方。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1956230,
+   "term": "言",
+   "senses": [
+    {
+     "defs": [
+      "口に出して述べた内容。",
+      "短い話や意見。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の言葉のとおりに行動するのは賢くない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2836728,
+   "term": "旧る",
+   "senses": [
+    {
+     "defs": [
+      "時がたって古くなる。",
+      "年を取る。",
+      "古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "長い年月で城は旧れた。",
+     "example_paraphrases": [
+      "長い年月がたって、城が古くなった、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1577140,
+   "term": "何処",
+   "senses": [
+    {
+     "defs": [
+      "場所が分からないときに尋ねる言葉。",
+      "どの場所かという意味。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あなたはテレビをどの場所で見るかと尋ねる言葉。"
+     ],
+     "info": [],
+     "xrefs": [
+      "話し手の近くの場所。",
+      "聞き手の近くの場所。",
+      "話し手からも聞き手からも遠い場所。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "距離や程度がどのくらいかを尋ねる言葉。「〜まで」の形で範囲を問う。"
+     ],
+     "notes": [],
+     "example_ja": "ここから何処まで歩くのか。",
+     "example_paraphrases": [
+      "ここからどのくらいの距離を歩くのかと尋ねる言葉。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1982820,
+   "term": "惹く",
+   "senses": [
+    {
+     "defs": [
+      "人の心や注意を、自分の方へ引き寄せる。",
+      "興味や関心を持たせる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "お客さんを引き寄せるようなページを作りたいと考えている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "注意や同情などを引き寄せること。興味を持たせる。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1482080,
+   "term": "挽く",
+   "senses": [
+    {
+     "defs": [
+      "のこぎりで木を切る。"
+     ],
+     "notes": [],
+     "example_ja": "のこぎりで板を挽く。",
+     "example_paraphrases": [
+      "のこぎりを使って板を切る様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "豆や穀物を細かく砕く。",
+      "粉にするためにすりつぶす。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "マメちゃんはコーヒー豆を細かくするために、専用の道具を使う、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1612920,
+   "term": "轢く",
+   "senses": [
+    {
+     "defs": [
+      "車や電車が人や動物の上を通る。",
+      "タイヤの下に巻き込み、傷つけたり殺したりする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その犬は車の下に巻き込まれた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1564590,
+   "term": "剪る",
+   "senses": [
+    {
+     "defs": [
+      "木の枝や葉、花の余分な部分を、はさみなどで切り落とす。",
+      "形を整えるために刈り込む。"
+     ],
+     "notes": [],
+     "example_ja": "庭の木の枝を剪る。",
+     "example_paraphrases": [
+      "庭の木の枝を、余分な所を切って整える様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2107690,
+   "term": "截る",
+   "senses": [
+    {
+     "defs": [
+      "布などの長い物を、はさみや刃物で分ける。",
+      "必要な長さに切る。"
+     ],
+     "notes": [],
+     "example_ja": "布を截って服を作る。",
+     "example_paraphrases": [
+      "布を切って、服を仕立てる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2107700,
+   "term": "伐る",
+   "senses": [
+    {
+     "defs": [
+      "木を根元から切り倒す。",
+      "林や森の木を切る。"
+     ],
+     "notes": [],
+     "example_ja": "山の古い木を伐る。",
+     "example_paraphrases": [
+      "山に生えている古い木を切り倒す、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2222200,
+   "term": "鑽る",
+   "senses": [
+    {
+     "defs": [
+      "木をこすり合わせたり、金属と石を打ち合わせたりして火をおこす。",
+      "古い時代のまれな言葉。"
+     ],
+     "notes": [],
+     "example_ja": "昔の人は木を鑽って火を出した。",
+     "example_paraphrases": [
+      "昔の人は木をこすって火をおこした、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2859250,
+   "term": "包",
+   "senses": [
+    {
+     "defs": [
+      "粉薬などの小分けされた物を数える言葉。「1包、2包」のように使う。"
+     ],
+     "notes": [],
+     "example_ja": "薬を三包もらった。",
+     "example_paraphrases": [
+      "薬の小分けされた袋を3つ受け取った、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1457210,
+   "term": "届ける",
+   "senses": [
+    {
+     "defs": [
+      "物や手紙を、相手の所まで持って行く。",
+      "知らせや品物を送り渡す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私の家まで品物を送ってもらえるかと頼む言葉。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "出来事や事故を、役所や警察などに知らせる。",
+      "決まった相手に正式に伝える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は車を盗まれたことを警察に知らせた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1227560,
+   "term": "休む",
+   "senses": [
+    {
+     "defs": [
+      "学校や仕事を、決まった日に行かない。",
+      "欠席して体を休める。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はよく会合に出ない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動くのをやめて、体を楽にする。",
+      "疲れを取るために横になる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は少しの間、体を楽にした、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "布団やベッドに入って、眠る。",
+      "夜、床について朝まで過ごす。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "父はまだ寝ている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "仕事や店の営業を、しばらく止める。",
+      "続いている物事を一時的に中断する。"
+     ],
+     "notes": [],
+     "example_ja": "今日は店を休む。",
+     "example_paraphrases": [
+      "今日は店の営業をやめて、一日休みにする、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1444420,
+   "term": "徒",
+   "senses": [
+    {
+     "defs": [
+      "同じ仲間からなる集まり。",
+      "ある役割を持つ人々の組。"
+     ],
+     "notes": [],
+     "example_ja": "若い徒が集まる。",
+     "example_paraphrases": [
+      "若い人の組が一か所に集まる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1241450,
+   "term": "琴",
+   "senses": [
+    {
+     "defs": [
+      "13本の弦を張った、細長い形の日本の弦楽器。",
+      "両手の指に付けた道具ではじいて音を出す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女はこの楽器を演奏するのがとても好きだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "弦を張って音を出す道具の古い呼び名。",
+      "古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "古い時代、琴は楽器を指した。",
+     "example_paraphrases": [
+      "古い時代には、弦のある道具全般をこの名で呼んだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "中国の伝統的な弦楽器。",
+      "胴体の上に弦を張り、指にはじいて音を出す。"
+     ],
+     "notes": [],
+     "example_ja": "中国の琴を演奏する。",
+     "example_paraphrases": [
+      "中国の伝統的な弦楽器を演奏する様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1343460,
+   "term": "暑い",
+   "senses": [
+    {
+     "defs": [
+      "気温が高くて、体がだるく感じる状態だ。",
+      "汗ばむほど暖かい。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今年の夏でいちばん気温が高い、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "気温が低くて、体が冷たく感じる状態だ。"
+     ]
+    },
+    {
+     "defs": [
+      "気持ちが強く燃えて、熱くなる様子だ。",
+      "情熱に満ちている。"
+     ],
+     "notes": [],
+     "example_ja": "胸に暑い思いを抱く。",
+     "example_paraphrases": [
+      "心の中に強い情熱を持っている様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "世間の注目を集めている様子だ。",
+      "多くの人の関心や熱い視線を浴びる状態だ。"
+     ],
+     "notes": [],
+     "example_ja": "今、若者の間で暑い話題だ。",
+     "example_paraphrases": [
+      "今、若い人たちの間で広く関心を集めている話題だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1332570,
+   "term": "拾う",
+   "senses": [
+    {
+     "defs": [
+      "落ちている物を、手に取って持ち上げる。",
+      "地面から取る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "床に落ちたペンを取ってください、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が落とした物を見つけて、自分の物にする。",
+      "道などで落とし物を手に入れる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この財布を、どの場所で見つけたのかと尋ねる言葉。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "多くのものの中から、よいものを選び出す。",
+      "必要なものを取り出す。"
+     ],
+     "notes": [],
+     "example_ja": "いい言葉を拾ってメモする。",
+     "example_paraphrases": [
+      "よい言葉を選んで書き留める様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "思いがけない幸運や機会を、偶然手に入れる。",
+      "不利な状況で勝利をつかむ。"
+     ],
+     "notes": [],
+     "example_ja": "最後の一手で勝利を拾う。",
+     "example_paraphrases": [
+      "最後の動きで、思いがけず勝つことができた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "車などで行って、人を乗せて一緒に移動する。",
+      "途中で人を乗せる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ホテルの前まで車で迎えに来てほしい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "道を走るタクシーなどを呼び止める。",
+      "手を上げて車を止めさせる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "日本では、昼でも夜でもタクシーを呼び止められる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "機械が、電波や音などの信号を受け取る。",
+      "遠くの音や光を感じ取る。"
+     ],
+     "notes": [],
+     "example_ja": "古いラジオは音を拾いにくい。",
+     "example_paraphrases": [
+      "古いラジオは、音をうまく受け取れない様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "卓球やテニスで、打ちにくい球をやっと打ち返す。",
+      "難しい球を何とか返す。"
+     ],
+     "notes": [],
+     "example_ja": "必死にボールを拾って返す。",
+     "example_paraphrases": [
+      "全力でボールを打ち返す様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "困っている人を、仕事に雇ったり引き取ったりする。",
+      "面倒を見るために引き取る。"
+     ],
+     "notes": [],
+     "example_ja": "店長が困った青年を拾う。",
+     "example_paraphrases": [
+      "店長が、困っている若い人を仕事に雇う、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "足を使って歩く。",
+      "地面を踏んで進む。"
+     ],
+     "notes": [],
+     "example_ja": "一歩ずつ地面を拾って進む。",
+     "example_paraphrases": [
+      "自分の足で歩いて進む、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1174340,
+   "term": "泳ぐ",
+   "senses": [
+    {
+     "defs": [
+      "水の中で、手足を動かして進む。",
+      "川や海、プールで体を浮かべて移動する。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この湖で水の中を進むのは危ないと思う、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "大勢の人の中を、ぶつかりながら進む。",
+      "人混みを押し分けて歩く。"
+     ],
+     "notes": [],
+     "example_ja": "人混みを泳いで前に進む。",
+     "example_paraphrases": [
+      "大勢の人をかき分けて、前へ進む様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "世の中で苦労しながら、何とか暮らしていく。",
+      "社会をうまく渡っていく。"
+     ],
+     "notes": [],
+     "example_ja": "世間を泳いで生きてきた。",
+     "example_paraphrases": [
+      "社会の中で苦労しながら、何とか暮らしてきた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "足元がふらついて、体のバランスを崩す。",
+      "よろめいて倒れそうになる。"
+     ],
+     "notes": [],
+     "example_ja": "酔って足元が泳いでいる。",
+     "example_paraphrases": [
+      "酒に酔って、足元がふらふらしている様子。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

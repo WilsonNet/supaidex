@@ -1,0 +1,1330 @@
+{
+  "batch": "batch-004",
+  "entries": [
+    {
+      "sequence": 1420470,
+      "term": "知る",
+      "senses": [
+        {
+          "defs": [
+            "ある事実や情報を、すでに心の中に持っている。",
+            "その物事の存在や内容を、分かっている。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "１９９０年から彼女と付き合いがあるのか、と尋ねる文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "感覚で、何かに気づく。",
+            "体や心で、変化を感じ取る。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "自分の気持ちを言葉にすることが大切だと分かった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "意味や仕組みを、正しく理解する。",
+            "内容をとらえて、分かる。"
+          ],
+          "notes": [],
+          "example_ja": "旅で多くのことを知る。",
+          "example_paraphrases": [
+            "旅行をして、いろいろなことを学ぶ、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "その人や物を、以前からよく分かっている。",
+            "忘れずに覚えている。"
+          ],
+          "notes": [],
+          "example_ja": "昔から知る人を訪ねる。",
+          "example_paraphrases": [
+            "以前から付き合いのある人をたずねる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "つらい経験をする。",
+            "実際に経験して、その大変さを味わう。"
+          ],
+          "notes": [],
+          "example_ja": "苦労を知る人は優しい。",
+          "example_paraphrases": [
+            "つらい経験をした人は、ほかの人に親切だ、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "初めて会って、その人と付き合い始める。",
+            "新しい相手と親しくなる。"
+          ],
+          "notes": [],
+          "example_ja": "新しい町で多くの人を知る。",
+          "example_paraphrases": [
+            "引っ越した先で、いろいろな人と親しくなる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "関係がある。多くは否定の形で、自分とは関わりがないという意味を表す。"
+          ],
+          "notes": [
+            "多く、否定の文で使う。"
+          ],
+          "example_ja": "それは私の知ることではない。",
+          "example_paraphrases": [
+            "それは自分が関わることではない、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1861770,
+      "term": "多く",
+      "senses": [
+        {
+          "defs": [
+            "数や量がたくさんあること。",
+            "たくさんの物や人。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "経験からたくさんのことを学ぶ、という意味。",
+            "イギリスは植民地を数多く作った、という意味。",
+            "米は世界のたくさんの地域で作られている、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "全体の中で、半分より大きな部分。",
+            "大部分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "大学生の大部分は、レポートを書くのにパソコンを使う、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ほとんどいつもの場合。",
+            "たいてい、そうなる様子。"
+          ],
+          "notes": [],
+          "example_ja": "休日は多く家で過ごす。",
+          "example_paraphrases": [
+            "休みの日は、たいてい家で過ごす、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1412170,
+      "term": "代表",
+      "senses": [
+        {
+          "defs": [
+            "ある集団から選ばれて、その集団を表す人。",
+            "その集団の意見を伝える役の人。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "クラスの友達の代わりに、お礼を言わせてもらう場面。",
+            "自分たちの代理人が、新しい税の計画に反対した、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "その特徴をよく示す、典型的な例。",
+            "ほかの例の手本になるもの。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "モネの作品は、印象派の特徴をよく示している、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "集団の中心となって、まとめる人。"
+          ],
+          "notes": [],
+          "example_ja": "彼は班の代表として話した。",
+          "example_paraphrases": [
+            "彼はグループをまとめる立場として意見を述べた、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "会社などの、電話の主な番号。"
+          ],
+          "notes": [],
+          "example_ja": "代表に電話をかける。",
+          "example_paraphrases": [
+            "会社の主な番号に電話する、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "会社の電話の主な番号。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1305990,
+      "term": "使う",
+      "senses": [
+        {
+          "defs": [
+            "道具や方法を、目的のために働かせる。",
+            "実際に動かして役立てる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "辞書を借りてよいか尋ね、相手がどうぞと答える場面。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人や動物を、自分のために働かせる。",
+            "思い通りに動かす。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "外国から来た人を家事の手伝いとして働かせるのが普通になっている、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "時間やお金を、ある目的のために費やす。",
+            "物を減らすように消費する。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "お湯を残さずに消費しないでほしい、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "言葉で話す。",
+            "ある言語で会話する。"
+          ],
+          "notes": [],
+          "example_ja": "この店では日本語を使う。",
+          "example_paraphrases": [
+            "この店では日本語で話す、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1420800,
+      "term": "地域",
+      "senses": [
+        {
+          "defs": [
+            "ある範囲に区切られた土地。",
+            "そのあたり一帯。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "このあたりでは、しばらく雨が降り続く見込みだ、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1482340,
+      "term": "番組",
+      "senses": [
+        {
+          "defs": [
+            "テレビやラジオで放送される一つ一つの内容。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "今夜はどんな放送があるか尋ねる文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1339220,
+      "term": "出場",
+      "senses": [
+        {
+          "defs": [
+            "試合や大会に出て、競技に加わること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "２０のチームが勝ち抜き試合に加わった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "舞台やテレビなどに姿を見せること。"
+          ],
+          "notes": [],
+          "example_ja": "彼女は舞台に出場する。",
+          "example_paraphrases": [
+            "彼女は舞台に立って演じる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "会場や駅などから外へ出ること。"
+          ],
+          "notes": [],
+          "example_ja": "選手は会場を出場した。",
+          "example_paraphrases": [
+            "選手は会場から外へ出た、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "会場などへ入ること。"
+          ]
+        },
+        {
+          "defs": [
+            "救急車や消防車などが現場へ向かうこと。"
+          ],
+          "notes": [],
+          "example_ja": "救急車が出場した。",
+          "example_paraphrases": [
+            "救急車が現場へ向かった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2872052,
+      "term": "務める",
+      "senses": [
+        {
+          "defs": [
+            "役や仕事を受け持ち、その責任を果たす。",
+            "ある地位に就いて働く。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼女は自分たちの団体で大切な役割を担当している、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1477840,
+      "term": "発表",
+      "senses": [
+        {
+          "defs": [
+            "広く人に知らせること。",
+            "意見や結果を、公の場で述べること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は勇気を出して自分の考えを述べようとしない、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1413180,
+      "term": "大会",
+      "senses": [
+        {
+          "defs": [
+            "多くの人が集まる大きな会合。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼か自分か、どちらかが大きな会合に出なければならない、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "競技の勝ち負けを決める催し。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "車の安全な使い方で、州の催しの賞金を獲得した、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "規模の大きい催し。"
+          ],
+          "notes": [],
+          "example_ja": "町をあげての大会が開かれた。",
+          "example_paraphrases": [
+            "町全体で大きな催しが開かれた、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1296300,
+      "term": "際",
+      "senses": [
+        {
+          "defs": [
+            "あることが行われる、その時のこと。",
+            "「〜のとき」という意味で使う。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "火事のときは１１９番へ電話するよう求める文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1424550,
+      "term": "中心",
+      "senses": [
+        {
+          "defs": [
+            "物の真ん中の部分。",
+            "物事の最も重要な部分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "町の真ん中に美しい公園がある、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "他の語に付いて、それを軸にする意を表す。",
+            "〜を主な対象とすることを表す。"
+          ],
+          "notes": [],
+          "example_ja": "駅中心の町づくりが進む。",
+          "example_paraphrases": [
+            "駅を軸にした町づくりが進む、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223440,
+      "term": "記録",
+      "senses": [
+        {
+          "defs": [
+            "あとで見返せるように、内容を書き残したもの。",
+            "書き留めること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "今年になって、これらの資料がやっと公開された、という意味。",
+            "黙っていたことが書き残された例はない、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "競技などで残した、最もよい成績。",
+            "最高の数値として残ること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "日本の貿易の黒字が、今までで一番多い額になった、という意味。",
+            "この種は、長く移動した距離の最高成績を持っている、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1077360,
+      "term": "チーム",
+      "senses": [
+        {
+          "defs": [
+            "同じ目的のために集まった人の集団。",
+            "協力して動く一組の人。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "サッカーの集団をトムが引率する、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1302090,
+      "term": "参加",
+      "senses": [
+        {
+          "defs": [
+            "ある集まりや活動に加わること。",
+            "仲間の一員になること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その競技に加わったかどうか尋ねる文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1312420,
+      "term": "試合",
+      "senses": [
+        {
+          "defs": [
+            "スポーツなどで、勝ち負けを競うこと。",
+            "技を競い合う場。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その競技は何時に始まるか尋ねる文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1546210,
+      "term": "用いる",
+      "senses": [
+        {
+          "defs": [
+            "物や方法を実際に使う。",
+            "役に立てるために取り入れる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この言葉は今はもう使われない、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人をある地位に就かせる。"
+          ],
+          "notes": [],
+          "example_ja": "彼を部長に用いる。",
+          "example_paraphrases": [
+            "彼を部長の地位に就かせる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "方法や規則を選んで取り入れる。"
+          ],
+          "notes": [],
+          "example_ja": "新しい方法を用いる。",
+          "example_paraphrases": [
+            "新しいやり方を取り入れる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1454500,
+      "term": "得る",
+      "senses": [
+        {
+          "defs": [
+            "動詞の「ます」に続く形に付いて、できるという意味を表す。"
+          ],
+          "notes": [
+            "動詞の「ます」に続く形に付く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "１５年の間、満足できる取り決めだった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "手に入れる。",
+            "自分のものにする。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼との付き合いから学ぶことが多かった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "物や利益を手に入れる意味。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1588760,
+      "term": "得る",
+      "senses": [
+        {
+          "defs": [
+            "努力して、ほしい物や結果を手にする。",
+            "自分のものとして持つ。"
+          ],
+          "notes": [
+            "「獲る」は、主に野生の動物を捕まえる場合に使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "１０のチームが賞を取ろうと競争した、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "意味や内容を、正しく理解する。",
+            "物事の仕組みを、心で分かる。"
+          ],
+          "notes": [],
+          "example_ja": "書物を読んで真理を得る。",
+          "example_paraphrases": [
+            "本を読んで、真理を理解する、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "罰や病気など、よくないものを受ける。"
+          ],
+          "notes": [],
+          "example_ja": "悪い行いで罰を得る。",
+          "example_paraphrases": [
+            "よくない行いをして、罰を受ける、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞の「ます」に続く形に付いて、できるという意味を表す。"
+          ],
+          "notes": [
+            "動詞の「ます」に続く形に付く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "これらのガスは地球全体の温暖化を起こす可能性がある、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "できないという意味。「〜得ない」の形で使う。",
+            "できるという意味。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1155110,
+      "term": "以降",
+      "senses": [
+        {
+          "defs": [
+            "ある時から、その後の全部。",
+            "その時より後の期間。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その時から後、彼は苦しい人生を送った、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1166180,
+      "term": "一部",
+      "senses": [
+        {
+          "defs": [
+            "全体の中の、ある部分。",
+            "少しの範囲。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "少数の人は、日本が何でも一番だと考えている、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "書物が1冊、またはそろいで1組であること。"
+          ],
+          "notes": [],
+          "example_ja": "この本を一部だけ注文する。",
+          "example_paraphrases": [
+            "この本を1冊だけ注文する、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1444800,
+      "term": "登場",
+      "senses": [
+        {
+          "defs": [
+            "舞台や作品の中に、人が姿を見せること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その女優は舞台に3回出た、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "舞台から去ること。"
+          ]
+        },
+        {
+          "defs": [
+            "新しい物や人が、世の中に現れること。",
+            "売り出されて、広く知られるようになること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "「西遊記」には、金を作る術の話がたくさん出てくる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1215810,
+      "term": "関係",
+      "senses": [
+        {
+          "defs": [
+            "二つの物事のつながり。",
+            "人と人との付き合い。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この物とあの物がどうつながるか尋ねる文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある物事に加わること。",
+            "関わりを持つこと。"
+          ],
+          "notes": [],
+          "example_ja": "会議の準備に関係する。",
+          "example_paraphrases": [
+            "会議の準備に加わる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある物事が、他に与える働き。"
+          ],
+          "notes": [],
+          "example_ja": "天気が作物に関係する。",
+          "example_paraphrases": [
+            "天気が作物の育ち方に影響する、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "男女が体を伴う付き合いをすること。"
+          ],
+          "notes": [],
+          "example_ja": "二人は関係を持った。",
+          "example_paraphrases": [
+            "二人は男女の付き合いをした、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "他の語に付いて、それに関わる意を表す。"
+          ],
+          "notes": [],
+          "example_ja": "教育関係の仕事に就く。",
+          "example_paraphrases": [
+            "教育に関わる仕事に就く、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1160820,
+      "term": "一つ",
+      "senses": [
+        {
+          "defs": [
+            "数の1を、物を数える言い方で表したもの。",
+            "「いち」よりやわらかい言い方。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "台風が1つ去った直後に、また次の台風が近づく、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "いくつか理由を並べるとき、最初に挙げる言い方。"
+          ],
+          "notes": [
+            "箇条書きで理由を並べるときによく使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "理由の第一に、自分は貧しく、そのうえ忙しい、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "それだけで、他にはないという意味を表す。"
+          ],
+          "notes": [
+            "名詞の後に付く。"
+          ],
+          "example_ja": "努力一つで合格できる。",
+          "example_paraphrases": [
+            "努力するだけで合格できる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "否定の文で、わずかなことさえしないという意味を表す。"
+          ],
+          "notes": [
+            "動詞の否定の形と一緒に使う。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "妻が死んだと聞いても、少しも顔を変えなかった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ためしに、少しだけ行う様子。"
+          ],
+          "notes": [],
+          "example_ja": "一つ聞いてもいいですか。",
+          "example_paraphrases": [
+            "少しだけ尋ねてもよいか、と聞く文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "いくつかある中の、ある種類。",
+            "はっきり決めずに、ある種類を指す言い方。"
+          ],
+          "notes": [],
+          "example_ja": "これは一つの考えだ。",
+          "example_paraphrases": [
+            "これはいくつかある考えの中の一つだ、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1539280,
+      "term": "優勝",
+      "senses": [
+        {
+          "defs": [
+            "競技で、全体の1位になること。",
+            "大会で最後まで勝ち残ること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "トムが1位になったのだろう、と確かめる文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "天に昇るような、この上ない幸せ。",
+            "とても満ち足りた気分。"
+          ],
+          "notes": [],
+          "example_ja": "合格は優勝と同じ喜びだ。",
+          "example_paraphrases": [
+            "合格した喜びは、天に昇るほど大きい、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1483150,
+      "term": "彼女",
+      "senses": [
+        {
+          "defs": [
+            "三人称で、女性を指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "音がうるさくて考えられない、と女性が言う場面。"
+          ],
+          "info": [],
+          "xrefs": [
+            "男性を指す言葉。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "付き合っている女性。",
+            "恋人の女性。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "恋人の女性がカナダへ行ってしまった、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "恋人の男性。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1283190,
+      "term": "高い",
+      "senses": [
+        {
+          "defs": [
+            "地面から上の方までの距離が大きい状態だ。",
+            "位置が上にある状態だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "危険な客への貸し出しには、銀行が利息を高くする、という意味。",
+            "富士山は日本で最も標高が大きい山だ、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "位置や程度が下である。"
+          ]
+        },
+        {
+          "defs": [
+            "値段が大きく、買うのにお金がかかる状態だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "そんなに値段の大きい車を買うお金はない、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "程度や水準が、平均より上である状態だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "新しい作り方で、材料を無駄にせず多く製品を作れる、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "音が大きく、よく響く状態だ。"
+          ],
+          "notes": [],
+          "example_ja": "テレビのボリュームが高い。",
+          "example_paraphrases": [
+            "テレビの音量が大きい、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "音が細く、強く響く状態だ。"
+          ],
+          "notes": [],
+          "example_ja": "彼女の声は高い。",
+          "example_paraphrases": [
+            "彼女の声は細くてよく響く、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1305380,
+      "term": "しまう",
+      "senses": [
+        {
+          "defs": [
+            "ある動作や物事を終わらせる。",
+            "最後まで行って、区切りを付ける。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "買い物が終わったら電話する、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "店や会社の営業をやめる。"
+          ],
+          "notes": [],
+          "example_ja": "店をしまうことにした。",
+          "example_paraphrases": [
+            "店を閉めることにした、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "使った物を、決まった場所に戻す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "本とノートを決まった場所に戻すよう命じる文。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞の「て」の形に付いて、動作を最後まで終える意味を表す。"
+          ],
+          "notes": [
+            "動詞の「て」の形に付く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "終えてしまったことは取り消せない、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞の「て」の形に付いて、意図せずそうなった意味を表す。"
+          ],
+          "notes": [
+            "動詞の「て」の形に付く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼女は浅い考えで、見た目だけの情報から決めてしまう、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1465580,
+      "term": "入る",
+      "senses": [
+        {
+          "defs": [
+            "中へ進む。",
+            "ある場所の内側に移る。"
+          ],
+          "notes": [
+            "主に決まった言い方や文章語で使う。"
+          ],
+          "example_ja": "静かに部屋に入る。",
+          "example_paraphrases": [
+            "音を立てずに部屋の中へ進む、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "中へ進む、内側に移るという意味。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "太陽や月が、地平線の下へ沈む。"
+          ],
+          "notes": [],
+          "example_ja": "夕日が山の向こうに入る。",
+          "example_paraphrases": [
+            "夕日が山の向こうに沈む、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "仏教で、悟りの境地に達すること。"
+          ],
+          "notes": [],
+          "example_ja": "長い修行で悟りに入る。",
+          "example_paraphrases": [
+            "長い修行をして、悟りの境地に達する、という意味。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞の「ます」に続く形に付いて、その動作を深く十分に行う意味を表す。"
+          ],
+          "notes": [
+            "動詞の「ます」に続く形に付く。"
+          ],
+          "example_ja": "彼の話に聞き入る。",
+          "example_paraphrases": [
+            "彼の話を熱心に聞く、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "深く感動する。",
+            "熱心に聞く。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "動詞の「ます」に続く形に付いて、すっかりある状態になる意味を表す。"
+          ],
+          "notes": [
+            "動詞の「ます」に続く形に付く。"
+          ],
+          "example_ja": "赤ん坊が寝入る。",
+          "example_paraphrases": [
+            "赤ん坊がすっかり眠る、という意味。"
+          ],
+          "info": [],
+          "xrefs": [
+            "眠りに落ちる。",
+            "息が絶える。"
+          ],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

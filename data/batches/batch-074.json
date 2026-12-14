@@ -1,0 +1,2368 @@
+{
+  "batch": "batch-074",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1587610,
+      "term": "嫌",
+      "reading": "いや",
+      "variants": [
+        "イヤ（イヤ）",
+        "厭（や）",
+        "嫌（や）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "disliking",
+            "not wanting",
+            "unwilling (to do)",
+            "reluctant"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼の話し方が嫌なの。",
+              "en": "I don't like his way of talking."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "unpleasant",
+            "disagreeable",
+            "nasty",
+            "horrible",
+            "disgusting",
+            "undesirable",
+            "unwelcome"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この卵は嫌な匂いがする。",
+              "en": "This egg has a bad smell."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "int",
+            "uk"
+          ],
+          "defs": [
+            "no!",
+            "quit it!",
+            "stop!"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1444840,
+      "term": "賭ける",
+      "reading": "かける",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to wager",
+            "to bet",
+            "to risk",
+            "to stake",
+            "to gamble"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私はその馬に５ポンド賭けた。",
+              "en": "I bet five pounds on the horse."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2837668,
+      "term": "凍つ",
+      "reading": "いつ",
+      "variants": [
+        "冱つ（いつ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v2t-s",
+            "vi",
+            "arch"
+          ],
+          "defs": [
+            "to freeze"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to freeze; to freeze over",
+              "query": "凍てる",
+              "text": "凍てる"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1295830,
+      "term": "菜",
+      "reading": "な",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "greens",
+            "vegetables"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "rape (Brassica napus)",
+            "rapeseed"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1337270,
+      "term": "宿題",
+      "reading": "しゅくだい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "homework",
+            "assignment"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "今日は宿題が無い。",
+              "en": "I have no homework today."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "pending issue",
+            "unresolved problem",
+            "open question"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1358760,
+      "term": "尻",
+      "reading": "しり",
+      "variants": [
+        "後（しり）",
+        "臀（しり）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "buttocks",
+            "behind",
+            "rump",
+            "bottom",
+            "hips"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は女の子の尻ばかり追いかけている。",
+              "en": "He's always chasing girls."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "undersurface",
+            "bottom"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "last place",
+            "end"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "consequence"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1453640,
+      "term": "堂",
+      "reading": "どう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "temple",
+            "shrine",
+            "chapel"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "hall"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "company"
+          ],
+          "notes": [
+            "suffix used in company names, store names, etc."
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "n-suf",
+            "n-pref",
+            "arch"
+          ],
+          "defs": [
+            "front room"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "front room; parlor; parlour; living room",
+              "query": "表座敷",
+              "text": "表座敷"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1002430,
+      "term": "お茶",
+      "reading": "おちゃ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "pol"
+          ],
+          "defs": [
+            "tea (esp. green or barley)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ご都合のよいときにお茶を飲みにお寄りになりませんか。",
+              "en": "Why don't you drop in for tea at your convenience?"
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① tea",
+              "query": "茶",
+              "text": "茶"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "tea break",
+            "teatime"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "３時はお茶にしよう。",
+              "en": "Let's have tea at 3:00."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "tea ceremony"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "tea ceremony; chanoyu",
+              "query": "茶の湯",
+              "text": "茶の湯"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1607260,
+      "term": "履く",
+      "reading": "はく",
+      "variants": [
+        "着く（はく）",
+        "穿く（はく）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to put on (lower-body clothing, e.g. pants, skirt, footwear)",
+            "to wear"
+          ],
+          "notes": [
+            "usu. 履く or 穿く"
+          ],
+          "examples": [
+            {
+              "ja": "この靴はきつすぎてはけない。",
+              "en": "These shoes are too tight to get into."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to affix (a sword to one's hip)"
+          ],
+          "notes": [
+            "usu. 佩く or 帯く"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to affix (a bowstring to a bow)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2233520,
+      "term": "尼",
+      "reading": "に",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "n-suf",
+            "abbr",
+            "Buddh"
+          ],
+          "defs": [
+            "bhikkhuni (fully ordained nun)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① bhikkhuni (fully ordained Buddhist nun)",
+              "query": "比丘尼",
+              "text": "比丘尼"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "abbr"
+          ],
+          "defs": [
+            "Indonesia"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "Indonesia",
+              "query": "インドネシア",
+              "text": "印度尼西亜"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1157000,
+      "term": "易しい",
+      "reading": "やさしい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-i",
+            "uk"
+          ],
+          "defs": [
+            "easy",
+            "plain",
+            "simple"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この仕事は決してやさしくない。",
+              "en": "This work is by no means easy."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "① difficult; hard; troublesome; complicated; serious (disease, problem, etc.)",
+              "query": "難しい",
+              "text": "難しい"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1483180,
+      "term": "彼方",
+      "reading": "かなた",
+      "variants": [
+        "彼方（あなた）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "pn",
+            "uk"
+          ],
+          "defs": [
+            "beyond",
+            "across",
+            "the other side",
+            "the distance"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "船は、水平線の彼方に消えた。",
+              "en": "The ship disappeared beyond the horizon."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1414150,
+      "term": "大丈夫",
+      "reading": "だいじょうぶ",
+      "variants": [
+        "大丈夫（だいじょぶ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "safe",
+            "secure",
+            "sound",
+            "problem-free",
+            "without fear",
+            "all right",
+            "alright",
+            "OK",
+            "okay"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼女は今のところ大丈夫です。",
+              "en": "She is all right at the moment."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adv"
+          ],
+          "defs": [
+            "certainly",
+            "surely",
+            "undoubtedly"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "int",
+            "adj-na",
+            "col"
+          ],
+          "defs": [
+            "no thanks",
+            "I'm good",
+            "that's alright"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "いや、大丈夫だ。",
+              "en": "No, no, that's okay."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "great man",
+            "fine figure of a man"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "great man; fine figure of a man",
+              "query": "大丈夫",
+              "text": "大丈夫"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2825470,
+      "term": "大丈夫",
+      "reading": "だいじょうふ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "great man",
+            "fine figure of a man"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2858914,
+      "term": "辛",
+      "reading": "から",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "ctr",
+            "col"
+          ],
+          "defs": [
+            "counter for spiciness of food (e.g. curry)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1444150,
+      "term": "吐く",
+      "reading": "つく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5k",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to breathe out",
+            "to breathe"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "息を深く吸ったり吐いたりしてください。",
+              "en": "Take a deep breath in and out, please."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to tell (a lie)",
+            "to use (foul language)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "そんな言葉を吐いたことを君は後悔するだろう。",
+              "en": "You'll regret having said those words."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt",
+            "uk"
+          ],
+          "defs": [
+            "to vomit",
+            "to throw up",
+            "to spit up"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "３回吐きました。",
+              "en": "I threw up three times."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① to vomit; to throw up; to spit up",
+              "query": "吐く",
+              "text": "吐く"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223615,
+      "term": "貴方",
+      "reading": "あなた",
+      "variants": [
+        "貴女（あなた）",
+        "貴男（あなた）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "pn",
+            "uk"
+          ],
+          "defs": [
+            "you"
+          ],
+          "notes": [
+            "trad. polite in ref. to someone of equal or lower status, now oft. regarded as rude or distant"
+          ],
+          "examples": [
+            {
+              "ja": "毎晩十分な睡眠をとれば、あなたはずっと気分がよくなるだろう。",
+              "en": "If you get enough rest every night, you'll feel much better."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "pn",
+            "fam",
+            "uk"
+          ],
+          "defs": [
+            "dear",
+            "honey"
+          ],
+          "notes": [
+            "used by wives addressing their husbands"
+          ],
+          "examples": [
+            {
+              "ja": "ねえあなたたち行かないで。",
+              "en": "Don't go, dears."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1244720,
+      "term": "駆ける",
+      "reading": "かける",
+      "variants": [
+        "駈ける（かける）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to run",
+            "to dash",
+            "to race"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ぱたぱたと足跡を立てて、エントランスへと駆けてゆく。",
+              "en": "With a pitter-patter of footsteps she runs off to the entrance."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to gallop (on horseback)",
+            "to canter"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to advance (against one's enemy)",
+            "to charge (on horseback)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1402240,
+      "term": "藻",
+      "reading": "も",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "algae",
+            "waterweed",
+            "seaweed",
+            "duckweed"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2028940,
+      "term": "も",
+      "reading": "も",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "too",
+            "also",
+            "in addition",
+            "as well",
+            "(not) either (in a negative sentence)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "アンデルセンも犬を恐がった。",
+              "en": "Andersen was afraid of dogs, too."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "both A and B",
+            "A as well as B",
+            "neither A nor B (in a negative sentence)"
+          ],
+          "notes": [
+            "as ＡもＢも"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "even",
+            "as much as",
+            "as many as",
+            "as far as",
+            "as long as",
+            "no less than",
+            "no fewer than"
+          ],
+          "notes": [
+            "used for emphasis or to express absence of doubt regarding a quantity, etc."
+          ],
+          "examples": [
+            {
+              "ja": "４０％もの生徒が大学に進学する。",
+              "en": "No less than 40 percent of students go on to university."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "even if",
+            "even though",
+            "although",
+            "in spite of"
+          ],
+          "notes": [
+            "often as 〜ても, 〜でも, 〜とも, etc."
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adv",
+            "col"
+          ],
+          "defs": [
+            "further",
+            "more",
+            "again",
+            "another",
+            "the other"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "③ further; more; again; another; the other",
+              "query": "もう",
+              "text": "もう"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1442500,
+      "term": "殿",
+      "reading": "どの",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf",
+            "pol"
+          ],
+          "defs": [
+            "Mr.",
+            "Mrs.",
+            "Miss",
+            "Ms."
+          ],
+          "notes": [
+            "form of address used for official letters and business letters, and in letters to inferiors"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1195250,
+      "term": "荷",
+      "reading": "に",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "load",
+            "baggage",
+            "cargo",
+            "freight",
+            "goods"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "船はその港で荷を下ろされた。",
+              "en": "The ship was unloaded at the port."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "burden",
+            "responsibility"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2423290,
+      "term": "荷",
+      "reading": "か",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf",
+            "ctr"
+          ],
+          "defs": [
+            "counter for loads (that can be carried on one's shoulders)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1007310,
+      "term": "だから",
+      "reading": "だから",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "conj"
+          ],
+          "defs": [
+            "so",
+            "therefore",
+            "accordingly",
+            "consequently",
+            "on those grounds",
+            "that is why",
+            "for that reason"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "１日中テニスをしていたのだから。",
+              "en": "He was playing tennis all day."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "so; therefore; accordingly; consequently; on those grounds; that is why; for that reason",
+              "query": "ですから",
+              "text": "ですから"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "exp"
+          ],
+          "defs": [
+            "like I said",
+            "I told you already"
+          ],
+          "notes": [
+            "at the start of a sentence"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1412640,
+      "term": "台所",
+      "reading": "だいどころ",
+      "variants": [
+        "台所（だいどこ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "kitchen"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "メアリーは階段をおりて台所へ行った。",
+              "en": "Mary went down to the kitchen."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "financial situation",
+            "finances"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2425530,
+      "term": "輪姦す",
+      "reading": "まわす",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5s",
+            "vt",
+            "uk",
+            "sl"
+          ],
+          "defs": [
+            "to gang-rape"
+          ],
+          "notes": [
+            "based on 回す"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1219680,
+      "term": "寄る",
+      "reading": "よる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to approach",
+            "to draw near",
+            "to come near",
+            "to be close to"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ちょっと寄って行きませんか。",
+              "en": "Won't you come in for a moment?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to gather (in one place)",
+            "to come together",
+            "to meet"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to stop by (while on one's way to another place)",
+            "to drop by",
+            "to make a short visit"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to grow old",
+            "to grow high (number, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to grow old",
+              "query": "年が寄る",
+              "text": "年が寄る"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to grow (wrinkly)"
+          ],
+          "notes": [
+            "in the form of しわが寄る"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to lean against",
+            "to recline on"
+          ],
+          "notes": [
+            "also written as 倚る, 凭る"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to push one's opponent while holding their belt"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to decide on a price and come to a deal"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be swayed by (a person)",
+            "to yield to"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2207740,
+      "term": "掛絡",
+      "reading": "から",
+      "variants": [
+        "掛羅（から）",
+        "掛落（から）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Zen monk's waistcoat (short, informal kasaya)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① kasaya",
+              "query": "袈裟",
+              "text": "袈裟"
+            },
+            {
+              "gloss": "Zen monk's waistcoat (short, informal kasaya)",
+              "query": "絡子",
+              "text": "絡子"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "ring (usu. made of ivory) attached to this waistcoat"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "netsuke",
+            "item attached to a netsuke"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "netsuke",
+              "query": "根付",
+              "text": "根付け"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2855871,
+      "term": "加羅",
+      "reading": "から",
+      "variants": [
+        "伽羅（から）",
+        "迦羅（から）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "hist"
+          ],
+          "defs": [
+            "Karak (ancient Korean confederacy)",
+            "Kaya"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1546300,
+      "term": "用事",
+      "reading": "ようじ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "business",
+            "things to do",
+            "engagement",
+            "errand",
+            "affairs"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は街に用事がある。",
+              "en": "I have an errand to do in town."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1387870,
+      "term": "先週",
+      "reading": "せんしゅう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adv"
+          ],
+          "defs": [
+            "last week",
+            "the week before"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この本は先週一番売れた。",
+              "en": "This was the best-selling book last week."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1601340,
+      "term": "晩御飯",
+      "reading": "ばんごはん",
+      "variants": [
+        "晩ごはん（ばんごはん）",
+        "晩ご飯（ばんごはん）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "dinner",
+            "evening meal"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "母は晩御飯の支度で忙しい。",
+              "en": "Mother is busy cooking the dinner."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2821440,
+      "term": "一",
+      "reading": "いっち",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adv"
+          ],
+          "defs": [
+            "most",
+            "best"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1002610,
+      "term": "お腹",
+      "reading": "おなか",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "pol"
+          ],
+          "defs": [
+            "belly",
+            "abdomen",
+            "stomach"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "いいえ、結構です。お腹が一杯ですから。",
+              "en": "No, thank you. I've had enough."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1296970,
+      "term": "財布",
+      "reading": "さいふ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "wallet",
+            "purse",
+            "coin purse",
+            "billfold",
+            "pocketbook"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたの財布は私のに似ている。",
+              "en": "Your purse is similar to mine."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1579840,
+      "term": "十",
+      "reading": "じゅう",
+      "variants": [
+        "一〇（じゅう）",
+        "什（じゅう）",
+        "十（とお）",
+        "十（と）",
+        "拾（じゅう）",
+        "１０（じゅう）",
+        "１０（とお）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "ten",
+            "10"
+          ],
+          "notes": [
+            "拾 is used in legal documents"
+          ],
+          "examples": [
+            {
+              "ja": "その会は十時に終わった。",
+              "en": "The party ended at ten o'clock."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "ten years of age"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "book containing a collection of poems"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1490430,
+      "term": "秒",
+      "reading": "びょう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "second (unit of time)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私の時計は１日に５秒進みます。",
+              "en": "My watch gains five seconds a day."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "arc second"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "arc second; arcsecond; second of arc",
+              "query": "秒角",
+              "text": "秒角"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1524700,
+      "term": "毎朝",
+      "reading": "まいあさ",
+      "variants": [
+        "毎朝（まいちょう）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adv"
+          ],
+          "defs": [
+            "every morning"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は毎朝六時に起きます。",
+              "en": "I get up at six every morning."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1289220,
+      "term": "今週",
+      "reading": "こんしゅう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adv"
+          ],
+          "defs": [
+            "this week"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "今週はどちらにいらしゃいましたか。",
+              "en": "Where have you been this week?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1178940,
+      "term": "汚い",
+      "reading": "きたない",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "dirty",
+            "filthy",
+            "foul",
+            "unclean"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ジャックは私に汚いいたずらをした。",
+              "en": "Jack played a dirty trick on me."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "disordered",
+            "messy",
+            "untidy",
+            "poor (e.g. handwriting)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "indecent (language, etc.)",
+            "dirty",
+            "vulgar",
+            "coarse"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "dastardly",
+            "mean",
+            "base",
+            "underhanded"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "stingy",
+            "greedy"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1578150,
+      "term": "九",
+      "reading": "きゅう",
+      "variants": [
+        "九（く）",
+        "九（ここの）",
+        "九（ここ）",
+        "九（この）",
+        "玖（きゅう）",
+        "玖（く）",
+        "玖（ここの）",
+        "玖（ここ）",
+        "玖（この）",
+        "９（きゅう）",
+        "９（く）",
+        "９（ここの）",
+        "９（ここ）",
+        "９（この）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "num"
+          ],
+          "defs": [
+            "nine",
+            "9"
+          ],
+          "notes": [
+            "玖 is used in legal documents"
+          ],
+          "examples": [
+            {
+              "ja": "彼は「九時だ」と言った。",
+              "en": "He said, \"It's nine o'clock.\""
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1008190,
+      "term": "詰らない",
+      "reading": "つまらない",
+      "variants": [
+        "詰まらない（つまらない）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adj-i",
+            "uk"
+          ],
+          "defs": [
+            "dull",
+            "uninteresting",
+            "boring",
+            "tedious"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あの新しい映画は、つまらんかった。",
+              "en": "That new movie was a bummer."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i",
+            "uk"
+          ],
+          "defs": [
+            "insignificant",
+            "unimportant",
+            "trifling",
+            "trivial",
+            "worthless"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あの男はよくつまらぬことで誰にでも因縁をつける。",
+              "en": "He often uses the slightest thing as a pretext for a fight with anybody."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i",
+            "uk"
+          ],
+          "defs": [
+            "absurd",
+            "foolish",
+            "silly",
+            "stupid"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i",
+            "uk"
+          ],
+          "defs": [
+            "useless",
+            "pointless",
+            "disappointing"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1185190,
+      "term": "下手",
+      "reading": "したて",
+      "variants": [
+        "下手（したで）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "humble position",
+            "inferior"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "underarm grip on opponent's belt"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1548010,
+      "term": "来週",
+      "reading": "らいしゅう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adv"
+          ],
+          "defs": [
+            "next week"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "来週ヨーロッパへ行くつもりなんです。",
+              "en": "I'm going to Europe next week."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1586330,
+      "term": "朝ごはん",
+      "reading": "あさごはん",
+      "variants": [
+        "朝ご飯（あさごはん）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "breakfast"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "朝ごはんにはなにがよろしいですか。",
+              "en": "What would you like for breakfast?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1463480,
+      "term": "賑やか",
+      "reading": "にぎやか",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "bustling",
+            "busy",
+            "crowded",
+            "lively",
+            "prosperous",
+            "thriving"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私の家はにぎやかな通りに面しています。",
+              "en": "My house faces a busy street."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "lively (party, voices, etc.)",
+            "loud",
+            "noisy",
+            "merry",
+            "cheerful"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "幕が上がってにぎやかなカクテルパーティーの場面となる。",
+              "en": "The curtain raised on a noisy cocktail party."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1000320,
+      "term": "あそこ",
+      "reading": "あそこ",
+      "variants": [
+        "あすこ（あすこ）",
+        "かしこ（かしこ）",
+        "アソコ（アソコ）",
+        "彼処（あそこ）",
+        "彼所（あそこ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "pn",
+            "uk"
+          ],
+          "defs": [
+            "there",
+            "over there",
+            "that place",
+            "yonder",
+            "you-know-where"
+          ],
+          "notes": [
+            "place physically distant from both speaker and listener"
+          ],
+          "examples": [
+            {
+              "ja": "あそこから人影が見えた。",
+              "en": "A form appeared from over there."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① where; what place",
+              "query": "何処",
+              "text": "どこ"
+            },
+            {
+              "gloss": "① here; this place",
+              "query": "ここ",
+              "text": "ここ"
+            },
+            {
+              "gloss": "① there (place relatively near listener)",
+              "query": "そこ",
+              "text": "そこ"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "col",
+            "uk",
+            "euph"
+          ],
+          "defs": [
+            "genitals",
+            "private parts",
+            "nether regions"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "先生、アソコがかゆいんです。",
+              "en": "Doctor, I've got an itch in my crotch."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "that far",
+            "that much",
+            "that point"
+          ],
+          "notes": [
+            "something psychologically distant from both speaker and listener"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to that extent",
+              "query": "あれ程",
+              "text": "あれほど"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

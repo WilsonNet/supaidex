@@ -1,0 +1,1570 @@
+{
+ "batch": "batch-020",
+ "entries": [
+  {
+   "sequence": 2268290,
+   "term": "道",
+   "senses": [
+    {
+     "defs": [
+      "人や車が通るために、地面をならした細長い所。"
+     ],
+     "notes": [],
+     "example_ja": "この道をまっすぐ行く。",
+     "example_paraphrases": [
+      "この道をまっすぐ進む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "地名の後ろに付いて、そこへ行くための通りを表す言い方。"
+     ],
+     "notes": [
+      "地名の後に付けて使う。多くは「ぢ」と書く。"
+     ],
+     "example_ja": "あづまぢは遠かった。",
+     "example_paraphrases": [
+      "東への道は遠かった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "人や車が行き来する所。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2870839,
+   "term": "道",
+   "senses": [
+    {
+     "defs": [
+      "古代中国の思想で、世界のすべてを動かす根源の力。",
+      "人が従うべき自然の決まり。"
+     ],
+     "notes": [],
+     "example_ja": "古い書物で道の教えを読む。",
+     "example_paraphrases": [
+      "昔の本を開き、万物の根源についての教えを読む。"
+     ],
+     "info": [],
+     "xrefs": [
+      "中国で生まれた宗教。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1220310,
+   "term": "既に",
+   "senses": [
+    {
+     "defs": [
+      "ある事が、もう終わっている様子。",
+      "その時点より前に、もう済んでいること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "バス停に着いたら、バスはもう行ってしまっていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前もって、もう済ませてある様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "前に話したとおり、これは相手の仕事の一部でもある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "疑いようがなく、確かにそうだと言える様子。",
+      "そもそも、初めからそうであること。"
+     ],
+     "notes": [],
+     "example_ja": "それはすでに明らかだ。",
+     "example_paraphrases": [
+      "疑いなく、その事ははっきりしている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1250610,
+   "term": "掲載",
+   "senses": [
+    {
+     "defs": [
+      "記事や広告を新聞や雑誌に載せること。",
+      "また、ホームページに文章や画像を載せること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その記事は、昨日の産経新聞に載った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1402730,
+   "term": "送る",
+   "senses": [
+    {
+     "defs": [
+      "手紙や荷物を、別の場所や人へ向けて出す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この手紙を日本まで届けてほしいと頼む場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が行く所まで、一緒に付き添って行く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "家まで一緒に帰ろうかと、相手に申し出る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "亡くなった人を、最後まで見届ける。",
+      "また、遺体を墓に納める。"
+     ],
+     "notes": [],
+     "example_ja": "亡くなった人を皆で送った。",
+     "example_paraphrases": [
+      "死んだ人を、大勢で最後まで見届けた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある状態の中で、時を過ごす。",
+      "また、人生をそのように生きる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その夫婦は、明るく満ち足りた毎日を過ごした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物を、次の人や次の場所へ回す。",
+      "野球で、走者を次の塁へ進ませる。"
+     ],
+     "notes": [],
+     "example_ja": "走者を三塁へ送る。",
+     "example_paraphrases": [
+      "野球で、走者を三塁まで進ませる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "漢字の後に、読みを表す仮名を付ける。"
+     ],
+     "notes": [],
+     "example_ja": "漢字の後に仮名を送る。",
+     "example_paraphrases": [
+      "漢字の後ろに、読みを示す仮名を付ける。"
+     ],
+     "info": [],
+     "xrefs": [
+      "漢字の後ろに付けて、読みを完成させる仮名。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1355710,
+   "term": "城",
+   "senses": [
+    {
+     "defs": [
+      "昔、敵の攻撃を防ぐために築いた大きな建物。",
+      "周りを石の壁や堀で囲んだ所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その建物は1610年に造られた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1191320,
+   "term": "夏",
+   "senses": [
+    {
+     "defs": [
+      "6月から8月ごろまでの、1年で最も暑い季節。",
+      "春の次に来て、秋の前に終わる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今年の夏は、これまでで一番暑い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2253330,
+   "term": "夏",
+   "senses": [
+    {
+     "defs": [
+      "中国の古い王朝の名。紀元前2070年ごろに始まったとされる。",
+      "本当にあったかは、まだ分かっていない。"
+     ],
+     "notes": [],
+     "example_ja": "古代中国に夏という王朝があった。",
+     "example_paraphrases": [
+      "中国の昔、王朝の名として使われた言葉。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1419990,
+   "term": "男",
+   "senses": [
+    {
+     "defs": [
+      "大人の男性を指す言葉。",
+      "女性と対になる性の人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はきっと、いい人なのだろう。"
+     ],
+     "info": [],
+     "xrefs": [
+      "女性。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人を、少し乱暴に指す言い方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あんな人を見るだけで、気分が悪くなる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "恋人の男性。",
+      "また、付き合っている相手。"
+     ],
+     "notes": [],
+     "example_ja": "彼女には男がいる。",
+     "example_paraphrases": [
+      "その女性には、付き合っている人がいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "男性としての誇りや、見栄。",
+      "また、男性らしさを重んじる考え。"
+     ],
+     "notes": [],
+     "example_ja": "ここで引いたら男がすたる。",
+     "example_paraphrases": [
+      "ここで逃げたら、男性としての誇りが失われる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2742850,
+   "term": "男",
+   "senses": [
+    {
+     "defs": [
+      "昔の言い方で、若い男性。",
+      "また、一人前の男性。"
+     ],
+     "notes": [],
+     "example_ja": "おのこ達が山へ向かう。",
+     "example_paraphrases": [
+      "若い男性たちが山へ向かう。"
+     ],
+     "info": [],
+     "xrefs": [
+      "女の子。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2742870,
+   "term": "男",
+   "senses": [
+    {
+     "defs": [
+      "他の言葉に付いて、性が男性であることを表す。"
+     ],
+     "notes": [],
+     "example_ja": "村の男神をまつる。",
+     "example_paraphrases": [
+      "村で、男性の神を祭る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "雌の側。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "他の言葉に付いて、勇ましい様子を表す。"
+     ],
+     "notes": [],
+     "example_ja": "男々しい声で叫んだ。",
+     "example_paraphrases": [
+      "勇ましい声で叫んだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "勝ちどきや、勇ましい叫び声。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二つあるうち、大きい方であることを表す。"
+     ],
+     "notes": [],
+     "example_ja": "男滝へ向かって歩く。",
+     "example_paraphrases": [
+      "大きい方の滝へ向かって歩く。"
+     ],
+     "info": [],
+     "xrefs": [
+      "二つの滝のうち、大きい方の滝。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の言い方で、成人した男性。"
+     ],
+     "notes": [],
+     "example_ja": "昔の男は一家を支えた。",
+     "example_paraphrases": [
+      "昔の男性は、一家を支えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の言い方で、夫。"
+     ],
+     "notes": [],
+     "example_ja": "男の帰りを待つ。",
+     "example_paraphrases": [
+      "夫の帰りを待つ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2742890,
+   "term": "男",
+   "senses": [
+    {
+     "defs": [
+      "息子を指す言葉。",
+      "また、息子を数えるときに使う言い方。"
+     ],
+     "notes": [],
+     "example_ja": "長男が家を継いだ。",
+     "example_paraphrases": [
+      "一番上の息子が家を継いだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2843485,
+   "term": "男",
+   "senses": [
+    {
+     "defs": [
+      "文法で、男性の名詞として分類される語。"
+     ],
+     "notes": [],
+     "example_ja": "この語は男に分類される。",
+     "example_paraphrases": [
+      "この言葉は、男性の名詞として扱われる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "文法で、男性として分類される名詞。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分の子供のうち、男性である子。"
+     ],
+     "notes": [],
+     "example_ja": "家に男が生まれた。",
+     "example_paraphrases": [
+      "家に息子が生まれた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "女性。また、娘。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の爵位のうち、最も低い位。"
+     ],
+     "notes": [],
+     "example_ja": "男爵の屋敷を訪ねる。",
+     "example_paraphrases": [
+      "位の低い貴族の家を訪ねる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "爵位の一つで、その中で最も低い位。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "成人した男性。"
+     ],
+     "notes": [],
+     "example_ja": "男は力が強いものだ。",
+     "example_paraphrases": [
+      "男性は力が強い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1328890,
+   "term": "種類",
+   "senses": [
+    {
+     "defs": [
+      "形や性質の違いで分けた、物のまとまり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "動物園には、さまざまな動物がいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "形や性質の違いで分けたまとまりを数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "毎日50もの野生の動植物が消えていると見積もられている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1223680,
+   "term": "起こる",
+   "senses": [
+    {
+     "defs": [
+      "事件や変化が、新しく生じる。",
+      "また、その場に現れる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その後で起きたことは、さらに悪かった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1346150,
+   "term": "勝つ",
+   "senses": [
+    {
+     "defs": [
+      "試合や争いで、相手より強い立場になる。",
+      "また、病気や困難を乗り越える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この病気から助かる人は少ない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある性質や気持ちが、他より強く現れる。"
+     ],
+     "notes": [],
+     "example_ja": "眠気が勝って、本を閉じた。",
+     "example_paraphrases": [
+      "眠気の方が強くなって、本を閉じた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1317830,
+   "term": "自治体",
+   "senses": [
+    {
+     "defs": [
+      "都道府県や市町村など、その地域を治める組織。"
+     ],
+     "notes": [],
+     "example_ja": "自治体の窓口で手続きする。",
+     "example_paraphrases": [
+      "市や町の役所の窓口で、必要な手続きをする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1366080,
+   "term": "進出",
+   "senses": [
+    {
+     "defs": [
+      "新しい土地や分野に、活動の場を広げること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その会社は、中国へ事業を広げようとしている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "試合で勝ち残り、次の段階へ進むこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは決勝戦まで勝ち進んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1547520,
+   "term": "翌年",
+   "senses": [
+    {
+     "defs": [
+      "ある出来事があった年から見て、次の年。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その会社の会計年度は、4月から次の年の3月までだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1341000,
+   "term": "春",
+   "senses": [
+    {
+     "defs": [
+      "3月から5月ごろまでの、暖かくなる季節。",
+      "冬の次に来て、夏の前に終わる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "多くの植物が、暖かい季節に花を咲かせる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "新年を指す言い方。",
+      "特にお正月の頃をいう。"
+     ],
+     "notes": [],
+     "example_ja": "春を祝う準備をする。",
+     "example_paraphrases": [
+      "新年を祝う準備をする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人生や物事が、最も盛んになる時期。"
+     ],
+     "notes": [],
+     "example_ja": "今が人生の春だ。",
+     "example_paraphrases": [
+      "今が人生で一番盛んな時期だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "体と心が大人へ変わる、10代の時期。"
+     ],
+     "notes": [],
+     "example_ja": "春を迎える年ごろだ。",
+     "example_paraphrases": [
+      "10代に入る、若い年ごろだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "性への関心や、性的な欲望。"
+     ],
+     "notes": [],
+     "example_ja": "春に目覚める年ごろだ。",
+     "example_paraphrases": [
+      "性への関心が芽生える年ごろだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1312350,
+   "term": "試験",
+   "senses": [
+    {
+     "defs": [
+      "知識や力を確かめるために行う、問題を解く検査。",
+      "また、学校で行うテスト。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "何はともあれ、テストが終わって安心した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "品物や方法が役に立つか、実際に使って試すこと。"
+     ],
+     "notes": [],
+     "example_ja": "新製品を試験する。",
+     "example_paraphrases": [
+      "新しい品物が使えるかどうか、実際にためす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1206530,
+   "term": "学ぶ",
+   "senses": [
+    {
+     "defs": [
+      "教えを受けたり、自分で考えたりして、知識や技術を身につける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "何歳になっても、覚えることはある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2083370,
+   "term": "英",
+   "senses": [
+    {
+     "defs": [
+      "イギリスを指す、短くした言い方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この本は、英語を学ぶ学生にとって、いつも手元に置くべき本だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "イギリスの別の言い方。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "イギリスの言葉を指す、省略した言い方。"
+     ],
+     "notes": [],
+     "example_ja": "英会話を習い始めた。",
+     "example_paraphrases": [
+      "イギリスの言葉での会話を習い始めた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "イギリスなどで使われる言葉。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2871596,
+   "term": "えい",
+   "senses": [
+    {
+     "defs": [
+      "力を入れたり、気合を入れたりするときに出す声。"
+     ],
+     "notes": [
+      "重い物を持ち上げる時などに言う。"
+     ],
+     "example_ja": "えい、と声を出す。",
+     "example_paraphrases": [
+      "力を込めて、短く声を出す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "いらだちや不満を表すときに出す声。"
+     ],
+     "notes": [
+      "腹が立った時や、困った時に言う。"
+     ],
+     "example_ja": "えい、また失敗した。",
+     "example_paraphrases": [
+      "悔しさを込めて、失敗を嘆く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1578700,
+   "term": "工場",
+   "senses": [
+    {
+     "defs": [
+      "機械や道具を使って、多くの品物を作る所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その建物では、おもちゃを作っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1073210,
+   "term": "スポーツ",
+   "senses": [
+    {
+     "defs": [
+      "体を動かして、勝ち負けや記録を競う活動。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "それはさておき、どんな競技が好きかと尋ねる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1326320,
+   "term": "主要",
+   "senses": [
+    {
+     "defs": [
+      "いくつかあるうち、中心となって重要なもの。",
+      "一番大事な部分を占める様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "日本で一番大切に作られている作物は、米だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1489510,
+   "term": "表現",
+   "senses": [
+    {
+     "defs": [
+      "考えや気持ちを、言葉・絵・音などで外に表すこと。",
+      "また、その表し方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "「潮時というものがある」という言い方は、実はシェイクスピアの「ジュリアス・シーザー」に出てくる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "数学で、群の要素を、別の形で表すこと。"
+     ],
+     "notes": [],
+     "example_ja": "群の表現を学ぶ。",
+     "example_paraphrases": [
+      "数学で、群というまとまりを別の形で表す方法を学ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1499540,
+   "term": "部門",
+   "senses": [
+    {
+     "defs": [
+      "全体をいくつかに分けた、それぞれの部分。",
+      "また、組織の中の分区け。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "歴史学は、人文科学という分野の一つだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1264420,
+   "term": "言語",
+   "senses": [
+    {
+     "defs": [
+      "人と人が、声や文字で考えを伝えるために使うもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ドイツ語は、簡単に覚えられる言葉ではない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1218150,
+   "term": "企画",
+   "senses": [
+    {
+     "defs": [
+      "物事を行うために、内容や進め方を前もって考えること。",
+      "また、その計画。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私はその人の計画に加わる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1201190,
+   "term": "海",
+   "senses": [
+    {
+     "defs": [
+      "地球の表面のうち、塩水で満たされた広い所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "どうしても、一度は海を見たい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "大きな湖を指す言い方。"
+     ],
+     "notes": [],
+     "example_ja": "この湖は海と呼ばれる。",
+     "example_paraphrases": [
+      "この大きな湖は、地元で海のように呼ばれている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "火や血などが、広く一面に広がる様子。"
+     ],
+     "notes": [],
+     "example_ja": "火の海が広がる。",
+     "example_paraphrases": [
+      "火が一面に広がっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "すずりの、水を入れておく所。"
+     ],
+     "notes": [],
+     "example_ja": "すずりの海に水を注ぐ。",
+     "example_paraphrases": [
+      "すずりの水をためる所に、水を入れる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2873461,
+   "term": "海",
+   "senses": [
+    {
+     "defs": [
+      "昔の言い方で、広く水をたたえた所。"
+     ],
+     "notes": [],
+     "example_ja": "わたは遠くまで続く。",
+     "example_paraphrases": [
+      "広い水面を、遠くまで見渡す。"
+     ],
+     "info": [],
+     "xrefs": [
+      "広く水をたたえた所。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1342900,
+   "term": "初代",
+   "senses": [
+    {
+     "defs": [
+      "同じ名や役目を受け継ぐもののうち、一番初めの人や物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "それは、アメリカで一番初めの大統領の名にちなんで付けられた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1513530,
+   "term": "保護",
+   "senses": [
+    {
+     "defs": [
+      "弱い立場の人や物を、危険や苦しみから守ること。",
+      "また、その人の面倒を親の代わりに見ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その子は、おじに引き取られて面倒を見てもらっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自然や文化を、壊さないように守り続けること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "人類が環境を守らなければ、環境から人類は追い出されるだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1261020,
+   "term": "元年",
+   "senses": [
+    {
+     "defs": [
+      "元号が新しくなった、その最初の年。"
+     ],
+     "notes": [],
+     "example_ja": "新しい元号の元年を迎えた。",
+     "example_paraphrases": [
+      "新しい元号が始まった、その最初の年になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある物事が初めて始まった、その年。"
+     ],
+     "notes": [],
+     "example_ja": "会社創立の元年を祝う。",
+     "example_paraphrases": [
+      "会社ができた、その最初の年を祝う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1597040,
+   "term": "立つ",
+   "senses": [
+    {
+     "defs": [
+      "体を起こして、足で地面を支える。",
+      "また、寝ていたものが起き上がる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "一人また一人と席を立ち、外へ出て行った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人や建物などが、ある場所に姿を見せる。",
+      "また、その場所にとどまっている。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "しかし、あなたがたの中に、知らない人がそこにいる。",
+      "崖の上に、古い城が建っている。",
+      "入り口に、誰かがいて止まっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある立場や状態に、身を置く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その大臣は、不正な取引のせいで苦しい立場になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "その場を離れて、別の所へ行く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "「失礼します」と言って、席を離れた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "旅や遠くへの用事のために、その場を出発する。"
+     ],
+     "notes": [
+      "「発つ」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの人はアメリカへ出発したきり、何の連絡もない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "とげや矢などが、深く刺さる。"
+     ],
+     "notes": [],
+     "example_ja": "指にとげが立った。",
+     "example_paraphrases": [
+      "指に、細いとげが刺さった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "煙や湯気などが、上へ上がる。",
+      "また、雲や虹などが現れる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "煙突から、煙が上がっていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "うわさや評判が、広く知られるようになる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "過激な集団が政府を倒そうと計画している、といううわさが広がっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "選挙に、候補として名を出す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は次の選挙には出ないだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "反対や不満のために、行動を始める。"
+     ],
+     "notes": [
+      "「起つ」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らは、ひどい支配に反対して行動を始めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "体の一部が、硬く大きくなる。"
+     ],
+     "notes": [
+      "「勃つ」とも書く。"
+     ],
+     "example_ja": "思春期には、体が立つことがある。",
+     "example_paraphrases": [
+      "思春期には、体の一部が硬くなることがある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "方針や計画が、正式に決まる。"
+     ],
+     "notes": [],
+     "example_ja": "新しい方針が立った。",
+     "example_paraphrases": [
+      "新しい進め方が、正式に決まった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話や考えが、筋道として通る。"
+     ],
+     "notes": [],
+     "example_ja": "その主張はまだ立たない。",
+     "example_paraphrases": [
+      "その意見は、まだ理由として成り立たない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "生活や商売が、何とか続いていく。",
+      "また、名誉などが失われずに残る。"
+     ],
+     "notes": [],
+     "example_ja": "一家の暮らしが立つ。",
+     "example_paraphrases": [
+      "家族の生活が、何とか続いていく。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある季節が始まる。"
+     ],
+     "notes": [],
+     "example_ja": "暦の上では春が立つ。",
+     "example_paraphrases": [
+      "暦の上では、春が始まる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "市や市場が、決まった日に開かれる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "市は毎週月曜日に開かれる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "戸や障子などが、閉まる。"
+     ],
+     "notes": [],
+     "example_ja": "戸が風で立った。",
+     "example_paraphrases": [
+      "戸が風で閉まった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "割り算で、答えの数が出る。"
+     ],
+     "notes": [],
+     "example_ja": "10を2で割ると5が立つ。",
+     "example_paraphrases": [
+      "10を2で割ると、答えは5になる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1319750,
+   "term": "失う",
+   "senses": [
+    {
+     "defs": [
+      "持っていた物や、大事なものをなくす。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "自分の失敗のせいで、財産をなくした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "よい機会を、逃してしまう。"
+     ],
+     "notes": [],
+     "example_ja": "絶好の機会を失った。",
+     "example_paraphrases": [
+      "とてもよい機会を、逃してしまった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "家族や親しい人を、亡くす。"
+     ],
+     "notes": [],
+     "example_ja": "若くして親を失った。",
+     "example_paraphrases": [
+      "若いころに、親を亡くした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "試合で、相手に点を取られる。"
+     ],
+     "notes": [],
+     "example_ja": "先に1点を失った。",
+     "example_paraphrases": [
+      "試合の最初に、相手に1点を取られた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1310150,
+   "term": "支持",
+   "senses": [
+    {
+     "defs": [
+      "ある考えや人に賛成して、力を貸すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "皆がそろって、その人を応援する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物が倒れないように、下や横から支えること。"
+     ],
+     "notes": [],
+     "example_ja": "柱が屋根を支持する。",
+     "example_paraphrases": [
+      "柱が、屋根を下から支えている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1380760,
+   "term": "製品",
+   "senses": [
+    {
+     "defs": [
+      "工場などで作られ、売りに出される品物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この品物は、イタリアで作られた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2078870,
+   "term": "ローマ",
+   "senses": [
+    {
+     "defs": [
+      "イタリアの首都で、古い歴史を持つ都市。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ローマは、一度行ってみる値打ちのある町だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

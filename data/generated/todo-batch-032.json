@@ -1,0 +1,1646 @@
+{
+  "batch": "batch-032",
+  "entries": [
+    {
+      "sequence": 1595125,
+      "term": "心",
+      "senses": [
+        {
+          "defs": [
+            "感情や考えを生み出す、人の内側の働き。",
+            "気持ち。また、物事に取り組む気力。"
+          ],
+          "notes": [],
+          "example_ja": "心が温かくなる話だ。",
+          "example_paraphrases": [
+            "気持ちが明るくなるような話だ。"
+          ],
+          "info": [],
+          "xrefs": [
+            "気持ちや考えの働き。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "その人の中に深くある、本当の気持ちや性質。"
+          ],
+          "notes": [],
+          "example_ja": "彼の心の底を知る。",
+          "example_paraphrases": [
+            "彼の本当の気持ちを知る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物の真ん中。",
+            "また、物事で一番大切な部分。"
+          ],
+          "notes": [
+            "「芯」と書くことが多い。"
+          ],
+          "example_ja": "この木の心は固い。",
+          "example_paraphrases": [
+            "この木の真ん中の部分は固い。"
+          ],
+          "info": [],
+          "xrefs": [
+            "物の真ん中の部分。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "血液を全身に送り出す、胸の中の器官。"
+          ],
+          "notes": [],
+          "example_ja": "心は胸の中にある。",
+          "example_paraphrases": [
+            "血液を送る器官は胸の中にある。"
+          ],
+          "info": [],
+          "xrefs": [
+            "血液を送り出す器官。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "中国の古い天文学で、天を28に分けた区切りの一つ。"
+          ],
+          "notes": [],
+          "example_ja": "心は二十八宿の一つだ。",
+          "example_paraphrases": [
+            "昔の中国の天文学で、空を分けた区切りの一つだ。"
+          ],
+          "info": [],
+          "xrefs": [
+            "天の赤道を28に分けた星座の区切り。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "親しく付き合う人。友人。"
+          ],
+          "notes": [],
+          "example_ja": "心と呼べる間柄だ。",
+          "example_paraphrases": [
+            "友人と言える関係だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1182580,
+      "term": "沖縄",
+      "senses": [
+        {
+          "defs": [
+            "日本の南西にある県と、その県にある市の名前。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は沖縄に旅行するのを先に延ばした。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1241550,
+      "term": "禁止",
+      "senses": [
+        {
+          "defs": [
+            "してはいけないと決めて、やめさせること。",
+            "また、その決まり。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "たばこを吸うことは固く許されない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1318250,
+      "term": "自体",
+      "senses": [
+        {
+          "defs": [
+            "そのもの自身。ほかのものと切り離して指す言葉。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "車そのものに良い悪いはなく、運転する人で決まる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "自分の体。",
+            "また、自分自身。"
+          ],
+          "notes": [],
+          "example_ja": "病で自体が弱った。",
+          "example_paraphrases": [
+            "病気で自分の体が弱った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "もともと。",
+            "初めからそうである様子。"
+          ],
+          "notes": [],
+          "example_ja": "自体、無理な話だった。",
+          "example_paraphrases": [
+            "もともと、できない話だった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1310730,
+      "term": "死ぬ",
+      "senses": [
+        {
+          "defs": [
+            "命がなくなり、生きている状態が終わる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その少年はもう助からないとあきらめられた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "元気や気力を失う。",
+            "また、ひどく疲れて動けない様子になる。"
+          ],
+          "notes": [],
+          "example_ja": "彼は試験に落ちて死んだ目をした。",
+          "example_paraphrases": [
+            "彼は試験に落ちて元気をなくした。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "続いていた物事が終わる。",
+            "止まる。"
+          ],
+          "notes": [],
+          "example_ja": "急に風が死んだ。",
+          "example_paraphrases": [
+            "急に風が止んだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "囲碁で、石が取られて、もう助からない状態になる。"
+          ],
+          "notes": [],
+          "example_ja": "石が死んで取られる。",
+          "example_paraphrases": [
+            "囲碁で、石が取られてしまう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "野球で、打者や走者がアウトになる。"
+          ],
+          "notes": [],
+          "example_ja": "走者が死んで攻撃が終わる。",
+          "example_paraphrases": [
+            "走者がアウトになって攻撃が終わる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1550160,
+      "term": "理論",
+      "senses": [
+        {
+          "defs": [
+            "多くの事実を説明するために、筋道を立ててまとめた考え。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その考えが彼の説明の土台になっている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1478620,
+      "term": "判断",
+      "senses": [
+        {
+          "defs": [
+            "考えて、どうするかや善し悪しを決めること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私は君の決めたことを大切にする。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "占い。",
+            "物事の吉凶を占うこと。"
+          ],
+          "notes": [],
+          "example_ja": "旅行の前に判断をする。",
+          "example_paraphrases": [
+            "旅行の前に、吉凶を占ってもらう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "数学で、ある事が正しいかどうかを決めること。"
+          ],
+          "notes": [],
+          "example_ja": "数学で判断を下す。",
+          "example_paraphrases": [
+            "数学で、正しいかどうかを決める。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1162920,
+      "term": "一時",
+      "senses": [
+        {
+          "defs": [
+            "少しの間。",
+            "短い時間。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私達は海辺で楽しい時間を過ごした。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昔のある時期。",
+            "かつてのころ。"
+          ],
+          "notes": [],
+          "example_ja": "ひとときは栄えた町だ。",
+          "example_paraphrases": [
+            "昔は栄えた町だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昔の時間の単位で、2時間のこと。"
+          ],
+          "notes": [],
+          "example_ja": "昔の一時は二時間だった。",
+          "example_paraphrases": [
+            "昔の時間の単位では、2時間のことだった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1576100,
+      "term": "一時",
+      "senses": [
+        {
+          "defs": [
+            "時刻の一つ。",
+            "午前または午後の1時。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "電話があったら1時に戻ると伝えてほしい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昔のある時期。",
+            "かつて。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は昔、ここに住んでいた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "短い間だけ。",
+            "しばらくの間。"
+          ],
+          "notes": [
+            "天気予報では、予報の期間の4分の1より短い間、その状態が続くことを表す。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "霧で交通がしばらく止まっている。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "数や回数を数えるときに、1回や1度の意味を表す接頭辞。"
+          ],
+          "notes": [],
+          "example_ja": "一時帰国する予定だ。",
+          "example_paraphrases": [
+            "しばらくの間、国へ帰る予定だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1499320,
+      "term": "部屋",
+      "senses": [
+        {
+          "defs": [
+            "建物の中を壁で分けた、人が使う場所。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "マユコは室内に入った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人が住むための住まい。",
+            "アパートなどの一戸。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私の住まいは4階にある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "相撲の力士が集まって生活し、練習する所。"
+          ],
+          "notes": [],
+          "example_ja": "力士は部屋で生活する。",
+          "example_paraphrases": [
+            "力士は相撲の集団の建物で暮らす。"
+          ],
+          "info": [],
+          "xrefs": [
+            "力士が所属して生活する集団。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1440610,
+      "term": "展示",
+      "senses": [
+        {
+          "defs": [
+            "物を人に見えるように並べて見せること。",
+            "また、その催し。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "店の窓に新しい服が並べてある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1436320,
+      "term": "提案",
+      "senses": [
+        {
+          "defs": [
+            "考えや計画を人に示して、どうかと尋ねること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私の考えを認めてもらえますか。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1249230,
+      "term": "郡",
+      "senses": [
+        {
+          "defs": [
+            "都道府県の中にある、市や町や村をまとめた区域。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "これは豊能地方の地図だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昔の日本の行政の区切りで、いくつかの村里をまとめたもの。"
+          ],
+          "notes": [],
+          "example_ja": "昔の郡の境を調べる。",
+          "example_paraphrases": [
+            "昔の行政の区切りを調べる。"
+          ],
+          "info": [],
+          "xrefs": [
+            "国・郡・里に分けた、昔の行政の区切り。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昔の中国の行政の区切り。"
+          ],
+          "notes": [],
+          "example_ja": "中国の郡は州の下にあった。",
+          "example_paraphrases": [
+            "昔の中国で、州の下にあった行政区画。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1381040,
+      "term": "西部",
+      "senses": [
+        {
+          "defs": [
+            "ある地域の西側の部分。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "金を求めて多くの男が西の地方へ向かった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "アメリカ合衆国の西側の地方。"
+          ],
+          "notes": [],
+          "example_ja": "西部には荒野が広がる。",
+          "example_paraphrases": [
+            "アメリカの西の地方には荒野が多い。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1249960,
+      "term": "兄弟",
+      "senses": [
+        {
+          "defs": [
+            "同じ親から生まれた、兄・弟・姉・妹の関係の人。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ライトの二人は、エンジンで動く飛行機を飛ばすことに成功した。",
+            "兄妹は何人いますか。"
+          ],
+          "info": [],
+          "xrefs": [
+            "兄妹を丁寧に言う言葉。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "親が同じでない、血のつながりの薄い兄妹。",
+            "また、養子や結婚でできた関係。"
+          ],
+          "notes": [],
+          "example_ja": "父の再婚で兄弟が増えた。",
+          "example_paraphrases": [
+            "父の再婚で、血のつながらない兄妹が増えた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "親しい友達。",
+            "仲間。"
+          ],
+          "notes": [],
+          "example_ja": "兄弟、久しぶりだな。",
+          "example_paraphrases": [
+            "友人よ、久しぶりだな。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1251080,
+      "term": "系列",
+      "senses": [
+        {
+          "defs": [
+            "同じ種類のものが、順に続いて並ぶまとまり。"
+          ],
+          "notes": [],
+          "example_ja": "似た系列の言葉を並べる。",
+          "example_paraphrases": [
+            "同じ種類の言葉を順に並べる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "資本や人のつながりで結ばれた会社の集まり。"
+          ],
+          "notes": [],
+          "example_ja": "同じ系列の会社で働く。",
+          "example_paraphrases": [
+            "資本で結ばれた同じ会社の集団で働く。"
+          ],
+          "info": [
+            "株式を持ち合って結び付いた会社の集団。"
+          ],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "親会社の下につながっている様子。"
+          ],
+          "notes": [],
+          "example_ja": "この店は系列の会社だ。",
+          "example_paraphrases": [
+            "この店は親会社の下につながる会社だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1470660,
+      "term": "農業",
+      "senses": [
+        {
+          "defs": [
+            "土地を耕して、米や野菜などを作る仕事。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "外国へ売る食品の輸出は、食べ物を作る産業の大きな支えの一つだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1503000,
+      "term": "分ける",
+      "senses": [
+        {
+          "defs": [
+            "一つのものをいくつかに切り離したり、種類ごとにまとめたりする。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は本を五つの種類にまとめた。",
+            "ケーキを二人で切り分けなさい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "持っている物を何人かに配って渡す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "母は子供たちにお金を配った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "二つのものの違いをはっきりさせる。",
+            "区別する。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "君は夢と現実の違いが分からないのか。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "けんかをしている人たちを止める。"
+          ],
+          "notes": [],
+          "example_ja": "先生が二人のけんかを分けた。",
+          "example_paraphrases": [
+            "先生が二人の争いを止めた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "勝負で、両方の成績を同じにする。",
+            "引き分けにする。"
+          ],
+          "notes": [],
+          "example_ja": "勝負を分けて終えた。",
+          "example_paraphrases": [
+            "勝ち負けを決めずに終えた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人混みの中を押し進む。"
+          ],
+          "notes": [],
+          "example_ja": "人混みを分けて進む。",
+          "example_paraphrases": [
+            "大勢の人の中を押し進む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "品物を売る。"
+          ],
+          "notes": [
+            "「頒ける」とも書く。"
+          ],
+          "example_ja": "知人に本を分けた。",
+          "example_paraphrases": [
+            "知り合いに本を売った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1310720,
+      "term": "死",
+      "senses": [
+        {
+          "defs": [
+            "命がなくなること。",
+            "生きている状態の終わり。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "人は生まれた瞬間から、命の終わりへ向かって進む。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "野球で、打者や走者がアウトになること。"
+          ],
+          "notes": [],
+          "example_ja": "打者が死んで交代する。",
+          "example_paraphrases": [
+            "打者がアウトになって、別の人が入る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "昔の刑罰で、命を奪う最も重い刑。"
+          ],
+          "notes": [],
+          "example_ja": "昔は重い罪に死を科した。",
+          "example_paraphrases": [
+            "昔は重い罪に、命を奪う刑を科した。"
+          ],
+          "info": [],
+          "xrefs": [
+            "昔の五つの刑罰の一つで、最も重いもの。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1145910,
+      "term": "レベル",
+      "senses": [
+        {
+          "defs": [
+            "物事の高さや程度を比べたときの段階。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "世界で通用する選手になるには、毎日の練習が必要だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "数量や程度の大きさ。"
+          ],
+          "notes": [],
+          "example_ja": "水のレベルが上がる。",
+          "example_paraphrases": [
+            "水の量が増える。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "地面からの高さが同じであること。",
+            "また、その平面。"
+          ],
+          "notes": [],
+          "example_ja": "地面と机のレベルを比べる。",
+          "example_paraphrases": [
+            "地面と机の高さを比べる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "水平かどうかを調べる道具。"
+          ],
+          "notes": [],
+          "example_ja": "レベルで水平を調べる。",
+          "example_paraphrases": [
+            "水平器で、平らかどうかを調べる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1251810,
+      "term": "継続",
+      "senses": [
+        {
+          "defs": [
+            "同じことを、途中でやめずに続けること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "話し合いを続けることで合意した。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1379950,
+      "term": "精神",
+      "senses": [
+        {
+          "defs": [
+            "物事を考えたり感じたりする、心の働き。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "我々は心を育てなければならない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事に向かう気持ちの持ち方。",
+            "意志。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "日本人の心の持ち方は、その土地の気候から生まれた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "物事の根本にある、大切な考え。"
+          ],
+          "notes": [],
+          "example_ja": "話の精神を理解する。",
+          "example_paraphrases": [
+            "話の根本の意味を理解する。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1263210,
+      "term": "減少",
+      "senses": [
+        {
+          "defs": [
+            "数や量が前より少なくなること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "チームに頼りすぎると、個人の争う気持ちが弱まるかもしれない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "数や量が増えること。"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1222930,
+      "term": "紀元前",
+      "senses": [
+        {
+          "defs": [
+            "西暦の始まりより前の時代であることを表す言葉。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "最初に来たのはケルト人で、西暦の始まりの600年前のことだった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1256490,
+      "term": "兼",
+      "senses": [
+        {
+          "defs": [
+            "二つの役や性質を、一人または一つのもので同時に満たすことを表す言葉。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この雑誌の編集と出版を一人でする人が、読者に批判された。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1332650,
+      "term": "秋",
+      "senses": [
+        {
+          "defs": [
+            "夏の次に来る季節で、暑さが減り、木の葉が落ちるころ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "木の葉は涼しくなるころに落ちる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1429820,
+      "term": "長官",
+      "senses": [
+        {
+          "defs": [
+            "役所や組織の一番上の立場の人。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "組織の責任者が、彼にすべての権限を任せた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1251780,
+      "term": "継承",
+      "senses": [
+        {
+          "defs": [
+            "前の人の仕事や地位、財産を受け取って、引き続き持つこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼が次に王の位に就くことになっていた。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "著作物を同じ条件で使わせることを求める、権利の決まり。"
+          ],
+          "notes": [],
+          "example_ja": "この作品は継承の決まりで使える。",
+          "example_paraphrases": [
+            "この作品は、同じ条件で配る決まりのもとで使える。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "親の性質や財産を子が受け取ること。"
+          ],
+          "notes": [],
+          "example_ja": "親の性質を継承する。",
+          "example_paraphrases": [
+            "親の性質を子が受け取る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1543110,
+      "term": "予選",
+      "senses": [
+        {
+          "defs": [
+            "本番の試合に出る人や組を決めるために、先に行う試合。"
+          ],
+          "notes": [],
+          "example_ja": "予選を勝ち上がった。",
+          "example_paraphrases": [
+            "本番の試合に出る権利を得た。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "本番の前に、候補を選ぶための選考。"
+          ],
+          "notes": [],
+          "example_ja": "書類で予選を行う。",
+          "example_paraphrases": [
+            "書類を見て候補を先に選ぶ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1228170,
+      "term": "及ぶ",
+      "senses": [
+        {
+          "defs": [
+            "ある範囲や程度まで届く。",
+            "また、ある事が起こる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その地震で、広い範囲に被害が出た。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "力や能力が、ある事を処理できる程度に届く。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "その問題は私の力では解けないものだった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある人と比べて、同じ程度になる。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼は父親と同じ程度にはなれない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "よくない行いを実行する。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "彼がその罪になる行いをしたと信じられていた。"
+          ],
+          "info": [],
+          "xrefs": [
+            "罪になるような行いをすること。"
+          ],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "する必要がある。"
+          ],
+          "notes": [
+            "多く、打ち消しの形で使う。"
+          ],
+          "example_ja": "心配には及ばない。",
+          "example_paraphrases": [
+            "心配する必要はない。"
+          ],
+          "info": [],
+          "xrefs": [
+            "する必要がない、という意味。"
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1500880,
+      "term": "幅",
+      "senses": [
+        {
+          "defs": [
+            "物の、横の方向の長さ。"
+          ],
+          "notes": [],
+          "example_ja": "机の幅を測ってみる。",
+          "example_paraphrases": [
+            "机の横の長さを調べる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "考えや行動が自由にできる範囲。"
+          ],
+          "notes": [],
+          "example_ja": "考え方に幅がある。",
+          "example_paraphrases": [
+            "考え方に自由な広がりがある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "二つの数量の間の開き。",
+            "また、声などの高低の範囲。"
+          ],
+          "notes": [],
+          "example_ja": "この歌手は声の幅が広い。",
+          "example_paraphrases": [
+            "この歌手は高い声も低い声も出せる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2671670,
+      "term": "幅",
+      "senses": [
+        {
+          "defs": [
+            "布の横の長さを単位にした、昔の長さの言い方。",
+            "1つ分はおよそ30から38センチ。"
+          ],
+          "notes": [
+            "「ひと」「ふた」「み」のような数え方の数の後に付く。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "この川は向こう岸まで1マイルある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1404975,
+      "term": "早い",
+      "senses": [
+        {
+          "defs": [
+            "動きや進み方が短い時間で終わる様子だ。"
+          ],
+          "notes": [
+            "「速い」と書くことが多い。"
+          ],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あれは世界で一番速く走る電車だ。",
+            "子供の体はどんどん大きくなる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "ある時点より前の時間である様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "今年は春が来るのがいつもより早かった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "まだその時ではないのに、時期が来たと感じる様子だ。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "今それについて話すのは時期がまだ早い。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "手間がかからず、すぐできる様子だ。"
+          ],
+          "notes": [
+            "「早い」と書くことが多い。"
+          ],
+          "example_ja": "すぐ終わる早い仕事だ。",
+          "example_paraphrases": [
+            "手間がかからない簡単な仕事だ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "前の動作が終わるとすぐ次が起こることを表す。"
+          ],
+          "notes": [
+            "「…するが早いか」「…するより早く」の形で使う。"
+          ],
+          "example_ja": "帰るが早いか、寝てしまった。",
+          "example_paraphrases": [
+            "帰ったとたん、すぐ眠った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1591210,
+      "term": "基準",
+      "senses": [
+        {
+          "defs": [
+            "物事を比べたり決めたりするときの、もとになるもの。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "相手の決まりを受け入れるのは、相手の力に従うことだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1400050,
+      "term": "操作",
+      "senses": [
+        {
+          "defs": [
+            "機械や道具を動かして、思うように働かせること。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "このコンピューターを動かすのは難しい。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "人や物事を、自分の都合のよいように動かすこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "このCDプレイヤーの動かし方が分からない。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1532160,
+      "term": "命令",
+      "senses": [
+        {
+          "defs": [
+            "上の立場の人が、下の人にこうしろと強く言うこと。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "ケンは自分の犬に、そこで待つように言った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "コンピューターに仕事をさせるための、一つ一つの指示。"
+          ],
+          "notes": [],
+          "example_ja": "コンピューターに命令を送る。",
+          "example_paraphrases": [
+            "コンピューターに、仕事の指示を送る。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1234260,
+      "term": "共に",
+      "senses": [
+        {
+          "defs": [
+            "二つ以上のものが一緒に、同じ行動をする様子。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "私と一緒に来てくれませんか。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "あるものに加えて、別のものも同じように、の意味。"
+          ],
+          "notes": [
+            "多く「…とともに」の形で使う。"
+          ],
+          "example_ja": "時と共に変わる。",
+          "example_paraphrases": [
+            "時間がたつにつれて変わる。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "二つのものが両方とも。"
+          ],
+          "notes": [],
+          "example_ja": "二人共に合格した。",
+          "example_paraphrases": [
+            "二人とも試験に通った。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1406090,
+      "term": "そこで",
+      "senses": [
+        {
+          "defs": [
+            "前の話を受けて、その結果として次に起こることを示す言葉。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "終電を逃したので、家まで歩くことになった。",
+            "電車が満員だったので、彼女は2等の車両で立ったまま行くことになった。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1203250,
+      "term": "外",
+      "senses": [
+        {
+          "defs": [
+            "建物や囲いの内側ではない、開けた所。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "物事を理解するには、その物から離れて、遠くから見る必要がある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "屋根のない、自然の中。",
+            "戸外。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "いつもと違って、たまには屋外で食事をしよう。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": [
+            "自分の属する集団ではない、ほかの所や人。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "自分の家の決まりと、ほかの家の決まりは違う。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "自分の家や会社など、身内の側。"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 2227930,
+      "term": "外",
+      "senses": [
+        {
+          "defs": [
+            "名詞に付いて、その範囲の向こう側や、含まれないことを表す。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "それは私の研究の範囲に入らないことだ。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            "ある範囲の中に入っていることを表す。"
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1474720,
+      "term": "博物館",
+      "senses": [
+        {
+          "defs": [
+            "古い物や珍しい物を集めて、人に見せる所。"
+          ],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": [
+            "あの資料館は行って見る価値がある。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1433230,
+      "term": "通算",
+      "senses": [
+        {
+          "defs": [
+            "いくつかの数を合わせて、全体の数として出すこと。"
+          ],
+          "notes": [],
+          "example_ja": "試合の通算成績を出す。",
+          "example_paraphrases": [
+            "今までの試合の結果を全部合わせて数える。"
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

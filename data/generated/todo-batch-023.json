@@ -1,0 +1,1019 @@
+{
+  "batch": "batch-023",
+  "entries": [
+    {
+      "sequence": 1554820,
+      "term": "力",
+      "senses": [
+        {
+          "defs": ["体を動かしたり物を支えたりするときの、体の強さ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["相手の体の強さは私の2倍だ、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["何かを行える技能や、うまくできる度合い。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["物事に集中できなくなった、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある物や行為が、別の物に変化を与えるはたらき。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["チョコレートには、ある種の脂肪が酸化するのを防ぐはたらきがある、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["目標のために、時間や体を使って努めること。"],
+          "notes": [],
+          "example_ja": "力を使って運ぶ。",
+          "example_paraphrases": ["体の強さを使って物を運ぶ場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人を従わせたり、物事を動かしたりできる立場や影響。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["相手の決めた基準に従うのは、その相手の支配を受け入れることだ、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人を助け、支えること。"],
+          "notes": [],
+          "example_ja": "友達が力になってくれた。",
+          "example_paraphrases": ["友達が助けてくれた、という内容。"],
+          "info": [],
+          "xrefs": ["役に立つ。頼りになる。味方になる。"],
+          "antonyms": []
+        },
+        {
+          "defs": ["特に重要だと目立たせること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あまり助けにならないかもしれないが、応援すると伝える場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["目的を果たすために使える手段や財産。"],
+          "notes": [],
+          "example_ja": "言葉の力で人を動かす。",
+          "example_paraphrases": ["話す言葉の働きで人の気持ちを変える場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1554840,
+      "term": "力",
+      "senses": [
+        {
+          "defs": ["他の語の後ろに付き、その分野での強さや技能を表す言葉。"],
+          "notes": [],
+          "example_ja": "彼は実力で勝ち進んだ。",
+          "example_paraphrases": ["運ではなく、自分の技能で勝ったという内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1247660,
+      "term": "軍",
+      "senses": [
+        {
+          "defs": ["国を守ったり戦ったりするために組織された集団。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちの戦う集団が、あの王国を攻めた、という内容。"],
+          "info": [],
+          "xrefs": ["国を守るために戦う組織"],
+          "antonyms": []
+        },
+        {
+          "defs": ["国の戦う組織を動かす上層部。"],
+          "notes": [],
+          "example_ja": "軍の上層部が方針を決めた。",
+          "example_paraphrases": ["戦う組織の指導者が方針を決めた、という内容。"],
+          "info": [],
+          "xrefs": ["戦う組織を指導する上層部"],
+          "antonyms": []
+        },
+        {
+          "defs": ["競技や演技のために組んだ集団。"],
+          "notes": [],
+          "example_ja": "女性軍が試合に出る。",
+          "example_paraphrases": ["女性だけで組んだチームが試合に出る場面。"],
+          "info": [],
+          "xrefs": ["女性だけで組んだチーム"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1451760,
+      "term": "同じく",
+      "senses": [
+        {
+          "defs": ["前の内容と変わらない様子。また、それに並んで同様であることを示す言葉。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["飛べないのと同様に、泳ぐこともできないという内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1375950,
+      "term": "政策",
+      "senses": [
+        {
+          "defs": ["国や団体が目標を達成するために決める方針と具体的な方法。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は新しい方針をすでに決めていた、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1347680,
+      "term": "将軍",
+      "senses": [
+        {
+          "defs": ["軍隊を率いる最上位の指揮官。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["軍隊の最高指揮官が私たちと手を握った、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["昔の日本で、武家をまとめて政治を行った最高の地位の人。"],
+          "notes": [],
+          "example_ja": "昔の将軍は政治も行った。",
+          "example_paraphrases": ["昔の最高権力者が政治も動かした、という内容。"],
+          "info": [],
+          "xrefs": ["昔の日本で武士を率いた最高の役職"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1525250,
+      "term": "末",
+      "senses": [
+        {
+          "defs": ["細長い物の、先の部分。"],
+          "notes": [],
+          "example_ja": "棒の末をしっかり握る。",
+          "example_paraphrases": ["棒の先の部分を強く握る場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある期間の終わりの部分。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["来月の終わりで、ここに住んで10年になる、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["兄弟の中で一番後に生まれた子。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["一番下の娘には、いつもリンゴの3分の1が与えられる、という内容。"],
+          "info": [],
+          "xrefs": ["一番後に生まれた子"],
+          "antonyms": []
+        },
+        {
+          "defs": ["後に続く血筋の人々。"],
+          "notes": ["ふつう「〜の末」の形で使う。"],
+          "example_ja": "この家の末が続いている。",
+          "example_paraphrases": ["この家の血筋が今も続いている、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["これから先の時。"],
+          "notes": [],
+          "example_ja": "末のことを考えて備える。",
+          "example_paraphrases": ["これから先のことを考えて準備する場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["長い間かけて、最後にたどり着いた結果。"],
+          "notes": ["「〜の末」「〜した末」の形で使う。"],
+          "example_ja": null,
+          "example_paraphrases": ["何度も失敗して考えた後で、急に正しい答えが浮かんだ、という内容。", "十分に考えた後で、家にいることを選んだ、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["取るに足らない小さなこと。"],
+          "notes": [],
+          "example_ja": "そんな末はどうでもいい。",
+          "example_paraphrases": ["そんな小さなことは問題ではない、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["道徳が乱れ、良くない風潮が広がった時代。古い言い方。"],
+          "notes": [],
+          "example_ja": "末の世を嘆いて詩を作る。",
+          "example_paraphrases": ["乱れた時代を悲しんで詩を作る場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1525260,
+      "term": "末",
+      "senses": [
+        {
+          "defs": ["期間や物事が終わる所。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["先月の終わりが支払日の請求書について、まだ入金がないという連絡。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["細かく砕いた粉。", "古い言い方で、主に複合語に使う。"],
+          "notes": [],
+          "example_ja": "薬の末をお湯に溶かす。",
+          "example_paraphrases": ["粉にした薬をお湯に溶かす場面。"],
+          "info": [],
+          "xrefs": ["細かく砕いた粉"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1308820,
+      "term": "市立",
+      "senses": [
+        {
+          "defs": ["市がお金を出して作り、運営する施設。"],
+          "notes": ["「私立」と紛れないよう、話すときは「いちりつ」とも言う。"],
+          "example_ja": null,
+          "example_paraphrases": ["彼は大きな市の病院で働いている、という内容。"],
+          "info": [],
+          "xrefs": ["個人や団体が運営する施設"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1351430,
+      "term": "紹介",
+      "senses": [
+        {
+          "defs": ["人や物のことを他の人に知らせ、引き合わせること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["あなたを両親に引き合わせたい、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223280,
+      "term": "記述",
+      "senses": [
+        {
+          "defs": ["物事の内容や様子を、文字や言葉で書き表すこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["二つの集団の考え方の違いを書き並べるだけでは足りない、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1242130,
+      "term": "近い",
+      "senses": [
+        {
+          "defs": ["距離が短く、すぐそこにある状態だ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["クリスマスの日がもうすぐそこまで来た、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある時が、それほど先ではない状態だ。"],
+          "notes": [],
+          "example_ja": "試験の日が近い。",
+          "example_paraphrases": ["テストの日がもうすぐだ、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人との関係が深く、気軽に付き合える状態だ。"],
+          "notes": [],
+          "example_ja": "二人は近い仲だ。",
+          "example_paraphrases": ["二人は深く付き合っている、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある事柄と深く関係している状態だ。"],
+          "notes": [],
+          "example_ja": "睡眠と健康は近い関係だ。",
+          "example_paraphrases": ["眠ることと体の調子は深く結び付いている、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["二つのものがよく似ていて、ほとんど同じ状態だ。"],
+          "notes": [],
+          "example_ja": "彼の考えは私に近い。",
+          "example_paraphrases": ["彼の考え方は私の考えとよく似ている、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1334040,
+      "term": "住む",
+      "senses": [
+        {
+          "defs": ["ある場所を自分の家として、そこに暮らす。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["神戸で暮らしている期間を尋ねている。"],
+          "info": [],
+          "xrefs": ["動物がそこにいて暮らすこと"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1420160,
+      "term": "男性",
+      "senses": [
+        {
+          "defs": ["おとなの男の人。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["一つの部屋に3人で泊まるか尋ねられ、3人の男が承知した場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["文法で、男の性質を持つ語の区分。"],
+          "notes": [],
+          "example_ja": "この名詞は男性名詞だ。",
+          "example_paraphrases": ["この名詞は男の性質を持つ語の仲間だ、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1102740,
+      "term": "パリ",
+      "senses": [
+        {
+          "defs": ["フランスの首都で、セーヌ川が流れる大きな都市。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["セーヌ川がこの都市の中を流れている、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1420730,
+      "term": "地",
+      "senses": [
+        {
+          "defs": ["足の下に広がる土の面。"],
+          "notes": [],
+          "example_ja": "地面に種をまく。",
+          "example_paraphrases": ["土の上に種をまく場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある事柄が行われる場所。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["最後に落ち着いて休める場所はどちらか、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある国や人が治める区域。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["これらの国はヨーロッパ文明が生まれた場所だ、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["物の下の面や、本の下の部分。"],
+          "notes": [],
+          "example_ja": "小包の地を下にして置く。",
+          "example_paraphrases": ["包みの下側を下向きにして置く場面。"],
+          "info": [],
+          "xrefs": ["上下を逆にしてはいけないという注意"],
+          "antonyms": []
+        },
+        {
+          "defs": ["五大の一つで、土の性質を表すもの。"],
+          "notes": [],
+          "example_ja": "五大の地は土の性質を持つ。",
+          "example_paraphrases": ["五つの要素のうち、土にあたるものだ、という内容。"],
+          "info": [],
+          "xrefs": ["土・水・火・風・空の五つの要素", "地面の土"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1270040,
+      "term": "後半",
+      "senses": [
+        {
+          "defs": ["ある期間や物事を二つに分けたときの、後の方の部分。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["社長の話が長くて、式の後の部分が時間に追われた、という内容。"],
+          "info": [],
+          "xrefs": ["二つに分けたうちの先の方の部分"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1259140,
+      "term": "見える",
+      "senses": [
+        {
+          "defs": ["目でとらえることができ、自然に視界に入る。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["霊が人の上に下りてとどまるのが目に入るなら、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある様子に見受けられる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["11ページの地図は奇妙に思えるが、逆さにすると見慣れた形になる、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["「来る」の尊敬の言い方。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["留守の間に佐藤という人が来た、という内容。"],
+          "info": [],
+          "xrefs": ["目上の人が来ること"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1269130,
+      "term": "くれる",
+      "senses": [
+        {
+          "defs": ["話し手や、話し手に近い人に物を渡す。"],
+          "notes": ["受け取るのは話し手、または話し手に近い人。"],
+          "example_ja": null,
+          "example_paraphrases": ["友達が私に葉書を送ってほしいと頼んだ、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["見下した気持ちで、相手に物を渡す。"],
+          "notes": ["よく「くれてやる」の形で使い、相手を軽く見る気持ちを表す。"],
+          "example_ja": "これをくれてやる。",
+          "example_paraphrases": ["相手を軽く見て、これを与えると言う場面。"],
+          "info": [],
+          "xrefs": ["相手を軽く見て物を与える"],
+          "antonyms": []
+        },
+        {
+          "defs": ["動詞のて形に付き、その動作が話し手のために行われることを表す。"],
+          "notes": ["動詞のて形の後に付く。"],
+          "example_ja": null,
+          "example_paraphrases": ["時間を守らなければならないので、明日は待たせないでほしい、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["動詞のて形に付き、その動作が話し手にとって迷惑だと表す。"],
+          "notes": ["動詞のて形の後に付く。"],
+          "example_ja": "余計なことをしてくれた。",
+          "example_paraphrases": ["相手の行為が迷惑だと伝える場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1483420,
+      "term": "批判",
+      "senses": [
+        {
+          "defs": ["物事の良い点と悪い点を検討し、意見を述べること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼の意見はとても厳しいものだった、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1195970,
+      "term": "過ぎる",
+      "senses": [
+        {
+          "defs": ["ある場所を通り抜ける。また、ある範囲を越える。"],
+          "notes": [],
+          "example_ja": "車が家の前を過ぎた。",
+          "example_paraphrases": ["車が家の前を通り越した場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["時間がたつ。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["今日もまた、さびしい一日が終わっていく、という内容。", "1年たつと、彼の体はほこりになった、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["決められた期間や期限が終わる。"],
+          "notes": [],
+          "example_ja": "夏休みがもう過ぎた。",
+          "example_paraphrases": ["夏の休みが終わった、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある数量や程度より上になる。"],
+          "notes": [],
+          "example_ja": "10時を過ぎた。",
+          "example_paraphrases": ["時刻が10時より後になった、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["数量や程度が、それだけであると限定する。"],
+          "notes": ["「〜に過ぎない」の形で使う。"],
+          "example_ja": "彼は子どもに過ぎない。",
+          "example_paraphrases": ["彼はまだ子どもの程度だ、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["程度が度を越していて、適当でない状態だ。"],
+          "notes": ["よく、形容詞の語幹や動詞のます形の後に付く。"],
+          "example_ja": null,
+          "example_paraphrases": ["このスープは塩気が強くて飲めない、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2106790,
+      "term": "過ぎる",
+      "senses": [
+        {
+          "defs": ["考えや感情が、頭や顔を一瞬通る。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["不安の気持ちが彼女の顔に一瞬現れた、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1485450,
+      "term": "飛行",
+      "senses": [
+        {
+          "defs": ["航空機が空を飛んで移動すること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼女は初めて空を飛ぶことに、とても緊張していた、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1523170,
+      "term": "本部",
+      "senses": [
+        {
+          "defs": ["団体や組織の中心となり、全体をまとめる事務所。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["大学の中心事務所が、ニューヨークに分校を作ると決めた、という内容。"],
+          "info": [],
+          "xrefs": ["中心から分かれて置かれた小さな事務所"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1263510,
+      "term": "現れる",
+      "senses": [
+        {
+          "defs": ["姿を見せる。また、それまでなかったものが生じる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["20人の警官がその場所に来た、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["隠れていた性質や効果が、外から分かるようになる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その薬の効果が分かるようになった、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1263490,
+      "term": "表す",
+      "senses": [
+        {
+          "defs": ["記号や言葉が、ある意味を示す。"],
+          "notes": ["特に「表」の字を使う。"],
+          "example_ja": null,
+          "example_paraphrases": ["記号「＆」は「と」という語と同じ意味だ、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["隠していたものを人に見せる。"],
+          "notes": ["特に「現」の字を使う。"],
+          "example_ja": null,
+          "example_paraphrases": ["自分の輝きを人に見せた、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["考えや気持ちを、言葉や態度で示す。"],
+          "notes": ["特に「表」の字を使う。"],
+          "example_ja": null,
+          "example_paraphrases": ["親切にしてくれたことに、深く感謝していると伝える場面。"],
+          "info": [],
+          "xrefs": ["言葉にして示す"],
+          "antonyms": []
+        },
+        {
+          "defs": ["広く世間に知らせる。"],
+          "notes": ["特に「顕」の字を使う。"],
+          "example_ja": "功績を広く世に表す。",
+          "example_paraphrases": ["立派な行いを広く知らせる場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1603240,
+      "term": "編集",
+      "senses": [
+        {
+          "defs": ["本や記事などの内容を整え、一つの形にまとめること。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["ビルは本を作る部署の担当者だ、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["データの内容を直したり整えたりすること。"],
+          "notes": [],
+          "example_ja": "写真を編集して保存する。",
+          "example_paraphrases": ["画像を手直しして残す場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["本や記事を作る仕事の人。"],
+          "notes": [],
+          "example_ja": "彼は雑誌の編集をしている。",
+          "example_paraphrases": ["彼は本を作る仕事をしている、という内容。"],
+          "info": [],
+          "xrefs": ["本や記事をまとめる仕事の人"],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223660,
+      "term": "起こす",
+      "senses": [
+        {
+          "defs": ["倒れている物や横になった体を、上や縦の向きにする。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私たちは倒れた木を立て直した、という内容。", "6時半に声をかけて目を覚まさせてほしい、という内容。", "病気の子がベッドで上半身を上げた、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["眠っている人を目覚めさせる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["メアリーを目覚めさせて来てほしい、という内容。", "ジョンは寝ている赤ん坊を目覚めさせないようにした、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["事故や変化、熱などを新たに生じさせる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は注意不足の運転で事故を引き起こした、という内容。", "怒りを爆発させても、何も良いことはない、という内容。", "小さな火の粉が、大きな炎になることがよくある、という内容。"],
+          "info": [],
+          "xrefs": ["火をおこして燃やす"],
+          "antonyms": []
+        },
+        {
+          "defs": ["会社や団体、事業などを新しく作る。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私はその医者を相手に、裁判を始めた、という内容。", "今は新しい仕事を始める時ではない、という内容。", "ある団体が熱帯の森を守る活動を始めた、という内容。"],
+          "info": [],
+          "xrefs": ["新しく事業を始める"],
+          "antonyms": []
+        },
+        {
+          "defs": ["田や畑の土を掘り返して、柔らかくする。"],
+          "notes": [],
+          "example_ja": "畑を起こして種をまく。",
+          "example_paraphrases": ["畑の土を掘り返してから種をまく場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["ある感情や意欲をわき上がらせる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["教師たちは生徒の意欲を引き出そうと努めている、という内容。", "これが原因で、彼は怒りを爆発させた、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["病気や発作が始まる。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["昨日父が心臓の発作を起こしたが、近くに診療所があって助かった、という内容。", "ジムはスキーの最中に脚の筋肉を痛めた、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["話した内容を文字にして書き取る。"],
+          "notes": [],
+          "example_ja": "話を聞いて文字に起こす。",
+          "example_paraphrases": ["聞いた話を書き取る場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["伏せてある札を表に返す。"],
+          "notes": [],
+          "example_ja": "カードを起こして見る。",
+          "example_paraphrases": ["伏せた札を返して確かめる場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1313960,
+      "term": "事実",
+      "senses": [
+        {
+          "defs": ["実際に起こった、確かなこと。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["彼は妻と別れたという真実を隠した、という内容。", "本当にあったことは、作り話より不思議だ、という内容。", "本当のことと作り話を区別しなければならない、という内容。", "うわさは本当のことだと分かった、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["本当のところは。前に述べたことを強めて言う。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["本当に、海は今世紀の始めからすでに10センチ上がっている、という内容。", "本当に、旅券の写真についてこんな冗談がある、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1021680,
+      "term": "イベント",
+      "senses": [
+        {
+          "defs": ["ある目的のために人が集まる、催し物。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["この催しに一緒に参加しないか、と誘う場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1173090,
+      "term": "運用",
+      "senses": [
+        {
+          "defs": ["持っているものを、目的に合わせて実際に役立てること。"],
+          "notes": [],
+          "example_ja": "資金を上手に運用する。",
+          "example_paraphrases": ["ためたお金を目的に合わせて役立てる場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["船などを、目的の方向へ動かすこと。"],
+          "notes": [],
+          "example_ja": "船を運用して港へ向かう。",
+          "example_paraphrases": ["船を動かして港へ進む場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1521260,
+      "term": "北部",
+      "senses": [
+        {
+          "defs": ["ある地域の中で、北に当たる部分。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["北海道は日本の北の部分にある、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1196030,
+      "term": "過去",
+      "senses": [
+        {
+          "defs": ["すでに過ぎ去った時。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["私はいつまでも昔のことにこだわらないようにしている、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["人に知られたくない、昔の出来事。"],
+          "notes": [],
+          "example_ja": "彼には隠したい過去がある。",
+          "example_paraphrases": ["彼には人に言えない昔のことがある、という内容。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["文法で、すでに終わったことを表す時制。"],
+          "notes": [],
+          "example_ja": "英語の過去形を学ぶ。",
+          "example_paraphrases": ["英語で昔のことを表す形を習う場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "defs": ["生まれ変わる前の人生。"],
+          "notes": [],
+          "example_ja": "過去の記憶を語る。",
+          "example_paraphrases": ["前の人生のことを話す場面。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1299400,
+      "term": "雑誌",
+      "senses": [
+        {
+          "defs": ["複数の記事や写真をまとめ、定期的に出す本。"],
+          "notes": [],
+          "example_ja": null,
+          "example_paraphrases": ["その本をどこで買えるか尋ねている。"],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

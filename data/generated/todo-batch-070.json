@@ -1,0 +1,1163 @@
+{
+ "batch": "batch-070",
+ "entries": [
+  {
+   "sequence": 1199350,
+   "term": "回す",
+   "senses": [
+    {
+     "defs": [
+      "物を中心の周りに動かして、向きを変える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "いや、それじゃだめだ。逆になるように向きを変えてみなさい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物を隣の人へ順に渡す。また、多くの人に知らせる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "よろしければ、塩をこちらへ渡してもらえませんか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "必要な物や人を、しかるべき場所や相手へ送る。",
+      "電話を別の人につなぐ。書類を提出する。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "内閣がお知らせを関係者に送った。",
+      "電話を社長につなぎます、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "別の目的や用途に使う。"
+     ],
+     "notes": [],
+     "example_ja": "使わない部屋を倉庫に回す。",
+     "example_paraphrases": [
+      "使っていない部屋を倉庫として使う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "エンジンや機械を動かし始める。",
+      "洗濯機などを動かす。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "モーターを動かし始めてください、という依頼。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人をある立場や役目に就かせる。",
+      "また、自分と敵対する状態にする。"
+     ],
+     "notes": [],
+     "example_ja": "不用意な一言で彼を敵に回す。",
+     "example_paraphrases": [
+      "軽い言葉で彼を敵にしてしまう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形の語幹に付く。",
+      "動作をあちこちで、または最後までする意を表す。"
+     ],
+     "notes": [
+      "動詞のます形の語幹の後に付く。"
+     ],
+     "example_ja": "子どもたちが庭を走り回す。",
+     "example_paraphrases": [
+      "子どもが庭をあちこち走る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の周りを囲むように、別の物を置く。"
+     ],
+     "notes": [],
+     "example_ja": "家の周りに塀を回す。",
+     "example_paraphrases": [
+      "家の周りを塀で囲む。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "腕を伸ばして、相手の腰などの後ろに添える。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は彼女の腰の後ろに腕を伸ばした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "事業などに金を出す。また、人に金を貸す。"
+     ],
+     "notes": [],
+     "example_ja": "余ったお金を友人の事業に回す。",
+     "example_paraphrases": [
+      "使わないお金を友人の仕事に出す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "電話番号の数字を順に押して、相手につなぐ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は電話を取り、番号を押して相手にかけた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "複数の人が集まり、1人に性的な暴力を加えること。"
+     ],
+     "notes": [],
+     "example_ja": "複数人で人を回すのは重大な犯罪だ。",
+     "example_paraphrases": [
+      "大勢で1人に性的暴力を働くのは重い罪だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "複数の人で1人に性的な暴力を加えること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "店や会社などを仕事として続けること。"
+     ],
+     "notes": [],
+     "example_ja": "小さな店を一人で回す。",
+     "example_paraphrases": [
+      "小さな店を1人で経営する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1298670,
+   "term": "刷る",
+   "senses": [
+    {
+     "defs": [
+      "紙に文字や絵を印刷して、写し取ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちは招待状を50通印刷した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "木の型を使って、布に色や模様を付けること。"
+     ],
+     "notes": [],
+     "example_ja": "布に赤い模様を刷る。",
+     "example_paraphrases": [
+      "布に赤い模様を付ける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1567440,
+   "term": "掏る",
+   "senses": [
+    {
+     "defs": [
+      "人混みや乗り物の中で、相手のポケットやかばんから物を盗むこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "電車の中でポケットの物を盗まれた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1595910,
+   "term": "擦る",
+   "senses": [
+    {
+     "defs": [
+      "物を別の物に強く押し当てて、動かすこと。",
+      "マッチをこすって火を付けること。",
+      "刃物で削ってなめらかに整えることや、ガラスを曇らせることもいう。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ケリーはマッチに火を付け、パイプを持って行った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "金を無駄に使って、すべて使い果たしてしまうこと。",
+      "ギャンブルなどで財産を失うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "持っていたお金を全部使い果たした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1391500,
+   "term": "炒る",
+   "senses": [
+    {
+     "defs": [
+      "豆やごまなどを火で乾煎りすること。",
+      "また、液体を加熱して濃くすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はコーヒー豆を炒めている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1546640,
+   "term": "要る",
+   "senses": [
+    {
+     "defs": [
+      "物や行動が必要だ、と感じること。",
+      "また、その物がなければ困ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今はお金が必要ではない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1587780,
+   "term": "鋳る",
+   "senses": [
+    {
+     "defs": [
+      "熱で溶かした金属を型に流し込み、固めて物を作ること。",
+      "また、貨幣を作ること。"
+     ],
+     "notes": [],
+     "example_ja": "鉄を溶かして鐘を鋳る。",
+     "example_paraphrases": [
+      "鉄を溶かして鐘を作る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2209310,
+   "term": "没る",
+   "senses": [
+    {
+     "defs": [
+      "詩的な言い方で、太陽が地平線の下へ沈む。"
+     ],
+     "notes": [],
+     "example_ja": "西の空に日が没る。",
+     "example_paraphrases": [
+      "西の空に太陽が沈む。"
+     ],
+     "info": [],
+     "xrefs": [
+      "太陽や月が沈んで見えなくなること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2729170,
+   "term": "癒る",
+   "senses": [
+    {
+     "defs": [
+      "古い言い方で、怒りや不安が静まり落ち着く。"
+     ],
+     "notes": [
+      "「腹がいる」の形でよく使う。"
+     ],
+     "example_ja": "ようやく腹が癒る。",
+     "example_paraphrases": [
+      "やっと怒りが静まる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "怒りや不安が静まり、落ち着くこと。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2851105,
+   "term": "沃る",
+   "senses": [
+    {
+     "defs": [
+      "詩的な言い方で、水などを上から勢いよくかける。"
+     ],
+     "notes": [],
+     "example_ja": "井戸水を頭から沃る。",
+     "example_paraphrases": [
+      "井戸の水を頭からかける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2851106,
+   "term": "率る",
+   "senses": [
+    {
+     "defs": [
+      "古い言い方で、集団の先頭に立って人々をまとめ導く。",
+      "また、軍勢を指揮する。"
+     ],
+     "notes": [],
+     "example_ja": "王は自ら兵を率る。",
+     "example_paraphrases": [
+      "王は自分で兵を指揮する。"
+     ],
+     "info": [],
+     "xrefs": [
+      "集団の先頭に立って人々を指揮すること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、物を手に持って運ぶ。",
+      "また、持って行く。"
+     ],
+     "notes": [],
+     "example_ja": "旅人は荷を率る。",
+     "example_paraphrases": [
+      "旅人は荷物を持って行く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1611000,
+   "term": "生る",
+   "senses": [
+    {
+     "defs": [
+      "木や草木が実を結ぶ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この木には実が付かないのだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1265960,
+   "term": "古都",
+   "senses": [
+    {
+     "defs": [
+      "昔、都だった町。",
+      "長い歴史を持つ古い都市。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この古い都に新しい物があると、誰でも知っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1718120,
+   "term": "糊塗",
+   "senses": [
+    {
+     "defs": [
+      "失敗や間違いを隠して、その場をごまかす行為。",
+      "また、問題を取り繕うやり方。"
+     ],
+     "notes": [],
+     "example_ja": "失敗を糊塗するな。",
+     "example_paraphrases": [
+      "失敗を隠してごまかしてはいけない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1266970,
+   "term": "戸",
+   "senses": [
+    {
+     "defs": [
+      "建物の出入り口に付ける、開け閉めする板。",
+      "特に日本の家屋で使うものをいう。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "誰かがドアを大きな音でノックしている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "建物の出入り口や、そこを開け閉めする部分。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "窓の外側に付ける、雨や光を防ぐ板。"
+     ],
+     "notes": [],
+     "example_ja": "窓の戸をしっかり閉める。",
+     "example_paraphrases": [
+      "窓の外側の板をしっかり閉める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "家の入り口。玄関。"
+     ],
+     "notes": [],
+     "example_ja": "戸の前で靴を脱ぐ。",
+     "example_paraphrases": [
+      "家の入り口で靴を脱ぐ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "海や川の幅が狭くなった所。"
+     ],
+     "notes": [],
+     "example_ja": "船が戸を抜けて進む。",
+     "example_paraphrases": [
+      "船が海の狭い所を通り抜ける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1891920,
+   "term": "溜め",
+   "senses": [
+    {
+     "defs": [
+      "昔、肥料にする目的で、人や家畜の汚物を貯めておく所。"
+     ],
+     "notes": [],
+     "example_ja": "昔の農家に溜めがある。",
+     "example_paraphrases": [
+      "古い農家には汚物を貯める所がある。"
+     ],
+     "info": [],
+     "xrefs": [
+      "肥料にする目的で、人の汚物を貯めておく設備。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2251410,
+   "term": "摩多",
+   "senses": [
+    {
+     "defs": [
+      "古代インドの悉曇文字で、母音を表す字。"
+     ],
+     "notes": [],
+     "example_ja": "摩多は母音を表す字だ。",
+     "example_paraphrases": [
+      "母音を表す悉曇文字のことだ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "古代インドで使われた悉曇文字。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1527110,
+   "term": "未だ",
+   "senses": [
+    {
+     "defs": [
+      "ある状態が今も続いている様子。",
+      "期待した変化が起きる前の状態を表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "肉眼では無理だが、双眼鏡なら少し見えるかもしれない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞を打ち消す形と共に使い、ある事が実現していない状態を表す。"
+     ],
+     "notes": [
+      "動詞を打ち消す形と一緒に使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私はその問題を今も解くことができない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前の程度より、さらに程度が高いことを表す。"
+     ],
+     "notes": [],
+     "example_ja": "その方がまだ安心できる。",
+     "example_paraphrases": [
+      "その方法の方がもっと安心できる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ほかの場合と比べて、それほど悪くない様子。",
+      "少なくともその程度であることを表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "何も知らないより、悪い知らせでも聞いた方がよい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事が終わっていない様子。",
+      "完成していない状態だ。"
+     ],
+     "notes": [],
+     "example_ja": "仕事がまだで焦る。",
+     "example_paraphrases": [
+      "仕事が終わっていなくて焦る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1518450,
+   "term": "亡い",
+   "senses": [
+    {
+     "defs": [
+      "命が終わり、息を引き取った状態だ。",
+      "死んだ人について使う言葉。"
+     ],
+     "notes": [],
+     "example_ja": "亡い人を思い出す。",
+     "example_paraphrases": [
+      "死んだ人を心に思う。"
+     ],
+     "info": [],
+     "xrefs": [
+      "物や事が存在せず、何も無い状態。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1944260,
+   "term": "朱鷺",
+   "senses": [
+    {
+     "defs": [
+      "東アジアに住む、白い羽と赤い顔の水鳥。"
+     ],
+     "notes": [],
+     "example_ja": "朱鷺が田んぼで餌を探す。",
+     "example_paraphrases": [
+      "白い大きな鳥が田んぼで餌を探す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2586170,
+   "term": "私窩子",
+   "senses": [
+    {
+     "defs": [
+      "古い時代の言葉で、金を受け取って性的な仕事をする女性。"
+     ],
+     "notes": [],
+     "example_ja": "昔の遊郭に私窩子がいた。",
+     "example_paraphrases": [
+      "昔の遊郭に性的な仕事の女性がいた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1296400,
+   "term": "有る",
+   "senses": [
+    {
+     "defs": [
+      "物や場所などが存在する。",
+      "人以外の物について使うことが多い。"
+     ],
+     "notes": [
+      "主に物について使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "失礼だが、この記事にある3つの間違いを指摘したい。"
+     ],
+     "info": [],
+     "xrefs": [
+      "人や動物がそこに存在する意味の言葉。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物や用事、特徴などを身に持つ。",
+      "また、その状態が備わっていることを表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "悪いけれど、ほかに用事があるのだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "建物や物が、特定の場所に位置する。"
+     ],
+     "notes": [],
+     "example_ja": "銀行は駅の前に有る。",
+     "example_paraphrases": [
+      "銀行は駅の前に位置する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "必要な設備や性質が備わっている。"
+     ],
+     "notes": [],
+     "example_ja": "この車には安全装置が有る。",
+     "example_paraphrases": [
+      "この車には安全のための装置が備わっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事が起こる。また、そういう事態に至る。"
+     ],
+     "notes": [],
+     "example_ja": "昔、ここに大きな事件が有った。",
+     "example_paraphrases": [
+      "昔、この場所で大きな事件が起きた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "他の動詞の「て」の形に付いて、その結果がそのまま残る状態を表す。",
+      "物がその状態のまま置かれていることをいう。"
+     ],
+     "notes": [
+      "他動詞の「〜て」の形の後に付く。"
+     ],
+     "example_ja": "窓が開けてある。",
+     "example_paraphrases": [
+      "窓が開いた状態のまま残っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1612210,
+   "term": "選る",
+   "senses": [
+    {
+     "defs": [
+      "多くの中から、よいものや必要なものを取り出す。",
+      "まれな言い方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "収穫したトマトからよいものだけを選び、市場へ持って行こう。"
+     ],
+     "info": [],
+     "xrefs": [
+      "多くの中から目的に合うものを取り出すこと。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2019410,
+   "term": "撚る",
+   "senses": [
+    {
+     "defs": [
+      "糸や縄の材料をねじり合わせて、1本にまとめること。"
+     ],
+     "notes": [],
+     "example_ja": "麻の糸を2本撚る。",
+     "example_paraphrases": [
+      "麻の糸を2本ねじり合わせる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2828224,
+   "term": "預流",
+   "senses": [
+    {
+     "defs": [
+      "仏教の専門用語で、悟りの最初の段階に達した人のこと。"
+     ],
+     "notes": [],
+     "example_ja": "修行を重ねて預流になる。",
+     "example_paraphrases": [
+      "修行を積んで悟りの最初の段階に達する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1157070,
+   "term": "椅子",
+   "senses": [
+    {
+     "defs": [
+      "座るための家具。",
+      "脚があり、背もたれが付いたものが多い。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "少し椅子を動かしてくれないか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "組織の中で重要な地位や役目。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はきっと大統領の地位に就く人だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2396230,
+   "term": "幹",
+   "senses": [
+    {
+     "defs": [
+      "木や草の中心となる太い軸。",
+      "枝や葉を支える部分。"
+     ],
+     "notes": [],
+     "example_ja": "大きな木の幹に登る。",
+     "example_paraphrases": [
+      "大きな木の中心の太い部分に登る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "矢の、先端と羽を結ぶ細長い部分。"
+     ],
+     "notes": [],
+     "example_ja": "矢の幹をまっすぐに削る。",
+     "example_paraphrases": [
+      "矢の細長い軸をまっすぐに削る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "道具や容器を持つために付けた、手で握る部分。"
+     ],
+     "notes": [],
+     "example_ja": "鍋の幹を手で強く握る。",
+     "example_paraphrases": [
+      "鍋の持ち手を手でしっかり握る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1647520,
+   "term": "措く",
+   "senses": [
+    {
+     "defs": [
+      "していることを途中でやめる。また、物を脇へよける。"
+     ],
+     "notes": [],
+     "example_ja": "少し休んで作業を措く。",
+     "example_paraphrases": [
+      "少し休んで作業をやめる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "そのままの状態にして、手を付けずに残す。"
+     ],
+     "notes": [],
+     "example_ja": "その問題は今は措く。",
+     "example_paraphrases": [
+      "その問題は今はそのままにする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "全体の中に入れず、除く。"
+     ],
+     "notes": [],
+     "example_ja": "彼を措いて適任者はいない。",
+     "example_paraphrases": [
+      "彼以外にふさわしい人はいない。"
+     ],
+     "info": [],
+     "xrefs": [
+      "ほかのものを除く意味を表す言い方。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1205740,
+   "term": "殻",
+   "senses": [
+    {
+     "defs": [
+      "卵や貝、木の実などの外側を覆う硬い部分。",
+      "中身を守る皮のようなもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "飲み物はヤシの実の外側に入っていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2864817,
+   "term": "揚げる",
+   "senses": [
+    {
+     "defs": [
+      "食材を高温の油に入れて、火を通すこと。",
+      "天ぷらやフライのような料理を作ること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は魚をサラダ油で揚げものにした。",
+      "この鶏肉は油でしっかり火を通してある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "花火や凧を空へ飛ばすこと。",
+      "旗や帆を高く掲げること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は息子と一緒に凧を空へ飛ばした。",
+      "あちこちで花火が打ち上げられた。",
+      "彼は凧を空へ飛ばした。",
+      "得意なことを生かして勢いに乗る、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "芸者などを座敷へ呼ぶこと。",
+      "客の席へ招くこと。"
+     ],
+     "notes": [],
+     "example_ja": "宴の席に芸者を揚げる。",
+     "example_paraphrases": [
+      "宴会の席に芸者を呼ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "船を岸や浜へ移動させること。",
+      "また、水の中にある物を陸へ運び出すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼らはその船を浜へ引き寄せた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "植物の根が、土の中の水を吸い取ること。",
+      "液体を吸い取ること。"
+     ],
+     "notes": [],
+     "example_ja": "植物が根から水を揚げる。",
+     "example_paraphrases": [
+      "植物が根から水を吸い取る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2264910,
+   "term": "野老",
+   "senses": [
+    {
+     "defs": [
+      "山野に生える、つる性の植物。",
+      "地下の根茎を薬や食用に使う。"
+     ],
+     "notes": [],
+     "example_ja": "野老の根を薬に使う。",
+     "example_paraphrases": [
+      "山に生えるつる草の根を薬にする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "田舎で暮らす老人。"
+     ],
+     "notes": [],
+     "example_ja": "山の家に野老が住む。",
+     "example_paraphrases": [
+      "田舎の家に年老いた男性が暮らす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1472800,
+   "term": "背中",
+   "senses": [
+    {
+     "defs": [
+      "体の後ろ側で、首の下から腰までの部分。"
+     ],
+     "notes": [],
+     "example_ja": "背中を少し曲げて座る。",
+     "example_paraphrases": [
+      "体の後ろ側を少し丸めて座る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

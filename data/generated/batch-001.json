@@ -1,0 +1,1294 @@
+{
+ "batch": "batch-001",
+ "entries": [
+  {
+   "sequence": 1469800,
+   "term": "の",
+   "senses": [
+    {
+     "defs": [
+      "前の名詞に付き、持ち主や所属を示す助詞。"
+     ],
+     "notes": [
+      "もとは「乃」や「之」と書いた。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私のページを見て、私についてもっと知ってください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞や形容詞に付き、名詞として使えるようにする助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "時間がたつにつれて、試合を安全にする規則が増えていった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "従属節の中で、主語を示す「が」の代わりに使う助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "百人近い人がいたが、会ったことのある人はほとんどいなかった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "文の主語を示す"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "文の終わりに付き、強い断定を表す助詞。"
+     ],
+     "notes": [
+      "文の終わりに付く。下がる調子で言う。"
+     ],
+     "example_ja": "明日は必ず行くの。",
+     "example_paraphrases": [
+      "下がる調子で、必ず行くと強く言い切る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "文の終わりに付き、感情をこめて述べる助詞。"
+     ],
+     "notes": [
+      "文の終わりに付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "父は夜、私を一人で外に出してくれないと不満を言う場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "文の終わりに付き、質問や確認を表す助詞。"
+     ],
+     "notes": [
+      "文の終わりに付く。上がる調子で言う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "アルバイトをしているかどうか尋ねている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2028990,
+   "term": "に",
+   "senses": [
+    {
+     "defs": [
+      "場所や時を示す助詞。「東京に住む」のように使う。"
+     ],
+     "notes": [
+      "場所や時を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は日曜日に自分の部屋を掃除した。",
+      "彼は東京に住んでいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動作の向かう方向を示す助詞。「京都に向かう」のように使う。"
+     ],
+     "notes": [
+      "方向を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は東京を出て京都へ向かった。",
+      "彼は角で左へ曲がった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動作の目的を示す助詞。「散歩に出かける」のように使う。"
+     ],
+     "notes": [
+      "目的を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は散歩をするために外へ出た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "原因や理由を示す助詞。「恐怖に震える」のように使う。"
+     ],
+     "notes": [
+      "理由や原因を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "おくびょうな男はこわさで体が震えた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動作の相手や、物を受け取る人を示す助詞。"
+     ],
+     "notes": [
+      "「友達に伝える」のように使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は彼らに日本語の話し方を教える。",
+      "私あてにプレゼントが送られてきた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "変化の結果や行き着く先を示す助詞。「大人になる」のように使う。"
+     ],
+     "notes": [
+      "「大人になる」のように使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "京都にいる兄は教師になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "役割や立場を示す助詞。",
+      "ある出来事をきっかけや名目として示す。",
+      "ある観点から見た場合を示す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の70歳の誕生日を祝ってパーティーを開いた。",
+      "助けてもらったお礼に、彼を夕食に連れて行った。"
+     ],
+     "info": [],
+     "xrefs": [
+      "役割や立場、見方の基準を表す"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動作の出どころや、物をくれた相手を示す助詞。"
+     ],
+     "notes": [
+      "動作の出どころや、物をくれた相手を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は母親にしかられた。",
+      "この古いコインは彼女からもらった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "数量や期間の割合を示す助詞。「1日に3回」のように使う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は1日8時間働く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "比べる相手や、判断のよりどころを示す助詞。"
+     ],
+     "notes": [
+      "比べる相手や、判断の基準を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は母親とよく似ている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "関係する分野や対象を示す助詞。「文化に詳しい」のように使う。"
+     ],
+     "notes": [
+      "関係する分野や範囲を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は日本の文化をよく知っている。",
+      "彼はチームの主将にふさわしい人だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動作のしかたや、ある状態を示す助詞。"
+     ],
+     "notes": [
+      "「ず」「仰向け」「一足飛び」などに付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は帽子をかぶらないで出かけた。",
+      "彼は背中を下にして倒れた。"
+     ],
+     "info": [],
+     "xrefs": [
+      "…しないで",
+      "途中を飛ばして一気に"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "手段や道具を示す助詞。「火であぶる」のように使う。"
+     ],
+     "notes": [
+      "手段や道具を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はぬれた服を火で乾かした。"
+     ],
+     "info": [],
+     "xrefs": [
+      "手段や道具を表す"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "決めた内容や選んだものを示す助詞。「車に決める」のように使う。"
+     ],
+     "notes": [
+      "「…にする」「…に決める」の形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は赤い車を選ぶことにした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "「お」「ご」と「になる」に挟まれて、尊敬の言い方を作る助詞。"
+     ],
+     "notes": [
+      "名詞や動詞のます形に「お」「ご」を付けて使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "留守の間に佐藤さんという人が来た。"
+     ],
+     "info": [],
+     "xrefs": [
+      "見る、の尊敬語",
+      "来る、の尊敬語"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ動詞を重ね、動作を強く強調する助詞。"
+     ],
+     "notes": [
+      "動詞のます形に付け、同じ動詞を続ける。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は何度も激しく泣いた。",
+      "私は長く待ち続け、とうとうジョンが来た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ語を重ねて、事柄を付け加える助詞。"
+     ],
+     "notes": [
+      "「…に…に」の形で使う。"
+     ],
+     "example_ja": "野菜に果物に肉を買った。",
+     "example_paraphrases": [
+      "いくつかの物を並べて挙げる言い方。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ動詞を繰り返し、認めつつ逆の内容を続ける助詞。"
+     ],
+     "notes": [
+      "「するにはするが」の形で、譲歩を表す。"
+     ],
+     "example_ja": "行くには行くが遅れる。",
+     "example_paraphrases": [
+      "行くことは認めるが、遅れるという意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "「は」や「も」に続き、敬意を払う人を主題として示す助詞。"
+     ],
+     "notes": [
+      "「皆様には」のように使う。"
+     ],
+     "example_ja": "先生にはもう話した。",
+     "example_paraphrases": [
+      "先生に対して、敬意をこめて伝えた場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "話題として取り上げる"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動作が行われる場所を示す助詞。"
+     ],
+     "notes": [
+      "「公園に集まる」のように使う。"
+     ],
+     "example_ja": "駅前に集まろう。",
+     "example_paraphrases": [
+      "集まる場所が駅の前だ、という内容。"
+     ],
+     "info": [],
+     "xrefs": [
+      "動作の場所を表す"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞に付き、したくてもできない意を表す助詞。"
+     ],
+     "notes": [
+      "「泣くに泣けない」などの形で使う。"
+     ],
+     "example_ja": "今さら泣くに泣けない。",
+     "example_paraphrases": [
+      "今は泣きたくても泣けない状況だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "予想に反する事柄を、強く示す助詞。"
+     ],
+     "notes": [
+      "「こともあろうに」などの形で使う。"
+     ],
+     "example_ja": "こともあろうに、彼が来た。",
+     "example_paraphrases": [
+      "ほかにもあるはずなのに、よりによって彼が来た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前置きとして事柄を示し、後の判断へつなぐ助詞。"
+     ],
+     "notes": [
+      "現代語では主に決まった言い方で使う。"
+     ],
+     "example_ja": "思うに、彼は来ない。",
+     "example_paraphrases": [
+      "私の考えでは、彼は来ないだろう。"
+     ],
+     "info": [],
+     "xrefs": [
+      "たぶん、私の考えでは",
+      "つまり、言い換えれば"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前に反する内容を後に続ける助詞。"
+     ],
+     "notes": [
+      "古い言い方、または方言で使う。"
+     ],
+     "example_ja": "呼んだに、来ない。",
+     "example_paraphrases": [
+      "呼んだのに来ない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "前に反する内容を続ける"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "古い言い方で、理由や原因を表し、後の内容につなぐ助詞。"
+     ],
+     "notes": [],
+     "example_ja": "雪が降るに、電車が遅れる。",
+     "example_paraphrases": [
+      "雪が降るので、電車が遅れる、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2086960,
+   "term": "て",
+   "senses": [
+    {
+     "defs": [
+      "人の言葉や考えを引用して示す助詞。"
+     ],
+     "notes": [
+      "くだけた言い方で使う引用の助詞。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼が私をばかだと言った、という内容。"
+     ],
+     "info": [],
+     "xrefs": [
+      "言葉や考えを引用する"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のた形に付き、仮定や逆接を表す助詞。"
+     ],
+     "notes": [
+      "動詞のた形の後に付く。"
+     ],
+     "example_ja": "行ったって無駄だ。",
+     "example_paraphrases": [
+      "行っても役に立たない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "たとえ…しても"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手の考えを皮肉をこめて問い返す助詞。"
+     ],
+     "notes": [
+      "「かって」の形で、皮肉や反語を表す。"
+     ],
+     "example_ja": "そんな話があるかって。",
+     "example_paraphrases": [
+      "そんな話はないだろう、と皮肉に問う言い方。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手に強く言い聞かせ、当然だと示す助詞。"
+     ],
+     "notes": [
+      "確かさや主張の強さを表す。"
+     ],
+     "example_ja": "だから言ったって。",
+     "example_paraphrases": [
+      "前にも言ったはずだ、と強く伝える言い方。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名詞に付き、その名で呼ばれるものを示す助詞。"
+     ],
+     "notes": [
+      "「という」の短い形。"
+     ],
+     "example_ja": "店長って人から電話があった。",
+     "example_paraphrases": [
+      "店長という人から電話があった、という内容。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が話している内容を、そのまま伝える助詞。"
+     ],
+     "notes": [
+      "「と言っている」の短い形。"
+     ],
+     "example_ja": "彼は明日来るって。",
+     "example_paraphrases": [
+      "彼が明日来ると言っている、という内容。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "聞いた話を、確かでない情報として伝える助詞。"
+     ],
+     "notes": [
+      "「と聞いている」の短い形。"
+     ],
+     "example_ja": "雨だって聞いた。",
+     "example_paraphrases": [
+      "雨だと聞いている、という内容。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "語を取り上げ、その意味を説明する助詞。"
+     ],
+     "notes": [
+      "「とは」「というのは」の短い形。"
+     ],
+     "example_ja": "夢って何だろう。",
+     "example_paraphrases": [
+      "「夢」という言葉の意味を考える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話題を取り上げる助詞。「は」に近い働きをする。"
+     ],
+     "notes": [
+      "「は」と同じ主題の助詞。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "スペイン料理で、パエリアのほかに何があるか尋ねている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2028920,
+   "term": "は",
+   "senses": [
+    {
+     "defs": [
+      "文の主題を示す助詞。「私は学生です」のように使う。"
+     ],
+     "notes": [
+      "現代語では「わ」と発音する。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの犬はしっぽが短い、という内容。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "他のものと比べて区別する意を表す助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "かぜのときはたくさん食べ、熱のときは少なく食べる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "文中の語を強調する助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "母は決して早起きをしない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2069620,
+   "term": "は",
+   "senses": [
+    {
+     "defs": [
+      "相手の話に同意したり、返事をするときに言う言葉。"
+     ],
+     "notes": [],
+     "example_ja": "は、そのとおりです。",
+     "example_paraphrases": [
+      "相手の言ったことを認める返事。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "驚いたときや、笑うときに出す声。"
+     ],
+     "notes": [],
+     "example_ja": "は、本当に驚いた。",
+     "example_paraphrases": [
+      "強い驚きを声に出して表す場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "聞き返すときや、意外に思うときに言う言葉。"
+     ],
+     "notes": [],
+     "example_ja": "は、もう一度言ってください。",
+     "example_paraphrases": [
+      "聞こえなかったので、言い直しを頼む場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "がっかりしたときなどに、ため息として出す声。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "どうしたらよいか分からず、ため息をつく場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2028930,
+   "term": "が",
+   "senses": [
+    {
+     "defs": [
+      "文の主語を示す助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は、あの音で物を考えられないと言った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名詞に付き、所有や所属を表す助詞。"
+     ],
+     "notes": [
+      "現代語では主に地名で「ヶ」と書く。"
+     ],
+     "example_ja": "我が社の規則は厳しい。",
+     "example_paraphrases": [
+      "自分の会社の規則は厳しい、という内容。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前の内容と反対の内容をつなぐ助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "当然のことだが、ローマは1日ではできない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二つの事柄を並べてつなぐ助詞。"
+     ],
+     "notes": [],
+     "example_ja": "兄が来て、弟も来た。",
+     "example_paraphrases": [
+      "兄と弟が続けて来たことを並べて述べる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前置きの言葉の後に付き、本題へつなぐ助詞。"
+     ],
+     "notes": [],
+     "example_ja": "それはそうだが、話は別だ。",
+     "example_paraphrases": [
+      "前置きを受けて、本題に移る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "意志や推量の形に付き、関係ない意を表す助詞。"
+     ],
+     "notes": [
+      "動詞の意志形や「まい」の後に付く。"
+     ],
+     "example_ja": "何と言われようが気にしない。",
+     "example_paraphrases": [
+      "どんなことを言われても気にしない、という内容。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "願いや希望の気持ちを表す助詞。"
+     ],
+     "notes": [],
+     "example_ja": "早く春が来てほしい。",
+     "example_paraphrases": [
+      "春が来ることを望む気持ちを表す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "文の終わりに付き、言い方をやわらげる助詞。"
+     ],
+     "notes": [
+      "文の終わりに付く。"
+     ],
+     "example_ja": "ちょっと待ってほしいんですが。",
+     "example_paraphrases": [
+      "相手に遠慮して、やわらかく頼む場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "文の終わりに付き、ためらいや疑いを表す助詞。"
+     ],
+     "notes": [
+      "文の終わりに付く。"
+     ],
+     "example_ja": "本当に来るのか疑わしいが。",
+     "example_paraphrases": [
+      "来るかどうか疑わしく思う気持ちを表す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名詞の後に付き、相手を見下す気持ちを表す助詞。"
+     ],
+     "notes": [
+      "名詞の後に付けて使う。"
+     ],
+     "example_ja": "あいつが、偉そうに言うな。",
+     "example_paraphrases": [
+      "相手を見下して強く言う場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2872273,
+   "term": "が",
+   "senses": [
+    {
+     "defs": [
+      "土佐（高知）の方言で、標準語の「の」に当たる働きをする助詞。"
+     ],
+     "notes": [],
+     "example_ja": "これは俺が本だ。",
+     "example_paraphrases": [
+      "九州の言い方で、これは私の本だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "動詞や形容詞を名詞として使う",
+      "強い言い切りを表す",
+      "感情をこめて述べる",
+      "質問を表す"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2029010,
+   "term": "を",
+   "senses": [
+    {
+     "defs": [
+      "動作の対象となるものを示す助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "父は私の明るい気持ちをこわさないようにした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "使役の文で、動作をする人を示す助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "教室で自分の声を聞こえるようにできなかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "移動する場所や通り過ぎる範囲を示す助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "小さいボートに乗って川を下った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動作が続く時間の範囲を示す助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "6時になると、社員は帰り始めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動作が離れる場所や起点を示す助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はお金を払わないで店を出た。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "希望や好みの対象を示す助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あなたが話したかった相手は誰か尋ねている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "文の主語を示す"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2028980,
+   "term": "で",
+   "senses": [
+    {
+     "defs": [
+      "動作が行われる場所を示す助詞。"
+     ],
+     "notes": [
+      "動作が行われる場所を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "パーティーで彼女が何を着ていたか、覚えているか尋ねている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動作が行われる時を示す助詞。"
+     ],
+     "notes": [
+      "動作が行われる時を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "次の日曜日で、ここに2か月いることになる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "手段や道具、基準や割合を示す助詞。"
+     ],
+     "notes": [
+      "手段や道具を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "2対1の予想で、そのチームが勝つだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前の話を受けて、次の話へつなぐ言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "それから電話したらしいが、相手が問題だった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "前に続く結果を導く"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話を変えるときに使う言葉。"
+     ],
+     "notes": [],
+     "example_ja": "で、話は変わるけど。",
+     "example_paraphrases": [
+      "別の話題に移るときの言い方。"
+     ],
+     "info": [],
+     "xrefs": [
+      "話題を変えるときに使う"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2654270,
+   "term": "で",
+   "senses": [
+    {
+     "defs": [
+      "な形容詞や名詞に付き、文を並べてつなぐ助詞。"
+     ],
+     "notes": [
+      "やわらかく文をつなぐ形。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "市の動物園は広くて新しい。",
+      "その部屋は広く、明るい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前の動作に続く動作を示す助詞。"
+     ],
+     "notes": [
+      "「…て、…」の形で続ける。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は帽子を取って、ていねいに頭を下げた。",
+      "彼はバランスを失って倒れた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "原因や理由を表してつなぐ助詞。"
+     ],
+     "notes": [
+      "原因や理由を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "暑いので彼は眠れなかった。",
+      "私は忙しいので行けない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "手段や方法を表してつなぐ助詞。"
+     ],
+     "notes": [
+      "手段や方法を表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はバスを使わず、歩いて学校へ行く。",
+      "彼は泳ぎながら川の向こう岸へ行った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前の内容と反対の内容をつなぐ助詞。"
+     ],
+     "notes": [
+      "反対の内容を表す。"
+     ],
+     "example_ja": "きれいで、使いにくい。",
+     "example_paraphrases": [
+      "きれいなのに使いにくい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞に付き、補助動詞とつなぐ助詞。"
+     ],
+     "notes": [
+      "「ている」「ていく」などの形で使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は帽子をかぶった状態だ。",
+      "彼はすっかり変わった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞に付き、別の動詞と組み合わせる助詞。"
+     ],
+     "notes": [
+      "「やって来る」などの形で使う。"
+     ],
+     "example_ja": "鳥が飛んで来た。",
+     "example_paraphrases": [
+      "鳥が飛びながらこちらへ来た、という内容。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞に付き、依頼や軽い命令を表す助詞。"
+     ],
+     "notes": [
+      "文の終わりに付き、頼む気持ちを表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "電話番号を教えてほしい。",
+      "窓を閉めてほしい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2844355,
+   "term": "で",
+   "senses": [
+    {
+     "defs": [
+      "動詞の打ち消しの形に付き、…しないで、の意を表す。"
+     ],
+     "notes": [
+      "動詞の打ち消しの形に付く。"
+     ],
+     "example_ja": "何も言わで帰った。",
+     "example_paraphrases": [
+      "何も言わないで帰った、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "…しないで"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2086640,
+   "term": "し",
+   "senses": [
+    {
+     "defs": [
+      "事柄を並べて挙げ、追加する意を表す助詞。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "トムもジェーンも来なかった、と並べて述べる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "いくつかある理由の一つを示す助詞。"
+     ],
+     "notes": [
+      "理由が複数あるうちの一つを表す。"
+     ],
+     "example_ja": "安いし、近くて便利だ。",
+     "example_paraphrases": [
+      "値段も安いし、場所も便利だ、という内容。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "文の終わりに付き、理由をほのめかす助詞。"
+     ],
+     "notes": [
+      "文の終わりに付き、言わない結論の理由を示す。"
+     ],
+     "example_ja": "明日は朝が早いし。",
+     "example_paraphrases": [
+      "早く寝る理由をほのめかす言い方。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

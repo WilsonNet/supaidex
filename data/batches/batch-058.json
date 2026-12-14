@@ -1,0 +1,2212 @@
+{
+  "batch": "batch-058",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1605845,
+      "term": "陽",
+      "reading": "よう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "(the) positive"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "yang (in Chinese divination)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "② yin (in Chinese divination)",
+              "query": "陰",
+              "text": "陰"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "the open",
+            "visible place",
+            "public place"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "(both) openly and covertly; publicly and privately; implicitly and explicitly",
+              "query": "陰に陽に",
+              "text": "陰に陽に"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1215870,
+      "term": "関心",
+      "reading": "かんしん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "concern",
+            "interest"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は美術に非常な関心を抱いています。",
+              "en": "I am deeply interested in art."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1275210,
+      "term": "効率",
+      "reading": "こうりつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "efficiency"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は事務効率をよくする案を出した。",
+              "en": "He put forward a plan for improving office efficiency."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1592990,
+      "term": "交代",
+      "reading": "こうたい",
+      "variants": [
+        "交替（こうたい）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "change",
+            "alternation",
+            "rotation",
+            "replacement",
+            "substitution",
+            "shift",
+            "relief",
+            "taking turns"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "我々は交替で車を運転した。",
+              "en": "We took turns driving the car."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1336900,
+      "term": "重量",
+      "reading": "じゅうりょう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "weight"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "体積が大きいからといって常に重量も重いとは限らない。",
+              "en": "Great bulk does not always mean great weight."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1366000,
+      "term": "進化",
+      "reading": "しんか",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "evolution"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "絶滅は進化の一部である。",
+              "en": "Extinction is part of evolution."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "evolution",
+            "becoming more advanced",
+            "progress",
+            "development",
+            "improvement"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "② regression (e.g. of society); deterioration; degeneration",
+              "query": "退化",
+              "text": "退化"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1512670,
+      "term": "勉強",
+      "reading": "べんきょう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "study"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "学校ではどんな科目を勉強しますか。",
+              "en": "What subjects do you study at school?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "diligence",
+            "working hard"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "experience",
+            "knowledge",
+            "lesson (for the future)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "discount",
+            "price reduction"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1514320,
+      "term": "歩く",
+      "reading": "あるく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to walk"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "歩いて行きますか？それともバスで行きますか？",
+              "en": "Will you go on foot or by bus?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to go around",
+            "to travel around",
+            "to visit various places"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1172660,
+      "term": "運ぶ",
+      "reading": "はこぶ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5b",
+            "vt"
+          ],
+          "defs": [
+            "to carry",
+            "to transport",
+            "to move",
+            "to convey"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "荷物を二階に運んでいただけませんか。",
+              "en": "Would you carry my luggage upstairs?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5b",
+            "vt"
+          ],
+          "defs": [
+            "to come",
+            "to go"
+          ],
+          "notes": [
+            "as お運びになる, お運び下さる, etc."
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5b",
+            "vt"
+          ],
+          "defs": [
+            "to use (a brush, chopsticks, etc.)",
+            "to move"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5b",
+            "vt"
+          ],
+          "defs": [
+            "to carry out",
+            "to proceed with",
+            "to arrange"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5b",
+            "vi"
+          ],
+          "defs": [
+            "to go (well, etc.)",
+            "to proceed",
+            "to progress"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "仕事はすらすらと運んだ。",
+              "en": "The work progressed smoothly."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1164650,
+      "term": "一旦",
+      "reading": "いったん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adv",
+            "uk"
+          ],
+          "defs": [
+            "once"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "いったんしたことは元どおりにならない。",
+              "en": "What is done cannot be undone."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adv",
+            "uk"
+          ],
+          "defs": [
+            "for a short time",
+            "briefly",
+            "temporarily"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "いったん着地した怪物は、瞬間ふたたび跳躍して私の頭上にいた。",
+              "en": "Having once landed the monster immediately jumped again and was over my head."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "one morning"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1432880,
+      "term": "通じる",
+      "reading": "つうじる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to be open (to traffic)",
+            "to lead (to)",
+            "to connect (to)",
+            "to run (from, between; e.g. bus service)",
+            "to extend (up to)",
+            "to go (to)",
+            "to reach"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その道は駅に通じている。",
+              "en": "This road leads to the station."
+            },
+            {
+              "ja": "このドアは書斎に通じている。",
+              "en": "This door leads to the study."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "to flow (of a liquid, current, etc.)",
+            "to pass (through)",
+            "to get through (e.g. of a signal)",
+            "to connect (e.g. of a call)",
+            "to work (of a phone line)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この辺にはガスが通じてますか。",
+              "en": "Is gas available in this neighborhood?"
+            },
+            {
+              "ja": "電話が通じません。",
+              "en": "The telephone doesn't work."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to be conveyed (of an intention, meaning, etc.)",
+            "to be understood (by)",
+            "to be comprehended",
+            "to get across (e.g. of an idea)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼にはロシア語が通じる。",
+              "en": "He is learned in Russian."
+            },
+            {
+              "ja": "私は英語で話が通じた。",
+              "en": "I could make myself understood in English."
+            },
+            {
+              "ja": "彼女は電話が通じるとすぐ話し始めた。",
+              "en": "She started talking as soon as she got through."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to be well versed (in)",
+            "to be proficient (in)",
+            "to know a lot (about)",
+            "to be familiar (with)"
+          ],
+          "notes": [
+            "oft. as 通じている"
+          ],
+          "examples": [
+            {
+              "ja": "彼は外国事情に通じている。",
+              "en": "He is well versed in foreign affairs."
+            },
+            {
+              "ja": "彼は歴史全体に通じている。",
+              "en": "He is well acquainted with history as a whole."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to be widespread",
+            "to be commonly known",
+            "to be prevalent"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to have an effect",
+            "to work",
+            "to be on par (with)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼にはその冗談が通じなかった。",
+              "en": "He could not see the joke."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to communicate secretly (with the enemy)",
+            "to conspire (with)",
+            "to betray"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to have an affair (with)",
+            "to have an illicit relationship",
+            "to be intimate (with)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to be relevant (to)",
+            "to concern"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "シェイクスピアは一時代だけの人ではなくて、あらゆる時代に通じる人であった。",
+              "en": "Shakespeare was not of an age but for all time."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to have bowel movement",
+            "to (be able to) defacate"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to convey (an intention, feeling, etc.)",
+            "to get (something) across",
+            "to communicate",
+            "to make (someone) understand"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to give out (e.g. a business card)",
+            "to hand out (a name card)"
+          ],
+          "notes": [
+            "oft. as 刺を～"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to do via (something)",
+            "to go through (someone)",
+            "to do by using"
+          ],
+          "notes": [
+            "as ...を通じて"
+          ],
+          "examples": [
+            {
+              "ja": "貨幣は銀行制度を通じて流通する。",
+              "en": "Money circulates through the banking system."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① through; via; by (using)",
+              "query": "通じて",
+              "text": "通じて"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to span the entirety (of)",
+            "to concern (all of)",
+            "to extend (all across)"
+          ],
+          "notes": [
+            "as ...を通じて"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② throughout (e.g. the year); all through; all over (e.g. the country)",
+              "query": "通じて",
+              "text": "通じて"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1281690,
+      "term": "行",
+      "reading": "ぎょう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "line (of text)",
+            "row",
+            "verse"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は１０行に１０個の間違いをした。",
+              "en": "He made ten mistakes in as many lines."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "carya (austerities)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "samskara (formations)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "semi-cursive style (of writing Chinese characters)",
+            "running style"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "semi-cursive style (of writing Chinese characters); running style",
+              "query": "行書",
+              "text": "行書"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1510950,
+      "term": "変換",
+      "reading": "へんかん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "change",
+            "conversion",
+            "transformation"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "このファイルをウインドウズ９５対応のファイルに変換して再送してくれますか。",
+              "en": "Could you convert this file into a Windows 95 compatible file and re-send it?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "transformation"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1420900,
+      "term": "地下鉄",
+      "reading": "ちかてつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "abbr"
+          ],
+          "defs": [
+            "subway",
+            "metro",
+            "underground (railway)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "地下鉄で行きたいのです。",
+              "en": "I want to get there by subway."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "subway; metro; underground railway",
+              "query": "地下鉄道",
+              "text": "地下鉄道"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1532090,
+      "term": "命中",
+      "reading": "めいちゅう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "(direct) hit",
+            "hitting the mark"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "戦艦ビスマルク号を海のもくずとするには、何発もの魚雷を命中させなければならなかった。",
+              "en": "It took many torpedo hits to send the battleship Bismarck to Davy Jones's locker."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1520190,
+      "term": "防ぐ",
+      "reading": "ふせぐ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5g",
+            "vt"
+          ],
+          "defs": [
+            "to defend against",
+            "to protect against"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "塩は魚が腐るのを防ぐ。",
+              "en": "Salt preserves fish from spoilage."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5g",
+            "vt"
+          ],
+          "defs": [
+            "to prevent",
+            "to avert",
+            "to avoid"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1204070,
+      "term": "外部",
+      "reading": "がいぶ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "outside (e.g. of a building)",
+            "exterior"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "秘密が外部に漏れた。",
+              "en": "The secret leaked out."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "outside (of a group, company, etc.)",
+            "outside world"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "田舎の人々は外部の人に対して昔から疑い深い。",
+              "en": "Country people are traditionally suspicious of strangers."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1515440,
+      "term": "包囲",
+      "reading": "ほうい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "siege",
+            "encirclement",
+            "envelopment",
+            "surrounding",
+            "besiegement"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "警察はその建物を包囲した。",
+              "en": "The police have surrounded the building."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1421970,
+      "term": "遅い",
+      "reading": "おそい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "slow"
+          ],
+          "notes": [
+            "occ. written as 鈍い"
+          ],
+          "examples": [
+            {
+              "ja": "彼は物覚えが遅い。",
+              "en": "He is slow to learn."
+            },
+            {
+              "ja": "私は新しい環境に順応するのが遅い。",
+              "en": "I am slow to adapt myself to new circumstances."
+            },
+            {
+              "ja": "彼女は走るのが遅い。",
+              "en": "She is a slow runner."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "late"
+          ],
+          "notes": [
+            "occ. written as 晩い"
+          ],
+          "examples": [
+            {
+              "ja": "彼の父はいつも帰宅が遅い。",
+              "en": "His father always comes home late."
+            },
+            {
+              "ja": "彼がこんなに遅いのは変だ。",
+              "en": "It is odd that he is so late."
+            },
+            {
+              "ja": "ジムの父はいつも帰宅が遅い。",
+              "en": "Jim's father always comes home late."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-i"
+          ],
+          "defs": [
+            "too late"
+          ],
+          "notes": [
+            "usu. as もう〜 or もはや〜; occ. written as 晩い"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1441080,
+      "term": "転換",
+      "reading": "てんかん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi",
+            "adj-no"
+          ],
+          "defs": [
+            "conversion",
+            "diversion",
+            "changeover",
+            "commutation",
+            "switchover"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "工場は石炭から、より清潔な燃料への転換を強く要求されている。",
+              "en": "Factories have been urged to switch from coal to a cleaner fuel."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1451900,
+      "term": "同一",
+      "reading": "どういつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-no",
+            "adj-na"
+          ],
+          "defs": [
+            "identical",
+            "same",
+            "one and the same",
+            "equal"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "これは私が先日なくしたのと同一の鉛筆である。",
+              "en": "This is the same pencil that I lost the other day."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-no",
+            "adj-na"
+          ],
+          "defs": [
+            "fair",
+            "equal treatment",
+            "without discrimination"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1956570,
+      "term": "祖",
+      "reading": "そ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "ancestor",
+            "forefather",
+            "progenitor"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "originator",
+            "pioneer",
+            "inventor",
+            "founder"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "grandfather"
+          ],
+          "notes": [
+            "orig. meaning"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1087820,
+      "term": "ドア",
+      "reading": "ドア",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "door"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "このドアは書斎に通じている。",
+              "en": "This door leads to the study."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1205880,
+      "term": "確定",
+      "reading": "かくてい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "decision",
+            "settlement",
+            "confirmation",
+            "establishment"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "月曜までに確定見積もりが必要です。",
+              "en": "We need a firm quotation by Monday."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1090020,
+      "term": "ナショナル",
+      "reading": "ナショナル",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-f",
+            "adj-na"
+          ],
+          "defs": [
+            "national"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1543000,
+      "term": "予算",
+      "reading": "よさん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs"
+          ],
+          "defs": [
+            "estimate (of costs)",
+            "budget"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "委員会は予算を承認した。",
+              "en": "The committee approved the budget."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1520380,
+      "term": "防止",
+      "reading": "ぼうし",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "n-suf",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "prevention",
+            "check"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "チョコレートにはＬＤＬの酸化を防止する力がある。",
+              "en": "Chocolate acts to prevent LDL oxidisation."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1156690,
+      "term": "意図",
+      "reading": "いと",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "intention",
+            "aim",
+            "design"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "意図していたものとかけ離れた結果となった。",
+              "en": "It had an effect alien from the one intended."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1303190,
+      "term": "山脈",
+      "reading": "さんみゃく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "mountain range",
+            "mountain belt"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は山脈を見た。",
+              "en": "I saw a chain of mountains."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1235950,
+      "term": "境",
+      "reading": "さかい",
+      "variants": [
+        "境（きょう）",
+        "界（さかい）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "border",
+            "boundary"
+          ],
+          "notes": [
+            "usu. さかい"
+          ],
+          "examples": [
+            {
+              "ja": "彼は生死の境をさ迷った。",
+              "en": "He hovered between life and death."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "turning point",
+            "watershed"
+          ],
+          "notes": [
+            "often ...を～に"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "area",
+            "region",
+            "spot",
+            "space",
+            "environment"
+          ],
+          "notes": [
+            "usu. きょう"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "psychological state",
+            "mental state"
+          ],
+          "notes": [
+            "usu. きょう"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "Buddh"
+          ],
+          "defs": [
+            "cognitive object",
+            "something perceptible by the sense organs or mind"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1449540,
+      "term": "答える",
+      "reading": "こたえる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vi"
+          ],
+          "defs": [
+            "to answer",
+            "to reply"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "「はい、ありません」とジョーダンさんは答えた。",
+              "en": "\"No, I don't,\" said Mr Jordan."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1076460,
+      "term": "タレント",
+      "reading": "タレント",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "(TV or radio) entertainer",
+            "television personality",
+            "radio personality"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あのタレントはひっぱりだこである。",
+              "en": "That talent is much sought after."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "talent",
+            "skill"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "talent (ancient unit of weight and currency)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "talent (ancient unit of weight and currency)",
+              "query": "タラント",
+              "text": "タラント"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1432670,
+      "term": "追放",
+      "reading": "ついほう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "exile",
+            "banishment",
+            "eviction",
+            "deportation",
+            "purge",
+            "expulsion",
+            "ousting"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "支配者は打倒され国外に追放された。",
+              "en": "The ruler was overthrown and banished from the country."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "elimination (e.g. of poverty)",
+            "removal"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私達は国民から麻薬を追放しなければならない。",
+              "en": "We must rid the nation of drugs."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1588840,
+      "term": "覆う",
+      "reading": "おおう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5u",
+            "vt"
+          ],
+          "defs": [
+            "to cover",
+            "to hide",
+            "to conceal",
+            "to wrap",
+            "to disguise"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "机はほこりで覆われている。",
+              "en": "The desk is covered with dust."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1077250,
+      "term": "ダンス",
+      "reading": "ダンス",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "dance",
+            "dancing"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ダンスはスタイルをよくするのにいい。",
+              "en": "Dancing is good for the figure."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1404110,
+      "term": "即位",
+      "reading": "そくい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "accession to the throne",
+            "enthronement"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "エリザベス女王の即位５０年の記念に贈られたものみたいです。",
+              "en": "It seems it was a gift for the 50th anniversary of Queen Elizabeth's accession to the throne."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1316710,
+      "term": "次男",
+      "reading": "じなん",
+      "variants": [
+        "二男（じなん）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "second son"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1352780,
+      "term": "上海",
+      "reading": "シャンハイ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Shanghai (China)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この前中国へ行ったとき、上海を訪れた。",
+              "en": "The last time I went to China, I visited Shanghai."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1016610,
+      "term": "アップ",
+      "reading": "アップ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "n-suf",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "rise",
+            "increase",
+            "raising",
+            "lifting",
+            "going up"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "トムは勤務終了時間を超えて働くと、５割アップの時給をもらっていた。",
+              "en": "Tom got time and a half when he worked beyond his usual quitting time."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "① fall; decrease; drop; going down",
+              "query": "ダウン",
+              "text": "ダウン"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "abbr"
+          ],
+          "defs": [
+            "upload",
+            "posting online"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "upload",
+              "query": "アップロード",
+              "text": "アップロード"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "abbr"
+          ],
+          "defs": [
+            "close-up"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① close-up",
+              "query": "クローズアップ",
+              "text": "クローズアップ"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi",
+            "abbr",
+            "film",
+            "tv"
+          ],
+          "defs": [
+            "completion of filming"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "completion of filming; wrap",
+              "query": "クランクアップ",
+              "text": "クランクアップ"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "upswept hairstyle"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "upswept hairstyle",
+              "query": "アップスタイル",
+              "text": "アップスタイル"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "being up (in points, games, etc.)",
+            "being ahead",
+            "leading"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "⑥ being down (in points, games, etc.); being behind; trailing",
+              "query": "ダウン",
+              "text": "ダウン"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "warm-up"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "warming up; warm-up",
+              "query": "ウォーミングアップ",
+              "text": "ウォーミングアップ"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "n-suf",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "finishing",
+            "completion",
+            "being over"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1084700,
+      "term": "トーナメント",
+      "reading": "トーナメント",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "tournament"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "このトーナメントに優勝するには、７回続けて勝たなくてはいけません。",
+              "en": "We have to win seven times in a row to win this tournament."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "knockout tournament (esp. single-elimination)",
+            "elimination tournament"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1453680,
+      "term": "導く",
+      "reading": "みちびく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to guide",
+            "to lead",
+            "to show the way",
+            "to conduct"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼女は老人を部屋に導いた。",
+              "en": "She led the old man into the room."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to derive",
+            "to deduce"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "このことから、大規模な人口移動は経済変化の結果ではないという議論を導くことができる。",
+              "en": "From this we can derive the argument that major population shifts are not the result of economic change."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to derive a formula",
+              "query": "方程式を導く",
+              "text": "方程式を導く"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

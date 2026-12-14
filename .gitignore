@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Source data (large, fetched on demand)
+data/source/
+data/cache/
+data/todo/
+data/todo2/
+
+# Generated artifacts
+data/generated/*.tmp
+docs/build/
+
+# OS
+.DS_Store

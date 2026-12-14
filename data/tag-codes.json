@@ -1,0 +1,2036 @@
+{
+ "Buddh": {
+  "english_labels": [
+   "Buddhism"
+  ],
+  "titles": [
+   "Buddhism"
+  ],
+  "count": 2064
+ },
+ "Christn": {
+  "english_labels": [
+   "Christian"
+  ],
+  "titles": [
+   "Christianity"
+  ],
+  "count": 235
+ },
+ "MA": {
+  "english_labels": [
+   "martial arts"
+  ],
+  "titles": [
+   "martial arts"
+  ],
+  "count": 334
+ },
+ "Shinto": {
+  "english_labels": [
+   "Shintō"
+  ],
+  "titles": [
+   "Shinto"
+  ],
+  "count": 263
+ },
+ "abbr": {
+  "english_labels": [
+   "abbr."
+  ],
+  "titles": [
+   "abbreviation"
+  ],
+  "count": 5906
+ },
+ "adj-f": {
+  "english_labels": [
+   "adjectival"
+  ],
+  "titles": [
+   "noun or verb acting prenominally"
+  ],
+  "count": 1779
+ },
+ "adj-i": {
+  "english_labels": [
+   "adjective"
+  ],
+  "titles": [
+   "adjective (keiyoushi)"
+  ],
+  "count": 3598
+ },
+ "adj-ix": {
+  "english_labels": [
+   "adjective"
+  ],
+  "titles": [
+   "adjective (keiyoushi) - yoi/ii class"
+  ],
+  "count": 515
+ },
+ "adj-ku": {
+  "english_labels": [
+   "ku-adj"
+  ],
+  "titles": [
+   "'ku' adjective (archaic)"
+  ],
+  "count": 50
+ },
+ "adj-na": {
+  "english_labels": [
+   "na-adj"
+  ],
+  "titles": [
+   "adjectival nouns or quasi-adjectives (keiyodoshi)"
+  ],
+  "count": 8055
+ },
+ "adj-nari": {
+  "english_labels": [
+   "nari"
+  ],
+  "titles": [
+   "archaic/formal form of na-adjective"
+  ],
+  "count": 45
+ },
+ "adj-no": {
+  "english_labels": [
+   "no-adj"
+  ],
+  "titles": [
+   "nouns which may take the genitive case particle 'no'"
+  ],
+  "count": 11115
+ },
+ "adj-pn": {
+  "english_labels": [
+   "adjectival"
+  ],
+  "titles": [
+   "pre-noun adjectival (rentaishi)"
+  ],
+  "count": 298
+ },
+ "adj-shiku": {
+  "english_labels": [
+   "shiku"
+  ],
+  "titles": [
+   "'shiku' adjective (archaic)"
+  ],
+  "count": 17
+ },
+ "adj-t": {
+  "english_labels": [
+   "taru"
+  ],
+  "titles": [
+   "'taru' adjective"
+  ],
+  "count": 1106
+ },
+ "adv": {
+  "english_labels": [
+   "adverb"
+  ],
+  "titles": [
+   "adverb (fukushi)"
+  ],
+  "count": 7901
+ },
+ "adv-to": {
+  "english_labels": [
+   "to-adverb"
+  ],
+  "titles": [
+   "adverb taking the 'to' particle"
+  ],
+  "count": 3772
+ },
+ "agric": {
+  "english_labels": [
+   "agriculture"
+  ],
+  "titles": [
+   "agriculture"
+  ],
+  "count": 60
+ },
+ "anat": {
+  "english_labels": [
+   "anatomy"
+  ],
+  "titles": [
+   "anatomy"
+  ],
+  "count": 1044
+ },
+ "arch": {
+  "english_labels": [
+   "archaic"
+  ],
+  "titles": [
+   "archaic"
+  ],
+  "count": 5893
+ },
+ "archeol": {
+  "english_labels": [
+   "archeology"
+  ],
+  "titles": [
+   "archeology"
+  ],
+  "count": 48
+ },
+ "archit": {
+  "english_labels": [
+   "architecture"
+  ],
+  "titles": [
+   "architecture"
+  ],
+  "count": 221
+ },
+ "art": {
+  "english_labels": [
+   "art"
+  ],
+  "titles": [
+   "art, aesthetics"
+  ],
+  "count": 156
+ },
+ "astron": {
+  "english_labels": [
+   "astronomy"
+  ],
+  "titles": [
+   "astronomy"
+  ],
+  "count": 887
+ },
+ "audvid": {
+  "english_labels": [
+   "audiovisual"
+  ],
+  "titles": [
+   "audiovisual"
+  ],
+  "count": 4
+ },
+ "aux": {
+  "english_labels": [
+   "auxiliary"
+  ],
+  "titles": [
+   "auxiliary"
+  ],
+  "count": 72
+ },
+ "aux-adj": {
+  "english_labels": [
+   "aux-adj"
+  ],
+  "titles": [
+   "auxiliary adjective"
+  ],
+  "count": 16
+ },
+ "aux-v": {
+  "english_labels": [
+   "aux-verb"
+  ],
+  "titles": [
+   "auxiliary verb"
+  ],
+  "count": 238
+ },
+ "aviat": {
+  "english_labels": [
+   "aviation"
+  ],
+  "titles": [
+   "aviation"
+  ],
+  "count": 98
+ },
+ "baseb": {
+  "english_labels": [
+   "baseball"
+  ],
+  "titles": [
+   "baseball"
+  ],
+  "count": 893
+ },
+ "biochem": {
+  "english_labels": [
+   "biochemistry"
+  ],
+  "titles": [
+   "biochemistry"
+  ],
+  "count": 122
+ },
+ "biol": {
+  "english_labels": [
+   "biology"
+  ],
+  "titles": [
+   "biology"
+  ],
+  "count": 599
+ },
+ "bot": {
+  "english_labels": [
+   "botany"
+  ],
+  "titles": [
+   "botany"
+  ],
+  "count": 434
+ },
+ "boxing": {
+  "english_labels": [
+   "boxing"
+  ],
+  "titles": [
+   "boxing"
+  ],
+  "count": 66
+ },
+ "bra": {
+  "english_labels": [
+   "Brazil"
+  ],
+  "titles": [
+   "Brazilian"
+  ],
+  "count": 16
+ },
+ "bus": {
+  "english_labels": [
+   "business"
+  ],
+  "titles": [
+   "business"
+  ],
+  "count": 218
+ },
+ "cards": {
+  "english_labels": [
+   "card games"
+  ],
+  "titles": [
+   "card games"
+  ],
+  "count": 280
+ },
+ "chem": {
+  "english_labels": [
+   "chemistry"
+  ],
+  "titles": [
+   "chemistry"
+  ],
+  "count": 1344
+ },
+ "chmyth": {
+  "english_labels": [
+   "Chinese myth."
+  ],
+  "titles": [
+   "Chinese mythology"
+  ],
+  "count": 23
+ },
+ "chn": {
+  "english_labels": [
+   "childish"
+  ],
+  "titles": [
+   "children's language"
+  ],
+  "count": 302
+ },
+ "civeng": {
+  "english_labels": [
+   "civil eng."
+  ],
+  "titles": [
+   "civil engineering"
+  ],
+  "count": 20
+ },
+ "cloth": {
+  "english_labels": [
+   "clothing"
+  ],
+  "titles": [
+   "clothing"
+  ],
+  "count": 118
+ },
+ "col": {
+  "english_labels": [
+   "colloquial"
+  ],
+  "titles": [
+   "colloquial"
+  ],
+  "count": 3964
+ },
+ "comp": {
+  "english_labels": [
+   "computing"
+  ],
+  "titles": [
+   "computing"
+  ],
+  "count": 14035
+ },
+ "conj": {
+  "english_labels": [
+   "conjunction"
+  ],
+  "titles": [
+   "conjunction"
+  ],
+  "count": 484
+ },
+ "cop": {
+  "english_labels": [
+   "copula"
+  ],
+  "titles": [
+   "copula"
+  ],
+  "count": 23
+ },
+ "cryst": {
+  "english_labels": [
+   "crystal"
+  ],
+  "titles": [
+   "crystallography"
+  ],
+  "count": 12
+ },
+ "ctr": {
+  "english_labels": [
+   "counter"
+  ],
+  "titles": [
+   "counter"
+  ],
+  "count": 441
+ },
+ "dated": {
+  "english_labels": [
+   "dated"
+  ],
+  "titles": [
+   "dated term"
+  ],
+  "count": 925
+ },
+ "dent": {
+  "english_labels": [
+   "dentistry"
+  ],
+  "titles": [
+   "dentistry"
+  ],
+  "count": 51
+ },
+ "derog": {
+  "english_labels": [
+   "derogatory"
+  ],
+  "titles": [
+   "derogatory"
+  ],
+  "count": 888
+ },
+ "ecol": {
+  "english_labels": [
+   "ecology"
+  ],
+  "titles": [
+   "ecology"
+  ],
+  "count": 17
+ },
+ "econ": {
+  "english_labels": [
+   "economics"
+  ],
+  "titles": [
+   "economics"
+  ],
+  "count": 165
+ },
+ "elec": {
+  "english_labels": [
+   "electricity"
+  ],
+  "titles": [
+   "electricity, elec. eng."
+  ],
+  "count": 113
+ },
+ "electr": {
+  "english_labels": [
+   "electronics"
+  ],
+  "titles": [
+   "electronics"
+  ],
+  "count": 135
+ },
+ "embryo": {
+  "english_labels": [
+   "embryology"
+  ],
+  "titles": [
+   "embryology"
+  ],
+  "count": 14
+ },
+ "engr": {
+  "english_labels": [
+   "engineering"
+  ],
+  "titles": [
+   "engineering"
+  ],
+  "count": 79
+ },
+ "ent": {
+  "english_labels": [
+   "entomology"
+  ],
+  "titles": [
+   "entomology"
+  ],
+  "count": 19
+ },
+ "euph": {
+  "english_labels": [
+   "euphemism"
+  ],
+  "titles": [
+   "euphemistic"
+  ],
+  "count": 137
+ },
+ "exp": {
+  "english_labels": [
+   "exp"
+  ],
+  "titles": [
+   "expressions (phrases, clauses, etc.)"
+  ],
+  "count": 20549
+ },
+ "fam": {
+  "english_labels": [
+   "familiar"
+  ],
+  "titles": [
+   "familiar language"
+  ],
+  "count": 318
+ },
+ "fem": {
+  "english_labels": [
+   "feminine"
+  ],
+  "titles": [
+   "female term or language"
+  ],
+  "count": 184
+ },
+ "figskt": {
+  "english_labels": [
+   "skating"
+  ],
+  "titles": [
+   "figure skating"
+  ],
+  "count": 35
+ },
+ "film": {
+  "english_labels": [
+   "film"
+  ],
+  "titles": [
+   "film"
+  ],
+  "count": 66
+ },
+ "finc": {
+  "english_labels": [
+   "finance"
+  ],
+  "titles": [
+   "finance"
+  ],
+  "count": 525
+ },
+ "fish": {
+  "english_labels": [
+   "fishing"
+  ],
+  "titles": [
+   "fishing"
+  ],
+  "count": 122
+ },
+ "food": {
+  "english_labels": [
+   "food"
+  ],
+  "titles": [
+   "food, cooking"
+  ],
+  "count": 3554
+ },
+ "form": {
+  "english_labels": [
+   "formal"
+  ],
+  "titles": [
+   "formal or literary term"
+  ],
+  "count": 963
+ },
+ "gardn": {
+  "english_labels": [
+   "gardening"
+  ],
+  "titles": [
+   "gardening, horticulture"
+  ],
+  "count": 14
+ },
+ "genet": {
+  "english_labels": [
+   "genetics"
+  ],
+  "titles": [
+   "genetics"
+  ],
+  "count": 91
+ },
+ "geogr": {
+  "english_labels": [
+   "geography"
+  ],
+  "titles": [
+   "geography"
+  ],
+  "count": 20
+ },
+ "geol": {
+  "english_labels": [
+   "geology"
+  ],
+  "titles": [
+   "geology"
+  ],
+  "count": 399
+ },
+ "geom": {
+  "english_labels": [
+   "geometry"
+  ],
+  "titles": [
+   "geometry"
+  ],
+  "count": 88
+ },
+ "go": {
+  "english_labels": [
+   "go (game)"
+  ],
+  "titles": [
+   "go (game)"
+  ],
+  "count": 446
+ },
+ "golf": {
+  "english_labels": [
+   "golf"
+  ],
+  "titles": [
+   "golf"
+  ],
+  "count": 203
+ },
+ "gramm": {
+  "english_labels": [
+   "grammar"
+  ],
+  "titles": [
+   "grammar"
+  ],
+  "count": 481
+ },
+ "grmyth": {
+  "english_labels": [
+   "Greek myth."
+  ],
+  "titles": [
+   "Greek mythology"
+  ],
+  "count": 119
+ },
+ "hanaf": {
+  "english_labels": [
+   "hanafuda"
+  ],
+  "titles": [
+   "hanafuda"
+  ],
+  "count": 187
+ },
+ "hist": {
+  "english_labels": [
+   "historical"
+  ],
+  "titles": [
+   "historical term"
+  ],
+  "count": 3818
+ },
+ "hob": {
+  "english_labels": [
+   "Hokkaidō"
+  ],
+  "titles": [
+   "Hokkaido-ben"
+  ],
+  "count": 40
+ },
+ "hon": {
+  "english_labels": [
+   "honorific"
+  ],
+  "titles": [
+   "honorific or respectful (sonkeigo) language"
+  ],
+  "count": 1055
+ },
+ "horse": {
+  "english_labels": [
+   "horse racing"
+  ],
+  "titles": [
+   "horse racing"
+  ],
+  "count": 67
+ },
+ "hum": {
+  "english_labels": [
+   "humble"
+  ],
+  "titles": [
+   "humble (kenjougo) language"
+  ],
+  "count": 401
+ },
+ "id": {
+  "english_labels": [
+   "idiom"
+  ],
+  "titles": [
+   "idiomatic expression"
+  ],
+  "count": 2307
+ },
+ "int": {
+  "english_labels": [
+   "interjection"
+  ],
+  "titles": [
+   "interjection (kandoushi)"
+  ],
+  "count": 1590
+ },
+ "internet": {
+  "english_labels": [
+   "internet"
+  ],
+  "titles": [
+   "Internet"
+  ],
+  "count": 359
+ },
+ "joc": {
+  "english_labels": [
+   "jocular"
+  ],
+  "titles": [
+   "jocular, humorous term"
+  ],
+  "count": 343
+ },
+ "jpmyth": {
+  "english_labels": [
+   "Japanese myth."
+  ],
+  "titles": [
+   "Japanese mythology"
+  ],
+  "count": 84
+ },
+ "kabuki": {
+  "english_labels": [
+   "kabuki"
+  ],
+  "titles": [
+   "kabuki"
+  ],
+  "count": 74
+ },
+ "ksb": {
+  "english_labels": [
+   "Kansai"
+  ],
+  "titles": [
+   "Kansai-ben"
+  ],
+  "count": 465
+ },
+ "ktb": {
+  "english_labels": [
+   "Kantō"
+  ],
+  "titles": [
+   "Kantou-ben"
+  ],
+  "count": 72
+ },
+ "kyb": {
+  "english_labels": [
+   "Kyōto"
+  ],
+  "titles": [
+   "Kyoto-ben"
+  ],
+  "count": 44
+ },
+ "kyu": {
+  "english_labels": [
+   "Kyūshū"
+  ],
+  "titles": [
+   "Kyuushuu-ben"
+  ],
+  "count": 31
+ },
+ "law": {
+  "english_labels": [
+   "law"
+  ],
+  "titles": [
+   "law"
+  ],
+  "count": 1037
+ },
+ "leg": {
+  "english_labels": [
+   "legend"
+  ],
+  "titles": [
+   "legend"
+  ],
+  "count": 18
+ },
+ "ling": {
+  "english_labels": [
+   "linguistics"
+  ],
+  "titles": [
+   "linguistics"
+  ],
+  "count": 680
+ },
+ "logic": {
+  "english_labels": [
+   "logic"
+  ],
+  "titles": [
+   "logic"
+  ],
+  "count": 78
+ },
+ "m-sl": {
+  "english_labels": [
+   "manga slang"
+  ],
+  "titles": [
+   "manga slang"
+  ],
+  "count": 77
+ },
+ "mahj": {
+  "english_labels": [
+   "mahjong"
+  ],
+  "titles": [
+   "mahjong"
+  ],
+  "count": 468
+ },
+ "male": {
+  "english_labels": [
+   "masculine"
+  ],
+  "titles": [
+   "male term or language"
+  ],
+  "count": 131
+ },
+ "manga": {
+  "english_labels": [
+   "manga"
+  ],
+  "titles": [
+   "manga"
+  ],
+  "count": 7
+ },
+ "math": {
+  "english_labels": [
+   "math"
+  ],
+  "titles": [
+   "mathematics"
+  ],
+  "count": 1484
+ },
+ "mech": {
+  "english_labels": [
+   "mech. eng."
+  ],
+  "titles": [
+   "mechanical engineering"
+  ],
+  "count": 15
+ },
+ "med": {
+  "english_labels": [
+   "medical"
+  ],
+  "titles": [
+   "medicine"
+  ],
+  "count": 3253
+ },
+ "met": {
+  "english_labels": [
+   "meteorology"
+  ],
+  "titles": [
+   "meteorology"
+  ],
+  "count": 74
+ },
+ "mil": {
+  "english_labels": [
+   "military"
+  ],
+  "titles": [
+   "military"
+  ],
+  "count": 330
+ },
+ "min": {
+  "english_labels": [
+   "mineralogy"
+  ],
+  "titles": [
+   "mineralogy"
+  ],
+  "count": 258
+ },
+ "mining": {
+  "english_labels": [
+   "mining"
+  ],
+  "titles": [
+   "mining"
+  ],
+  "count": 14
+ },
+ "motor": {
+  "english_labels": [
+   "motorsport"
+  ],
+  "titles": [
+   "motorsport"
+  ],
+  "count": 14
+ },
+ "music": {
+  "english_labels": [
+   "music"
+  ],
+  "titles": [
+   "music"
+  ],
+  "count": 1125
+ },
+ "n": {
+  "english_labels": [
+   "noun"
+  ],
+  "titles": [
+   "noun (common) (futsuumeishi)"
+  ],
+  "count": 258629
+ },
+ "n-pref": {
+  "english_labels": [
+   "prefix"
+  ],
+  "titles": [
+   "noun, used as a prefix"
+  ],
+  "count": 318
+ },
+ "n-suf": {
+  "english_labels": [
+   "suffix"
+  ],
+  "titles": [
+   "noun, used as a suffix"
+  ],
+  "count": 1087
+ },
+ "nab": {
+  "english_labels": [
+   "Nagano"
+  ],
+  "titles": [
+   "Nagano-ben"
+  ],
+  "count": 5
+ },
+ "net-sl": {
+  "english_labels": [
+   "net slang"
+  ],
+  "titles": [
+   "Internet slang"
+  ],
+  "count": 561
+ },
+ "noh": {
+  "english_labels": [
+   "noh"
+  ],
+  "titles": [
+   "noh"
+  ],
+  "count": 55
+ },
+ "num": {
+  "english_labels": [
+   "numeric"
+  ],
+  "titles": [
+   "numeric"
+  ],
+  "count": 479
+ },
+ "obs": {
+  "english_labels": [
+   "obsolete"
+  ],
+  "titles": [
+   "obsolete term"
+  ],
+  "count": 983
+ },
+ "on-mim": {
+  "english_labels": [
+   "mimetic"
+  ],
+  "titles": [
+   "onomatopoeic or mimetic word"
+  ],
+  "count": 3524
+ },
+ "ornith": {
+  "english_labels": [
+   "ornithology"
+  ],
+  "titles": [
+   "ornithology"
+  ],
+  "count": 19
+ },
+ "osb": {
+  "english_labels": [
+   "Ōsaka"
+  ],
+  "titles": [
+   "Osaka-ben"
+  ],
+  "count": 89
+ },
+ "paleo": {
+  "english_labels": [
+   "paleontology"
+  ],
+  "titles": [
+   "paleontology"
+  ],
+  "count": 1
+ },
+ "pathol": {
+  "english_labels": [
+   "pathology"
+  ],
+  "titles": [
+   "pathology"
+  ],
+  "count": 5
+ },
+ "person": {
+  "english_labels": [
+   "person"
+  ],
+  "titles": [
+   "full name of a particular person"
+  ],
+  "count": 22
+ },
+ "pharm": {
+  "english_labels": [
+   "pharmacology"
+  ],
+  "titles": [
+   "pharmacology"
+  ],
+  "count": 124
+ },
+ "phil": {
+  "english_labels": [
+   "philosophy"
+  ],
+  "titles": [
+   "philosophy"
+  ],
+  "count": 217
+ },
+ "photo": {
+  "english_labels": [
+   "photography"
+  ],
+  "titles": [
+   "photography"
+  ],
+  "count": 169
+ },
+ "physics": {
+  "english_labels": [
+   "physics"
+  ],
+  "titles": [
+   "physics"
+  ],
+  "count": 974
+ },
+ "physiol": {
+  "english_labels": [
+   "physiology"
+  ],
+  "titles": [
+   "physiology"
+  ],
+  "count": 133
+ },
+ "place": {
+  "english_labels": [
+   "place"
+  ],
+  "titles": [
+   "place name"
+  ],
+  "count": 2
+ },
+ "pn": {
+  "english_labels": [
+   "pronoun"
+  ],
+  "titles": [
+   "pronoun"
+  ],
+  "count": 703
+ },
+ "poet": {
+  "english_labels": [
+   "poetical"
+  ],
+  "titles": [
+   "poetical term"
+  ],
+  "count": 325
+ },
+ "pol": {
+  "english_labels": [
+   "polite"
+  ],
+  "titles": [
+   "polite (teineigo) language"
+  ],
+  "count": 632
+ },
+ "politics": {
+  "english_labels": [
+   "politics"
+  ],
+  "titles": [
+   "politics"
+  ],
+  "count": 37
+ },
+ "pref": {
+  "english_labels": [
+   "prefix"
+  ],
+  "titles": [
+   "prefix"
+  ],
+  "count": 490
+ },
+ "print": {
+  "english_labels": [
+   "printing"
+  ],
+  "titles": [
+   "printing"
+  ],
+  "count": 246
+ },
+ "proverb": {
+  "english_labels": [
+   "proverb"
+  ],
+  "titles": [
+   "proverb"
+  ],
+  "count": 1364
+ },
+ "prowres": {
+  "english_labels": [
+   "wrestling"
+  ],
+  "titles": [
+   "professional wrestling"
+  ],
+  "count": 69
+ },
+ "prt": {
+  "english_labels": [
+   "particle"
+  ],
+  "titles": [
+   "particle"
+  ],
+  "count": 280
+ },
+ "psy": {
+  "english_labels": [
+   "psychiatry"
+  ],
+  "titles": [
+   "psychiatry"
+  ],
+  "count": 133
+ },
+ "psyanal": {
+  "english_labels": [
+   "psychoanalysis"
+  ],
+  "titles": [
+   "psychoanalysis"
+  ],
+  "count": 30
+ },
+ "psych": {
+  "english_labels": [
+   "psychology"
+  ],
+  "titles": [
+   "psychology"
+  ],
+  "count": 106
+ },
+ "quote": {
+  "english_labels": [
+   "quote"
+  ],
+  "titles": [
+   "quotation"
+  ],
+  "count": 40
+ },
+ "rail": {
+  "english_labels": [
+   "railway"
+  ],
+  "titles": [
+   "railway"
+  ],
+  "count": 50
+ },
+ "rare": {
+  "english_labels": [
+   "rare"
+  ],
+  "titles": [
+   "rare term"
+  ],
+  "count": 4261
+ },
+ "relig": {
+  "english_labels": [
+   "religion"
+  ],
+  "titles": [
+   "religion"
+  ],
+  "count": 6
+ },
+ "rkb": {
+  "english_labels": [
+   "Ryūkyū"
+  ],
+  "titles": [
+   "Ryuukyuu-ben"
+  ],
+  "count": 128
+ },
+ "rommyth": {
+  "english_labels": [
+   "Roman myth."
+  ],
+  "titles": [
+   "Roman mythology"
+  ],
+  "count": 57
+ },
+ "sens": {
+  "english_labels": [
+   "sensitive"
+  ],
+  "titles": [
+   "sensitive"
+  ],
+  "count": 302
+ },
+ "shogi": {
+  "english_labels": [
+   "shōgi"
+  ],
+  "titles": [
+   "shogi"
+  ],
+  "count": 190
+ },
+ "ski": {
+  "english_labels": [
+   "skiing"
+  ],
+  "titles": [
+   "skiing"
+  ],
+  "count": 59
+ },
+ "sl": {
+  "english_labels": [
+   "slang"
+  ],
+  "titles": [
+   "slang"
+  ],
+  "count": 2116
+ },
+ "sports": {
+  "english_labels": [
+   "sports"
+  ],
+  "titles": [
+   "sports"
+  ],
+  "count": 1255
+ },
+ "stat": {
+  "english_labels": [
+   "statistics"
+  ],
+  "titles": [
+   "statistics"
+  ],
+  "count": 41
+ },
+ "stockm": {
+  "english_labels": [
+   "stock market"
+  ],
+  "titles": [
+   "stock market"
+  ],
+  "count": 68
+ },
+ "suf": {
+  "english_labels": [
+   "suffix"
+  ],
+  "titles": [
+   "suffix"
+  ],
+  "count": 803
+ },
+ "sumo": {
+  "english_labels": [
+   "sumō"
+  ],
+  "titles": [
+   "sumo"
+  ],
+  "count": 759
+ },
+ "surg": {
+  "english_labels": [
+   "surgery"
+  ],
+  "titles": [
+   "surgery"
+  ],
+  "count": 19
+ },
+ "telec": {
+  "english_labels": [
+   "telecom"
+  ],
+  "titles": [
+   "telecommunications"
+  ],
+  "count": 133
+ },
+ "thb": {
+  "english_labels": [
+   "Tōhoku"
+  ],
+  "titles": [
+   "Touhoku-ben"
+  ],
+  "count": 42
+ },
+ "tradem": {
+  "english_labels": [
+   "trademark"
+  ],
+  "titles": [
+   "trademark"
+  ],
+  "count": 214
+ },
+ "tsb": {
+  "english_labels": [
+   "Tosa"
+  ],
+  "titles": [
+   "Tosa-ben"
+  ],
+  "count": 10
+ },
+ "tsug": {
+  "english_labels": [
+   "Tsugaru"
+  ],
+  "titles": [
+   "Tsugaru-ben"
+  ],
+  "count": 6
+ },
+ "tv": {
+  "english_labels": [
+   "television"
+  ],
+  "titles": [
+   "television"
+  ],
+  "count": 38
+ },
+ "uk": {
+  "english_labels": [
+   "kana"
+  ],
+  "titles": [
+   "word usually written using kana alone"
+  ],
+  "count": 23728
+ },
+ "unc": {
+  "english_labels": [
+   "unclass"
+  ],
+  "titles": [
+   "unclassified"
+  ],
+  "count": 33
+ },
+ "v-unspec": {
+  "english_labels": [
+   "verb"
+  ],
+  "titles": [
+   "verb unspecified"
+  ],
+  "count": 3
+ },
+ "v1": {
+  "english_labels": [
+   "1-dan"
+  ],
+  "titles": [
+   "Ichidan verb"
+  ],
+  "count": 6709
+ },
+ "v1-s": {
+  "english_labels": [
+   "1-dan (spec.)"
+  ],
+  "titles": [
+   "Ichidan verb - kureru special class"
+  ],
+  "count": 11
+ },
+ "v2a-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb with 'u' ending (archaic)"
+  ],
+  "count": 5
+ },
+ "v2b-k": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (upper class) with 'bu' ending (archaic)"
+  ],
+  "count": 3
+ },
+ "v2d-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'dzu' ending (archaic)"
+  ],
+  "count": 3
+ },
+ "v2g-k": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (upper class) with 'gu' ending (archaic)"
+  ],
+  "count": 1
+ },
+ "v2g-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'gu' ending (archaic)"
+  ],
+  "count": 2
+ },
+ "v2h-k": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (upper class) with 'hu/fu' ending (archaic)"
+  ],
+  "count": 7
+ },
+ "v2h-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'hu/fu' ending (archaic)"
+  ],
+  "count": 29
+ },
+ "v2k-k": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (upper class) with 'ku' ending (archaic)"
+  ],
+  "count": 2
+ },
+ "v2k-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'ku' ending (archaic)"
+  ],
+  "count": 14
+ },
+ "v2m-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'mu' ending (archaic)"
+  ],
+  "count": 20
+ },
+ "v2n-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'nu' ending (archaic)"
+  ],
+  "count": 4
+ },
+ "v2r-k": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (upper class) with 'ru' ending (archaic)"
+  ],
+  "count": 6
+ },
+ "v2r-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'ru' ending (archaic)"
+  ],
+  "count": 27
+ },
+ "v2s-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'su' ending (archaic)"
+  ],
+  "count": 6
+ },
+ "v2t-k": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (upper class) with 'tsu' ending (archaic)"
+  ],
+  "count": 6
+ },
+ "v2t-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'tsu' ending (archaic)"
+  ],
+  "count": 6
+ },
+ "v2w-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'u' ending and 'we' conjugation (archaic)"
+  ],
+  "count": 1
+ },
+ "v2y-k": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (upper class) with 'yu' ending (archaic)"
+  ],
+  "count": 5
+ },
+ "v2y-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'yu' ending (archaic)"
+  ],
+  "count": 10
+ },
+ "v2z-s": {
+  "english_labels": [
+   "2-dan"
+  ],
+  "titles": [
+   "Nidan verb (lower class) with 'zu' ending (archaic)"
+  ],
+  "count": 3
+ },
+ "v4b": {
+  "english_labels": [
+   "4-dan"
+  ],
+  "titles": [
+   "Yodan verb with 'bu' ending (archaic)"
+  ],
+  "count": 6
+ },
+ "v4g": {
+  "english_labels": [
+   "4-dan"
+  ],
+  "titles": [
+   "Yodan verb with 'gu' ending (archaic)"
+  ],
+  "count": 2
+ },
+ "v4h": {
+  "english_labels": [
+   "4-dan"
+  ],
+  "titles": [
+   "Yodan verb with 'hu/fu' ending (archaic)"
+  ],
+  "count": 30
+ },
+ "v4k": {
+  "english_labels": [
+   "4-dan"
+  ],
+  "titles": [
+   "Yodan verb with 'ku' ending (archaic)"
+  ],
+  "count": 32
+ },
+ "v4m": {
+  "english_labels": [
+   "4-dan"
+  ],
+  "titles": [
+   "Yodan verb with 'mu' ending (archaic)"
+  ],
+  "count": 3
+ },
+ "v4r": {
+  "english_labels": [
+   "4-dan"
+  ],
+  "titles": [
+   "Yodan verb with 'ru' ending (archaic)"
+  ],
+  "count": 44
+ },
+ "v4s": {
+  "english_labels": [
+   "4-dan"
+  ],
+  "titles": [
+   "Yodan verb with 'su' ending (archaic)"
+  ],
+  "count": 25
+ },
+ "v4t": {
+  "english_labels": [
+   "4-dan"
+  ],
+  "titles": [
+   "Yodan verb with 'tsu' ending (archaic)"
+  ],
+  "count": 11
+ },
+ "v5aru": {
+  "english_labels": [
+   "5-dan (spec.)"
+  ],
+  "titles": [
+   "Godan verb - -aru special class"
+  ],
+  "count": 12
+ },
+ "v5b": {
+  "english_labels": [
+   "5-dan"
+  ],
+  "titles": [
+   "Godan verb with 'bu' ending"
+  ],
+  "count": 194
+ },
+ "v5g": {
+  "english_labels": [
+   "5-dan"
+  ],
+  "titles": [
+   "Godan verb with 'gu' ending"
+  ],
+  "count": 292
+ },
+ "v5k": {
+  "english_labels": [
+   "5-dan"
+  ],
+  "titles": [
+   "Godan verb with 'ku' ending"
+  ],
+  "count": 1970
+ },
+ "v5k-s": {
+  "english_labels": [
+   "5-dan (spec.)"
+  ],
+  "titles": [
+   "Godan verb - Iku/Yuku special class"
+  ],
+  "count": 136
+ },
+ "v5m": {
+  "english_labels": [
+   "5-dan"
+  ],
+  "titles": [
+   "Godan verb with 'mu' ending"
+  ],
+  "count": 1247
+ },
+ "v5n": {
+  "english_labels": [
+   "5-dan"
+  ],
+  "titles": [
+   "Godan verb with 'nu' ending"
+  ],
+  "count": 18
+ },
+ "v5r": {
+  "english_labels": [
+   "5-dan"
+  ],
+  "titles": [
+   "Godan verb with 'ru' ending"
+  ],
+  "count": 4667
+ },
+ "v5r-i": {
+  "english_labels": [
+   "5-dan (irreg.)"
+  ],
+  "titles": [
+   "Godan verb with 'ru' ending (irregular verb)"
+  ],
+  "count": 109
+ },
+ "v5s": {
+  "english_labels": [
+   "5-dan"
+  ],
+  "titles": [
+   "Godan verb with 'su' ending"
+  ],
+  "count": 3450
+ },
+ "v5t": {
+  "english_labels": [
+   "5-dan"
+  ],
+  "titles": [
+   "Godan verb with 'tsu' ending"
+  ],
+  "count": 507
+ },
+ "v5u": {
+  "english_labels": [
+   "5-dan"
+  ],
+  "titles": [
+   "Godan verb with 'u' ending"
+  ],
+  "count": 1448
+ },
+ "v5u-s": {
+  "english_labels": [
+   "5-dan (spec.)"
+  ],
+  "titles": [
+   "Godan verb with 'u' ending (special class)"
+  ],
+  "count": 25
+ },
+ "vet": {
+  "english_labels": [
+   "veterinary medicine"
+  ],
+  "titles": [
+   "veterinary terms"
+  ],
+  "count": 13
+ },
+ "vi": {
+  "english_labels": [
+   "intransitive"
+  ],
+  "titles": [
+   "intransitive verb"
+  ],
+  "count": 13079
+ },
+ "vidg": {
+  "english_labels": [
+   "video games"
+  ],
+  "titles": [
+   "video games"
+  ],
+  "count": 342
+ },
+ "vk": {
+  "english_labels": [
+   "kuru"
+  ],
+  "titles": [
+   "Kuru verb - special class"
+  ],
+  "count": 73
+ },
+ "vn": {
+  "english_labels": [
+   "nu-verb"
+  ],
+  "titles": [
+   "irregular nu verb"
+  ],
+  "count": 3
+ },
+ "vr": {
+  "english_labels": [
+   "ri-verb"
+  ],
+  "titles": [
+   "irregular ru verb, plain form ends with -ri"
+  ],
+  "count": 24
+ },
+ "vs": {
+  "english_labels": [
+   "suru"
+  ],
+  "titles": [
+   "noun or participle which takes the aux. verb suru"
+  ],
+  "count": 19568
+ },
+ "vs-c": {
+  "english_labels": [
+   "su-verb"
+  ],
+  "titles": [
+   "su verb - precursor to the modern suru"
+  ],
+  "count": 58
+ },
+ "vs-i": {
+  "english_labels": [
+   "suru"
+  ],
+  "titles": [
+   "suru verb - included"
+  ],
+  "count": 374
+ },
+ "vs-s": {
+  "english_labels": [
+   "suru"
+  ],
+  "titles": [
+   "suru verb - special class"
+  ],
+  "count": 367
+ },
+ "vt": {
+  "english_labels": [
+   "transitive"
+  ],
+  "titles": [
+   "transitive verb"
+  ],
+  "count": 14400
+ },
+ "vulg": {
+  "english_labels": [
+   "vulgar"
+  ],
+  "titles": [
+   "vulgar expression or word"
+  ],
+  "count": 371
+ },
+ "vz": {
+  "english_labels": [
+   "zuru"
+  ],
+  "titles": [
+   "Ichidan verb - zuru verb (alternative form of -jiru verbs)"
+  ],
+  "count": 122
+ },
+ "work": {
+  "english_labels": [
+   "work"
+  ],
+  "titles": [
+   "work of art, literature, music, etc. name"
+  ],
+  "count": 4
+ },
+ "yoji": {
+  "english_labels": [
+   "yoji"
+  ],
+  "titles": [
+   "yojijukugo"
+  ],
+  "count": 2465
+ },
+ "zool": {
+  "english_labels": [
+   "zoology"
+  ],
+  "titles": [
+   "zoology"
+  ],
+  "count": 132
+ }
+}

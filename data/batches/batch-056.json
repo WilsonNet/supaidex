@@ -1,0 +1,2087 @@
+{
+  "batch": "batch-056",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1379750,
+      "term": "盛ん",
+      "reading": "さかん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "prosperous",
+            "flourishing",
+            "thriving",
+            "successful"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "日本では英語教育が盛んである。",
+              "en": "English education flourishes in Japan."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "popular",
+            "widespread"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "我々の国ではウインタースポーツが盛んだ。",
+              "en": "Winter sports are very popular in our country."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "active",
+            "lively",
+            "energetic",
+            "vigorous",
+            "brisk",
+            "strong"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼はまだ元気盛んだ。",
+              "en": "He is still full of energy."
+            },
+            {
+              "ja": "植物は価値が低いものほど、その成長が速く盛んである。",
+              "en": "The more worthless the plant, the more rapid and splendid is its growth."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-na"
+          ],
+          "defs": [
+            "enthusiastic",
+            "eager",
+            "hearty",
+            "frequent",
+            "repeated"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "医師は喫煙に関する警告を盛んに出し続けている。",
+              "en": "The medical profession keeps handing out warnings about smoking."
+            },
+            {
+              "ja": "あの人達はさかんに麻雀を楽しんでいた。",
+              "en": "They indulged in mahjong."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1497060,
+      "term": "敷地",
+      "reading": "しきち",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "site",
+            "plot",
+            "lot",
+            "grounds"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その敷地は軍事上の目的で利用されている。",
+              "en": "The site is used for military purposes."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1270100,
+      "term": "後方",
+      "reading": "こうほう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no"
+          ],
+          "defs": [
+            "rear",
+            "back",
+            "behind"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "キング牧師は首を撃たれ、後方に倒れた。",
+              "en": "Rev. King fell backwards, shot in the neck."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "① ahead; forward; (in) front",
+              "query": "前方",
+              "text": "前方"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1503630,
+      "term": "分子",
+      "reading": "ぶんし",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "molecule"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "水分子は、２個の水素原子と１個の酸素原子からなる。",
+              "en": "A water molecule has two hydrogen atoms and one oxygen atom."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "numerator"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "element (of a group)",
+            "member"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "particle"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "これらの２つの分子が異なったスピードで動いていることを示すだけでは不十分である。",
+              "en": "It is not enough to show that these two particles are moving at different speeds."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "particle; atom; molecule; corpuscle",
+              "query": "微分子",
+              "text": "微分子"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1223150,
+      "term": "記憶",
+      "reading": "きおく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "memory",
+            "recollection",
+            "remembrance"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私はその日の記憶を呼び覚まそうとした。",
+              "en": "I tried to call on my memories of that day."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "memory",
+            "storage"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1279780,
+      "term": "構想",
+      "reading": "こうそう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "plan",
+            "plot",
+            "idea",
+            "conception",
+            "vision",
+            "scheme"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼女が建設的な構想を持つ。",
+              "en": "She has constructive ideas."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1550770,
+      "term": "里",
+      "reading": "り",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Japanese league",
+            "ri"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "１００里を行く者は９９里を半ばとする。",
+              "en": "There's many a slip between the cup and the lip."
+            }
+          ],
+          "info": [
+            "old Japanese unit of distance, approx. 3.927 km or 2.44 miles"
+          ],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "neighbourhood (under the ritsuryō system; orig. of 50 homes)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "township-neighbourhood system",
+              "query": "郷里制",
+              "text": "郷里制"
+            },
+            {
+              "gloss": "province-district-neighbourhood administrative divisions (ritsuryō system)",
+              "query": "国郡里制",
+              "text": "国郡里制"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "unit of area (approx. 654 m by 654 m)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "jōri system of land subdivision in ancient Japan",
+              "query": "条里制",
+              "text": "条里制"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1026740,
+      "term": "ウクライナ",
+      "reading": "ウクライナ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "uk"
+          ],
+          "defs": [
+            "Ukraine"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1350340,
+      "term": "消防",
+      "reading": "しょうぼう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "fire fighting"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼が言うには、消防の仕事というのは大忙しか全く暇かのいずれかだそうだ。",
+              "en": "He says firefighting is a feast or famine job."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "fire department",
+            "fire brigade",
+            "firefighter"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1372980,
+      "term": "数学",
+      "reading": "すうがく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "mathematics"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "数学は彼女の弱点です。",
+              "en": "Mathematics is her weak point."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1310090,
+      "term": "支える",
+      "reading": "ささえる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to support",
+            "to prop",
+            "to sustain",
+            "to underlay",
+            "to hold up",
+            "to defend"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "このくらいの収穫量では、そこの経済を支えるのに十分ではありません。",
+              "en": "That amount of crops isn't enough to support their economy."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to hold at bay",
+            "to stem",
+            "to check"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "なんとかそこで支えよ。入市を許すな。",
+              "en": "Hold them there! Don't let them into the city!"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1234320,
+      "term": "共演",
+      "reading": "きょうえん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt",
+            "vi"
+          ],
+          "defs": [
+            "appearing together (in a film, play, etc.)",
+            "performing together (at a concert, etc.)",
+            "acting together",
+            "co-starring",
+            "playing together (in a sports match)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1279810,
+      "term": "構築",
+      "reading": "こうちく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "construction",
+            "building",
+            "putting up",
+            "erecting",
+            "creation",
+            "formulation",
+            "architecture (systems, agreement, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "我々は他人との関係を構築し、維持していく。",
+              "en": "We build and maintain relationships with others."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1514590,
+      "term": "補助",
+      "reading": "ほじょ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "assistance",
+            "support",
+            "help",
+            "aid"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その飛行機は補助ロケットを使って離陸した。",
+              "en": "The airplane used a rocket motor to assist with takeoff."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "subsidy",
+            "supplement",
+            "subvention",
+            "grant-in-aid"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたの寄附は小児病院を建設する補助として、大いに役立つでしょう。",
+              "en": "Your gift will go far towards helping to build the children's hospital."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "spotting (in weight training)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1398320,
+      "term": "創刊",
+      "reading": "そうかん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "foundation (of a newspaper, magazine, etc.)",
+            "starting",
+            "launching",
+            "first publication"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "日本創刊を果たしたイギリス発のホームレスの人だけが販売者となれるストリートペーパー「ビッグイシュー」について紹介しよう。",
+              "en": "I shall be introducing the street paper that is only sold by the homeless, \"The Big Issue\", started in England and has had its first Japanese issue."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1491520,
+      "term": "不可能",
+      "reading": "ふかのう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-na",
+            "n"
+          ],
+          "defs": [
+            "impossible"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "回復はほとんど不可能だった。",
+              "en": "Recovery was almost impossible."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1091340,
+      "term": "ニュー",
+      "reading": "ニュー",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adj-f"
+          ],
+          "defs": [
+            "new"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "スティービー・ワンダーのニューアルバムはありますか。",
+              "en": "Do you have Stevie Wonder's new album?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "old",
+              "query": "オールド",
+              "text": "オールド"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sequence": 1293240,
+      "term": "再度",
+      "reading": "さいど",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "adv",
+            "n"
+          ],
+          "defs": [
+            "a second time",
+            "again",
+            "once more",
+            "twice"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "それから、それが適切であることを確認するために再度見直した。",
+              "en": "Then he went back over it to make sure it was right."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1062240,
+      "term": "ショー",
+      "reading": "ショー",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "show",
+            "performance"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "これから始まるショーをどうぞごゆっくり。",
+              "en": "We hope you will enjoy the show."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "show",
+            "exhibition",
+            "expo",
+            "fair",
+            "convention"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "TV show"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1547510,
+      "term": "翌日",
+      "reading": "よくじつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adv"
+          ],
+          "defs": [
+            "next day"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私たちは翌日日光を訪れた。",
+              "en": "We visited Nikko the next day."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1559290,
+      "term": "連れる",
+      "reading": "つれる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to take (someone) with one",
+            "to bring along",
+            "to go with",
+            "to be accompanied by"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "でもさ、母を連れて行かなくてはいけないんだ。",
+              "en": "But, I have to take my mother."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1398640,
+      "term": "創立",
+      "reading": "そうりつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "establishment",
+            "founding",
+            "organization",
+            "organisation"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私たちの学校は創立して５０年だ。",
+              "en": "Our school is fifty years old."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1425390,
+      "term": "中部",
+      "reading": "ちゅうぶ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "center",
+            "centre",
+            "middle",
+            "heart"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Chūbu region (incl. Aichi, Nagano, Shizuoka, Niigata, Toyama, Ishikawa, Fukui, Yamanashi and Gifu prefectures)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "Chūbu region (incl. Aichi, Nagano, Shizuoka, Niigata, Toyama, Ishikawa, Fukui, Yamanashi and Gifu prefectures)",
+              "query": "中部地方",
+              "text": "中部地方"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1595480,
+      "term": "徐々に",
+      "reading": "じょじょに",
+      "variants": [
+        "徐徐に（じょじょに）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "adv"
+          ],
+          "defs": [
+            "gradually",
+            "steadily",
+            "slowly",
+            "little by little",
+            "step by step",
+            "by degrees"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "単語は徐々に増えますので、こまめにチェックしてください。",
+              "en": "The words covered are steadily increasing, so check frequently."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1422230,
+      "term": "竹",
+      "reading": "たけ",
+      "variants": [
+        "タケ（タケ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "bamboo (any grass of subfamily Bambusoideae)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "林に竹が目立つ。",
+              "en": "Bamboo stands out in the woods."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "middle (of a three-tier ranking system)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② lowest (of a three-tier ranking system)",
+              "query": "梅",
+              "text": "梅"
+            },
+            {
+              "gloss": "② highest (of a three-tier ranking system)",
+              "query": "松",
+              "text": "松"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1246020,
+      "term": "空母",
+      "reading": "くうぼ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "abbr"
+          ],
+          "defs": [
+            "aircraft carrier"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "aircraft carrier",
+              "query": "航空母艦",
+              "text": "航空母艦"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1256750,
+      "term": "剣",
+      "reading": "けん",
+      "variants": [
+        "剣（つるぎ）",
+        "劒（けん）",
+        "劒（つるぎ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "sword (esp. a large, double-edged one)",
+            "blade"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "剣を取る者は皆剣で滅びる。",
+              "en": "All who take up the sword will perish by the sword."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "bayonet"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "swordsmanship"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "stinger",
+            "ovipositor",
+            "dart"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1067770,
+      "term": "スキー",
+      "reading": "スキー",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "skiing"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたは毎年何回スキーに行きますか。",
+              "en": "How many times a year do you go skiing?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "ski",
+            "skis"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたのスキーを逆Ｖ字型にしなさい。",
+              "en": "Place your skis in an inverted V."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1593670,
+      "term": "探す",
+      "reading": "さがす",
+      "variants": [
+        "捜す（さがす）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5s",
+            "vt"
+          ],
+          "defs": [
+            "to search for",
+            "to look for",
+            "to hunt for",
+            "to seek"
+          ],
+          "notes": [
+            "esp. 探す for something desired and 捜す for something lost"
+          ],
+          "examples": [
+            {
+              "ja": "私は寝る場所を探した。",
+              "en": "I looked for a place in which to sleep."
+            },
+            {
+              "ja": "警察は行方不明の少年を捜した。",
+              "en": "The police searched for the lost boy."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5s",
+            "vt"
+          ],
+          "defs": [
+            "to search (a house, pocket, etc.)",
+            "to search through",
+            "to rummage in (e.g. a drawer)",
+            "to fish around"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "鍵を求めて机の中を捜した。",
+              "en": "I searched the drawer for the key."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1291070,
+      "term": "差",
+      "reading": "さ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "n-suf"
+          ],
+          "defs": [
+            "difference",
+            "variation"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼の馬は３馬身の差で勝った。",
+              "en": "His horse won by three lengths."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "math"
+          ],
+          "defs": [
+            "difference"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2029120,
+      "term": "さ",
+      "reading": "さ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "suf"
+          ],
+          "defs": [
+            "-ness"
+          ],
+          "notes": [
+            "nominalizing suffix indicating degree or condition"
+          ],
+          "examples": [
+            {
+              "ja": "そして、どうすることも出来ない物憂さに、ふっとため息をつく。",
+              "en": "And then I breathe a sigh from melancholy in being unable to do anything about it."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates assertion"
+          ],
+          "notes": [
+            "at sentence end; mainly masculine"
+          ],
+          "examples": [
+            {
+              "ja": "ベストをつくしたら後はくよくよ考えないことさ。",
+              "en": "Do your best and don't worry."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "int"
+          ],
+          "defs": [
+            "come (on)",
+            "come now",
+            "come along",
+            "here"
+          ],
+          "notes": [
+            "used to urge or encourage others"
+          ],
+          "examples": [
+            {
+              "ja": "事故で車は全損って嘆いているけどさ、怪我がなくてなにより、命あっての物種だよ。",
+              "en": "I know you're upset about your car being totaled, but you weren't injured and you should be thankful to be alive."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① come (on); come now; come along; here",
+              "query": "さあ",
+              "text": "さあ"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt",
+            "int"
+          ],
+          "defs": [
+            "er",
+            "um",
+            "well",
+            "now",
+            "you see ..."
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "でもさ、母を連れて行かなくてはいけないんだ。",
+              "en": "But, I have to take my mother."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates scrutiny, critique or mistrust",
+            "indicates retort"
+          ],
+          "notes": [
+            "after an interrogative, esp. as の～; at sentence end"
+          ],
+          "examples": [
+            {
+              "ja": "ぶらぶら油を売ってないで、とっとと仕事に戻ったらどうなのさ。",
+              "en": "As long as we're all just hanging around chatting, may I make a suggestion? Get back to work!"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "indicates hearsay or rumor"
+          ],
+          "notes": [
+            "as（と／って）～; at sentence end"
+          ],
+          "examples": [
+            {
+              "ja": "伝染病だってさ。",
+              "en": "He, um, said that it was contagious."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "apparently; from what I have heard; they say; you know; I hear",
+              "query": "とさ",
+              "text": "とさ"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "hey",
+            "yo"
+          ],
+          "notes": [
+            "rough way of calling out to someone"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "used as a stand-in for various particles to mimic dialectal speech"
+          ],
+          "notes": [
+            "used by non-speakers of a dialect"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "prt"
+          ],
+          "defs": [
+            "partial equivalent of the \"ni\" and \"he\" particles in standard Japanese"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① at; in; on",
+              "query": "に",
+              "text": "に"
+            },
+            {
+              "gloss": "② to; toward; into; for",
+              "query": "に",
+              "text": "に"
+            },
+            {
+              "gloss": "③ to; for; in order to",
+              "query": "に",
+              "text": "に"
+            },
+            {
+              "gloss": "to; towards; for",
+              "query": "へ",
+              "text": "へ"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1403720,
+      "term": "造船",
+      "reading": "ぞうせん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "shipbuilding"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1263710,
+      "term": "現実",
+      "reading": "げんじつ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "reality",
+            "actuality",
+            "hard fact"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "いい加減に現実をみつめろ。",
+              "en": "Open your eyes to reality."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "ideal; ideals",
+              "query": "理想",
+              "text": "理想"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1216050,
+      "term": "関与",
+      "reading": "かんよ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "participation",
+            "taking part in",
+            "participating in",
+            "being concerned in"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ゲンドウがこの件に関与していたとしても不思議ではない。",
+              "en": "It is no wonder to me that Gendou has something to do with."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1553650,
+      "term": "両者",
+      "reading": "りょうしゃ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "pair",
+            "the two",
+            "both persons",
+            "both things"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "両者の溝が狭まった。",
+              "en": "The gap between them has narrowed."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1286240,
+      "term": "国会",
+      "reading": "こっかい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "National Diet"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "火曜日に国会が開かれる。",
+              "en": "The Diet will meet on Tuesday."
+            }
+          ],
+          "info": [
+            "legislative assembly of Japan (1947-)"
+          ],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Imperial Diet"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [
+            "legislative assembly of Japan (1889-1947)"
+          ],
+          "xrefs": [
+            {
+              "gloss": "① Imperial Diet",
+              "query": "帝国議会",
+              "text": "帝国議会"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "legislative assembly",
+            "parliament",
+            "congress"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "congress; parliament; diet; legislative assembly",
+              "query": "議会",
+              "text": "議会"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1197120,
+      "term": "画家",
+      "reading": "がか",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "painter",
+            "artist"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その画家は、いわば永遠の少年だ。",
+              "en": "The artist is eternally a boy."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1335230,
+      "term": "従って",
+      "reading": "したがって",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "conj",
+            "uk"
+          ],
+          "defs": [
+            "therefore",
+            "consequently",
+            "accordingly"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "したがって、すべての政治的理想の中で、人々を幸せにさせるものがもっとも危険であると言うことができる。",
+              "en": "Hence one can say that, of all political ideals, that of making people happy is the most dangerous."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "in accordance with; according to; as X, then Y (e.g. as we age we gain wisdom, as wine matures it becomes more valuable, etc.)",
+              "query": "に従って",
+              "text": "にしたがって"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1221300,
+      "term": "帰還",
+      "reading": "きかん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "return (home)",
+            "repatriation"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "そのうち３機はまだ帰還の報告はない。",
+              "en": "Three of the planes have not yet reported home."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "feedback (in an electronic circuit, biological system, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② feedback (in an electronic circuit, biological system, etc.)",
+              "query": "フィードバック",
+              "text": "フィードバック"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1333340,
+      "term": "襲撃",
+      "reading": "しゅうげき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "(surprise) attack",
+            "assault",
+            "raid",
+            "charge"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼はそこで反徒の襲撃を受けた。",
+              "en": "He was attacked there by the rebels."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1387990,
+      "term": "先生",
+      "reading": "せんせい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "teacher",
+            "instructor",
+            "master"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "われわれの先生は真の意味で紳士です。",
+              "en": "Our teacher is a gentleman in the true sense of the word."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "n-suf",
+            "hon"
+          ],
+          "defs": [
+            "sensei"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ぼくはジョーンズ先生に作文を直してもらった。",
+              "en": "I had my composition corrected by Mr Jones."
+            }
+          ],
+          "info": [
+            "title or form of address for a teacher, master, doctor, lawyer, etc."
+          ],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "intimate or teasing form of address"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [
+            "intimate or teasing form of address"
+          ],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "one's elder"
+          ],
+          "notes": [
+            "orig. meaning"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2727400,
+      "term": "先生",
+      "reading": "シーサン",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "hon",
+            "rare"
+          ],
+          "defs": [
+            "man",
+            "boy"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2841735,
+      "term": "先生",
+      "reading": "せんじょう",
+      "variants": [
+        "先生（せんしょう）",
+        "先生（ぜんじょう）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "teacher",
+            "instructor",
+            "master"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① teacher; instructor; master",
+              "query": "先生",
+              "text": "先生"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "arch"
+          ],
+          "defs": [
+            "previous existence"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "previous existence",
+              "query": "前生",
+              "text": "前生"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1293780,
+      "term": "最近",
+      "reading": "さいきん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "adj-no",
+            "adv"
+          ],
+          "defs": [
+            "recently",
+            "lately",
+            "these days",
+            "nowadays",
+            "right now"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "最近、彼のうわさを耳にしていない。",
+              "en": "We haven't heard of him lately."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "adj-no"
+          ],
+          "defs": [
+            "nearest",
+            "closest"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1344090,
+      "term": "書籍",
+      "reading": "しょせき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "book",
+            "publication"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ここのところ書籍の価格が上がっている。",
+              "en": "The price of books is getting higher these days."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}

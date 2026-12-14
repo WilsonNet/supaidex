@@ -1,0 +1,1621 @@
+{
+ "batch": "batch-003",
+ "entries": [
+  {
+   "sequence": 1297910,
+   "term": "作品",
+   "senses": [
+    {
+     "defs": [
+      "絵や小説、音楽など、人が作り出したもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これは母が作った物の一つだという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1306200,
+   "term": "使用",
+   "senses": [
+    {
+     "defs": [
+      "道具や方法を実際に使うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "使う前に瓶をよく振るようにという指示。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1215230,
+   "term": "間",
+   "senses": [
+    {
+     "defs": [
+      "二つの物や場所に挟まれた所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はメアリーとトムの席の間に座った。",
+      "この列車は東京と大阪の間を走る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある時から別の時までの長さ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "病気の間も彼は強い勇気を見せた。",
+      "神戸に住んでどのくらいになるかを尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二人や二つの組の関係の中。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "二人の指導者の意見が激しく対立した。",
+      "彼は両方の当事者の間に入って調整した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "多くの人や物の中。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "テニスは学生の間でとても人気がある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人と人との関係。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "二人の仲がうまくいかないという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二つのものの真ん中。また、両方を釣り合わせた所。"
+     ],
+     "notes": [],
+     "example_ja": "二つの案の間を取る。",
+     "example_paraphrases": [
+      "二つの案の真ん中を選ぶ場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "原因や理由を表す古い言葉。"
+     ],
+     "notes": [],
+     "example_ja": "雨の間、試合は中止だ。",
+     "example_paraphrases": [
+      "雨が理由で試合をやめる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1215240,
+   "term": "間",
+   "senses": [
+    {
+     "defs": [
+      "動作の切れ目。少し何もしない時。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "いない人を好機に何かをするというたとえ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物と物の空いている所。"
+     ],
+     "notes": [],
+     "example_ja": "戸の間から風が入る。",
+     "example_paraphrases": [
+      "戸のすき間から風が入る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "部屋。室内の場所。"
+     ],
+     "notes": [],
+     "example_ja": "居間で茶を飲む。",
+     "example_paraphrases": [
+      "家の部屋でお茶を飲む場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2067900,
+   "term": "間",
+   "senses": [
+    {
+     "defs": [
+      "ある時からある時までの長さ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その芝居は半年の間上演された。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "二つ以上のものの関係。また、その範囲。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "男女の間に不平等があってはならない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ちょうどよい機会。"
+     ],
+     "notes": [],
+     "example_ja": "今こそ間を逃すな。",
+     "example_paraphrases": [
+      "よい機会をのがさないようにする場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "仲が悪くなること。心の距離ができること。"
+     ],
+     "notes": [],
+     "example_ja": "二人の間が悪くなった。",
+     "example_paraphrases": [
+      "二人の仲がよくない状態になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手の様子を探る人。"
+     ],
+     "notes": [],
+     "example_ja": "間者が城に忍び込んだ。",
+     "example_paraphrases": [
+      "こっそり城に入った者がいた場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "相手の情報を集める人。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2145410,
+   "term": "間",
+   "senses": [
+    {
+     "defs": [
+      "昔の長さの単位。1つが約1.8メートル。"
+     ],
+     "notes": [],
+     "example_ja": "部屋の奥行きは三間だ。",
+     "example_paraphrases": [
+      "部屋の長さを昔の単位で言う場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "建物で、柱と柱の距離を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "この建物は五間の幅だ。",
+     "example_paraphrases": [
+      "柱の距離を数えて建物の幅を言う場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1407460,
+   "term": "多い",
+   "senses": [
+    {
+     "defs": [
+      "数や量が普通より上だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "夏休みに海外へ行きたい若い女性が多い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "かさや量がたくさんある。"
+     ],
+     "notes": [],
+     "example_ja": "量が多いので困る。",
+     "example_paraphrases": [
+      "量がたくさんあって問題になる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じことが何度も起きる。"
+     ],
+     "notes": [],
+     "example_ja": "この町は雨が多い。",
+     "example_paraphrases": [
+      "この町ではよく雨が降る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2853873,
+   "term": "おおい",
+   "senses": [
+    {
+     "defs": [
+      "遠くの人を呼ぶときに言う言葉。"
+     ],
+     "notes": [
+      "遠くから呼びかけるときに使う。"
+     ],
+     "example_ja": "おおい、ちょっと待って。",
+     "example_paraphrases": [
+      "遠くの人を呼び止める場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "人に声をかけるときに使う言葉。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1149830,
+   "term": "アメリカ",
+   "senses": [
+    {
+     "defs": [
+      "北米にある国。世界有数の経済大国。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "アメリカでは英語が話されている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "北米にある国の正式な名。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "北米と南米を含む大陸の総称。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "コロンブスが1492年に大陸を発見したと習った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1447690,
+   "term": "東京",
+   "senses": [
+    {
+     "defs": [
+      "日本の首都。政治や経済の中心地。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "東京タワーに行ったかどうかを尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1208360,
+   "term": "活動",
+   "senses": [
+    {
+     "defs": [
+      "人が動いて何かをすること。組織や機械が働くこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "テレビを見るのは受け身の行為だという例。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "映画の古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "活動写真を見に行く。",
+     "example_paraphrases": [
+      "古い映画を見に出かける場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "映画の古い呼び名。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1449090,
+   "term": "当時",
+   "senses": [
+    {
+     "defs": [
+      "その時。話題にしている過去の時点。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "昔は放課後によく野球をしたという回想。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1206730,
+   "term": "学校",
+   "senses": [
+    {
+     "defs": [
+      "先生と生徒が集まり、勉強をする所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この学校には生徒がたくさんいる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1413240,
+   "term": "大学",
+   "senses": [
+    {
+     "defs": [
+      "高校を卒業した人が進み、専門を学ぶ学校。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "理科系の学校に進むほうがよいという助言。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の制度で、役人を育てるために置かれた教育機関。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "合格者の半分以上が学校を出た人だった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "昔の教育機関の名前。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "中国の古典で、四書の一つ。"
+     ],
+     "notes": [],
+     "example_ja": "大学を読んで学ぶ。",
+     "example_paraphrases": [
+      "中国の古典を読んで勉強する場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "中国の古典、四つの書物。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1173720,
+   "term": "映画",
+   "senses": [
+    {
+     "defs": [
+      "動く映像をスクリーンに映して見せる作品。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その映画をもう一度見たいという気持ち。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1406150,
+   "term": "存在",
+   "senses": [
+    {
+     "defs": [
+      "物や人が、実際にそこにあること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "神がいると思うかを尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1311110,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "話し手が自分を指す、一般的で丁寧な言葉。"
+     ],
+     "notes": [
+      "やや改まった言い方。女性がよく使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "騒がしい駅で自分の名を呼ぶ声が聞こえた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1311125,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "話し手が自分を指す、女性がよく使うくだけた言葉。"
+     ],
+     "notes": [
+      "「あたくし」はより丁寧な言い方。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この男が自分に怒鳴っているという訴え。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1347580,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "昔の女性や身分の高い人が、自分を指して言った言葉。",
+      "昔の女性や身分の高い人が使った言い方。"
+     ],
+     "notes": [],
+     "example_ja": "わらわは知らぬぞ。",
+     "example_paraphrases": [
+      "昔の女性が知らないと答える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2015370,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "年上の男性が、自分を指して言うくだけた言葉。"
+     ],
+     "notes": [
+      "年を取った男性がよく使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "年寄りが自分の目の衰えを気にする場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2079310,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "昔の町人が使った、自分を指すくだけた言葉。"
+     ],
+     "notes": [
+      "主に仕事をする男性が使う。"
+     ],
+     "example_ja": "あっしに任せな。",
+     "example_paraphrases": [
+      "下町の男性が自分に仕事を任せるよう言う場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2217330,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "関西などで、男性が自分を指して言う言葉。"
+     ],
+     "notes": [],
+     "example_ja": "わいが先に行く。",
+     "example_paraphrases": [
+      "自分が先に出発すると言う場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手を指す言葉。"
+     ],
+     "notes": [
+      "自分と同等か下の相手に使う。"
+     ],
+     "example_ja": "わい、早く来いよ。",
+     "example_paraphrases": [
+      "目下の相手を呼びつける場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2217340,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "昔の女性が自分を指して言った言葉。",
+      "古い言い方。"
+     ],
+     "notes": [],
+     "example_ja": "わたいも行きます。",
+     "example_paraphrases": [
+      "自分も一緒に行くと伝える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2728300,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "個人に関すること。公の事柄に対する、自分だけの事柄。"
+     ],
+     "notes": [],
+     "example_ja": "私事を優先する。",
+     "example_paraphrases": [
+      "自分の用事を先にすませる場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "公の事柄。社会や政府に関すること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2842390,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "話し手が自分を指す、改まった場で使う丁寧な言葉。"
+     ],
+     "notes": [
+      "「わたし」より改まった言い方。"
+     ],
+     "example_ja": "わたくしが担当します。",
+     "example_paraphrases": [
+      "自分がその仕事を受け持つと伝える場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "自分を指す言葉。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分だけに関すること。公ではないこと。"
+     ],
+     "notes": [],
+     "example_ja": "わたくし事で恐れ入ります。",
+     "example_paraphrases": [
+      "自分の用事であることを丁寧に断る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "公の事柄。みんなに関すること。"
+     ]
+    },
+    {
+     "defs": [
+      "自分の利益だけを考えること。"
+     ],
+     "notes": [],
+     "example_ja": "わたくしを捨てて働く。",
+     "example_paraphrases": [
+      "自分の利益を捨てて人のために働く場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人に知らせず、内緒にすること。"
+     ],
+     "notes": [],
+     "example_ja": "それはわたくしにしておく。",
+     "example_paraphrases": [
+      "その話を内緒にしておく場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2845454,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "昔の芸者などが自分を指して言った言葉。",
+      "古い言い方。"
+     ],
+     "notes": [
+      "昔、身分の低い人が使った。"
+     ],
+     "example_ja": "わっちに任せな。",
+     "example_paraphrases": [
+      "昔の町人が自分に任せるよう言う場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2858221,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "関西で使われた、自分を指すくだけた言葉。",
+      "関西の言い方。"
+     ],
+     "notes": [],
+     "example_ja": "わてが行きます。",
+     "example_paraphrases": [
+      "関西の人が自分が行くと伝える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2858384,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "昔の女性が自分を指して言った、くだけた言葉。",
+      "女性が使うくだけた言い方。"
+     ],
+     "notes": [],
+     "example_ja": "あたいも行くよ。",
+     "example_paraphrases": [
+      "女性が自分も行くと伝える場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "自分を指す言葉。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2858397,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "昔の女性が自分を指して言った言葉。",
+      "古い関西の言い方。"
+     ],
+     "notes": [],
+     "example_ja": "あてが持っている。",
+     "example_paraphrases": [
+      "自分が物を持っていると伝える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2864027,
+   "term": "私",
+   "senses": [
+    {
+     "defs": [
+      "話し手が自分を指す言葉。",
+      "古い言い方。"
+     ],
+     "notes": [
+      "江戸時代に一部の女性が使った言い方。"
+     ],
+     "example_ja": "わちきも参ります。",
+     "example_paraphrases": [
+      "昔の女性が自分も行くと伝える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1477810,
+   "term": "発売",
+   "senses": [
+    {
+     "defs": [
+      "新しい商品を売り出し始めること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "会社が商品の発売を8月まで遅らせる見込みだという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1453220,
+   "term": "同年",
+   "senses": [
+    {
+     "defs": [
+      "話題の年と同じ年。また、同じ年齢。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "教授の年齢が父とほとんど同じだという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1155060,
+   "term": "以下",
+   "senses": [
+    {
+     "defs": [
+      "数や量がその数字を超えないこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "16歳以下の子は劇場に入れないという決まり。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "その数を含めて上であること。"
+     ]
+    },
+    {
+     "defs": [
+      "基準や平均より低いこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "君の要約は平均より劣るという評価。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "この後に書いてあること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "下に書いた説明は多くの理論を比べて得られたものだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある人を先頭に挙げ、その集団全体を含めること。"
+     ],
+     "notes": [
+      "集団の代表を挙げて、その仲間全体を指す。"
+     ],
+     "example_ja": "部長以下全員が参加する。",
+     "example_paraphrases": [
+      "部長を先頭に、全員が集まる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1339260,
+   "term": "出身",
+   "senses": [
+    {
+     "defs": [
+      "生まれた場所や、卒業した学校など。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "自分は東京で生まれたと伝える文。",
+      "彼女は神戸大学を卒業したという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1258520,
+   "term": "研究",
+   "senses": [
+    {
+     "defs": [
+      "あることを詳しく調べて、明らかにすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "自分はエイズの調査をしているという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1191060,
+   "term": "可能",
+   "senses": [
+    {
+     "defs": [
+      "実現できる状態だ。できる見込みがある。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "男の子も行儀よく育てられるという意見。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1260670,
+   "term": "本",
+   "senses": [
+    {
+     "defs": [
+      "物事が始まる所。起こり。"
+     ],
+     "notes": [
+      "特に「元」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "憲政の危機はこうした状況で始まった。",
+      "してしまったことは取り消せないという意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事を支える土台。"
+     ],
+     "notes": [
+      "特に「基」と書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "人は見た目では人格が分からないという話。",
+      "この仕組みでは生徒が交代で教え合うという説明。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事が起きる理由。"
+     ],
+     "notes": [
+      "「因」「原」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その事務員は働きすぎで死んだという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "料理などを作るときの材料。"
+     ],
+     "notes": [
+      "特に「素」と書く。"
+     ],
+     "example_ja": "スープのもとを入れる。",
+     "example_paraphrases": [
+      "料理に味を付ける材料を加える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "その人がいる所。味方の側。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "妻が自分のそばを離れた理由が分からなかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "商売で、仕入れにかかった値段。"
+     ],
+     "notes": [],
+     "example_ja": "仕入れのもとを計算する。",
+     "example_paraphrases": [
+      "商品を買い入れた値段を計算する場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "草木の根や幹。"
+     ],
+     "notes": [],
+     "example_ja": "大木のもとを切る。",
+     "example_paraphrases": [
+      "大きな木の根元を切る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "筆や箸を持つ部分。"
+     ],
+     "notes": [],
+     "example_ja": "筆のもとを指で持つ。",
+     "example_paraphrases": [
+      "筆を持つ部分を指でつかむ場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "短歌の上の三句。"
+     ],
+     "notes": [],
+     "example_ja": "歌のもとの三句を読む。",
+     "example_paraphrases": [
+      "短歌の初めの三句を声に出す場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "日本の古い短い歌。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "草木を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "庭に木を三本植える。",
+     "example_paraphrases": [
+      "庭に木を3つ植える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "鷹を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "鷹を一本と数える。",
+     "example_paraphrases": [
+      "鷹狩りで鷹の数を数える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1522150,
+   "term": "本",
+   "senses": [
+    {
+     "defs": [
+      "紙に文字や絵を刷って、まとめたもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "昨日その書物を80ページまで読んだという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話題になっているもの。今取り上げているもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この機種は性能とデザインの両方が優れているという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "中心となるもの。一番重要なもの。"
+     ],
+     "notes": [],
+     "example_ja": "本店は駅の前にある。",
+     "example_paraphrases": [
+      "中心となる店が駅の前にあるという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "偽物ではない、正しいもの。"
+     ],
+     "notes": [],
+     "example_ja": "これは本物の宝石だ。",
+     "example_paraphrases": [
+      "偽物ではない石だと示す場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "細長い物を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ウイスキーを1つ持っているという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "映画や番組を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "映画を二本見た。",
+     "example_paraphrases": [
+      "映画を2つ見たと話す場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "電話や手紙、メールを数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "母に電話を一本かける。",
+     "example_paraphrases": [
+      "母に電話を1回する場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "得点やホームランを数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "今日はホームランを二本打った。",
+     "example_paraphrases": [
+      "今日はホームランを2つ打ったと話す場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "柔道や剣道の試合の数を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "剣道の試合を三本行う。",
+     "example_paraphrases": [
+      "剣道の試合を3回する場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1392250,
+   "term": "選手",
+   "senses": [
+    {
+     "defs": [
+      "スポーツの試合に出る人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "アキラはテニスが上手だという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1392570,
+   "term": "前",
+   "senses": [
+    {
+     "defs": [
+      "今より一つ早い時期のもの。すぐに先立つもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "前の学期は成績がよかったという話。",
+      "田中という元の外相の交代の話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "元号の名に付け、その時代より早い時期を表す。"
+     ],
+     "notes": [
+      "元号の名の前に付ける。"
+     ],
+     "example_ja": "前近代の社会を調べる。",
+     "example_paraphrases": [
+      "近代より前の社会を研究する場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名詞の後に付けて、その物に先立つ時を表す。"
+     ],
+     "notes": [
+      "名詞の後に付ける。"
+     ],
+     "example_ja": "昼前に家を出る。",
+     "example_paraphrases": [
+      "昼になる少し前に家を出る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "今より早い時。"
+     ],
+     "notes": [],
+     "example_ja": "ぜんに述べた通りだ。",
+     "example_paraphrases": [
+      "前に話した内容と同じだと伝える場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "今より早い時を表す言葉。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1392580,
+   "term": "前",
+   "senses": [
+    {
+     "defs": [
+      "物や人の正面にある位置。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "家の前に小さな庭があるという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "今より早い時点。また、ある時点より早く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "部屋に入る前に靴を脱ぐよう言う文。",
+      "父が2年前に亡くなったという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の正面の部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "バスの前の席に座ったという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "顔や体が向いている方向。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "まっすぐ前を見るよう言う文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人に見られる所。人と向かい合う所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "メアリーは人に見られながらからかわれるのに慣れていない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "今より一つ早い時期のもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "家の前の所有者はリバプールに引っ越した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "料理などの一人分の量。"
+     ],
+     "notes": [
+      "名詞や動詞の連用形の後に付ける。"
+     ],
+     "example_ja": "一人前を注文する。",
+     "example_paraphrases": [
+      "一人分の料理を頼む場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "一人分の量。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "体や服の胸のあたり。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "上着の前が合わなかったという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "体の下の部分。服で隠す所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "服を着て体を隠すよう求める場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "警察に記録された、過去の犯罪。"
+     ],
+     "notes": [],
+     "example_ja": "彼には前がある。",
+     "example_paraphrases": [
+      "その人に過去の犯罪歴があるという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1202880,
+   "term": "開発",
+   "senses": [
+    {
+     "defs": [
+      "新しい製品や技術を作り出すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "利用者の立場から商品を作る必要があるという話。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "資源を掘り出して利用すること。"
+     ],
+     "notes": [],
+     "example_ja": "新しい油田を開発する。",
+     "example_paraphrases": [
+      "新しく見つかった油田を掘る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

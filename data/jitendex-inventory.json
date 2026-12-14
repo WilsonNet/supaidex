@@ -1,0 +1,1856 @@
+{
+ "source": {
+  "title": "Jitendex.org [2026-11-23]",
+  "revision": "2026.11.23.0",
+  "banks": 219,
+  "rows": 437367,
+  "format": 3
+ },
+ "totals": {
+  "rows": 437367,
+  "object_nodes": 7063158,
+  "sense_nodes": 357120,
+  "senses_without_glossary": 75,
+  "glossary_array_lengths": {
+   "1": 298865,
+   "2": 138502
+  },
+  "top_level_shapes": {
+   "div[redirect-glossary] | RAW-ARRAY[2]": 138502,
+   "div[sense-group] | div[attribution]": 137501,
+   "div[sense-group] | div[forms] | div[attribution]": 121593,
+   "ul[sense-groups] | div[attribution]": 38685,
+   "div[redirect-glossary]": 1086
+  },
+  "numbering": {
+   "sense_li_with_list_style": 82804,
+   "sense_group_li_with_list_style": 15222,
+   "rule": "a group whose only sense is a div[sense] carries the number on li[sense-group]; a group with an ol carries the number on each li[sense]",
+   "max_glyph": "㉗"
+  },
+  "forms": {
+   "as_div": 121593,
+   "as_li_inside_sense_groups": 24972,
+   "rendered_as_table": 43738,
+   "rendered_as_ul": 102827,
+   "last_child_of_sense_groups": {
+    "true": 24972,
+    "absent": 2925,
+    "single_li_object_ul": 10788
+   }
+  },
+  "senses": {
+   "total": 357120,
+   "with_extra_info": 116865,
+   "without_glossary": 75,
+   "examples_per_sense": {
+    "0": 307132,
+    "1": 48888,
+    "2": 934,
+    "3": 111,
+    "4": 41,
+    "5": 8,
+    "6": 4,
+    "7": 2
+   }
+  }
+ },
+ "node_counts": {
+  "div": 1731277,
+  "span": 1076042,
+  "li": 1051533,
+  "ruby": 765289,
+  "rt": 765289,
+  "a": 546888,
+  "ul": 498557,
+  "th": 236170,
+  "td": 182012,
+  "tr": 128985,
+  "table": 43738,
+  "ol": 36751,
+  "img": 627
+ },
+ "data_content_counts": {
+  "part-of-speech-info": 393665,
+  "sense": 357120,
+  "glossary": 357045,
+  "sense-group": 311067,
+  "attribution": 297779,
+  "forms": 146565,
+  "forms-label": 146565,
+  "redirect-glossary": 139588,
+  "extra-info": 116865,
+  "misc-info": 68336,
+  "reference-label": 56970,
+  "xref": 55464,
+  "xref-content": 55464,
+  "xref-glossary": 55464,
+  "example-keyword": 51595,
+  "example-sentence": 51331,
+  "example-sentence-a": 51331,
+  "example-sentence-b": 51331,
+  "field-info": 45630,
+  "forms-header-row": 43738,
+  "sense-groups": 38685,
+  "sense-note": 12534,
+  "sense-note-label": 12534,
+  "sense-note-content": 12534,
+  "lang-source": 10589,
+  "lang-source-label": 10589,
+  "lang-source-content": 10589,
+  "attribution-footnote": 10472,
+  "forms-row-senses": 6820,
+  "info-gloss": 5681,
+  "info-gloss-label": 5681,
+  "info-gloss-content": 5681,
+  "lang-source-wasei": 4147,
+  "antonym": 1506,
+  "antonym-content": 1506,
+  "antonym-glossary": 1506,
+  "forms-col-senses-row": 1336,
+  "dialect-info": 948,
+  "graphic": 444,
+  "graphic-attribution": 444,
+  "registered-trademark": 44
+ },
+ "data_class_counts": {
+  "tag": 659291,
+  "extra-box": 137105,
+  "form-valid": 99254,
+  "extra-label": 28804,
+  "extra-content": 28804,
+  "form-special": 23757,
+  "form-rare": 21997,
+  "form-pri": 11035,
+  "form-irr": 6594,
+  "form-out": 5631,
+  "form-old": 2330,
+  "old-character": 1811
+ },
+ "tag_counts": {
+  "n": 258629,
+  "uk": 23728,
+  "exp": 20549,
+  "vs": 19568,
+  "vt": 14400,
+  "comp": 14035,
+  "vi": 13079,
+  "adj-no": 11115,
+  "adj-na": 8055,
+  "adv": 7901,
+  "v1": 6709,
+  "abbr": 5906,
+  "arch": 5893,
+  "v5r": 4667,
+  "rare": 4261,
+  "col": 3964,
+  "hist": 3818,
+  "adv-to": 3772,
+  "adj-i": 3598,
+  "food": 3554,
+  "on-mim": 3524,
+  "v5s": 3450,
+  "med": 3253,
+  "yoji": 2465,
+  "id": 2307,
+  "sl": 2116,
+  "Buddh": 2064,
+  "v5k": 1970,
+  "adj-f": 1779,
+  "int": 1590,
+  "math": 1484,
+  "v5u": 1448,
+  "proverb": 1364,
+  "chem": 1344,
+  "sports": 1255,
+  "v5m": 1247,
+  "music": 1125,
+  "adj-t": 1106,
+  "n-suf": 1087,
+  "hon": 1055,
+  "anat": 1044,
+  "law": 1037,
+  "obs": 983,
+  "physics": 974,
+  "form": 963,
+  "dated": 925,
+  "baseb": 893,
+  "derog": 888,
+  "astron": 887,
+  "suf": 803,
+  "sumo": 759,
+  "pn": 703,
+  "ling": 680,
+  "pol": 632,
+  "biol": 599,
+  "net-sl": 561,
+  "finc": 525,
+  "adj-ix": 515,
+  "v5t": 507,
+  "pref": 490,
+  "conj": 484,
+  "gramm": 481,
+  "num": 479,
+  "mahj": 468,
+  "ksb": 465,
+  "go": 446,
+  "ctr": 441,
+  "bot": 434,
+  "hum": 401,
+  "geol": 399,
+  "vs-i": 374,
+  "vulg": 371,
+  "vs-s": 367,
+  "internet": 359,
+  "joc": 343,
+  "vidg": 342,
+  "MA": 334,
+  "mil": 330,
+  "poet": 325,
+  "fam": 318,
+  "n-pref": 318,
+  "chn": 302,
+  "sens": 302,
+  "adj-pn": 298,
+  "v5g": 292,
+  "prt": 280,
+  "cards": 280,
+  "Shinto": 263,
+  "min": 258,
+  "print": 246,
+  "aux-v": 238,
+  "Christn": 235,
+  "archit": 221,
+  "bus": 218,
+  "phil": 217,
+  "tradem": 214,
+  "golf": 203,
+  "v5b": 194,
+  "shogi": 190,
+  "hanaf": 187,
+  "fem": 184,
+  "photo": 169,
+  "econ": 165,
+  "art": 156,
+  "euph": 137,
+  "v5k-s": 136,
+  "electr": 135,
+  "psy": 133,
+  "telec": 133,
+  "physiol": 133,
+  "zool": 132,
+  "male": 131,
+  "rkb": 128,
+  "pharm": 124,
+  "fish": 122,
+  "biochem": 122,
+  "vz": 122,
+  "grmyth": 119,
+  "cloth": 118,
+  "elec": 113,
+  "v5r-i": 109,
+  "psych": 106,
+  "aviat": 98,
+  "genet": 91,
+  "osb": 89,
+  "geom": 88,
+  "jpmyth": 84,
+  "engr": 79,
+  "logic": 78,
+  "m-sl": 77,
+  "kabuki": 74,
+  "met": 74,
+  "vk": 73,
+  "ktb": 72,
+  "aux": 72,
+  "prowres": 69,
+  "stockm": 68,
+  "horse": 67,
+  "boxing": 66,
+  "film": 66,
+  "agric": 60,
+  "ski": 59,
+  "vs-c": 58,
+  "rommyth": 57,
+  "noh": 55,
+  "dent": 51,
+  "rail": 50,
+  "adj-ku": 50,
+  "archeol": 48,
+  "adj-nari": 45,
+  "kyb": 44,
+  "v4r": 44,
+  "thb": 42,
+  "stat": 41,
+  "quote": 40,
+  "hob": 40,
+  "tv": 38,
+  "politics": 37,
+  "figskt": 35,
+  "unc": 33,
+  "v4k": 32,
+  "kyu": 31,
+  "psyanal": 30,
+  "v4h": 30,
+  "v2h-s": 29,
+  "v2r-s": 27,
+  "v5u-s": 25,
+  "v4s": 25,
+  "vr": 24,
+  "cop": 23,
+  "chmyth": 23,
+  "person": 22,
+  "geogr": 20,
+  "civeng": 20,
+  "v2m-s": 20,
+  "ent": 19,
+  "surg": 19,
+  "ornith": 19,
+  "v5n": 18,
+  "leg": 18,
+  "adj-shiku": 17,
+  "ecol": 17,
+  "aux-adj": 16,
+  "bra": 16,
+  "mech": 15,
+  "motor": 14,
+  "gardn": 14,
+  "mining": 14,
+  "v2k-s": 14,
+  "embryo": 14,
+  "vet": 13,
+  "v5aru": 12,
+  "cryst": 12,
+  "v1-s": 11,
+  "v4t": 11,
+  "tsb": 10,
+  "v2y-s": 10,
+  "manga": 7,
+  "v2h-k": 7,
+  "v4b": 6,
+  "v2r-k": 6,
+  "relig": 6,
+  "v2t-k": 6,
+  "tsug": 6,
+  "v2s-s": 6,
+  "v2t-s": 6,
+  "v2a-s": 5,
+  "nab": 5,
+  "v2y-k": 5,
+  "pathol": 5,
+  "audvid": 4,
+  "work": 4,
+  "v2n-s": 4,
+  "v4m": 3,
+  "vn": 3,
+  "v2d-s": 3,
+  "v2b-k": 3,
+  "v2z-s": 3,
+  "v-unspec": 3,
+  "place": 2,
+  "v4g": 2,
+  "v2g-s": 2,
+  "v2k-k": 2,
+  "paleo": 1,
+  "v2g-k": 1,
+  "v2w-s": 1
+ },
+ "lang_counts": {
+  "ja": 290912,
+  "en": 108301
+ },
+ "attribute_counts": {
+  "title": 834547,
+  "href": 546888,
+  "lang": 399213,
+  "colSpan": 2532,
+  "rowSpan": 1336,
+  "height": 627,
+  "width": 627,
+  "sizeUnits": 627,
+  "appearance": 627,
+  "collapsible": 627,
+  "collapsed": 627,
+  "background": 627,
+  "path": 627,
+  "alt": 183
+ },
+ "data_key_counts": {
+  "content": 3007183,
+  "class": 1026413,
+  "code": 508579,
+  "sentence-key": 51331,
+  "source": 51331,
+  "source-type": 51331
+ },
+ "href_counts": {
+  "edrdg": 297779,
+  "?query=": 196558,
+  "tatoeba": 51331,
+  "wikimedia": 687,
+  "creativecommons": 384,
+  "other": 149
+ },
+ "style_counts": {
+  "listStyleType:\"①\"": 38685,
+  "listStyleType:\"②\"": 38685,
+  "listStyleType:\"③\"": 11206,
+  "listStyleType:\"④\"": 4301,
+  "listStyleType:\"⑤\"": 1946,
+  "listStyleType:\"⑥\"": 1036,
+  "listStyleType:\"⑦\"": 600,
+  "listStyleType:\"⑧\"": 379,
+  "listStyleType:\"⑨\"": 265,
+  "listStyleType:\"⑩\"": 184,
+  "listStyleType:\"⑪\"": 133,
+  "listStyleType:\"⑫\"": 108,
+  "listStyleType:\"⑬\"": 91,
+  "listStyleType:\"⑭\"": 70,
+  "listStyleType:\"⑮\"": 63,
+  "listStyleType:\"⑯\"": 58,
+  "listStyleType:\"⑰\"": 50,
+  "listStyleType:\"⑱\"": 34,
+  "listStyleType:\"⑲\"": 32,
+  "listStyleType:\"⑳\"": 24,
+  "listStyleType:\"㉑\"": 16,
+  "listStyleType:\"㉒\"": 12,
+  "listStyleType:\"㉓\"": 12,
+  "listStyleType:\"㉔\"": 12,
+  "listStyleType:\"㉕\"": 12,
+  "listStyleType:\"㉖\"": 8,
+  "listStyleType:\"㉗\"": 4
+ },
+ "content_kind_counts": {
+  "li|-|str": 891657,
+  "ruby|-|array": 765289,
+  "rt|-|str": 765289,
+  "span|part-of-speech-info|str": 393665,
+  "a|-|str": 368465,
+  "div|sense-group|array": 259094,
+  "div|attribution|object": 253040,
+  "div|sense|object": 190666,
+  "ul|glossary|object": 188176,
+  "a|-|array": 172294,
+  "ul|glossary|array": 168869,
+  "th|-|str": 168197,
+  "td|-|object": 146841,
+  "span|-|absent": 146841,
+  "span|forms-label|str": 146565,
+  "div|redirect-glossary|array": 139588,
+  "div|forms|array": 121593,
+  "div|-|object": 105951,
+  "ul|-|array": 102819,
+  "div|extra-info|object": 101799,
+  "span|-|str": 91791,
+  "tr|-|array": 83911,
+  "div|sense|array": 83650,
+  "span|misc-info|str": 68336,
+  "span|-|array": 59038,
+  "span|reference-label|str": 56970,
+  "div|xref|array": 55464,
+  "div|xref-content|array": 55464,
+  "div|xref-glossary|str": 55464,
+  "li|sense-group|array": 51973,
+  "div|example-sentence|array": 51331,
+  "div|example-sentence-a|object": 51331,
+  "span|field-info|str": 45630,
+  "div|attribution|array": 44739,
+  "th|-|absent": 43876,
+  "table|-|array": 43738,
+  "tr|forms-header-row|array": 43736,
+  "li|sense|object": 42148,
+  "div|example-sentence-b|object": 40859,
+  "li|sense|array": 40656,
+  "td|-|absent": 35171,
+  "ol|-|array": 32304,
+  "ul|sense-groups|array": 27897,
+  "span|example-keyword|array": 27854,
+  "li|forms|array": 24972,
+  "span|example-keyword|str": 21824,
+  "th|-|object": 15703,
+  "div|extra-info|array": 15066,
+  "div|sense-note|array": 12534,
+  "div|sense-note-label|str": 12534,
+  "div|sense-note-content|str": 12533,
+  "ul|sense-groups|object": 10788,
+  "div|lang-source|array": 10589,
+  "div|lang-source-label|str": 10589,
+  "div|example-sentence-b|array": 10472,
+  "span|attribution-footnote|str": 10472,
+  "th|forms-row-senses|object": 6820,
+  "div|lang-source-content|str": 6442,
+  "a|-|object": 6129,
+  "div|info-gloss|array": 5681,
+  "div|info-gloss-label|str": 5681,
+  "div|info-gloss-content|str": 5681,
+  "ol|-|object": 4447,
+  "div|lang-source-content|array": 4147,
+  "span|lang-source-wasei|str": 4147,
+  "div|-|array": 3888,
+  "span|example-keyword|object": 1917,
+  "th|-|array": 1574,
+  "div|antonym|array": 1506,
+  "div|antonym-content|array": 1506,
+  "div|antonym-glossary|str": 1506,
+  "tr|forms-col-senses-row|array": 1336,
+  "span|dialect-info|str": 948,
+  "img|-|absent": 627,
+  "div|graphic|array": 444,
+  "div|graphic-attribution|array": 444,
+  "li|-|array": 104,
+  "span|registered-trademark|str": 44,
+  "li|-|object": 23,
+  "ul|-|object": 8,
+  "tr|forms-header-row|object": 2,
+  "div|sense-note-content|array": 1
+ },
+ "sample": {
+  "method": "every 80th row of every bank (index % 80 == 0)",
+  "rows": 5468,
+  "node_counts": {
+   "div": 21704,
+   "span": 13346,
+   "li": 13277,
+   "ruby": 9481,
+   "rt": 9481,
+   "a": 6833,
+   "ul": 6298,
+   "th": 2836,
+   "td": 2157,
+   "tr": 1533,
+   "table": 528,
+   "ol": 438,
+   "img": 13
+  },
+  "data_content_counts": {
+   "part-of-speech-info": 4937,
+   "sense": 4494,
+   "glossary": 4492,
+   "sense-group": 3919,
+   "attribution": 3744,
+   "forms": 1853,
+   "forms-label": 1853,
+   "redirect-glossary": 1724,
+   "extra-info": 1451,
+   "misc-info": 791,
+   "reference-label": 695,
+   "xref": 678,
+   "xref-content": 678,
+   "xref-glossary": 678,
+   "example-keyword": 651,
+   "example-sentence": 650,
+   "example-sentence-a": 650,
+   "example-sentence-b": 650,
+   "field-info": 593,
+   "forms-header-row": 528,
+   "sense-groups": 481,
+   "sense-note": 157,
+   "sense-note-label": 157,
+   "sense-note-content": 157,
+   "attribution-footnote": 139,
+   "lang-source": 121,
+   "lang-source-label": 121,
+   "lang-source-content": 121,
+   "forms-row-senses": 104,
+   "info-gloss": 81,
+   "info-gloss-label": 81,
+   "info-gloss-content": 81,
+   "lang-source-wasei": 42,
+   "antonym": 17,
+   "antonym-content": 17,
+   "antonym-glossary": 17,
+   "dialect-info": 11,
+   "forms-col-senses-row": 9,
+   "graphic": 7,
+   "graphic-attribution": 7
+  }
+ },
+ "examples": {
+  "sense_group_div": {
+   "tag": "div",
+   "data": {
+    "content": "sense-group"
+   },
+   "content": [
+    {
+     "tag": "span",
+     "title": "noun (common) (futsuumeishi)",
+     "data": {
+      "class": "tag",
+      "code": "n",
+      "content": "part-of-speech-info"
+     },
+     "content": "noun"
+    },
+    {
+     "tag": "div",
+     "data": {
+      "content": "sense"
+     },
+     "content": {
+      "tag": "ul",
+      "data": {
+       "content": "glossary"
+      },
+      "content": {
+       "tag": "li",
+       "content": "ditto mark"
+      }
+     }
+    }
+   ]
+  },
+  "pos_tag": {
+   "tag": "span",
+   "title": "unclassified",
+   "data": {
+    "class": "tag",
+    "code": "unc",
+    "content": "part-of-speech-info"
+   },
+   "content": "unclass"
+  },
+  "sense_div_single": {
+   "tag": "div",
+   "data": {
+    "content": "sense"
+   },
+   "content": {
+    "tag": "div",
+    "data": {
+     "content": "extra-info"
+    },
+    "content": {
+     "tag": "div",
+     "content": {
+      "tag": "div",
+      "data": {
+       "class": "extra-box",
+       "content": "info-gloss"
+      },
+      "content": [
+       {
+        "tag": "div",
+        "data": {
+         "class": "extra-label",
+         "content": "info-gloss-label"
+        },
+        "content": "Explanation"
+       },
+       {
+        "tag": "div",
+        "data": {
+         "class": "extra-content",
+         "content": "info-gloss-content"
+        },
+        "content": "voiced repetition mark in katakana"
+       }
+      ]
+     }
+    }
+   }
+  },
+  "glossary_object": {
+   "tag": "ul",
+   "data": {
+    "content": "glossary"
+   },
+   "content": {
+    "tag": "li",
+    "content": "repetition mark in katakana"
+   }
+  },
+  "extra_info_wrapped": {
+   "tag": "div",
+   "data": {
+    "content": "extra-info"
+   },
+   "content": {
+    "tag": "div",
+    "content": {
+     "tag": "div",
+     "data": {
+      "class": "extra-box",
+      "content": "info-gloss"
+     },
+     "content": [
+      {
+       "tag": "div",
+       "data": {
+        "class": "extra-label",
+        "content": "info-gloss-label"
+       },
+       "content": "Explanation"
+      },
+      {
+       "tag": "div",
+       "data": {
+        "class": "extra-content",
+        "content": "info-gloss-content"
+       },
+       "content": "voiced repetition mark in katakana"
+      }
+     ]
+    }
+   }
+  },
+  "xref": {
+   "tag": "div",
+   "data": {
+    "class": "extra-box",
+    "content": "xref"
+   },
+   "content": [
+    {
+     "tag": "div",
+     "data": {
+      "content": "xref-content"
+     },
+     "content": [
+      {
+       "tag": "span",
+       "lang": "en",
+       "data": {
+        "content": "reference-label"
+       },
+       "content": "See also"
+      },
+      {
+       "tag": "a",
+       "lang": "ja",
+       "href": "?query=%E4%B8%B8&wildcards=off&primary_reading=%E3%81%BE%E3%82%8B",
+       "content": {
+        "tag": "ruby",
+        "content": [
+         "丸",
+         {
+          "tag": "rt",
+          "content": "まる"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "data": {
+      "content": "xref-glossary"
+     },
+     "content": "① circle"
+    }
+   ]
+  },
+  "ruby": {
+   "tag": "ruby",
+   "content": [
+    "一",
+    {
+     "tag": "rt",
+     "content": "いち"
+    }
+   ]
+  },
+  "attribution_object": {
+   "tag": "div",
+   "data": {
+    "content": "attribution"
+   },
+   "content": {
+    "tag": "a",
+    "href": "https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&q=1000000",
+    "content": "JMdict"
+   }
+  },
+  "info_gloss": {
+   "tag": "div",
+   "data": {
+    "class": "extra-box",
+    "content": "info-gloss"
+   },
+   "content": [
+    {
+     "tag": "div",
+     "data": {
+      "class": "extra-label",
+      "content": "info-gloss-label"
+     },
+     "content": "Explanation"
+    },
+    {
+     "tag": "div",
+     "data": {
+      "class": "extra-content",
+      "content": "info-gloss-content"
+     },
+     "content": "voiced repetition mark in katakana"
+    }
+   ]
+  },
+  "forms_table": {
+   "tag": "div",
+   "data": {
+    "content": "forms"
+   },
+   "content": [
+    {
+     "tag": "span",
+     "title": "spelling and reading variants",
+     "data": {
+      "class": "tag",
+      "content": "forms-label"
+     },
+     "content": "forms"
+    },
+    {
+     "tag": "table",
+     "content": [
+      {
+       "tag": "tr",
+       "data": {
+        "content": "forms-header-row"
+       },
+       "content": [
+        {
+         "tag": "th"
+        },
+        {
+         "tag": "th",
+         "content": {
+          "tag": "span",
+          "title": "no associated kanji forms",
+          "data": {
+           "class": "form-special"
+          },
+          "content": "∅"
+         }
+        }
+       ]
+      },
+      {
+       "tag": "tr",
+       "content": [
+        {
+         "tag": "th",
+         "content": "きつぷ"
+        },
+        {
+         "tag": "td",
+         "data": {
+          "class": "form-irr"
+         },
+         "content": {
+          "tag": "span",
+          "title": "irregular form"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "forms_label": {
+   "tag": "span",
+   "title": "spelling and reading variants",
+   "data": {
+    "class": "tag",
+    "content": "forms-label"
+   },
+   "content": "forms"
+  },
+  "form_cell": {
+   "tag": "td",
+   "data": {
+    "class": "form-valid"
+   },
+   "content": {
+    "tag": "span",
+    "title": "valid form/reading combination"
+   }
+  },
+  "forms_ul": {
+   "tag": "div",
+   "data": {
+    "content": "forms"
+   },
+   "content": [
+    {
+     "tag": "span",
+     "title": "spelling and reading variants",
+     "data": {
+      "class": "tag",
+      "content": "forms-label"
+     },
+     "content": "forms"
+    },
+    {
+     "tag": "ul",
+     "content": [
+      {
+       "tag": "li",
+       "content": "々"
+      },
+      {
+       "tag": "li",
+       "content": "ノマ"
+      }
+     ]
+    }
+   ]
+  },
+  "sense_li_styled": {
+   "tag": "li",
+   "style": {
+    "listStyleType": "\"②\""
+   },
+   "data": {
+    "content": "sense"
+   },
+   "content": {
+    "tag": "ul",
+    "data": {
+     "content": "glossary"
+    },
+    "content": [
+     {
+      "tag": "li",
+      "content": "cannot"
+     },
+     {
+      "tag": "li",
+      "content": "must not"
+     },
+     {
+      "tag": "li",
+      "content": "not allowed"
+     }
+    ]
+   }
+  },
+  "sense_note": {
+   "tag": "div",
+   "data": {
+    "class": "extra-box",
+    "content": "sense-note"
+   },
+   "content": [
+    {
+     "tag": "div",
+     "data": {
+      "class": "extra-label",
+      "content": "sense-note-label"
+     },
+     "content": "Note"
+    },
+    {
+     "tag": "div",
+     "data": {
+      "class": "extra-content",
+      "content": "sense-note-content"
+     },
+     "content": "sometimes used for zero"
+    }
+   ]
+  },
+  "example_plain": {
+   "tag": "div",
+   "data": {
+    "class": "extra-box",
+    "content": "example-sentence",
+    "sentence-key": "お召しもの",
+    "source": "227024",
+    "source-type": "tat"
+   },
+   "content": [
+    {
+     "tag": "div",
+     "data": {
+      "content": "example-sentence-a"
+     },
+     "content": {
+      "tag": "span",
+      "lang": "ja",
+      "content": [
+       {
+        "tag": "span",
+        "data": {
+         "content": "example-keyword"
+        },
+        "content": "お召しもの"
+       },
+       "のサイズは？"
+      ]
+     }
+    },
+    {
+     "tag": "div",
+     "data": {
+      "content": "example-sentence-b"
+     },
+     "content": {
+      "tag": "span",
+      "lang": "en",
+      "content": "What size do you wear?"
+     }
+    }
+   ]
+  },
+  "example_keyword_array": {
+   "tag": "span",
+   "data": {
+    "content": "example-keyword"
+   },
+   "content": [
+    {
+     "tag": "ruby",
+     "content": [
+      "ＣＤ",
+      {
+       "tag": "rt",
+       "content": "シーディー"
+      }
+     ]
+    },
+    "プレイヤー"
+   ]
+  },
+  "misc_tag": {
+   "tag": "span",
+   "title": "abbreviation",
+   "data": {
+    "class": "tag",
+    "code": "abbr",
+    "content": "misc-info"
+   },
+   "content": "abbr."
+  },
+  "redirect": {
+   "tag": "div",
+   "lang": "ja",
+   "data": {
+    "content": "redirect-glossary"
+   },
+   "content": [
+    "⟶",
+    {
+     "tag": "a",
+     "href": "?query=%EF%BC%AE%E9%9F%BF&wildcards=off&primary_reading=%E3%82%A8%E3%83%8C%E3%81%8D%E3%82%87%E3%81%86",
+     "content": [
+      {
+       "tag": "ruby",
+       "content": [
+        "Ｎ",
+        {
+         "tag": "rt",
+         "content": "エヌ"
+        }
+       ]
+      },
+      {
+       "tag": "ruby",
+       "content": [
+        "響",
+        {
+         "tag": "rt",
+         "content": "きょう"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "glossary_array": {
+   "tag": "ul",
+   "data": {
+    "content": "glossary"
+   },
+   "content": [
+    {
+     "tag": "li",
+     "content": "the harmonizing, mentally and physically, of two parties engaged in an activity"
+    },
+    {
+     "tag": "li",
+     "content": "singing from the same hymn-sheet"
+    },
+    {
+     "tag": "li",
+     "content": "dancing to the same beat"
+    }
+   ]
+  },
+  "sense_groups_ul_two_li": {
+   "tag": "ul",
+   "lang": "ja",
+   "data": {
+    "content": "sense-groups"
+   },
+   "content": [
+    {
+     "tag": "li",
+     "data": {
+      "content": "sense-group"
+     },
+     "content": [
+      {
+       "tag": "span",
+       "title": "pronoun",
+       "data": {
+        "class": "tag",
+        "code": "pn",
+        "content": "part-of-speech-info"
+       },
+       "content": "pronoun"
+      },
+      {
+       "tag": "span",
+       "title": "archaic",
+       "data": {
+        "class": "tag",
+        "code": "arch",
+        "content": "misc-info"
+       },
+       "content": "archaic"
+      },
+      {
+       "tag": "ol",
+       "content": [
+        {
+         "tag": "li",
+         "style": {
+          "listStyleType": "\"①\""
+         },
+         "data": {
+          "content": "sense"
+         },
+         "content": {
+          "tag": "ul",
+          "data": {
+           "content": "glossary"
+          },
+          "content": {
+           "tag": "li",
+           "content": "I"
+          }
+         }
+        },
+        {
+         "tag": "li",
+         "style": {
+          "listStyleType": "\"②\""
+         },
+         "data": {
+          "content": "sense"
+         },
+         "content": {
+          "tag": "ul",
+          "data": {
+           "content": "glossary"
+          },
+          "content": {
+           "tag": "li",
+           "content": "you"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "tag": "li",
+     "data": {
+      "content": "forms"
+     },
+     "content": [
+      {
+       "tag": "span",
+       "title": "spelling and reading variants",
+       "data": {
+        "class": "tag",
+        "content": "forms-label"
+       },
+       "content": "forms"
+      },
+      {
+       "tag": "ul",
+       "content": [
+        {
+         "tag": "li",
+         "content": "己"
+        },
+        {
+         "tag": "li",
+         "content": "汝"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "example_footnote": {
+   "tag": "div",
+   "data": {
+    "class": "extra-box",
+    "content": "example-sentence",
+    "sentence-key": "そいつ",
+    "source": "213972",
+    "source-type": "tat"
+   },
+   "content": [
+    {
+     "tag": "div",
+     "data": {
+      "content": "example-sentence-a"
+     },
+     "content": {
+      "tag": "span",
+      "lang": "ja",
+      "content": [
+       {
+        "tag": "span",
+        "data": {
+         "content": "example-keyword"
+        },
+        "content": "そいつ"
+       },
+       "をつかまえて！"
+      ]
+     }
+    },
+    {
+     "tag": "div",
+     "data": {
+      "content": "example-sentence-b"
+     },
+     "content": [
+      {
+       "tag": "span",
+       "lang": "en",
+       "content": "Get him!"
+      },
+      {
+       "tag": "span",
+       "data": {
+        "content": "attribution-footnote"
+       },
+       "content": "[1]"
+      }
+     ]
+    }
+   ]
+  },
+  "graphic": {
+   "tag": "div",
+   "data": {
+    "content": "graphic"
+   },
+   "content": [
+    {
+     "tag": "img",
+     "height": 250.0,
+     "width": 245.65,
+     "sizeUnits": "px",
+     "appearance": "auto",
+     "collapsible": false,
+     "collapsed": false,
+     "background": true,
+     "path": "jitendex/graphics/3831ce4f5831a6c0c2412170445bff66.avif"
+    },
+    {
+     "tag": "div",
+     "data": {
+      "content": "graphic-attribution"
+     },
+     "content": [
+      {
+       "tag": "a",
+       "href": "https://commons.wikimedia.org/wiki/File:Paka_Ben.png",
+       "content": "Paka Ben"
+      },
+      " by karasawa (",
+      {
+       "tag": "a",
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+       "content": "CC BY-SA 4.0"
+      },
+      ")"
+     ]
+    }
+   ]
+  },
+  "sense_group_li_styled": {
+   "tag": "li",
+   "style": {
+    "listStyleType": "\"①\""
+   },
+   "data": {
+    "content": "sense-group"
+   },
+   "content": [
+    {
+     "tag": "span",
+     "title": "pronoun",
+     "data": {
+      "class": "tag",
+      "code": "pn",
+      "content": "part-of-speech-info"
+     },
+     "content": "pronoun"
+    },
+    {
+     "tag": "span",
+     "title": "derogatory",
+     "data": {
+      "class": "tag",
+      "code": "derog",
+      "content": "misc-info"
+     },
+     "content": "derogatory"
+    },
+    {
+     "tag": "div",
+     "data": {
+      "content": "sense"
+     },
+     "content": {
+      "tag": "ul",
+      "data": {
+       "content": "glossary"
+      },
+      "content": {
+       "tag": "li",
+       "content": "you"
+      }
+     }
+    }
+   ]
+  },
+  "extra_info_multi_wrapper": {
+   "tag": "div",
+   "data": {
+    "content": "extra-info"
+   },
+   "content": [
+    {
+     "tag": "div",
+     "data": {
+      "class": "extra-box",
+      "content": "sense-note"
+     },
+     "content": [
+      {
+       "tag": "div",
+       "data": {
+        "class": "extra-label",
+        "content": "sense-note-label"
+       },
+       "content": "Note"
+      },
+      {
+       "tag": "div",
+       "data": {
+        "class": "extra-content",
+        "content": "sense-note-content"
+       },
+       "content": "at sentence-end"
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "content": [
+      {
+       "tag": "div",
+       "data": {
+        "class": "extra-box",
+        "content": "xref"
+       },
+       "content": [
+        {
+         "tag": "div",
+         "data": {
+          "content": "xref-content"
+         },
+         "content": [
+          {
+           "tag": "span",
+           "lang": "en",
+           "data": {
+            "content": "reference-label"
+           },
+           "content": "See also"
+          },
+          {
+           "tag": "a",
+           "lang": "ja",
+           "href": "?query=%E3%81%8B&wildcards=off",
+           "content": "か"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "data": {
+          "content": "xref-glossary"
+         },
+         "content": "① indicates a question"
+        }
+       ]
+      },
+      {
+       "tag": "div",
+       "data": {
+        "class": "extra-box",
+        "content": "xref"
+       },
+       "content": [
+        {
+         "tag": "div",
+         "data": {
+          "content": "xref-content"
+         },
+         "content": [
+          {
+           "tag": "span",
+           "lang": "en",
+           "data": {
+            "content": "reference-label"
+           },
+           "content": "See also"
+          },
+          {
+           "tag": "a",
+           "lang": "ja",
+           "href": "?query=%E3%82%84&wildcards=off",
+           "content": "や"
+          }
+         ]
+        },
+        {
+         "tag": "div",
+         "data": {
+          "content": "xref-glossary"
+         },
+         "content": "④ o; oh"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "forms_row_senses": {
+   "tag": "th",
+   "data": {
+    "content": "forms-row-senses"
+   },
+   "content": {
+    "tag": "span",
+    "title": "reading applies to every sense number above",
+    "content": "＊"
+   }
+  },
+  "sense_groups_ul_single_li": {
+   "tag": "ul",
+   "lang": "ja",
+   "data": {
+    "content": "sense-groups"
+   },
+   "content": {
+    "tag": "li",
+    "data": {
+     "content": "sense-group"
+    },
+    "content": [
+     {
+      "tag": "span",
+      "title": "noun (common) (futsuumeishi)",
+      "data": {
+       "class": "tag",
+       "code": "n",
+       "content": "part-of-speech-info"
+      },
+      "content": "noun"
+     },
+     {
+      "tag": "span",
+      "title": "law",
+      "data": {
+       "class": "tag",
+       "code": "law",
+       "content": "field-info"
+      },
+      "content": "law"
+     },
+     {
+      "tag": "ol",
+      "content": [
+       {
+        "tag": "li",
+        "style": {
+         "listStyleType": "\"①\""
+        },
+        "data": {
+         "content": "sense"
+        },
+        "content": {
+         "tag": "ul",
+         "data": {
+          "content": "glossary"
+         },
+         "content": {
+          "tag": "li",
+          "content": "enclave"
+         }
+        }
+       },
+       {
+        "tag": "li",
+        "style": {
+         "listStyleType": "\"②\""
+        },
+        "data": {
+         "content": "sense"
+        },
+        "content": {
+         "tag": "ul",
+         "data": {
+          "content": "glossary"
+         },
+         "content": {
+          "tag": "li",
+          "content": "exclave"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "attribution_array": {
+   "tag": "div",
+   "data": {
+    "content": "attribution"
+   },
+   "content": [
+    {
+     "tag": "a",
+     "href": "https://www.edrdg.org/jmwsgi/entr.py?svc=jmdict&q=1001090",
+     "content": "JMdict"
+    },
+    " | Tatoeba ",
+    {
+     "tag": "a",
+     "href": "https://tatoeba.org/en/sentences/show/236626",
+     "content": "[1]"
+    },
+    {
+     "tag": "a",
+     "href": "https://tatoeba.org/en/sentences/show/76997",
+     "content": "[2]"
+    },
+    {
+     "tag": "a",
+     "href": "https://tatoeba.org/en/sentences/show/74299",
+     "content": "[3]"
+    }
+   ]
+  },
+  "lang_source": {
+   "tag": "div",
+   "data": {
+    "class": "extra-box",
+    "content": "lang-source"
+   },
+   "content": [
+    {
+     "tag": "div",
+     "data": {
+      "class": "extra-label",
+      "content": "lang-source-label"
+     },
+     "content": "Language of Origin"
+    },
+    {
+     "tag": "div",
+     "data": {
+      "class": "extra-content",
+      "content": "lang-source-content"
+     },
+     "content": "Portuguese: \"espada\""
+    }
+   ]
+  },
+  "form_header_old_char": {
+   "tag": "th",
+   "content": [
+    "に",
+    {
+     "tag": "span",
+     "title": "對 is the old character form of 対",
+     "data": {
+      "class": "old-character"
+     },
+     "content": "對"
+    },
+    "して"
+   ]
+  },
+  "forms_col_senses_row": {
+   "tag": "tr",
+   "data": {
+    "content": "forms-col-senses-row"
+   },
+   "content": [
+    {
+     "tag": "th",
+     "rowSpan": 2
+    },
+    {
+     "tag": "th",
+     "content": {
+      "tag": "span",
+      "title": "form applies to every sense number above",
+      "content": "＊"
+     }
+    },
+    {
+     "tag": "th",
+     "content": {
+      "tag": "span",
+      "title": "form applies only to this sense number",
+      "content": "①"
+     }
+    }
+   ]
+  },
+  "antonym": {
+   "tag": "div",
+   "data": {
+    "class": "extra-box",
+    "content": "antonym"
+   },
+   "content": [
+    {
+     "tag": "div",
+     "data": {
+      "content": "antonym-content"
+     },
+     "content": [
+      {
+       "tag": "span",
+       "lang": "en",
+       "data": {
+        "content": "reference-label"
+       },
+       "content": "Antonym"
+      },
+      {
+       "tag": "a",
+       "lang": "ja",
+       "href": "?query=%E3%83%AB%E3%83%BC%E3%83%A9%E3%83%AB&wildcards=off",
+       "content": "ルーラル"
+      }
+     ]
+    },
+    {
+     "tag": "div",
+     "data": {
+      "content": "antonym-glossary"
+     },
+     "content": "rural"
+    }
+   ]
+  },
+  "lang_source_wasei": {
+   "tag": "span",
+   "title": "Loanwords coined in Japan",
+   "data": {
+    "class": "tag",
+    "content": "lang-source-wasei"
+   },
+   "content": "wasei"
+  },
+  "trademark": {
+   "tag": "span",
+   "data": {
+    "content": "registered-trademark"
+   },
+   "content": "®"
+  },
+  "example_keyword_ruby": {
+   "tag": "span",
+   "data": {
+    "content": "example-keyword"
+   },
+   "content": {
+    "tag": "ruby",
+    "content": [
+     "ＮＡＴＯ",
+     {
+      "tag": "rt",
+      "content": "ナトー"
+     }
+    ]
+   }
+  },
+  "redirect_payload": [
+   "Ｎ響",
+   [
+    "redirected from Ｎ響"
+   ]
+  ]
+ },
+ "example_sequences": {
+  "sense_group_div": {
+   "sequence": 1000040,
+   "term": "〃"
+  },
+  "pos_tag": {
+   "sequence": 1000000,
+   "term": "ヽ"
+  },
+  "sense_div_single": {
+   "sequence": 1000010,
+   "term": "ヾ"
+  },
+  "glossary_object": {
+   "sequence": 1000000,
+   "term": "ヽ"
+  },
+  "extra_info_wrapped": {
+   "sequence": 1000010,
+   "term": "ヾ"
+  },
+  "xref": {
+   "sequence": 1000090,
+   "term": "○"
+  },
+  "ruby": {
+   "sequence": 1000000,
+   "term": "ヽ"
+  },
+  "attribution_object": {
+   "sequence": 1000000,
+   "term": "ヽ"
+  },
+  "info_gloss": {
+   "sequence": 1000010,
+   "term": "ヾ"
+  },
+  "forms_table": {
+   "sequence": 2395610,
+   "term": "きつぷ"
+  },
+  "forms_label": {
+   "sequence": 1000040,
+   "term": "〃"
+  },
+  "form_cell": {
+   "sequence": 1000040,
+   "term": "〃"
+  },
+  "forms_ul": {
+   "sequence": 1000060,
+   "term": "々"
+  },
+  "sense_li_styled": {
+   "sequence": 1000230,
+   "term": "あかん"
+  },
+  "sense_note": {
+   "sequence": 1000090,
+   "term": "○"
+  },
+  "example_plain": {
+   "sequence": 1002140,
+   "term": "お召し物"
+  },
+  "example_keyword_array": {
+   "sequence": 1000110,
+   "term": "ＣＤプレーヤー"
+  },
+  "misc_tag": {
+   "sequence": 1000130,
+   "term": "Ｎ響"
+  },
+  "redirect": {
+   "sequence": -1000130,
+   "term": "Ｎ響"
+  },
+  "glossary_array": {
+   "sequence": 1000200,
+   "term": "阿吽の呼吸"
+  },
+  "sense_groups_ul_two_li": {
+   "sequence": 2174450,
+   "term": "己"
+  },
+  "example_footnote": {
+   "sequence": 1006600,
+   "term": "そいつ"
+  },
+  "graphic": {
+   "sequence": 2674290,
+   "term": "ＡＳＣＩＩアート"
+  },
+  "sense_group_li_styled": {
+   "sequence": 2529050,
+   "term": "者ども"
+  },
+  "extra_info_multi_wrapper": {
+   "sequence": 2749980,
+   "term": "かや"
+  },
+  "forms_row_senses": {
+   "sequence": 1000320,
+   "term": "あそこ"
+  },
+  "sense_groups_ul_single_li": {
+   "sequence": 2865200,
+   "term": "飛び領土"
+  },
+  "attribution_array": {
+   "sequence": 1001090,
+   "term": "うん"
+  },
+  "lang_source": {
+   "sequence": 1006220,
+   "term": "スベタ"
+  },
+  "form_header_old_char": {
+   "sequence": 1009800,
+   "term": "に対して"
+  },
+  "forms_col_senses_row": {
+   "sequence": 1010230,
+   "term": "半片"
+  },
+  "antonym": {
+   "sequence": 1013670,
+   "term": "アーバン"
+  },
+  "lang_source_wasei": {
+   "sequence": 1013990,
+   "term": "アイススマック"
+  },
+  "trademark": {
+   "sequence": 1074950,
+   "term": "セロハンテープ"
+  },
+  "example_keyword_ruby": {
+   "sequence": 1090500,
+   "term": "ＮＡＴＯ"
+  },
+  "redirect_payload": {
+   "sequence": -1000130,
+   "term": "Ｎ響",
+   "note": "second element of the glossary array (not a node)"
+  }
+ }
+}

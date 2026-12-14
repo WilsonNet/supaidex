@@ -1,0 +1,1621 @@
+{
+ "batch": "batch-050",
+ "entries": [
+  {
+   "sequence": 1435490,
+   "term": "定期",
+   "senses": [
+    {
+     "defs": [
+      "あらかじめ決まっている一定の期間。"
+     ],
+     "notes": [],
+     "example_ja": "定期の契約で家を借りる。",
+     "example_paraphrases": [
+      "期間を決めた契約で、家を借りる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "同じ間隔をあけて、何度も行われる様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今年も、趣味で音楽をする人の演奏会が、何度も開かれるという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "決まった区間を、決まった期間だけ何度も乗れる切符。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "汽車で眠っている間に、お金入れと乗車券を盗まれたという文。"
+     ],
+     "info": [],
+     "xrefs": [
+      "通勤や通学に使う、期間を決めて買う乗車券。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "決めた期間は引き出せない預金。"
+     ],
+     "notes": [],
+     "example_ja": "給料の一部を定期にする。",
+     "example_paraphrases": [
+      "給料の一部を、期間を決めた預金にする場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "期間を決めて預ける預金。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "先の決まった日に売買することを約束する取引。"
+     ],
+     "notes": [],
+     "example_ja": "商品を定期で売買する。",
+     "example_paraphrases": [
+      "品物を、先の決まった日に売買する約束をする場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "先の決まった日に売買する取引。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1169870,
+   "term": "飲む",
+   "senses": [
+    {
+     "defs": [
+      "口に入れて、かまずに胃へ送りこむ。",
+      "薬を口に入れ、水などで体の中へ送る。"
+     ],
+     "notes": [
+      "「呑む」と書くと、丸のみや一気に口に入れることを表す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この薬を使う必要があるかを尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "たばこの煙を、口や肺の中へ吸いこむ。"
+     ],
+     "notes": [],
+     "example_ja": "この店ではたばこを飲めない。",
+     "example_paraphrases": [
+      "この店では、たばこを吸えないという意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "波や闇などが、人や物を包みこんで消す。"
+     ],
+     "notes": [
+      "ふつう、受身の形で使う。"
+     ],
+     "example_ja": "船は大きな波に飲まれた。",
+     "example_paraphrases": [
+      "船が大きな波に包みこまれた場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "怒りや悲しみを外に出さず、心の中に収める。",
+      "涙や息をこらえて、表に出さない。"
+     ],
+     "notes": [],
+     "example_ja": "怒りを飲んで黙っている。",
+     "example_paraphrases": [
+      "怒りを表に出さずに、黙っている場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手の要求や条件を、そのまま認める。"
+     ],
+     "notes": [],
+     "example_ja": "その条件は飲めない。",
+     "example_paraphrases": [
+      "その条件を受け入れられないという意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手を大したことではないと見て、軽く扱う。"
+     ],
+     "notes": [],
+     "example_ja": "相手を飲むような態度で話す。",
+     "example_paraphrases": [
+      "相手を見下すような強い態度で話す場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "刀などを人に見えないように、体や袖の中に隠して持つ。"
+     ],
+     "notes": [],
+     "example_ja": "ふところに短刀を飲んでいる。",
+     "example_paraphrases": [
+      "服の中に、短い刀を隠して持っている場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1381750,
+   "term": "青年",
+   "senses": [
+    {
+     "defs": [
+      "若い男。10代から20代前半ぐらいの人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "髪の長い若い男は、言葉や態度が乱暴だという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1000420,
+   "term": "あの",
+   "senses": [
+    {
+     "defs": [
+      "話し手からも聞き手からも遠い物や人を指す言葉。"
+     ],
+     "notes": [
+      "話し手と聞き手のどちらからも遠い物、または二人とも知らない事柄を指す。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あちらにあるおいしい酒を、どうして飲まないのかと尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [
+      "どれかを選ぶときに使う言葉。",
+      "話し手の近くにある物を指す言葉。",
+      "聞き手の近くにある物を指す言葉。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1000430,
+   "term": "あの",
+   "senses": [
+    {
+     "defs": [
+      "話を始めるときや、言葉に詰まったときに出す声。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "相手に声をかけて、郵便局の場所を尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1327720,
+   "term": "手紙",
+   "senses": [
+    {
+     "defs": [
+      "用事や気持ちを書いて、人に送る文章。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ここに、自分に向けて送られた便りがいくつかあるという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1278510,
+   "term": "広告",
+   "senses": [
+    {
+     "defs": [
+      "商品やサービスの内容を、人々に広く知らせること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その品物は、テレビの宣伝で知らされたという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある事実や決まりを、広く人に知らせること。"
+     ],
+     "notes": [],
+     "example_ja": "会場の変更を広告する。",
+     "example_paraphrases": [
+      "集まる場所が変わったことを、広く知らせる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1350380,
+   "term": "消滅",
+   "senses": [
+    {
+     "defs": [
+      "あったものが、すっかり無くなること。"
+     ],
+     "notes": [],
+     "example_ja": "動物の種が消滅する。",
+     "example_paraphrases": [
+      "ある種類の動物が、もう一匹もいなくなる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "完全に無くして、何も残らないようにすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "虎は、もう少しでいなくなりそうな種類だという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1278590,
+   "term": "広場",
+   "senses": [
+    {
+     "defs": [
+      "町の中にある、建物のない広い場所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "何千人もの人が、その場所にぎっしり集まっていたという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "木や建物がなく、開けた場所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "開けた場所で野球をしてはどうかと聞く文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1461160,
+   "term": "二つ",
+   "senses": [
+    {
+     "defs": [
+      "数の2を表す言葉。物を数えるときに使う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "質問を2つしてよいかを尋ねる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1584680,
+   "term": "面",
+   "senses": [
+    {
+     "defs": [
+      "人の顔。または、物の前の方の側。"
+     ],
+     "notes": [],
+     "example_ja": "面と向かって話す。",
+     "example_paraphrases": [
+      "顔を向かい合わせて話す場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の外側の、平らな部分。"
+     ],
+     "notes": [],
+     "example_ja": "古い板の面を磨く。",
+     "example_paraphrases": [
+      "古い板の平らな外側を磨く場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "能や狂言の役者が、顔にかぶる覆い。"
+     ],
+     "notes": [],
+     "example_ja": "祭りで面をつけて踊る。",
+     "example_paraphrases": [
+      "祭りで顔の覆いをつけて踊る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1584690,
+   "term": "面",
+   "senses": [
+    {
+     "defs": [
+      "人の顔を、乱暴に言う言葉。"
+     ],
+     "notes": [
+      "よく、相手を見下す言い方として使う。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "何を言われても平気な様子のたとえ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "顔の形や、その様子。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の外側の、平らな部分。"
+     ],
+     "notes": [],
+     "example_ja": "板の面をきれいに磨く。",
+     "example_paraphrases": [
+      "板の平らな外側を、きれいに磨く場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "魚の目の後ろにある、柔らかい肉。"
+     ],
+     "notes": [],
+     "example_ja": "鯛の面を煮て食べる。",
+     "example_paraphrases": [
+      "鯛のほほの肉を煮て食べる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "顔の左右にある、柔らかい部分。"
+     ],
+     "notes": [],
+     "example_ja": "子供の面を軽くたたく。",
+     "example_paraphrases": [
+      "子供のほほを軽くたたく場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある物のまわりの、近い範囲。"
+     ],
+     "notes": [],
+     "example_ja": "山の面の林を歩く。",
+     "example_paraphrases": [
+      "山のまわりの林を歩く場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1584695,
+   "term": "面",
+   "senses": [
+    {
+     "defs": [
+      "人の顔。また、人と顔を合わせること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "二人の男が、顔を向かい合わせて会ったという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "顔を守るためにつける覆い。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その男は、虎の顔の覆いをかぶっていたという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "剣道で、相手の頭を打つ技。"
+     ],
+     "notes": [],
+     "example_ja": "相手の面を打って勝つ。",
+     "example_paraphrases": [
+      "剣道で、相手の頭を打って勝つ場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の外側の、平らな部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "弱い風で、池の平らな部分に小さな波ができたという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "本や新聞の、紙の片側。ページ。"
+     ],
+     "notes": [],
+     "example_ja": "次の面に続きを載せる。",
+     "example_paraphrases": [
+      "次のページに、話の続きを載せる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の、ある一つの側面。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ある見方からすれば、人生は厳しいものだという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "角を斜めに削った部分。"
+     ],
+     "notes": [],
+     "example_ja": "板の角に面を取る。",
+     "example_paraphrases": [
+      "板のかどを斜めに削る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "広くて平らな物や、段階を数える言葉。"
+     ],
+     "notes": [],
+     "example_ja": "鏡を二面買ってくる。",
+     "example_paraphrases": [
+      "鏡を2つ買ってくる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1014990,
+   "term": "アカデミー",
+   "senses": [
+    {
+     "defs": [
+      "芸術や学問を教え、研究する所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "映画の賞の式は、ハリウッドで最もにぎやかな行事だという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "学者や研究者の社会。"
+     ],
+     "notes": [],
+     "example_ja": "アカデミーの世界で生きる。",
+     "example_paraphrases": [
+      "研究者の社会で生活するという意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1086880,
+   "term": "トルコ",
+   "senses": [
+    {
+     "defs": [
+      "アジアとヨーロッパにまたがる国。首都はアンカラ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "昔、王が今のその国を治めていたという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "青みがかった明るい緑色。"
+     ],
+     "notes": [],
+     "example_ja": "トルコの石を指輪にはめる。",
+     "example_paraphrases": [
+      "青緑の宝石を指輪にはめる場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "青と緑の中間の色。",
+      "青緑色の宝石。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1333750,
+   "term": "集中",
+   "senses": [
+    {
+     "defs": [
+      "一つのことに、心を全部向けること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私は本を読むことに、心を全部向けていたという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人や物が、一つの場所に集まること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の仕事のほとんどが、都会に集まっているという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "一冊の中に、ある作家や題材の作品を集めること。"
+     ],
+     "notes": [],
+     "example_ja": "作家の作品を一冊の集中にまとめる。",
+     "example_paraphrases": [
+      "一人の作家の作品を、一冊に集めてまとめる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1184320,
+   "term": "下す",
+   "senses": [
+    {
+     "defs": [
+      "考えて、最後の答えを決める。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "問題は、誰が最後の決め事をするかだという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "裁判所などが、判決や命令を出す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "議論になっている判決は、昔の裁判で出されたものだという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物を低い所へ移す。"
+     ],
+     "notes": [],
+     "example_ja": "荷物を二階から下す。",
+     "example_paraphrases": [
+      "荷物を2階から低い所へ移す場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分で直接その動作をする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "どうすることもできないという意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "自分で直接すること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "戦いなどで相手を負かす。"
+     ],
+     "notes": [],
+     "example_ja": "強い相手を下して優勝する。",
+     "example_paraphrases": [
+      "強い相手に勝って、優勝する場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "おなかの調子が悪く、ゆるい便がよく出る。"
+     ],
+     "notes": [],
+     "example_ja": "冷たい物を食べて下す。",
+     "example_paraphrases": [
+      "冷たい物を食べて、おなかをこわす場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "便を体の外へ出す。"
+     ],
+     "notes": [],
+     "example_ja": "病で血の混じった便を下す。",
+     "example_paraphrases": [
+      "病気で、血が混じった便を出す場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動詞のます形に付いて、最後まで一気にする意味を表す。"
+     ],
+     "notes": [
+      "動詞のます形のあとに付く。"
+     ],
+     "example_ja": "長い小説を一日で読み下す。",
+     "example_paraphrases": [
+      "長い小説を、一日で最後まで読む場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1312070,
+   "term": "視聴",
+   "senses": [
+    {
+     "defs": [
+      "テレビや動画を見て、音も聞くこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その国の若い人たちは、よくアメリカのテレビを見ているという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "世間の人が向ける関心。"
+     ],
+     "notes": [],
+     "example_ja": "事件は世間の視聴を集めた。",
+     "example_paraphrases": [
+      "その事件は、世間の関心を集めたという意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "電波が届いて、映像や音が受信できること。"
+     ],
+     "notes": [],
+     "example_ja": "山奥では視聴が悪い。",
+     "example_paraphrases": [
+      "山の奥では、電波が届きにくいという意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1447300,
+   "term": "投入",
+   "senses": [
+    {
+     "defs": [
+      "物を中に入れること。また、投票用紙を箱に入れること。"
+     ],
+     "notes": [],
+     "example_ja": "投票箱に用紙を投入する。",
+     "example_paraphrases": [
+      "選挙で、投票用紙を箱に入れる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "資金や人材を、ある目的のために使うこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "敵が新しい兵隊を戦いに送りこんだという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "新しい商品を市場に出すこと。"
+     ],
+     "notes": [],
+     "example_ja": "新製品を市場に投入する。",
+     "example_paraphrases": [
+      "新しい商品を売り場に出す場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "コンピュータに仕事や命令を送ること。"
+     ],
+     "notes": [],
+     "example_ja": "計算の仕事を機械に投入する。",
+     "example_paraphrases": [
+      "計算の作業をコンピュータに送る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2067560,
+   "term": "兵",
+   "senses": [
+    {
+     "defs": [
+      "軍に属して戦う人。特に、下の地位の者。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "革命の政府が、民衆から戦う人を集めたという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "戦う人の集まり。また、軍勢。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "軍がその町から戦う人を退かせ、敵に渡したという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "戦いのやり方や、勝つための計画。"
+     ],
+     "notes": [],
+     "example_ja": "古い書物で兵を学ぶ。",
+     "example_paraphrases": [
+      "昔の本を読んで、戦いのやり方を学ぶ場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1254480,
+   "term": "穴",
+   "senses": [
+    {
+     "defs": [
+      "物に開いた、中へ通じる空いた所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "チーム同士が、ボールをその空いた所に入れようと競ったという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "地面に開いた、深いくぼみ。"
+     ],
+     "notes": [],
+     "example_ja": "庭に大きな穴を掘る。",
+     "example_paraphrases": [
+      "庭の地面に深いくぼみを作る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動物が住むために掘った、地面の中のすみか。"
+     ],
+     "notes": [],
+     "example_ja": "きつねが穴に住んでいる。",
+     "example_paraphrases": [
+      "きつねが地面の中のすみかに住んでいる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "足りない分。特に、お金の不足。"
+     ],
+     "notes": [],
+     "example_ja": "今年の予算に穴が開く。",
+     "example_paraphrases": [
+      "今年の予算に足りない部分が出る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が抜けたために空いた、その分の不足。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "会議に出なかったことを、もう一度あやまる文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話や計画の、弱い部分や足りない部分。"
+     ],
+     "notes": [],
+     "example_ja": "その計画には穴がある。",
+     "example_paraphrases": [
+      "その計画には弱い部分があるという意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "あまり知られていない、よい場所。"
+     ],
+     "notes": [],
+     "example_ja": "ここは地元の人だけが知る穴だ。",
+     "example_paraphrases": [
+      "ここは、地元の人だけが知っているよい場所だという意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "人にあまり知られていない、よい場所。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "勝つと思われていなかった者が勝つこと。また、その勝ち。"
+     ],
+     "notes": [],
+     "example_ja": "人気のない馬が穴を開けた。",
+     "example_paraphrases": [
+      "人気のなかった馬が意外に勝った場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の劇場で、客を区切って座らせる小さな仕切り席。"
+     ],
+     "notes": [
+      "演劇の世界で使う言葉。"
+     ],
+     "example_ja": "劇場の穴の席に座る。",
+     "example_paraphrases": [
+      "劇場の区切られた席に座る場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "劇場で、客を区切って座らせる席。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人や物を隠すための場所。"
+     ],
+     "notes": [],
+     "example_ja": "逃げた男は穴に隠れた。",
+     "example_paraphrases": [
+      "逃げた男が、隠れる場所に入った場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1206030,
+   "term": "確立",
+   "senses": [
+    {
+     "defs": [
+      "ある物や考えを、はっきりとした形にすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "最もよい形をどう決めるかは、まだ答えが出ていないという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1068770,
+   "term": "スケート",
+   "senses": [
+    {
+     "defs": [
+      "氷の上を滑るスポーツ。また、その靴。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "寒いので、氷の上で滑ることができるという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1329670,
+   "term": "受け入れる",
+   "senses": [
+    {
+     "defs": [
+      "人や物、考えを、そのまま受け取って認める。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このホテルは、犬を泊めないという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1358600,
+   "term": "食品",
+   "senses": [
+    {
+     "defs": [
+      "人が食べる物。特に、売られている食べ物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この食べ物には、体に害のある物が入っているという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1228330,
+   "term": "吸収",
+   "senses": [
+    {
+     "defs": [
+      "水や知識などを、内側に取りこむこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この布は、水をよく中に取りこむという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1041980,
+   "term": "キャリア",
+   "senses": [
+    {
+     "defs": [
+      "長い間続けてきた仕事と、その経験。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の仕事の経歴は、もう成り立たなくなっていたという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "これまでの仕事の経歴。"
+     ],
+     "notes": [],
+     "example_ja": "長いキャリアを持つ先生。",
+     "example_paraphrases": [
+      "長い仕事の経験がある先生という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "国家公務員の最上の試験に合格した人。"
+     ],
+     "notes": [],
+     "example_ja": "試験に通ってキャリアになる。",
+     "example_paraphrases": [
+      "難しい試験に合格して、上の公務員になる場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2851543,
+   "term": "キャリア",
+   "senses": [
+    {
+     "defs": [
+      "電気や熱などを運ぶもの。"
+     ],
+     "notes": [],
+     "example_ja": "電気を運ぶキャリアの動きを調べる。",
+     "example_paraphrases": [
+      "電気を運ぶ物の動きを調べる場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "電気や熱を運ぶ物質。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "病気を起こす菌などを持っていて、うつす可能性のある人や動物。"
+     ],
+     "notes": [],
+     "example_ja": "その人は病気のキャリアだった。",
+     "example_paraphrases": [
+      "その人は、菌を持っている人だったという意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "体の中に菌を持っている人。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "音や電波を送るために使う、もとの高い周波数の波。"
+     ],
+     "notes": [],
+     "example_ja": "ラジオのキャリアの周波数を合わせる。",
+     "example_paraphrases": [
+      "ラジオの、信号をのせる波の数を合わせる場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "信号をのせて送るための波。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "携帯電話の回線を提供する会社。"
+     ],
+     "notes": [],
+     "example_ja": "電話のキャリアを変える。",
+     "example_paraphrases": [
+      "携帯電話の会社を変える場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自転車や車に荷物を付けるための台。"
+     ],
+     "notes": [],
+     "example_ja": "車の屋根にキャリアを付ける。",
+     "example_paraphrases": [
+      "車の上に、荷物をのせる台を付ける場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "荷物をのせて運ぶ、小さな台車。"
+     ],
+     "notes": [],
+     "example_ja": "重い箱をキャリアで運ぶ。",
+     "example_paraphrases": [
+      "重い箱を台車にのせて運ぶ場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1519630,
+   "term": "望む",
+   "senses": [
+    {
+     "defs": [
+      "こうなってほしいと、強く思う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "国中の人が、平和を願っているという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手に期待して、そうしてほしいと思う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "体が健康でないと、成功は期待できないという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "高い所から、遠くの景色を見る。"
+     ],
+     "notes": [],
+     "example_ja": "山の上から町を望む。",
+     "example_paraphrases": [
+      "山の頂上から、町の景色を見る場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1332400,
+   "term": "修理",
+   "senses": [
+    {
+     "defs": [
+      "こわれた物を直して、使えるようにすること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その車は、直すだけの値打ちがないという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2108590,
+   "term": "とく",
+   "senses": [
+    {
+     "defs": [
+      "前もって、必要なことをしておく。"
+     ],
+     "notes": [
+      "「ておく」「でおく」が短くなった言い方。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "窓が閉まっているかを、前もって確かめておけという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1596370,
+   "term": "相互",
+   "senses": [
+    {
+     "defs": [
+      "二つの物や人が、お互いに同じようにする様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "それは、お互いに分かり合えないことが原因だと思うという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1316690,
+   "term": "次第に",
+   "senses": [
+    {
+     "defs": [
+      "少しずつ、時間をかけて変わる様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "日がたつにつれて、天気が少しずつ悪くなっていたという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1505330,
+   "term": "文献",
+   "senses": [
+    {
+     "defs": [
+      "研究や調査のために読む、本や資料。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その事実は、古い本のいくつかに書かれているという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1215290,
+   "term": "間もなく",
+   "senses": [
+    {
+     "defs": [
+      "時間がほとんどたたないうちに、物事が起こる様子。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "すぐに会えるのを楽しみにしているという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "一つのことをする時間がないほど、すぐに次のことが起こる様子。"
+     ],
+     "notes": [
+      "動詞の辞書形のあとに付く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "治る時間もないうちに、またひどい風邪をひいたという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1200880,
+   "term": "改修",
+   "senses": [
+    {
+     "defs": [
+      "古くなった建物や道を、直してよくすること。"
+     ],
+     "notes": [],
+     "example_ja": "古い橋を改修する。",
+     "example_paraphrases": [
+      "古くなった橋を直して、丈夫にする場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1501350,
+   "term": "複雑",
+   "senses": [
+    {
+     "defs": [
+      "いくつもの部分がからみ合って、分かりにくい様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あれは、多くの部分がからみ合った分かりにくい機械だという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "分かりやすく、一つか二つの部分だけからなる様子。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1263760,
+   "term": "現場",
+   "senses": [
+    {
+     "defs": [
+      "事件や事故が起こった、その場所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "大勢の人が、事件のあった場所に集まったという文。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "実際に仕事をしている場所。"
+     ],
+     "notes": [],
+     "example_ja": "工事の現場で働く。",
+     "example_paraphrases": [
+      "工事をしている場所で働く場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "映画やテレビを撮る場所。"
+     ],
+     "notes": [],
+     "example_ja": "映画の現場を見学する。",
+     "example_paraphrases": [
+      "映画を撮っている場所を見に行く場面。"
+     ],
+     "info": [],
+     "xrefs": [
+      "映画やテレビを撮影する場所。"
+     ],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1452 @@
+{
+ "batch": "batch-071",
+ "entries": [
+  {
+   "sequence": 1171680,
+   "term": "羽",
+   "senses": [
+    {
+     "defs": [
+      "鳥の体を覆う、軽くて細い毛。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "外見が立派なら、その鳥も立派に見えるというたとえ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "鳥や昆虫が空を飛ぶために使う体の部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "翼にひどいけがをした小鳥を見つけた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "扇風機やうちわなどで、風を起こす薄い板。"
+     ],
+     "notes": [],
+     "example_ja": "扇風機の羽が回っている。",
+     "example_paraphrases": [
+      "扇風機で風を起こす薄い板が回っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "バドミントンで打ち合う、球の代わりに使う物。"
+     ],
+     "notes": [],
+     "example_ja": "バドミントンの羽を打ち返す。",
+     "example_paraphrases": [
+      "バドミントンで、球の代わりに使う物を打ち返す。"
+     ],
+     "info": [],
+     "xrefs": [
+      "バドミントンで打球に使う、羽の付いた球。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "正月の遊びで、板で突いて打ち合う小さな球。"
+     ],
+     "notes": [
+      "「羽子」とも書く。"
+     ],
+     "example_ja": "正月に羽を突いて遊ぶ。",
+     "example_paraphrases": [
+      "正月に、板で突いて打ち合う球で遊ぶ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "正月の遊びで使う、板で突いて打ち合う球。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "矢の後ろに付けて、まっすぐ飛ぶようにする物。"
+     ],
+     "notes": [],
+     "example_ja": "矢の羽が風で曲がった。",
+     "example_paraphrases": [
+      "矢の後ろに付けた、飛ぶ向きを整える物が風で曲がった。"
+     ],
+     "info": [],
+     "xrefs": [
+      "矢の後ろに付ける、飛ぶ向きを整える物。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1955670,
+   "term": "縒り",
+   "senses": [
+    {
+     "defs": [
+      "複数の糸をねじり合わせたもの。また、そのねじれ具合。"
+     ],
+     "notes": [],
+     "example_ja": "3本の糸の縒りを強くする。",
+     "example_paraphrases": [
+      "3本の糸をねじり合わせる強さを上げる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2081070,
+   "term": "寄り",
+   "senses": [
+    {
+     "defs": [
+      "相撲で、相手に体を密着させたまま押し戻すこと。"
+     ],
+     "notes": [],
+     "example_ja": "土俵際で寄りを強める。",
+     "example_paraphrases": [
+      "土俵の端で、相手に体を寄せて押し戻す勢いを強める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名詞に付き、ある傾向に少し近いことを表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は保守的な考えに少し近い、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2415160,
+   "term": "選り",
+   "senses": [
+    {
+     "defs": [
+      "多くのものの中から、目的に合うものを取り出すこと。"
+     ],
+     "notes": [],
+     "example_ja": "よい品を選りすぐる。",
+     "example_paraphrases": [
+      "多くの中から、質のよい品を選び出す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1228650,
+   "term": "急ぐ",
+   "senses": [
+    {
+     "defs": [
+      "早く着きたいと思って、動作や歩みを速める。",
+      "物事の時期を早めようとする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ニックはバスに乗り遅れないように、急いで行った、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1639930,
+   "term": "戸戸",
+   "senses": [
+    {
+     "defs": [
+      "一軒一軒の家々のこと。あちこちにある家。"
+     ],
+     "notes": [],
+     "example_ja": "戸戸を訪ねて回る。",
+     "example_paraphrases": [
+      "一軒ずつ家を訪ねて歩く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1955390,
+   "term": "呱々",
+   "senses": [
+    {
+     "defs": [
+      "赤ちゃんが生まれたときに、初めてあげる泣き声。"
+     ],
+     "notes": [],
+     "example_ja": "呱々の声が産院に響く。",
+     "example_paraphrases": [
+      "生まれた赤ちゃんの泣き声が、病院に広がる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "赤ちゃんとして生まれること。世に出ること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1301940,
+   "term": "傘",
+   "senses": [
+    {
+     "defs": [
+      "雨や日差しを避けるため、頭の上に開いてさす道具。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "タクシーの中に、雨を防ぐ道具を置き忘れた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "頭に付ける円すい形の笠。",
+      "ランプの光を下に集める覆い。",
+      "きのこの上部にある、平らで広い部分。"
+     ],
+     "notes": [],
+     "example_ja": "ランプの傘を新しい物に替える。",
+     "example_paraphrases": [
+      "ランプの光を覆う部分を、新しい物に替える。"
+     ],
+     "info": [],
+     "xrefs": [
+      "上から覆う広い部分。きのこの上部やランプの覆い。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1774770,
+   "term": "傘",
+   "senses": [
+    {
+     "defs": [
+      "竹の骨に油を引いた紙を張って作る、昔ながらの雨具。"
+     ],
+     "notes": [],
+     "example_ja": "からかさを差して歩く。",
+     "example_paraphrases": [
+      "竹と油紙で作った昔の雨具を開いて歩く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1441400,
+   "term": "点く",
+   "senses": [
+    {
+     "defs": [
+      "火が燃え始める。また、明かりや火がともる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "木で作った建物は、火が燃え移りやすい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "火が燃え始めること。明かりがともること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "電灯や電化製品のスイッチが入り、働く状態になる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "明かりが夜通し消えないで、ともり続けている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1566940,
+   "term": "憑く",
+   "senses": [
+    {
+     "defs": [
+      "霊や悪いものが、人や物に乗り移って影響を与える。"
+     ],
+     "notes": [
+      "「～に」の形で使う。"
+     ],
+     "example_ja": "狐が人に憑くと言われる。",
+     "example_paraphrases": [
+      "狐が人に乗り移ると言われている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "人や物に乗り移って影響を与えること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2097190,
+   "term": "搗く",
+   "senses": [
+    {
+     "defs": [
+      "米や麦を、木の棒などで打って殻やぬかを取る。",
+      "鉱石を細かく砕く。"
+     ],
+     "notes": [],
+     "example_ja": "正月に餅を搗く。",
+     "example_paraphrases": [
+      "正月のために、もち米を打って餅を作る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2262520,
+   "term": "漬く",
+   "senses": [
+    {
+     "defs": [
+      "水や液体の中に、物が入った状態になる。"
+     ],
+     "notes": [],
+     "example_ja": "大根が水に漬く。",
+     "example_paraphrases": [
+      "大根が水の中に入った状態になる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "野菜などが塩やぬかの中に置かれ、保存のきく状態になる。"
+     ],
+     "notes": [],
+     "example_ja": "白菜がぬか床に漬く。",
+     "example_paraphrases": [
+      "白菜がぬかの中に入れられて、保存できる状態になる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2869190,
+   "term": "木菟",
+   "senses": [
+    {
+     "defs": [
+      "頭に耳のような長い毛を持つふくろう。"
+     ],
+     "notes": [],
+     "example_ja": "木菟が枝に止まっている。",
+     "example_paraphrases": [
+      "耳のような毛のあるふくろうが、木の枝にとまっている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "頭に耳のような毛があるふくろう。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1919060,
+   "term": "架",
+   "senses": [
+    {
+     "defs": [
+      "物を掛けたり載せたりするための枠や台。"
+     ],
+     "notes": [],
+     "example_ja": "道具を架に掛けて置く。",
+     "example_paraphrases": [
+      "道具を台に掛けて置く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1451730,
+   "term": "同",
+   "senses": [
+    {
+     "defs": [
+      "二つのものが等しいことを表す。また、前に述べた事柄を指す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "英語はドイツ語と同じ仲間の言語だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前の内容を受けて、それに似た様子であることを示す言葉。"
+     ],
+     "notes": [],
+     "example_ja": "彼も同様に賛成した。",
+     "example_paraphrases": [
+      "彼もそれと同じように賛成した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1570710,
+   "term": "翔る",
+   "senses": [
+    {
+     "defs": [
+      "空高く舞い上がり、勢いよく飛ぶ。"
+     ],
+     "notes": [
+      "ふつう「翔る」と書く。"
+     ],
+     "example_ja": "鷹が大空を翔る。",
+     "example_paraphrases": [
+      "鷹が広い空を勢いよく飛ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "地面を勢いよく走る。"
+     ],
+     "notes": [
+      "ふつう「駆ける」と書く。"
+     ],
+     "example_ja": "子供たちが廊下を翔る。",
+     "example_paraphrases": [
+      "子供たちが廊下を勢いよく走る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "勢いよく走ること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2872558,
+   "term": "翔ける",
+   "senses": [
+    {
+     "defs": [
+      "空を高く舞い上がって飛ぶ。"
+     ],
+     "notes": [
+      "もとは五段動詞で、「翔って」「翔り」のように活用した。"
+     ],
+     "example_ja": "鳥が空を翔ける。",
+     "example_paraphrases": [
+      "鳥が空を高く舞い上がって飛ぶ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "空を高く飛ぶこと。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1532910,
+   "term": "鳴る",
+   "senses": [
+    {
+     "defs": [
+      "物が振動して音を出す。また、その音が周りに響く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "電話が何度も続けて音を出していた、という意味。",
+      "おなかがぐうぐうと音を立てている、という意味。",
+      "あっ、ベルが音を出している、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "広く世間に知られている。有名である。"
+     ],
+     "notes": [],
+     "example_ja": "その名は全国に鳴る。",
+     "example_paraphrases": [
+      "その名前は全国に広く知られている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1353320,
+   "term": "上手",
+   "senses": [
+    {
+     "defs": [
+      "物事のやり方が巧みで、よくできる様子だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "バスケットボールを巧みにできますか、と尋ねている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "やり方が巧みでなく、へたな様子。"
+     ]
+    },
+    {
+     "defs": [
+      "相手に気に入られるために、お世辞を言うこと。"
+     ],
+     "notes": [],
+     "example_ja": "上手を言って機嫌を取る。",
+     "example_paraphrases": [
+      "お世辞を言って、相手を喜ばせる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1580400,
+   "term": "上手",
+   "senses": [
+    {
+     "defs": [
+      "物の上の方の部分。"
+     ],
+     "notes": [],
+     "example_ja": "棚の上手に箱を置く。",
+     "example_paraphrases": [
+      "棚の上の方の部分に箱を置く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "川の水が流れてくる側。川上の方。"
+     ],
+     "notes": [],
+     "example_ja": "川の上手は山の中にある。",
+     "example_paraphrases": [
+      "川の水が流れてくる側は、山の中にある。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "舞台に向かって右側。演じる人から見たら左側になる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "妙子は、舞台の右側から出てきて、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "比べたときに、技や腕がもう一方より優れている様子。"
+     ],
+     "notes": [],
+     "example_ja": "弟が兄の上手を行く。",
+     "example_paraphrases": [
+      "弟が兄より腕前で勝っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相撲で、相手の帯を上から回して握ること。"
+     ],
+     "notes": [],
+     "example_ja": "上手を取って有利にする。",
+     "example_paraphrases": [
+      "相手の帯を上から握って、有利な体勢にする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1519170,
+   "term": "帽子",
+   "senses": [
+    {
+     "defs": [
+      "頭にかぶって、日差しや寒さを防ぐ物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この頭にかぶる物は、1000円なら安い、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "囲碁で、相手の石の上からかぶせるように打ち、進む道をふさぐ手。"
+     ],
+     "notes": [
+      "ふつう「ボウシ」と書く。"
+     ],
+     "example_ja": "ボウシで相手の石の逃げ道をふさぐ。",
+     "example_paraphrases": [
+      "囲碁で、石の上からかぶせる手を使って逃げ道をふさぐ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1119650,
+   "term": "ベッド",
+   "senses": [
+    {
+     "defs": [
+      "寝るときに体を横たえる、布団を載せた台。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "どんな寝るための台でも、何もないよりはよい、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1444530,
+   "term": "斗",
+   "senses": [
+    {
+     "defs": [
+      "昔の体積を測る単位。約18リットルに当たる。"
+     ],
+     "notes": [],
+     "example_ja": "米を一斗買って帰る。",
+     "example_paraphrases": [
+      "お米を約18リットル分買って帰る。"
+     ],
+     "info": [
+      "昔の体積の単位で、約18リットル。"
+     ],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "柱の上に置く、四角い形の台。"
+     ],
+     "notes": [],
+     "example_ja": "柱の上に斗を載せる。",
+     "example_paraphrases": [
+      "柱の上に、四角い台を置く。"
+     ],
+     "info": [],
+     "xrefs": [
+      "柱の上に置く四角い台。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "中国の天文学で、二十八宿の一つ。ひしゃくの形をした星の並び。"
+     ],
+     "notes": [],
+     "example_ja": "夜空に斗の星が見える。",
+     "example_paraphrases": [
+      "夜空に、ひしゃく形の星の並びが見える。"
+     ],
+     "info": [],
+     "xrefs": [
+      "中国の天文学で、天を28に区切る星の並び。",
+      "北の空にある七つの星の並びのまとまり。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "琴で、弾く人から見て手前に数えて3番目の弦。"
+     ],
+     "notes": [],
+     "example_ja": "琴の斗の弦を弾く。",
+     "example_paraphrases": [
+      "琴の手前から3番目の弦を弾く。"
+     ],
+     "info": [],
+     "xrefs": [
+      "13本の弦を持つ日本の楽器。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1223700,
+   "term": "起つ",
+   "senses": [
+    {
+     "defs": [
+      "決意して行動を始める。また、気持ちを奮い立たせる。"
+     ],
+     "notes": [],
+     "example_ja": "新しい事業に起つ。",
+     "example_paraphrases": [
+      "新しい仕事を始めるために行動する。"
+     ],
+     "info": [],
+     "xrefs": [
+      "決意して行動を始めること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1296050,
+   "term": "裁つ",
+   "senses": [
+    {
+     "defs": [
+      "布をはさみなどで切り分ける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "布の量に合わせて、衣服を切り分けよ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1597030,
+   "term": "断つ",
+   "senses": [
+    {
+     "defs": [
+      "つながっている物を切り離す。"
+     ],
+     "notes": [],
+     "example_ja": "太い縄を一気に断つ。",
+     "example_paraphrases": [
+      "太い縄を一度に切り離す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "悪いことや好ましくないものを、すっかりなくす。"
+     ],
+     "notes": [],
+     "example_ja": "悪い習慣の根を断つ。",
+     "example_paraphrases": [
+      "悪い習慣をすっかりなくす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "あることをやめて、先へ進まないようにする。"
+     ],
+     "notes": [],
+     "example_ja": "今日から酒を断つ。",
+     "example_paraphrases": [
+      "今日からお酒をやめる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2100730,
+   "term": "勃つ",
+   "senses": [
+    {
+     "defs": [
+      "男性の性器が硬く大きくなる。"
+     ],
+     "notes": [],
+     "example_ja": "性的な刺激で勃つ。",
+     "example_paraphrases": [
+      "性的な刺激を受けて、男性の体が反応する。"
+     ],
+     "info": [],
+     "xrefs": [
+      "男性の性器が硬く大きくなること。",
+      "性的な刺激で体が反応すること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2857436,
+   "term": "発つ",
+   "senses": [
+    {
+     "defs": [
+      "旅や出張のために、その場所を出る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "来週、ヨーロッパへ出かける予定だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "旅や出張のためにその場を出ること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2232110,
+   "term": "賀",
+   "senses": [
+    {
+     "defs": [
+      "おめでたいことを喜ぶこと。また、その祝い。"
+     ],
+     "notes": [],
+     "example_ja": "長寿の賀を祝う。",
+     "example_paraphrases": [
+      "長く生きていることを喜んで祝う。"
+     ],
+     "info": [],
+     "xrefs": [
+      "長寿を祝う行事。42歳や61歳などの年に行う。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2571360,
+   "term": "怡々",
+   "senses": [
+    {
+     "defs": [
+      "古い言い方で、心が安らかで楽しく喜ぶ様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "一家団らんで怡々と過ごす。",
+     "example_paraphrases": [
+      "家族そろって楽しく和やかに過ごす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2672320,
+   "term": "易々",
+   "senses": [
+    {
+     "defs": [
+      "改まった言い方で、たやすくて苦労しない様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "難題を易々と解く。",
+     "example_paraphrases": [
+      "難しい問題をたやすく解く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2672330,
+   "term": "唯々",
+   "senses": [
+    {
+     "defs": [
+      "上の人の言うことに逆らわず、従う様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "唯々として命令に従う。",
+     "example_paraphrases": [
+      "逆らわずに、そのまま命令に従う。"
+     ],
+     "info": [],
+     "xrefs": [
+      "逆らわずにおとなしく従う様子。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2846378,
+   "term": "委蛇",
+   "senses": [
+    {
+     "defs": [
+      "古い言い方で、道や川が曲がりくねっている様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "山道が委蛇と続く。",
+     "example_paraphrases": [
+      "山道が曲がりくねって続いている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2846386,
+   "term": "依々",
+   "senses": [
+    {
+     "defs": [
+      "古い言い方で、愛着があって別れにくい様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "故郷を依々として離れない。",
+     "example_paraphrases": [
+      "故郷に愛着があって、離れにくく思う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1514960,
+   "term": "暮れる",
+   "senses": [
+    {
+     "defs": [
+      "日が沈んで、辺りが暗くなる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "冬の日は、日が沈んで暗くなるのが早い、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "一日や一年、季節などが終わりに近づく。"
+     ],
+     "notes": [],
+     "example_ja": "楽しい夏も今日で暮れる。",
+     "example_paraphrases": [
+      "楽しい夏も、今日で終わりになる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "悲しみや考えに心が沈み、どうしようもなくなる。"
+     ],
+     "notes": [],
+     "example_ja": "深い悲しみに暮れる。",
+     "example_paraphrases": [
+      "深い悲しみに心が沈み、どうしようもなくなる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1219510,
+   "term": "嬉しい",
+   "senses": [
+    {
+     "defs": [
+      "よいことがあって、心が明るく満ち足りた状態だ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "またあなたに会えて、心が明るく満ち足りている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事が好ましく、見たり聞いたりして満足できる様子だ。"
+     ],
+     "notes": [],
+     "example_ja": "合格の知らせは嬉しいものだ。",
+     "example_paraphrases": [
+      "合格したという知らせは、聞くと満足できるものだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1426680,
+   "term": "虫",
+   "senses": [
+    {
+     "defs": [
+      "6本の足を持つ、小さな生き物。ありや蚊、蝶など。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は小さな生き物がとても嫌いだ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "細長くて柔らかい体の、足のない小動物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "鳥が、細長い小動物を探していた、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の考えで、体の中にいて心や感情に影響するとされたもの。"
+     ],
+     "notes": [
+      "昔、体の中にいると考えられた生き物に由来する。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は確かにかっこよくて頭もいいが、どこか好きになれない所がある、という意味。"
+     ],
+     "info": [],
+     "xrefs": [
+      "怒りを抑えること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "いらいらして、気持ちが落ち着かないこと。"
+     ],
+     "notes": [],
+     "example_ja": "彼は今、虫の居所が悪い。",
+     "example_paraphrases": [
+      "彼は今、気持ちが落ち着かず、ちょっとしたことで怒りやすい。"
+     ],
+     "info": [],
+     "xrefs": [
+      "気持ちが落ち着かない状態。神経の弱り。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "一つのことに夢中になっている人。"
+     ],
+     "notes": [],
+     "example_ja": "兄は本の虫と呼ばれる。",
+     "example_paraphrases": [
+      "兄は本を読むことに夢中な人だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "読書に夢中になる人。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "タイヤの空気が抜けないようにする、小さな部品。"
+     ],
+     "notes": [],
+     "example_ja": "タイヤの虫を交換する。",
+     "example_paraphrases": [
+      "タイヤの空気を止める小さな部品を取り替える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "札を減らして遊ぶ、昔のトランプのような遊び。"
+     ],
+     "notes": [],
+     "example_ja": "虫の遊びで盛り上がる。",
+     "example_paraphrases": [
+      "札を減らして遊ぶカード遊びで盛り上がる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "札を減らして遊ぶカード遊びで使う札。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1502840,
+   "term": "分",
+   "senses": [
+    {
+     "defs": [
+      "時間の単位。1時間を60等分した長さ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "10時40分から11時までが休みの時間だ、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の重さの単位。匁を10等分した重さ。"
+     ],
+     "notes": [],
+     "example_ja": "薬の重さを分で測る。",
+     "example_paraphrases": [
+      "薬の重さを、昔の単位で測る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1502850,
+   "term": "分",
+   "senses": [
+    {
+     "defs": [
+      "全体を10に割ったうちの一つ。割合では1パーセントを表す。",
+      "昔の尺や寸を10に割った長さで、3ミリメートルに当たるもの。",
+      "温度の度を10に割った単位で、0.1度に当たるもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その貸したお金は、8パーセントの利益を生む、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔のお金の単位。1両を4つに割ったうちの一つの額。"
+     ],
+     "notes": [],
+     "example_ja": "昔の金を分で数える。",
+     "example_paraphrases": [
+      "昔のお金を、小さい単位で数える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の厚みや、布などの地の厚さのこと。"
+     ],
+     "notes": [],
+     "example_ja": "布の分が厚くて丈夫だ。",
+     "example_paraphrases": [
+      "布の厚みがあって、じょうぶだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "勝ち目や有利な点があること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼の側に、勝つための有利な点がある、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の銀の重さの単位。匁を10に割ったうちの一つ分の重さ。"
+     ],
+     "notes": [],
+     "example_ja": "銀の重さを分で量る。",
+     "example_paraphrases": [
+      "銀の重さを、昔の小さい単位で測る。"
+     ],
+     "info": [],
+     "xrefs": [
+      "昔の重さの単位。1匁は約3.75グラム。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1502860,
+   "term": "分",
+   "senses": [
+    {
+     "defs": [
+      "全体を幾つかに割ったうち、ある人が受け取る取り前。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これがあなたの取り前のケーキだよ、という意味。",
+      "この品の税金に当たる額は、向こうで払ってください、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "数量に付いて、その量に相当することを表す。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "家賃の3か月に相当する額を、資金として払わなければならない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "その人が生まれつき置かれている立場や境遇。"
+     ],
+     "notes": [],
+     "example_ja": "自分の分をわきまえて生きる。",
+     "example_paraphrases": [
+      "自分の立場をよく理解して生きる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "自分が果たすべき役目や受け持ち。"
+     ],
+     "notes": [],
+     "example_ja": "親の世話をするのは子の分だ。",
+     "example_paraphrases": [
+      "親の世話をするのは、子どもの果たすべき役目だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の様子や程度。また、割合。"
+     ],
+     "notes": [],
+     "example_ja": "この分なら明日も晴れる。",
+     "example_paraphrases": [
+      "今の様子なら、明日も晴れるだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前の量や程度に応じて、同じだけの変化があること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ここは品物が高いが、それに応じてアフターサービスがしっかりしている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物の中に含まれる成分の量や割合。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このビールは、アルコールが5パーセント含まれている、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ある人の代わりとみなされる、同じ立場の人。"
+     ],
+     "notes": [],
+     "example_ja": "彼は兄貴分として慕われている。",
+     "example_paraphrases": [
+      "彼は兄のような立場の人として、慕われている。"
+     ],
+     "info": [],
+     "xrefs": [
+      "兄のように頼りにされる人。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1291600,
+   "term": "砂糖",
+   "senses": [
+    {
+     "defs": [
+      "甘みを付けるために使う、白い粒や結晶の調味料。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "はちの中には、甘くする調味料が全く入っていない、という意味。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

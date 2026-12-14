@@ -1,0 +1,1552 @@
+{
+ "batch": "batch-052",
+ "entries": [
+  {
+   "sequence": 1171900,
+   "term": "雨",
+   "senses": [
+    {
+     "defs": [
+      "空から水の粒が降ってくる現象。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "雨のせいで、彼らはやる気をなくした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "空から水が降る日。外出に傘が要る天気。"
+     ],
+     "notes": [],
+     "example_ja": "今日は朝から雨だ。",
+     "example_paraphrases": [
+      "今日は朝から、空から水が降っている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "花札で、11月を表す札。"
+     ],
+     "notes": [],
+     "example_ja": "花札の雨の札を出す。",
+     "example_paraphrases": [
+      "花札の11月の札を場に出す。"
+     ],
+     "info": [],
+     "xrefs": [
+      "花札。花の絵を描いた札で遊ぶ、日本の遊び。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1310810,
+   "term": "死刑",
+   "senses": [
+    {
+     "defs": [
+      "法の判断で命を奪う、最も重い刑。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その犯罪は、命を奪う刑にふさわしい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1125940,
+   "term": "ポルトガル",
+   "senses": [
+    {
+     "defs": [
+      "ヨーロッパの南西にある国。首都はリスボン。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "アンゴラは昔、ポルトガルの領地だった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1408100,
+   "term": "多様",
+   "senses": [
+    {
+     "defs": [
+      "いろいろな種類や形があること。一つにまとまらないこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ここでは、さまざまな民族や経済の利害が入り混じっている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "すべてが同じで、差がないこと。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1136600,
+   "term": "ユーザー",
+   "senses": [
+    {
+     "defs": [
+      "製品やサービスを使う人。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "交流サイトを使う人が言う「変な人」が、どんな人かよく分からない。"
+     ],
+     "info": [],
+     "xrefs": [
+      "そのサービスや物を使う人。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1380980,
+   "term": "西側",
+   "senses": [
+    {
+     "defs": [
+      "西の方の側。西に面した部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "公園の西寄りは道路の音がうるさいが、中へ入ると聞こえなくなる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1531790,
+   "term": "名付ける",
+   "senses": [
+    {
+     "defs": [
+      "人や物に名前を付ける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は子猫にジャガーという名前を付けた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1297240,
+   "term": "作",
+   "senses": [
+    {
+     "defs": [
+      "絵や音楽など、芸術家が仕上げたもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この絵はモネが描いたものとされている。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "田や畑から取れる米や野菜。また、それを取ること。"
+     ],
+     "notes": [],
+     "example_ja": "今年の米の作は良い。",
+     "example_paraphrases": [
+      "今年は米の取れ高が良い。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物を仕上げる技術。特に刀や工芸品の作り方。"
+     ],
+     "notes": [],
+     "example_ja": "職人の作は細かい。",
+     "example_paraphrases": [
+      "職人が仕上げた物は細部まで丁寧だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1243040,
+   "term": "金属",
+   "senses": [
+    {
+     "defs": [
+      "鉄や金など、光沢があり熱や電気を通しやすい物質。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "鉄は、最も役に立つ金属だ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1037840,
+   "term": "カトリック",
+   "senses": [
+    {
+     "defs": [
+      "キリスト教の大きな一派。ローマ法王を中心とする。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼はこの宗派の信者だ。",
+      "彼は最近、この宗派の信者になった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1402550,
+   "term": "走行",
+   "senses": [
+    {
+     "defs": [
+      "車や電車が道の上を進むこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "車が動いている間に、窓から体を出すのはやめてほしい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "コンピューターのプログラムが動いていること。"
+     ],
+     "notes": [],
+     "example_ja": "プログラムの走行を確認する。",
+     "example_paraphrases": [
+      "プログラムが正しく動くか確かめる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "プログラムを実際に動かすこと。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1587150,
+   "term": "育成",
+   "senses": [
+    {
+     "defs": [
+      "時間をかけて育て、力や能力を伸ばすこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ワインは種類によって、育て方や熟成の仕方が違う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1543320,
+   "term": "予備",
+   "senses": [
+    {
+     "defs": [
+      "足りないときのために、別に用意しておくもの。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "2階に空いた部屋が二つあるが、どちらも何年も使っていない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前もって準備しておくこと。本番の前の段階。"
+     ],
+     "notes": [],
+     "example_ja": "予備の電池をかばんに入れる。",
+     "example_paraphrases": [
+      "足りなくなったとき用に、電池をかばんに入れておく。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1239380,
+   "term": "業界",
+   "senses": [
+    {
+     "defs": [
+      "同じ仕事をする会社や人が集まる世界。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この会社は、石油を扱う仕事の世界で2番目に大きい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1215910,
+   "term": "関西",
+   "senses": [
+    {
+     "defs": [
+      "京都・大阪・神戸などを含む、日本の西の地方。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その飛行機は今ごろ、関西空港に着いているはずだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "昔の日本で、西半分の地方を指した言い方。"
+     ],
+     "notes": [],
+     "example_ja": "関西の言葉を覚える。",
+     "example_paraphrases": [
+      "西の地方で使われる言い方を覚える。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1147220,
+   "term": "ロケット",
+   "senses": [
+    {
+     "defs": [
+      "燃料を燃やしてガスを出し、その力で飛ぶ乗り物。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その飛行機は、飛ぶための装置を使って空へ上がった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1275640,
+   "term": "口",
+   "senses": [
+    {
+     "defs": [
+      "食べ物を入れ、声を出すために使う、顔の一部。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "歯科の仕事をする女性が、口を開けるよう丁寧に言った場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "穴や、物が通るための空いた所。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私たちはボートのまま、洞窟の入り口へ進んでいった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "瓶や管の、物を出し入れする先の部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "空気が入らないよう、瓶の上の端まで水で満たす。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "建物や場所へ入る所、または出る所。"
+     ],
+     "notes": [],
+     "example_ja": "駅の口で待ち合わせる。",
+     "example_paraphrases": [
+      "駅の出入りする所で待ち合わせる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話すこと。また、人のうわさ。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの人は、言うことと本心が違う。"
+     ],
+     "info": [],
+     "xrefs": [
+      "話すこと。言葉を交わすこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "食べ物の味を感じる力。また、好み。"
+     ],
+     "notes": [],
+     "example_ja": "この店の味は口に合う。",
+     "example_paraphrases": [
+      "この店の料理の味が、自分の好みに合う。"
+     ],
+     "info": [],
+     "xrefs": [
+      "食べ物の味が好みに合うこと。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "食べさせる必要がある人。養う人数。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "外国の米はぱさぱさして、日本人の好みに合わない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人が入れる空いた地位や仕事。"
+     ],
+     "notes": [],
+     "example_ja": "会社に働く口がある。",
+     "example_paraphrases": [
+      "その会社に、働ける仕事がある。"
+     ],
+     "info": [],
+     "xrefs": [
+      "仕事。職場。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人を呼び出すこと。また、仕事の誘い。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "あの仕事の誘いは、まだ残っているよ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "客などから呼ばれること。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "種類。また、同じ種類のまとまり。"
+     ],
+     "notes": [],
+     "example_ja": "その口の話は聞いた。",
+     "example_paraphrases": [
+      "その種類の話はもう聞いた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事の始まり。最初の部分。"
+     ],
+     "notes": [],
+     "example_ja": "彼が話の口を開いた。",
+     "example_paraphrases": [
+      "彼が話の最初の部分を切り出した。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "食べ物や飲み物を少しずつ数える言葉。",
+      "金額の分け前や、こんろの数を数えるのにも使う。"
+     ],
+     "notes": [],
+     "example_ja": "こんろを二口買う。",
+     "example_paraphrases": [
+      "こんろを二つ買う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "刀や刃物の数を数える言葉。"
+     ],
+     "notes": [
+      "博物館などでは「ふり」と読むことが多い。"
+     ],
+     "example_ja": "刀を三口並べる。",
+     "example_paraphrases": [
+      "刀を三本並べる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "刀や刃物を数える言葉。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 2271620,
+   "term": "口",
+   "senses": [
+    {
+     "defs": [
+      "仏教の用語で、話すことや言葉。"
+     ],
+     "notes": [],
+     "example_ja": "僧が口の業を説く。",
+     "example_paraphrases": [
+      "僧が、言葉で作る罪について話す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人や道具の数を数える言葉。"
+     ],
+     "notes": [
+      "ふつう「こう」と読む。"
+     ],
+     "example_ja": "僧が十口集まった。",
+     "example_paraphrases": [
+      "僧が十人集まった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1299100,
+   "term": "殺人",
+   "senses": [
+    {
+     "defs": [
+      "故意に人を死なせること。また、その罪。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼は人を殺すこと以外なら、何でもするだろう。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1080000,
+   "term": "テニス",
+   "senses": [
+    {
+     "defs": [
+      "二人または四人で、ラケットとボールを使ってする球技。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "朝から晩まで、この球技をしていたのだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1541710,
+   "term": "有力",
+   "senses": [
+    {
+     "defs": [
+      "力や影響力が大きいこと。地位が高いこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "コカ・コーラは、飲み物の分野でいつも一番強い会社だ。"
+     ],
+     "info": [],
+     "xrefs": [
+      "力や影響力が大きい人。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "可能性が高く、確かだと考えられること。",
+      "相手を納得させる力が強いこと。"
+     ],
+     "notes": [],
+     "example_ja": "その案が有力だ。",
+     "example_paraphrases": [
+      "その案が実現する可能性は高い。"
+     ],
+     "info": [],
+     "xrefs": [
+      "選ばれる可能性が高い候補。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1355910,
+   "term": "場面",
+   "senses": [
+    {
+     "defs": [
+      "ある出来事が起きる、その時の場所や状況。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その時の光景は、彼の記憶に深く残っていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "映画や劇の中の、ある一続きの部分。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "戦いの場面が少ない映画は、いつも退屈に感じる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "市場の様子。取引の状況。"
+     ],
+     "notes": [],
+     "example_ja": "相場の場面を読む。",
+     "example_paraphrases": [
+      "取引の状況を読み取る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1340000,
+   "term": "出発",
+   "senses": [
+    {
+     "defs": [
+      "ある場所を離れて、目的地へ向かうこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "すぐにその場所を離れた方がいいですよ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1147310,
+   "term": "ロサンゼルス",
+   "senses": [
+    {
+     "defs": [
+      "アメリカの西海岸にある大きな都市。"
+     ],
+     "notes": [],
+     "example_ja": "ロサンゼルスへ飛ぶ。",
+     "example_paraphrases": [
+      "アメリカ西海岸の都市へ飛行機で行く。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1077960,
+   "term": "チャンネル",
+   "senses": [
+    {
+     "defs": [
+      "テレビやラジオで、放送局ごとに決められた番号。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "1番の放送では英語、7番の放送では日本語が聞ける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1423680,
+   "term": "中間",
+   "senses": [
+    {
+     "defs": [
+      "二つの物の間。また、その真ん中の部分。"
+     ],
+     "notes": [],
+     "example_ja": "二つの町の中間で会う。",
+     "example_paraphrases": [
+      "二つの町の間にある所で会う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "どちらにも寄らない、中くらいの立場。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "厳しさと優しさの間の、ちょうどよい所を探す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "前と後を結ぶ、途中の段階のもの。"
+     ],
+     "notes": [],
+     "example_ja": "中間の報告を出す。",
+     "example_paraphrases": [
+      "途中の段階の報告を出す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1375890,
+   "term": "政",
+   "senses": [
+    {
+     "defs": [
+      "国をまとめて動かすこと。法律や行政の働き。"
+     ],
+     "notes": [],
+     "example_ja": "昔の政の仕組みを学ぶ。",
+     "example_paraphrases": [
+      "昔の国治めの仕組みを学ぶ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1157090,
+   "term": "なさる",
+   "senses": [
+    {
+     "defs": [
+      "「する」の尊敬語。目上の人の動作を高めて言う。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "ステーキの焼き方を、丁寧に尋ねている場面。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1332130,
+   "term": "修正",
+   "senses": [
+    {
+     "defs": [
+      "間違いや良くない所を直すこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "失礼ですが、あなたの提案を少し直させてください。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1398340,
+   "term": "創業",
+   "senses": [
+    {
+     "defs": [
+      "会社や店を新しく始めること。"
+     ],
+     "notes": [],
+     "example_ja": "祖父が店を創業した。",
+     "example_paraphrases": [
+      "祖父が店を新しく始めた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1531040,
+   "term": "無料",
+   "senses": [
+    {
+     "defs": [
+      "お金を払わなくてもよいこと。ただで使えること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この案内の冊子は、お金を払わなくてもよい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "お金を払って使うこと。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1055780,
+   "term": "サイズ",
+   "senses": [
+    {
+     "defs": [
+      "物の大きさ。長さや幅などの程度。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "この大きさは、私には合わないほど大きい。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1283000,
+   "term": "項目",
+   "senses": [
+    {
+     "defs": [
+      "表や文章の中で、一つずつ分けた題や事柄。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "これは、どの見出しの下に入るのか。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "辞書や事典で、説明の対象として取り上げた語。"
+     ],
+     "notes": [],
+     "example_ja": "辞書の項目を引く。",
+     "example_paraphrases": [
+      "辞書で、説明の見出しになった語を調べる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "辞書で、説明のために大きく示した語。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1199120,
+   "term": "解体",
+   "senses": [
+    {
+     "defs": [
+      "建物や機械を、部分ごとに分けて壊すこと。"
+     ],
+     "notes": [],
+     "example_ja": "古い家を解体する。",
+     "example_paraphrases": [
+      "古い家を部分ごとに分けて壊す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "組織や会社を、いくつかに分けてなくすこと。"
+     ],
+     "notes": [],
+     "example_ja": "会社の解体を決める。",
+     "example_paraphrases": [
+      "会社を分けてなくすことを決める。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "死んだ体を切って、中の様子を調べること。"
+     ],
+     "notes": [],
+     "example_ja": "体の解体を禁じる。",
+     "example_paraphrases": [
+      "死んだ体を切って調べることを禁じる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "死んだ体を切って調べること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1548550,
+   "term": "落ちる",
+   "senses": [
+    {
+     "defs": [
+      "物が上から下へ、勢いよく動く。",
+      "支えを失って、低い所へ行く。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "祖父が階段で足を滑らせ、大けがをした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "太陽や月が、地平線の下へ沈む。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "太陽が山の向こうへ沈んだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "数や程度が少なくなる。悪くなる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "今月は売り上げが減った。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "他のものより劣っている。比べて見劣りする。"
+     ],
+     "notes": [],
+     "example_ja": "性能は前の型に落ちる。",
+     "example_paraphrases": [
+      "性能は前の型より劣る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "汚れや色が取れて、なくなる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "このインクのしみは、洗っても取れない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "余分な肉が減って、やせる。"
+     ],
+     "notes": [],
+     "example_ja": "運動して腹の肉が落ちる。",
+     "example_paraphrases": [
+      "運動して、おなかの余分な肉が減る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "名簿や話から抜けて、載らない。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私の名前が、名簿に載っていない。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "試験や勝負に負ける。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "勉強しないと、試験に受からないよ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人としての品位が下がる。ひどくなる。"
+     ],
+     "notes": [
+      "「堕ちる」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私に嘘をつくとは、彼も人として下がったものだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "破滅する。地獄へ行く。"
+     ],
+     "notes": [
+      "「堕ちる」とも書く。"
+     ],
+     "example_ja": null,
+     "example_paraphrases": [
+      "お前の魂は地獄へ行くのだ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "恋や眠りなど、ある状態の中へ自然に入る。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "彼女は彼を一目見て、恋をした。"
+     ],
+     "info": [],
+     "xrefs": [
+      "恋をする。",
+      "眠る。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "人の手に入る。また、入札が認められる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "その都市は敵のものになった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "わなや計略に引っかかる。"
+     ],
+     "notes": [],
+     "example_ja": "うまい話のわなに落ちる。",
+     "example_paraphrases": [
+      "うまい話の計略に引っかかる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "相手の圧力に負けて、従う。"
+     ],
+     "notes": [],
+     "example_ja": "ついに相手の要求に落ちる。",
+     "example_paraphrases": [
+      "とうとう相手の要求に従う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "悪いことをしたと認める。"
+     ],
+     "notes": [],
+     "example_ja": "犯人がついに落ちる。",
+     "example_paraphrases": [
+      "犯人がとうとう白状する。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話がまとまって、ある結論に届く。"
+     ],
+     "notes": [],
+     "example_ja": "話が一つの結論に落ちる。",
+     "example_paraphrases": [
+      "話し合いがまとまり、結論が出る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "城や町を捨てて、逃げる。"
+     ],
+     "notes": [],
+     "example_ja": "武将が城から落ちる。",
+     "example_paraphrases": [
+      "武将が城を捨てて逃げる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "話や理屈が、心から理解できる。"
+     ],
+     "notes": [],
+     "example_ja": "先生の説明が胸に落ちる。",
+     "example_paraphrases": [
+      "先生の説明がよく分かり、納得できる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "納得できない。",
+      "よく分かって、納得する。"
+     ],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "敵に負けて、攻め取られる。"
+     ],
+     "notes": [],
+     "example_ja": "城が敵に落ちる。",
+     "example_paraphrases": [
+      "城が敵に攻め取られる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "収入として、お金が入ってくる。"
+     ],
+     "notes": [],
+     "example_ja": "月末に給料が落ちる。",
+     "example_paraphrases": [
+      "月末に給料が入ってくる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "光や影、視線が、ある所に届く。"
+     ],
+     "notes": [],
+     "example_ja": "木の影が道に落ちる。",
+     "example_paraphrases": [
+      "木の影が道の上にできる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "柔道で、気を失う。"
+     ],
+     "notes": [],
+     "example_ja": "技を受けて落ちる。",
+     "example_paraphrases": [
+      "技を受けて気を失う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "機械やシステムが止まる。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "サーバーが止まっていた。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "ネットの遊びや会話から抜ける。"
+     ],
+     "notes": [],
+     "example_ja": "ゲームから落ちる。",
+     "example_paraphrases": [
+      "ゲームの接続を切って抜ける。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "寒くなると、魚が深い所へ移る。"
+     ],
+     "notes": [],
+     "example_ja": "冬に魚が深みに落ちる。",
+     "example_paraphrases": [
+      "冬になると、魚が深い所へ移る。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "動物が死ぬ。"
+     ],
+     "notes": [],
+     "example_ja": "飼っていた鳥が落ちる。",
+     "example_paraphrases": [
+      "飼っていた鳥が死ぬ。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "雷が光って、地面に届く。"
+     ],
+     "notes": [],
+     "example_ja": "近くの木に雷が落ちる。",
+     "example_paraphrases": [
+      "近くの木に雷が当たる。"
+     ],
+     "info": [],
+     "xrefs": [
+      "雷が地面に当たること。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1477680,
+   "term": "発達",
+   "senses": [
+    {
+     "defs": [
+      "体や心が育って、大きくなること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "水泳は筋肉を育て、強くする。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "物事が進んで、より良い状態になること。"
+     ],
+     "notes": [],
+     "example_ja": "技術が発達する。",
+     "example_paraphrases": [
+      "技術が進んで、便利になる。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "台風や低気圧の範囲が広がること。"
+     ],
+     "notes": [],
+     "example_ja": "台風が大きく発達する。",
+     "example_paraphrases": [
+      "台風の範囲が広がり、強さを増す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "生まれつき、心や体の育ち方に差がある状態。また、その人。"
+     ],
+     "notes": [],
+     "example_ja": "発達の相談を受ける。",
+     "example_paraphrases": [
+      "心や体の育ち方について相談を受ける。"
+     ],
+     "info": [],
+     "xrefs": [
+      "生まれつき、心や体の育ち方に差がある状態。"
+     ],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1222970,
+   "term": "規格",
+   "senses": [
+    {
+     "defs": [
+      "製品の形や大きさについて決めた基準。"
+     ],
+     "notes": [],
+     "example_ja": "この部品は規格に合う。",
+     "example_paraphrases": [
+      "この部品は決められた基準に合う。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  },
+  {
+   "sequence": 1245020,
+   "term": "具体",
+   "senses": [
+    {
+     "defs": [
+      "はっきりした形や中身があること。実際の例で示せること。"
+     ],
+     "notes": [],
+     "example_ja": "具体的な例を挙げる。",
+     "example_paraphrases": [
+      "はっきりした形のある例を示す。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": [
+      "はっきりした形を持たず、考えだけであること。"
+     ]
+    }
+   ]
+  },
+  {
+   "sequence": 1284600,
+   "term": "合格",
+   "senses": [
+    {
+     "defs": [
+      "試験で決められた点を取り、次の段階へ進めること。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "私の兄は、試験に受からなかった。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    },
+    {
+     "defs": [
+      "機械や製品が、決められた基準や検査を満たすこと。"
+     ],
+     "notes": [],
+     "example_ja": null,
+     "example_paraphrases": [
+      "新車はテストを受け、問題なく基準を満たした。"
+     ],
+     "info": [],
+     "xrefs": [],
+     "antonyms": []
+    }
+   ]
+  }
+ ]
+}

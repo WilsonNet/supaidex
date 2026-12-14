@@ -1,0 +1,2152 @@
+{
+  "batch": "batch-019",
+  "source": {
+    "title": "Jitendex.org [2026-11-23]",
+    "revision": "2026.11.23.0"
+  },
+  "entries": [
+    {
+      "sequence": 1448810,
+      "term": "当たる",
+      "reading": "あたる",
+      "variants": [
+        "中たる（あたる）",
+        "中る（あたる）",
+        "当る（あたる）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be hit",
+            "to strike"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は顔に冷たい風が当たるのを感じた。",
+              "en": "I felt a cold wind on my face."
+            },
+            {
+              "ja": "彼は発砲したが当たらなかった。",
+              "en": "He fired but missed."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": [
+            {
+              "gloss": "⑤ to miss (a target, chance, punch, etc.)",
+              "query": "外す",
+              "text": "外す"
+            }
+          ]
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to touch",
+            "to be in contact",
+            "to be affixed"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be equivalent to",
+            "to be applicable",
+            "to apply to"
+          ],
+          "notes": [
+            "often as ...に当たる"
+          ],
+          "examples": [
+            {
+              "ja": "日本の桜はまさにイギリスのバラにあたる。",
+              "en": "The cherry blossom is to Japan what the rose is to England."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be right on the money (of a prediction, criticism, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "不思議な話だが、彼の予言は当たった。",
+              "en": "Strange to say, his prediction has come true."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be selected (in a lottery, etc.)",
+            "to win"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "福引きでカメラが当たった。",
+              "en": "I got a camera in a lottery."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be successful",
+            "to go well",
+            "to be a hit"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to face",
+            "to confront"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to lie (in the direction of)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to undertake",
+            "to be assigned"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be stricken (by food poisoning, heat, etc.)",
+            "to be afflicted"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼はフグにあたった。",
+              "en": "He was poisoned by the globefish he ate."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be called on (e.g. by a teacher)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to treat (esp. harshly)",
+            "to lash out at"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be unnecessary"
+          ],
+          "notes": [
+            "as 〜するには当たらない, etc."
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to be hitting well",
+            "to be on a hitting streak"
+          ],
+          "notes": [
+            "usu. as 当たっている"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "to feel a bite (in fishing)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vi"
+          ],
+          "defs": [
+            "(of fruit, etc.) to be bruised",
+            "to spoil"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to feel (something) out",
+            "to probe into",
+            "to check (i.e. by comparison)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to shave"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to be a relative of a person",
+            "to be a ... in relation to ...",
+            "to stand in a relationship"
+          ],
+          "notes": [
+            "as 〜の〜に当たる"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1515670,
+      "term": "報告",
+      "reading": "ほうこく",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "report",
+            "information"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼の報告は本当には思えない。",
+              "en": "His report does not sound true."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1510890,
+      "term": "変化",
+      "reading": "へんか",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "change",
+            "variation",
+            "alteration",
+            "mutation",
+            "transition",
+            "transformation"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "このような接し方の変化は、他の変化もそうであるが、他の国においても起こっている。",
+              "en": "Like other changes, this change in attitude has occurred in other countries, too."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "variety",
+            "diversity"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この辺の山々は変化に富んでいる。",
+              "en": "The mountains in this part of the country are full of variety."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "inflection",
+            "declension",
+            "conjugation"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この動詞の変化を言えますか。",
+              "en": "Can you conjugate this verb?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "henka"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [
+            "evasive sidestep at the beginning of a bout"
+          ],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1284480,
+      "term": "合わせる",
+      "reading": "あわせる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to match (rhythm, actions, clothes, etc.)",
+            "to do in line with",
+            "to adapt to",
+            "to fit",
+            "to do (something) to (e.g. \"dance to the music\")",
+            "to coordinate (e.g. one's story) with"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は仲間に歩調を合わせた。",
+              "en": "He matched his gait to his companion's."
+            },
+            {
+              "ja": "彼は自分のふるまいを新しい境遇に合わせるよう努めた。",
+              "en": "He tried to adapt his conduct to his new environment."
+            },
+            {
+              "ja": "私たちはその曲にあわせて踊った。",
+              "en": "We danced to the music."
+            },
+            {
+              "ja": "その書物の出版は著者の誕生日に合わせられた。",
+              "en": "Publication of the book was timed to coincide with the author's birthday."
+            },
+            {
+              "ja": "あなたの計画を私に合わせなさい。",
+              "en": "Your plan must fit in with mine."
+            },
+            {
+              "ja": "彼女は彼のスケジュールに自分のスケジュールを合わせた。",
+              "en": "She accommodated her schedule to his."
+            },
+            {
+              "ja": "彼女はそのドレスに合わせてつけるスカーフを選んだ。",
+              "en": "She chose a scarf to wear with the dress."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to combine",
+            "to unite",
+            "to bring together",
+            "to join (forces)",
+            "to merge (e.g. organizations)",
+            "to add up",
+            "to total"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼は他の者みんなを合わせたよりもたくさんの本を持っている。",
+              "en": "He's got more books than all the others put together."
+            },
+            {
+              "ja": "日本の人口はイギリスとフランスを合わせたより多い。",
+              "en": "Japan's population is larger than that of Britain and France put together."
+            },
+            {
+              "ja": "従業員たちは力を合わせて、経営側に昇給を要求した。",
+              "en": "Workers pulled together and asked the management for a raise."
+            },
+            {
+              "ja": "我々はみんなで力を合わせてテーブルを持ち上げた。",
+              "en": "We lifted the table with our combined strength."
+            },
+            {
+              "ja": "３人は合わせて５０ポンド持っていた。",
+              "en": "The three men had £50 between them."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to put together (physically)",
+            "to place together",
+            "to bring into contact",
+            "to join",
+            "to press together (e.g. one's palms)",
+            "to overlap"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "かれらは彼の両足を縛りあわせた。",
+              "en": "They bound his legs together."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to mix",
+            "to blend",
+            "to compound (e.g. medicine)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to compare (e.g. notes, answers)",
+            "to check against",
+            "to check"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "君の答えを彼の答えと合わせてみなさい。",
+              "en": "Check your answers with his."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to adjust",
+            "to set (e.g. a clock)",
+            "to tune",
+            "to focus (e.g. a camera)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私は彼女の顔にカメラの焦点を合わせた。",
+              "en": "I focused the camera on her face."
+            },
+            {
+              "ja": "父は目覚しを６時にあわせた。",
+              "en": "My father set the alarm for six o'clock."
+            },
+            {
+              "ja": "彼女はテレビを６チャンネルに合わせた。",
+              "en": "She tuned her television set to Channel 6."
+            },
+            {
+              "ja": "彼女は花にピントと合わせようとした。",
+              "en": "She tried to bring the flowers into focus."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to cross (swords)",
+            "to fight (with swords)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to do at the same time",
+            "to take (e.g. into consideration) together",
+            "to do in addition to"
+          ],
+          "notes": [
+            "esp. 併せる if in kanji"
+          ],
+          "examples": [
+            {
+              "ja": "証拠は揃った。アリバイがないことを合わせて考えると、彼が犯人に違いない。",
+              "en": "The evidence is laid out before us. Considering that, together with the fact that he has no alibi, there's no question that he's the guilty one."
+            },
+            {
+              "ja": "先の時間に居眠りした分も合わせて、今度の試験はどうも一筋縄ではいかない感じが漂っている。",
+              "en": "Taking into account the time I'd just spent napping, I'm really picking up the sense that this time's exam really won't be straight forward."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "② in addition; besides; at the same time",
+              "query": "合わせて",
+              "text": "併せて"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to match (sumo wrestlers) against each other",
+            "to have (sumo wrestlers) fight"
+          ],
+          "notes": [
+            "of a referee"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1460530,
+      "term": "南部",
+      "reading": "なんぶ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "southern part",
+            "the south (of a region)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "南部の州へ冬期に旅行すると、今旅行するよりも料金が高くなります。",
+              "en": "Traveling to the southern states during the winter will be costlier than it is now."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1202440,
+      "term": "開く",
+      "reading": "ひらく",
+      "variants": [
+        "ヒラく（ヒラく）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5k",
+            "vi",
+            "vt"
+          ],
+          "defs": [
+            "to open",
+            "to undo",
+            "to unseal",
+            "to unpack"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "先週、私達は舞踏会を開きました。",
+              "en": "We gave a ball last week."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi",
+            "vt"
+          ],
+          "defs": [
+            "to bloom",
+            "to unfold",
+            "to spread out"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "庭のバラの木のつぼみが少しずつ開き始める。",
+              "en": "Little by little, the buds on the rosebush in my garden begin to open."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi",
+            "vt"
+          ],
+          "defs": [
+            "to open (for business, e.g. in the morning)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi",
+            "vt"
+          ],
+          "defs": [
+            "to be wide (gap, etc.)",
+            "to widen"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to hold (meeting, party, etc.)",
+            "to give",
+            "to open"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to found (nation, dynasty, sect, etc.)",
+            "to open (a new business)",
+            "to set up",
+            "to establish",
+            "to start"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to open (ports, borders, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to open (an account)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to open up (new land, path, etc.)",
+            "to clear",
+            "to develop"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to open (e.g. path); to clear (the way); to break up (e.g. land)",
+              "query": "拓く",
+              "text": "拓く"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to open (a file, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to extract (root)",
+            "to reduce (equation)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to cut open (fish)"
+          ],
+          "notes": [
+            "as 魚を開く"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to change (kanji into hiragana)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to flare (e.g. skirt)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to slacken (into a poor posture)"
+          ],
+          "notes": [
+            "as 体が開く, 肩が開く, etc."
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to extend"
+          ],
+          "notes": [
+            "usu. ヒラく"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "③ extension",
+              "query": "開き",
+              "text": "ヒラキ"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1586270,
+      "term": "開く",
+      "reading": "あく",
+      "variants": [
+        "明く（あく）",
+        "空く（あく）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to open (e.g. doors)"
+          ],
+          "notes": [
+            "esp. 開く"
+          ],
+          "examples": [
+            {
+              "ja": "ぐいと押すとドアは開いた。",
+              "en": "The door yielded to a strong push."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to open (e.g. business, etc.)"
+          ],
+          "notes": [
+            "esp. 開く"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to be empty"
+          ],
+          "notes": [
+            "esp. 空く"
+          ],
+          "examples": [
+            {
+              "ja": "１塁があいていたので打者を歩かせた。",
+              "en": "With first base open, he walked the batter."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to be vacant",
+            "to be available",
+            "to be free"
+          ],
+          "notes": [
+            "esp. 空く"
+          ],
+          "examples": [
+            {
+              "ja": "放課後は空いてますか？",
+              "en": "Are you free after school?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to be open (e.g. neckline, etc.)"
+          ],
+          "notes": [
+            "esp. 明く"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to have been opened (of one's eyes, mouth, etc.)"
+          ],
+          "notes": [
+            "esp. 明く"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to come to an end"
+          ],
+          "notes": [
+            "esp. 明く"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vt"
+          ],
+          "defs": [
+            "to open (one's eyes, mouth, etc.)"
+          ],
+          "notes": [
+            "esp. 明く"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5k",
+            "vi"
+          ],
+          "defs": [
+            "to have a hole",
+            "to form a gap",
+            "to have an interval (between events)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "その皮製の上着の両肘部分が擦り減って穴が空いた。",
+              "en": "The leather jacket has worn out at the elbows."
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to have a hole; to be pierced (with a hole)",
+              "query": "穴が開く",
+              "text": "穴が開く"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1270990,
+      "term": "語る",
+      "reading": "かたる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to talk about",
+            "to speak of",
+            "to tell",
+            "to narrate"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "行動は言葉よりも声高く語る。",
+              "en": "Actions speak louder than words."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to recite",
+            "to chant"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v5r",
+            "vt"
+          ],
+          "defs": [
+            "to indicate",
+            "to show"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1250360,
+      "term": "形成",
+      "reading": "けいせい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "formation",
+            "molding",
+            "making (up)",
+            "taking form",
+            "giving form to"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "世界の熱帯雨林は、この惑星上の生命が形成する生態学的な連鎖の中で、かけがえのない環をなしているのである。",
+              "en": "The world's tropical rainforests are critical links in the ecological chain of life on the planet."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "repair (e.g. with plastic surgery)",
+            "replacement",
+            "-plasty"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1287070,
+      "term": "国民",
+      "reading": "こくみん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "people (of a country)",
+            "nation",
+            "citizen",
+            "national"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "国民は歓呼して彼を国王に迎えた。",
+              "en": "The people acclaimed him King."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Democratic Party for the People"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "Democratic Party for the People; DPFP; DPP",
+              "query": "国民民主党",
+              "text": "国民民主党"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1477720,
+      "term": "発展",
+      "reading": "はってん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "development",
+            "growth",
+            "expansion",
+            "extension",
+            "flourishing"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "彼らは町の発展に大いに貢献してくれるだろう。",
+              "en": "They will contribute greatly to the growth of the town."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "development (of a situation, story, etc.)",
+            "advancement",
+            "progression",
+            "unfolding"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "私達の関係が発展することを希望しています。",
+              "en": "I hope to see our relationship expand."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "playing around (sexually; esp. of a male homosexual)",
+            "having an active sex life"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "(gay) cruising spot; (gay) pick-up joint (e.g. bar)",
+              "query": "ハッテン場",
+              "text": "発展場"
+            }
+          ],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1489610,
+      "term": "表示",
+      "reading": "ひょうじ",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "indication",
+            "expression",
+            "showing",
+            "manifestation",
+            "demonstration"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ディスプレイはモニタともいい、コンピュータなどの機器から出力される静止画または動画の映像信号を表示する機器である。",
+              "en": "A display, aka monitor, is an appliance that displays video signal of still images and moving pictures produced by a computer or similar device."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "display",
+            "displaying"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "representation"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "(copyright) attribution"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1404390,
+      "term": "息子",
+      "reading": "むすこ",
+      "variants": [
+        "息（むすこ）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "son"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "母親は息子にやかましく言って聞かせた。",
+              "en": "The mother whipped sense into her boy."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "penis"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1226040,
+      "term": "議会",
+      "reading": "ぎかい",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "congress",
+            "parliament",
+            "diet",
+            "legislative assembly"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "議会はさいごにけんかになった。",
+              "en": "The argument ended in a fight."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1465610,
+      "term": "入れる",
+      "reading": "いれる",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to put in",
+            "to let in",
+            "to take in",
+            "to bring in",
+            "to insert",
+            "to install (e.g. software)",
+            "to set (a jewel, etc.)",
+            "to ink in (e.g. tattoo)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "それは引き出しに入れておきました。",
+              "en": "I put it in the drawer."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to admit",
+            "to accept",
+            "to employ",
+            "to hire"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "留学生も入れるのかしら。",
+              "en": "Can foreign students be in the club?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to accept",
+            "to comply",
+            "to grant",
+            "to adopt (a policy, etc.)",
+            "to take (advice, etc.)",
+            "to listen to",
+            "to pay attention to"
+          ],
+          "notes": [
+            "esp. 容れる"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to include"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to pay (one's rent, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to cast (a vote)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to make (tea, coffee, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "あなたは、私にコーヒーをいれてもらいたいですか。",
+              "en": "Do you want me to make coffee?"
+            }
+          ],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "to make (tea, coffee, etc.); to brew a beverage (with hot water)",
+              "query": "淹れる",
+              "text": "淹れる"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to turn on (a switch, etc.)"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "ずいぶん暑いですね。クーラーをいれましょうか。",
+              "en": "It's very warm. Shall I turn on the air conditioner?"
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "v1",
+            "vt"
+          ],
+          "defs": [
+            "to send (a fax)",
+            "to call"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1500720,
+      "term": "復帰",
+      "reading": "ふっき",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vi"
+          ],
+          "defs": [
+            "return",
+            "reversion",
+            "comeback",
+            "reinstatement"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "二年後にその歌手は復帰した。",
+              "en": "Two years later, the singer came back."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n",
+            "comp"
+          ],
+          "defs": [
+            "carriage return"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1251270,
+      "term": "経験",
+      "reading": "けいけん",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n",
+            "vs",
+            "vt"
+          ],
+          "defs": [
+            "experience"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "この仕事では経験がものを言う。",
+              "en": "Experience counts in this job."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 1454080,
+      "term": "道",
+      "reading": "みち",
+      "variants": [
+        "径（みち）",
+        "路（みち）",
+        "途（みち）"
+      ],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "road",
+            "path",
+            "street",
+            "lane",
+            "passage"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "道は急斜面をジグザグにのぼっていた。",
+              "en": "The path zigzagged up the steep slope."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "route",
+            "way"
+          ],
+          "notes": [],
+          "examples": [
+            {
+              "ja": "人生は重い荷を背負って遠い道を行くようなものだ。",
+              "en": "One's life is like going far with a burden on one's back."
+            }
+          ],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "distance",
+            "journey"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "road (e.g. to victory)",
+            "course"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "way (of living, proper conduct, etc.)",
+            "moral principles"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "teachings (esp. Confucian or Buddhist)",
+            "dogma"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "field (e.g. of medicine)",
+            "subject",
+            "speciality"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "means",
+            "way",
+            "method"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    },
+    {
+      "sequence": 2158900,
+      "term": "道",
+      "reading": "どう",
+      "variants": [],
+      "senses": [
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "road",
+            "path",
+            "street",
+            "route"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "① road; path; street; lane; passage",
+              "query": "道",
+              "text": "道"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "way",
+            "set of practices",
+            "rules for conducting oneself"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "⑤ way (of living, proper conduct, etc.); moral principles",
+              "query": "道",
+              "text": "道"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "moral education"
+          ],
+          "notes": [
+            "in Japanese schools"
+          ],
+          "examples": [],
+          "info": [],
+          "xrefs": [
+            {
+              "gloss": "moral education",
+              "query": "道徳教育",
+              "text": "道徳教育"
+            }
+          ],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Buddhist teachings"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "Taoism"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "administrative region of Japan (Hokkaido)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "administrative region of Japan (Tokaido, Tosando, etc.)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "province (administrative region of Korea)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "circuit (administrative region of China)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        },
+        {
+          "pos": [
+            "n"
+          ],
+          "defs": [
+            "province (Tang-era administrative region of China)"
+          ],
+          "notes": [],
+          "examples": [],
+          "info": [],
+          "xrefs": [],
+          "antonyms": []
+        }
+      ]
+    }
+  ]
+}
