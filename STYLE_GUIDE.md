@@ -135,9 +135,9 @@ For a sense with **no** Tatoeba example, write one new example sentence:
 - **Cross-references**: keep the link and its Japanese link text. Translate only the
   English explanation after it. Label 「参照」.
 - **Antonyms**: keep the link. Translate the English gloss. Label 「対義語」.
-- **Part-of-speech labels**: use the standard Japanese names from `data/tags_ja.json`
-  (名詞, 五段動詞, 一段動詞, い形容詞, な形容詞, 副詞, 助詞, 助動詞, 接続詞, 感動詞,
-  連体詞, 接頭辞, 接尾辞, 他動詞, 自動詞, サ変名詞, …).
+- **Part-of-speech labels**: use the standard Japanese names from
+  `agentdex/tags_ja.py` (名詞, 五段動詞, 一段動詞, い形容詞, な形容詞, 副詞, 助詞, 助動詞,
+  接続詞, 感動詞, 連体詞, 接頭辞, 接尾辞, 他動詞, 自動詞, サ変名詞, …).
 - **Form/priority tags**: keep Jitendex's markers and localize the label:
   ★ → ★, priority form → 優先表記, rarely used form → まれな表記,
   old kanji form → 旧字体, obsolete reading → 古い読み, irregular form → 不規則な表記,
