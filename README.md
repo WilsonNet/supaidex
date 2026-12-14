@@ -99,6 +99,22 @@ Definitions follow [`STYLE_GUIDE.md`](STYLE_GUIDE.md). The most important rules:
 `python -m agentdex.validate` checks structure, field types, tag validity, circular
 definitions, leftover English, sense alignment, and Yomitan import rules.
 
+## Reviewing and improving
+
+AgentDex is pre-alpha and most entries are still unreviewed. New contributors and future
+models should start with [`AGENTS.md`](AGENTS.md) and
+[`docs/review-handbook.md`](docs/review-handbook.md).
+
+```bash
+python tools/qa_report.py --out data/reviews/qa-report.md   # systematic risk flags
+python tools/review_pack.py --count 40 --seed 1 --out data/reviews/pack-01.md
+```
+
+The handbook records the data model, real failure patterns from the seed reviews, review
+rubrics, prompt templates, open issues, and the roadmap for coverage and quality. Only 61
+seed entries (function words and basic vocabulary) have had semantic review and fixes so
+far; the remaining ~2,900 entries are the next priority.
+
 ## Licensing
 
 - **Dictionary data**: [CC BY-SA 4.0](LICENSE-DATA). AgentDex's Japanese definitions
