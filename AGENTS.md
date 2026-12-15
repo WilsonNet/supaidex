@@ -6,83 +6,133 @@ keys, readings, POS tags, deinflection rules, sense structure, notes, xrefs, ant
 forms tables, Tatoeba examples, media, and attribution; English glosses become Japanese
 definitions and English example translations become Japanese paraphrases.
 
-Read this file before touching the data. The deep reference is
-[`docs/review-handbook.md`](docs/review-handbook.md).
+**New agent: read this file, then [`docs/review-handbook.md`](docs/review-handbook.md).**
+The handbook has the data model, real failure patterns, review rubric, prompt templates,
+and the full roadmap. For the bulk-port pipeline specifically, read
+[`docs/full-port.md`](docs/full-port.md).
 
-## Current state
+## Current state (2026-12-15)
 
-- 3,000 Jitendex sequences / **3,596 rows** / **7,268 senses** / 9,001 definition lines
-- 441-word curated core in `data/core.json`; frequency ranking from Japanese Wikipedia +
-  Tatoeba (`data/frequency.json`, `docs/frequency-source.md`)
-- Source pinned to **Jitendex 2026.11.23.0** (`data/source.lock.json`, SHA-256 verified)
-- Build: `dist/agentdex.zip` (about 5.9 MB), 4 term banks, Yomitan index `revision`
-  `2026.12.14.1`, stable title `AgentDex`
-- Validators: project rules **0 errors** (37 warnings: homographs with the same
-  term/reading in different sequences, and decimal points such as `1.8`)
-- Yomitan published v3 JSON schemas: **0 errors**
-- `pytest`: 19 passed
+Two artifacts share the title `AgentDex` (stable, so installing one replaces the other):
+
+| Artifact | Scope | Data |
+| --- | --- | --- |
+| Seed `dist/agentdex.zip` | 3,000 common sequences / 3,596 rows / 7,268 senses / 4 banks / 5.9 MB | revision `2026.12.15.1` |
+| Full `dist/agentdex-full.zip` | **all 437,367 Jitendex rows**: 297,779 real + 139,588 redirect, **211,900 real sequences**, 176 banks, 37.5 MB | revision `2026.12.15.2` |
+
+- Full definitions are committed as `data/full/definitions.jsonl.gz` (9.8 MB, 211,900
+  entries, 246,813 senses, 258,870 definition lines). Generated batches/raw outputs in
+  `data/full/` are gitignored; rebuild with `tools/full_port.py build`.
+- Seed source: `data/generated/*.json` + `data/batches/*.json`; merged into
+  `data/definitions.json`. Full source: `data/full/definitions.jsonl.gz`; source English
+  senses come from `data/batches/` + gitignored `data/full/batches/` (or read `--full`
+  tools).
+- Source pinned to **Jitendex 2026.11.23.0** (`data/source.lock.json`, SHA-256 verified).
+  The data release lives under `stephenmk/stephenmk.github.io` releases; the
+  `Jitendex/Jitendex` repo release page is stale.
+- Seed validators: 0 errors, 37 warnings; Yomitan v3 schemas 0 errors.
+- Full validators: **0 errors**, 2,463 warnings (most are homographs sharing a
+  term/reading across different sequences + numeric variants); Yomitan v3 schemas
+  **0 errors**; `tools/full_repair.py` final scan 0 bad senses.
+- `pytest`: 19 passed.
+- **Reviewed:** only 61 seed entries (21 function words + 40 basic vocabulary). The other
+  2,939 seed entries and all 208,900 bulk full-port definitions are **not semantically
+  reviewed** yet — this is the main work for future models.
 
 ## Non-negotiable rules
 
-1. **Edit source generated files, not derived artifacts.** Content lives in
-   `data/generated/*.json`. Never hand-edit `data/definitions.json`, `dist/agentdex.zip`,
-   or `term_bank_*.json`. Change generated data, then run
-   `merge → build → validate`.
+1. **Edit content sources, not derived artifacts.**
+   - Seed: edit `data/generated/*.json`, then `python -m agentdex.merge && python -m agentdex.build`.
+   - Full: edit `data/full/definitions.jsonl.gz` with `tools/full_edit.py`, then
+     `python tools/full_port.py build --date YYYY-MM-DD`.
+   - Never hand-edit `data/definitions.json`, `dist/*.zip`, or `term_bank_*.json`.
 2. **Sequence alignment is sacred.** Do not change entry count, sense count/order, or the
-   count of `notes` / `info` / `xrefs` / `antonyms`. `merge.py` rejects drift.
-3. **`example_ja` rule:** `null` when the source sense has examples (keep the Tatoeba
-   sentence); a new 8–20 character sentence when the source has none.
+   count of `notes` / `info` / `xrefs` / `antonyms`. `merge.py`, `full_repair.py`, and the
+   build enforce/expect this.
+3. **Example rules:**
+   - Seed: `example_ja` is `null` when the source sense has examples; otherwise a new
+     8–20 character sentence. Every seed sense has an example.
+   - Full port: no AI-invented examples; source Tatoeba examples are preserved (with
+     paraphrases), and source-less senses have no example box. Do not add examples unless
+     intentionally improving a sense.
 4. **No circular definitions.** The headword, reading, and all variants must not appear in
-   its own definition. Kana-only headwords up to 3 characters may quote one usage pattern
-   in `「」`; kanji headwords may not. Automated checks cannot see every compound
-   (e.g. `立てる` inside `組み立てる`, `って` inside `言っている`).
+   its own definition, even inside compounds (`組み立てる`, `受け取る`) or quoted patterns
+   for non-kana headwords. Full validator/repair strip quoted segments to tolerate quoted
+   usage notes, so reviewers must still catch quoted circularity manually. Kana-only
+   headwords ≤3 chars may quote one usage pattern.
 5. **Do not copy dictionaries.** Weblio, goo辞書, コトバンク, 大辞泉, 大辞林, 新明解,
-   三省堂, Wiktionary, etc. are reference material for sense coverage only. Write original
-   Japanese. AI output must stay under CC BY-SA 4.0 as part of the adaptation.
-6. **Licensing:** dictionary data is CC BY-SA 4.0; build code is MIT. Keep `NOTICE.md`,
+   三省堂, Wiktionary, etc. are for sense coverage only. Write original Japanese. AI
+   output stays under CC BY-SA 4.0 as part of the adaptation.
+6. **Licensing:** dictionary data CC BY-SA 4.0; build code MIT. Keep `NOTICE.md`,
    `LICENSE-DATA`, `licenses/OFL-1.1.txt`, `SOURCE.txt`, entry footers, and
    `graphic-attribution` blocks intact. `index.json` attribution must keep Jitendex,
    JMdict/EDRDG, Tatoeba, and JmdictFurigana credits.
-7. **Do not launch Android emulators.** If testing on device, use the connected tablet
-   (`c2bd6564`) and restore stay-awake settings afterwards. No device was connected during
-   the seed build, so on-device import is still unverified.
-8. **Never create or push a `v*` tag** unless the user explicitly asks for a release.
+7. **Model budget rule:** only `opencode-go/deepseek-v4.1-flash` (low reasoning variant;
+   currently Flash 1214) and free models (`*-free`, currently
+   `opencode-go/muse-ember-1.1-free`, `opencode-go/subq-savant-1.4-free`). Never use paid
+   non-Flash models — they burn the workspace token budget. `tools/full_port.py generate`
+   rejects any other model. Do not use free `opencode/*` quota while it is exhausted.
+8. **Do not launch Android emulators.** Use the connected tablet (`c2bd6564`) if testing
+   on device and restore stay-awake settings afterwards. No device was connected during
+   the seed/full builds, so real-device import is still unverified.
+9. **Never create or push a `v*` tag** unless the user explicitly asks for a release.
 
-## Pipeline
+## Quick commands
 
 ```bash
-# source is data/source/jitendex-yomitan.zip (fetched + hash-checked)
+# Seed build / checks
 python -m agentdex.fetch_source
 python -m agentdex.select_words --limit 3000
-python -m agentdex.batch
-python -m agentdex.merge
-python -m agentdex.build --date 2026-12-14
+python -m agentdex.batch && python -m agentdex.merge && python -m agentdex.build --date 2026-12-15
 python -m agentdex.validate dist/agentdex.zip
 python tools/validate_yomitan.py dist/agentdex.zip
+
+# Full build / checks (definitions are already committed)
+python -m agentdex.fetch_source
+python tools/full_port.py build --date 2026-12-15     # dist/agentdex-full.zip
+python -m agentdex.validate dist/agentdex-full.zip --full
+python tools/validate_yomitan.py dist/agentdex-full.zip
+
+# Review tooling
+python tools/qa_report.py --out data/reviews/qa-report-seed.md
+python tools/qa_report.py --full --out data/reviews/qa-report-full.md
+python tools/review_pack.py --count 40 --seed 1 --out data/reviews/pack-01.md
+python tools/review_pack.py --full --count 40 --seed 1 --out data/reviews/full-pack-01.md
+
+# Full-port repair/edit
+python tools/full_repair.py                    # scan all variants; 0 = clean
+python tools/full_repair.py --fix              # repair via Flash API, then merge/collect
+python tools/full_edit.py --show 1514320       # inspect one full definition
+python tools/full_edit.py --set-defs 1514320 --sense 1 '["…"]'
+python tools/full_edit.py --patch /tmp/fixes.json
+
+# Tests
 pytest
 ```
 
-- `tools/make_todo.py` builds `data/todo/batch-NNN.json` for entries without generated
-  output; agents write `data/generated/todo-batch-NNN.json`.
-- `tools/qa_report.py` finds systematic risks (repeated definitions, register-only lines,
-  quoted headwords, new examples missing the headword, source-sentence paraphrases,
-  homograph clusters). Baseline: `data/reviews/qa-report-baseline.md`.
-- `tools/review_pack.py --count 40 --seed N` writes a stratified reviewer pack.
-
 ## Review workflow for future models
 
-1. Run `pytest`, `agentdex.validate`, `tools/validate_yomitan.py`, and
-   `tools/qa_report.py`. Fix errors first.
-2. Generate a review pack:
-   `python tools/review_pack.py --count 40 --seed <N> --out data/reviews/pack-<N>.md`.
-   For broad coverage, target untouched entries first. See `docs/review-handbook.md` for
-   the stratified sampling plan and a coverage tracker.
-3. Spawn reviewer agents with the prompt template below. Review **meaning**, not format:
-   naturalness, learner-friendliness, sense coverage, circularity inside compounds,
-   register, example-sense alignment, paraphrase faithfulness.
-4. Spawn fixer agents (or edit yourself) to apply the report. Edit only
-   `data/generated/*.json`, preserving counts.
-5. Re-run `merge → build → validate → validate_yomitan → pytest`. Re-run `qa_report.py`.
+1. Run `pytest`, both `validate` commands (seed + `--full`), `validate_yomitan.py`, and
+   the relevant `qa_report.py` (`--full` for the bulk port). Fix hard errors first.
+2. Choose a target:
+   - Seed first if you want the highest-visibility curated words; use
+     `review_pack.py`.
+   - Full port for breadth; use `review_pack.py --full`. Packs are stratified by POS and
+     include English source senses, generated Japanese, source examples, and notes/xrefs.
+   - Read `data/reviews/qa-report-*.md` and `data/reviews/COVERAGE.md` to avoid
+     re-reviewing the same sequence.
+3. Spawn reviewer agents with the prompt template below. Review **meaning**: naturalness,
+   learner level, sense coverage, circularity inside compounds, register, example–sense
+   alignment, paraphrase faithfulness, xref/note coherence, and whether a learner can act
+   on it. Automated checks cannot judge semantics.
+4. Apply fixes:
+   - Seed: edit `data/generated/*.json` (preserve counts) or use `full_repair.py --fix`
+     for full definitions.
+   - Full: `python tools/full_edit.py --patch fixes.json` for direct committed-source
+     edits, or `full_repair.py --fix`.
+   - Use `tools/full_port.py salvage` to preserve good entries from partial failed
+     batches and create retry batches; re-run `generate` for missing sequences.
+5. Rebuild and validate both affected artifacts; re-run `qa_report`.
 6. Write findings to `data/reviews/` and update `docs/qa.md` review log.
 7. Commit with a scoped message.
 
@@ -91,113 +141,110 @@ pytest
 ```
 You are reviewing Japanese definitions for AgentDex, a learner's monolingual dictionary.
 Repo: /Users/wilsonneto/www/agentdex
-Read STYLE_GUIDE.md, docs/generation-prompt.md, and docs/review-handbook.md.
-Review the entries in <pack file or generated files>. For each sense compare the generated
-Japanese against the English source sense (data/batches/*.json) and check:
-naturalness, learner level, sense coverage, circularity (including inside compounds and
-quoted patterns), register, example actually illustrating the sense, paraphrase
-faithfulness, xrefs/notes/antonyms, and whether a learner could act on it.
-Do not edit generated files. Write findings to data/reviews/<name>.md as:
+Read STYLE_GUIDE.md, docs/generation-prompt.md, docs/review-handbook.md, and
+docs/full-port.md. Review the entries in <review pack / definitions>. Compare each sense
+with its English source sense (the pack includes it). Check naturalness, learner level,
+sense coverage, circularity including compounds/quoted patterns, register, example
+actually illustrating the sense, paraphrase faithfulness, notes/xrefs/antonyms, and
+whether a JLPT N4–N2 learner could act on it. Do not edit definitions.
+Write data/reviews/<name>.md: one line per finding
 term#sequence:sense N — severity (high/medium/low) — problem — suggested fix
-Sort high first, summarize counts, and name the worst five entries.
+plus counts and the five worst entries.
 ```
 
 ### Fixer prompt template
 
 ```
-You are fixing findings in AgentDex generated entries.
+You are fixing findings in AgentDex definitions.
 Repo: /Users/wilsonneto/www/agentdex
-Read <review report>. Apply every high and medium finding to <generated files>.
+Read <review report>. Apply every high and medium finding to <target>.
 Do not change entry/sense counts, sequence, or notes/info/xrefs/antonyms counts.
-Do not change the example_ja null-vs-string rule.
 Keep defs 1–3 lines, <=60 chars, plain form, Japanese only, no HTML/markdown.
-If a source example illustrates a different sense/register than the definition, describe
-what the example actually shows and clarify the register in the definition; do not change
-the source sentence.
-Validate JSON parses and counts; report fixed/skipped findings.
+For full-port edits use data/full/definitions.jsonl.gz or tools/full_edit.py; for seed use
+data/generated/*.json and merge. If a source example illustrates another sense/register,
+describe what it actually shows and clarify register in the definition; don't alter the
+source sentence. Validate counts, rebuild, run validate/validate_yomitan/full_repair,
+report fixed/skipped findings.
 ```
 
-## Full Jitendex port (in progress)
+## Full Jitendex port
 
-The full port uses `tools/full_port.py`:
+Complete: `tools/full_port.py` built `dist/agentdex-full.zip` from committed
+`data/full/definitions.jsonl.gz`.
 
-```bash
-python tools/full_port.py prepare-remaining   # batches for sequences not yet generated
-python tools/full_port.py generate --tier a --workers 32 --models opencode-go/deepseek-v4.1-flash
-python tools/full_port.py generate --tier b --workers 16 --models opencode-go/deepseek-v4.1-flash
-python tools/full_port.py collect             # data/full/definitions.jsonl.gz
-python tools/full_port.py build --date 2026-12-14   # dist/agentdex-full.zip
-python -m agentdex.validate dist/agentdex-full.zip --full
-python tools/full_repair.py                   # scan variant circularity / Latin issues
-python tools/full_repair.py --fix             # repair via API, then merge + collect again
-```
-
-- **Model budget rule:** only `opencode-go/deepseek-v4.1-flash` (low reasoning variant;
-  currently Flash 1214) and free models (`*-free`, currently
-  `opencode-go/muse-ember-1.1-free`, `opencode-go/subq-savant-1.4-free`). Never use paid
-  non-Flash models; they burn the workspace token budget. The `generate` command rejects
-  any other model.
-- Use 20 workers for Tier B (32 triggers occasional local `HTTP 503` failures). Re-run
-  `generate` to retry pending batches; `salvage` preserves good entries from partials.
-- The generator uses the OpenCode REST API (`opencode api post /api/session/.../generate`)
-  with a minimal tool-less `definer` agent in `/tmp/agentdex-bulk/.opencode/opencode.json`.
-  This cuts per-call input from ~14k tokens to ~600 tokens.
-- Tier A = entries without source examples/notes/info/xrefs/antonyms (compact
-  `[sequence, term, reading, [[glosses], ...]]` input, definitions only).
-- Tier B = entries with source examples or extra glosses (definitions + paraphrases and
-  translated notes/info/xrefs/antonyms).
-- Full entries without a Tatoeba example intentionally have no example box (Jitendex
-  structure preserved); only source examples get the `言い換え：` paraphrase line.
-- `data/full/` is intermediate and not committed; the deliverable is
-  `dist/agentdex-full.zip` plus the seed repository data.
-- Current scope: 211,900 real sequences + 76,318 redirect sequences = 437,367 rows.
-  Redirect rows are localized deterministically (`「X」からの転送`).
+- Scope: 211,900 real sequences (246,813 primary senses) + 76,318 redirect-only
+  sequences = 437,367 rows. Redirects are localized deterministically (`「X」からの転送`).
+- Generation format: Tier A (149,230 entries) compact definitions only; Tier B (59,670
+  entries) definitions + source paraphrases + notes/info/xrefs/antonyms. Batches: Tier A
+  120 entries, Tier B 60 entries.
+- Transport: OpenCode REST API (`opencode api post /api/session` then
+  `/api/session/{id}/generate`) with a minimal tool-less `definer` agent in
+  `/tmp/agentdex-bulk`. Cuts per-call input ~14k → ~600 tokens. Tier A used 32 workers;
+  Tier B retries used 20 workers after occasional `HTTP 503` bursts. `salvage` kept valid
+  entries from partial batches and created retry batches for missing ones.
+- Model: DeepSeek V4.1 Flash 1214 (`opencode-go/deepseek-v4.1-flash`, session variant
+  `low`) only; free models allowed by guard. No paid non-Flash models.
+- Repair: started 116 bad senses → 106 fixed via Flash API → 10 technical/Latin/circular
+  items fixed manually → final 0.
+- Full build/validate: 0 errors, 2,463 warnings (homographs + numeric variants); Yomitan
+  v3 schemas 0 errors. Senses without a Tatoeba example have no example box (Jitendex
+  structure preserved); only source examples get `言い換え：` paraphrases.
+- `data/full/` except `definitions.jsonl.gz` is gitignored; source zip is fetched from the
+  pinned Jitendex release. `docs/full-port.md` has the recipe.
 
 ## Known open issues (priority order)
 
-1. **Most entries are unreviewed.** Only 21 function-word entries (133 senses) and 40 basic
-   vocabulary entries (170 senses) received semantic review + fixes; the 3,000-word seed's
-   other entries and the **208,900 full-port definitions** (`data/full/`) are bulk-generated
-   with automated checks only. Start with the seed; then review the full port by POS/
-   homograph/example risk using `tools/review_pack.py` on full definitions.
-2. **Paraphrase faithfulness.** `qa_report.py` flags 8 paraphrases that repeat the source
-   sentence; the checker is lexical. A model should judge every paraphrase against its
-   source sentence and sense.
-3. **New examples may miss the headword** (14 heuristic flags; many are valid inflected or
-   katakana variants). Verify each, then improve the heuristic.
-4. **Tatoeba per-sentence authors/licences are not embedded.** IDs and links are kept;
-   `NOTICE.md` documents the gap. Enrich from Tatoeba's `jpn_sentences_detailed.tsv`
-   into `credits-tatoeba.json` and example `data` attributes.
-5. **Homograph clusters** (same term+reading, different sequence: バス ×4, パン ×4, あれ ×3,
-   で ×3, タイ ×3, は ×2, が ×2, これ ×2, そう ×2, それ ×2, だ ×2, と ×2, どう ×2,
-   ない ×2, ね ×2, よる ×2). Legitimate, but each cluster needs sense-order and register
-   checks; consider merging same-term/reading sequences or cross-linking them.
-6. **Repeated generic definitions.** `古い言い方。` (14 entries), `中国語の読みとして使う。`
-   (10), and a few short vague lines. Inspect and rewrite where they are the only content.
-7. **Example–sense mismatches inherited from Jitendex.** Some Tatoeba examples do not
-   illustrate the sense (e.g. `だ` past auxiliary with a copula example; conjunctive `が`
-   with a subject example; sentence-final `と` with a full `と+思う` example). Clarify
-   in the definition/paraphrase; do not fabricate a replacement source sentence.
-8. **On-device compatibility** is unverified in Yomitan and Droid Sentence Miner. Import
-   the zip, test a noun, godan/ichidan verbs in て/ます form, an i-adjective in く-form,
-   a particle, an internal `?query=` link, and images.
-9. **Coverage expansion** beyond the seed: Jitendex has 437,367 rows / 29,695 `★` rows.
-   Extend selection, batches, retries, merge, and re-validate. Keep Jitendex structure.
-10. **Optional banks:** frequency (`term_meta_bank`, `frequencyMode: "rank-based"`), pitch
-    accent, kanji bank. Add only if they do not break Yomitan schema/DSM import.
+1. **Semantic review is mostly undone.** 61/211,900 sequences reviewed (seed pilot).
+   Review the seed core/homographs/polysemy, then the full port using
+   `review_pack.py --full` + `qa_report.py --full` (full QA baseline in
+   `data/reviews/qa-report-full-baseline.md`; seed baseline in
+   `data/reviews/qa-report-baseline.md`). Full QA flags currently show ~655 paraphrases
+   identical/containing the source sentence, 30 seed new examples missing the headword,
+   and 6 repeated definitions within entries — verify and fix.
+2. **Tatoeba per-sentence authors/licences not embedded.** IDs/links kept; `NOTICE.md`
+   documents the gap. Enrich with `jpn_sentences_detailed.tsv` into
+   `credits-tatoeba.json` and example `data` attributes.
+3. **Homograph clusters** (same term+reading, different sequences: バス ×4, パン ×4,
+   あれ ×3, で ×3, タイ ×3, は/が/これ/そう/それ/だ/と/どう/ない/ね/よる ×2). Legitimate
+   but need sense-order/register review; consider merging or cross-linking.
+4. **Repeated generic definitions** in full QA: e.g. a wine-grape variety line ×54,
+   lesser-cuckoo line ×28, Old Testament book ×27, `古い言い方。` ×16. Inspect and
+   rewrite where they are the only content.
+5. **Source example–sense mismatches inherited from Jitendex.** Examples like `だ` past
+   with a copula example, conjunctive `が` with a subject example, sentence-final `と`
+   with full `と+思う`. Clarify definition/paraphrase; don't fabricate source sentences.
+6. **Full-port Latin/symbol false positives** swept; QA tools allow `記号は` symbols and
+   full validator strips quoted circular checks. Keep an eye on `km`, `Pt`, `Fe`,
+   `JavaScript`, `around`, `osity` style legitimate Latin — reviewers decide.
+7. **On-device compatibility unverified** in Yomitan and Droid Sentence Miner. Import
+   seed/full zips, test a noun, godan/ichidan verbs in て/ます form, i-adjective く-form,
+   particles, internal `?query=` links, and images/media.
+8. **Optional banks:** frequency (`term_meta_bank`, `frequencyMode: "rank-based"`), pitch
+   accent, kanji bank. Add only if they pass Yomitan schemas and DSM import.
+9. **Coverage beyond Jitendex** is not a goal: AgentDex is a port of the pinned Jitendex
+   release. Update the pinned source only through `fetch_source --latest` + regenerate.
 
 ## File map
 
-- `data/generated/` — generated Japanese (source of truth for content)
-- `data/batches/` — English source batches, one sense list per sequence
+- `data/generated/` — seed Japanese source of truth (merged to `data/definitions.json`)
+- `data/full/definitions.jsonl.gz` — full-port definitions source of truth (committed);
+  `data/full/generated/`, `data/full/batches/`, `data/full/failed/` — gitignored pipeline
+- `data/batches/` — seed English source batches; `data/full/batches/` — full English source
 - `data/selection.json`, `data/core.json`, `data/frequency.json`, `data/source.lock.json`
-- `agentdex/` — pipeline (`extract`, `transform`, `merge`, `build`, `validate`, …)
-- `tools/` — `qa_report.py`, `review_pack.py`, `make_todo.py`, `validate_yomitan.py`
-- `data/reviews/` — review reports, QA baseline, sample packs
-- `docs/review-handbook.md` — deep review guide and full roadmap
+- `agentdex/` — seed pipeline (`extract`, `transform`, `merge`, `build`, `validate`, …)
+- `tools/full_port.py` — prepare/generate/salvage/collect/build full port
+- `tools/full_repair.py` — full variant/Latin scanner + API repair
+- `tools/full_edit.py` — direct patch of `data/full/definitions.jsonl.gz`
+- `tools/full_meta.py` — cached POS map for `--full` review tools
+- `tools/qa_report.py`, `tools/review_pack.py` — QA scan / stratified review packs
+  (`--full` works on both)
+- `tools/validate_yomitan.py` — real Yomitan v3 JSON schemas
+- `data/reviews/` — reports, QA baselines, coverage ledger `COVERAGE.md`, sample packs
+- `docs/review-handbook.md` — deep review guide/roadmap
+- `docs/full-port.md` — full-port recipe/result
 - `docs/qa.md` — acceptance criteria and review log
-- `STYLE_GUIDE.md`, `docs/generation-prompt.md` — authoring contract
 - `docs/yomitan-format.md`, `docs/jitendex-structure.md`, `docs/licensing.md` — references
+- `STYLE_GUIDE.md`, `docs/generation-prompt.md` — seed authoring contract
 
 ## Git
 

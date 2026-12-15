@@ -15,25 +15,46 @@ agentdex/
 │   ├── generate.py      OpenAI-compatible generation
 │   ├── merge.py         batch outputs → definitions.json
 │   ├── build.py         definitions + Jitendex → Yomitan zip
-│   └── validate.py      Yomitan and project checks
+│   └── validate.py      Yomitan and project checks (--full for full port)
+├── tools/
+│   ├── full_port.py     full Jitendex port prepare/generate/salvage/collect/build
+│   ├── full_repair.py   full-port variant/Latin scanner + API repair
+│   ├── full_edit.py     patch committed full definitions JSONL
+│   ├── full_meta.py     cached POS map for full-port review tools
+│   ├── qa_report.py     systematic risk flags (--full for all definitions)
+│   ├── review_pack.py   stratified review packs (--full)
+│   └── validate_yomitan.py  real Yomitan v3 schema check
 ├── data/
 │   ├── source.lock.json pinned Jitendex release
 │   ├── frequency.json   ranked common words (derived)
 │   ├── selection.json   chosen sequences and variants
-│   ├── definitions.json generated Japanese definitions
-│   ├── batches/         generation inputs
-│   └── generated/       generation outputs
+│   ├── definitions.json generated seed definitions (derived from data/generated/)
+│   ├── batches/         seed generation inputs
+│   ├── generated/       seed generation outputs
+│   ├── full/
+│   │   ├── definitions.jsonl.gz  committed full definitions (211,900 entries)
+│   │   ├── batches/     full-tier source inputs (gitignored)
+│   │   └── generated/   full outputs (gitignored)
+│   └── reviews/         QA baselines, review packs, reports, COVERAGE.md
 ├── docs/
 ├── tests/
-└── dist/                built zip (gitignored)
+└── dist/                built zips (gitignored)
 ```
 
 ## Data flow
 
-`selection.json` identifies a *sequence* (Jitendex's JMdict entry ID) and the term/reading
-rows that should share one definition set. `definitions.json` is keyed by sequence.
-`build.py` reads the pinned source row for each selected row, applies the sequence's
-definitions to the primary row's glossary, and copies the result to the sequence's variants.
+**Seed:** `selection.json` identifies a *sequence* (Jitendex's JMdict entry ID) and the
+term/reading rows that should share one definition set. `definitions.json` is keyed by
+sequence. `build.py` reads the pinned source row for each selected row, applies the
+sequence's definitions to the primary row's glossary, and copies the result to the
+sequence's variants.
+
+**Full port:** `tools/full_port.py build` streams the pinned source, applies
+`data/full/definitions.jsonl.gz` by sequence (with source examples/notes/xrefs/antonyms
+preserved), localizes redirect rows (`「X」からの転送`), drops unmatched variant example
+boxes when the variant row has a different example count, and writes
+`dist/agentdex-full.zip` with 176 banks. It does not depend on the gitignored generated
+batches; edit the committed JSONL with `tools/full_edit.py` and rebuild.
 
 Why sequences: Jitendex emits one row per spelling/reading (見る, 観る, みる). Generating a
 definition per row would duplicate work and risk contradictions. The primary row's glossary
@@ -84,11 +105,15 @@ the 見る definitions.
 
 - Extraction and transformation never invent structure; if a source shape is unknown, the
   builder raises instead of silently dropping content.
-- Merge rejects sense-count mismatches, missing examples, and overlong definitions.
+- Merge rejects sense-count mismatches, missing examples, and overlong definitions (seed).
+  Full normalization enforces the same counts for notes/info/xrefs/antonyms/paraphrases
+  and allows source-less senses to have no example.
 - Validate is independent of the builder's assumptions: it parses the finished zip and
-  checks the same invariants a Yomitan importer would.
+  checks the same invariants a Yomitan importer would (`--full` allows redirect rows and
+  example-less senses and strips quoted text in the circular check). Reviewers still catch
+  quoted circularity and semantic issues.
 - The source archive is pinned by SHA-256; a changed upstream cannot silently change the
-  seed.
+  seed or the full port.
 
 ## Licensing boundary
 

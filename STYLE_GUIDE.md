@@ -203,5 +203,10 @@ Generation output is one JSON object per batch, with one object per entry:
 - `example_paraphrases`: one Japanese line per source example, or exactly one for a new
   example. The build adds the `言い換え：` prefix itself.
 
-See [`docs/generation-prompt.md`](docs/generation-prompt.md) for the full contract and
+This seed output contract requires a generated example for every source-less sense. The
+full port uses compact Tier A/B schemas and does **not** invent examples: source-less
+senses have no example box (see [`docs/full-port.md`](docs/full-port.md)). Both modes
+share the style rules and count-preservation rules above.
+
+See [`docs/generation-prompt.md`](docs/generation-prompt.md) for the full seed contract and
 [`docs/pipeline.md`](docs/pipeline.md) for the pipeline.

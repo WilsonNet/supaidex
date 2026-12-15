@@ -13,6 +13,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import gzip
 import json
 import random
 from collections import defaultdict
@@ -45,6 +46,76 @@ def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def load_definitions(full: bool) -> list[dict]:
+    if not full:
+        return load_json(DATA / "definitions.json")["entries"]
+    entries: list[dict] = []
+    with gzip.open(DATA / "full" / "definitions.jsonl.gz", "rt", encoding="utf-8") as fh:
+        for line in fh:
+            entries.append(json.loads(line))
+    return entries
+
+
+def load_sources(full: bool) -> tuple[dict[int, dict], dict[int, str]]:
+    source: dict[int, dict] = {}
+    readings: dict[int, str] = {}
+    for path in sorted((DATA / "batches").glob("batch-*.json")):
+        for entry in load_json(path).get("entries", []):
+            source[int(entry["sequence"])] = entry
+            readings[int(entry["sequence"])] = entry.get("reading", "")
+    if not full:
+        return source, readings
+    from full_meta import full_pos_map
+
+    posmap = full_pos_map()
+    full_dir = DATA / "full" / "batches"
+    for path in sorted((full_dir / "a").glob("*.json")):
+        for entry in load_json(path).get("e", []):
+            if not isinstance(entry, list):
+                continue
+            seq, term, reading, senses = entry
+            seq = int(seq)
+            if seq in source:
+                continue
+            readings[seq] = reading
+            source[seq] = {
+                "term": term,
+                "reading": reading,
+                "senses": [
+                    {"pos": [], "defs": list(glosses), "notes": [], "examples": [], "info": [], "xrefs": [], "antonyms": []}
+                    for glosses in senses
+                ],
+            }
+    for path in sorted((full_dir / "b").glob("*.json")):
+        for entry in load_json(path).get("e", []):
+            if not isinstance(entry, dict):
+                continue
+            seq = int(entry["s"])
+            if seq in source:
+                continue
+            readings[seq] = entry["r"]
+            source[seq] = {
+                "term": entry["t"],
+                "reading": entry["r"],
+                "senses": [
+                    {
+                        "pos": sense.get("p") or [],
+                        "defs": sense.get("e") or [],
+                        "notes": sense.get("n") or [],
+                        "examples": sense.get("x") or [],
+                        "info": sense.get("i") or [],
+                        "xrefs": [{"gloss": g} for g in (sense.get("xr") or [])],
+                        "antonyms": [{"gloss": g} for g in (sense.get("a") or [])],
+                    }
+                    for sense in entry["senses"]
+                ],
+            }
+    for seq, src in source.items():
+        if src.get("senses") and not any(sense.get("pos") for sense in src["senses"]):
+            src["senses"][0]["pos"] = posmap.get(seq, [])
+    return source, readings
+
+
 def bucket_of(entry: dict, source: dict) -> str:
     codes: list[str] = []
     for sense in source.get("senses", []):
@@ -70,18 +141,15 @@ def main() -> None:
     parser.add_argument("--seed", type=int, default=1)
     parser.add_argument("--only", default="", help="comma-separated buckets to include")
     parser.add_argument("--out", default="data/reviews/review-pack.md")
+    parser.add_argument("--full", action="store_true", help="sample from all full-port definitions")
     args = parser.parse_args()
 
-    definitions = load_json(DATA / "definitions.json")
-    selection = load_json(DATA / "selection.json")
-    sel_by_seq = {int(entry["sequence"]): entry for entry in selection["entries"]}
-    source: dict[int, dict] = {}
-    for path in sorted((DATA / "batches").glob("batch-*.json")):
-        for entry in load_json(path).get("entries", []):
-            source[int(entry["sequence"])] = entry
+    definitions = load_definitions(args.full)
+    source, readings = load_sources(args.full)
+    sel_by_seq = {seq: {"reading": reading} for seq, reading in readings.items()}
 
     buckets: dict[str, list[dict]] = defaultdict(list)
-    for entry in definitions["entries"]:
+    for entry in definitions:
         buckets[bucket_of(entry, source.get(int(entry["sequence"]), {}))].append(entry)
 
     rng = random.Random(args.seed)
@@ -145,8 +213,10 @@ def main() -> None:
                     lines.append(f"- source example {i + 1}: {example.get('ja', '')}")
                 lines.append(f"- paraphrase: {' / '.join(sense.get('example_paraphrases') or [])}")
             else:
-                lines.append(f"- new example: {sense.get('example_ja') or ''}")
-                lines.append(f"- paraphrase: {' / '.join(sense.get('example_paraphrases') or [])}")
+                if sense.get("example_ja"):
+                    lines.append(f"- new example: {sense['example_ja']}")
+                if sense.get("example_paraphrases"):
+                    lines.append(f"- paraphrase: {' / '.join(sense['example_paraphrases'])}")
             for key, label in (("notes", "notes"), ("info", "info"), ("xrefs", "xrefs"), ("antonyms", "antonyms")):
                 values = sense.get(key) or []
                 if values:

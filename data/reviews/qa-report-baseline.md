@@ -1,8 +1,9 @@
 # AgentDex QA report
 
+- scope: seed (3,000 sequences)
 - entries: 3000
 - senses: 7268
-- definition lines: 9001
+- definition lines: 9004
 - paraphrases: 7649
 - new examples: 3535
 - flags: 22
@@ -130,4 +131,5 @@ Legitimate homographs exist, but clusters need a sense-order and register check.
 2. Re-run `python -m agentdex.merge && python -m agentdex.build && python -m agentdex.validate dist/agentdex.zip`.
 3. Use `tools/review_pack.py` to sample entries for semantic review; this report
    cannot judge whether a definition is correct or natural.
-4. Record the review in `data/reviews/` and update `docs/qa.md`.
+4. Record the review in `data/reviews/`, update `data/reviews/COVERAGE.md`, and
+   update `docs/qa.md`.

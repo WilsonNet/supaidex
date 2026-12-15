@@ -44,6 +44,11 @@ rejects them. It is better to run for hours on Flash/free than to run out of tok
   and against Latin/symbol false positives
 - `tools/full_repair.py --fix` — repair failing senses through the API, then re-run
   `merge` + `collect`
+- `tools/full_edit.py` — patch the committed `data/full/definitions.jsonl.gz` directly
+  (inspect with `--show`, patch with `--patch` or `--set-defs`); use this on a fresh clone
+  where generated batch files are gitignored
+- `tools/full_meta.py` — cached POS map from the pinned source for `qa_report.py --full`
+  and `review_pack.py --full`
 
 ## Generation format
 
@@ -91,14 +96,39 @@ validator accepts redirect rows in `--full` mode and checks links/images/tags/La
 - `deepseek-v4.1-flash` model update (Flash 1214) improved low-reasoning output for the
   retry batches; only low variant was used.
 
+## Reviewing and improving the full port
+
+No bulk definition has had semantic review yet; automated checks and repair are not
+authority. For future reviewers:
+
+```bash
+python tools/qa_report.py --full --top 20 --out data/reviews/qa-report-full.md
+python tools/review_pack.py --full --count 40 --seed 1 --out data/reviews/full-pack-01.md
+python tools/full_edit.py --show 1514320
+python tools/full_edit.py --patch /tmp/fixes.json
+python tools/full_port.py build --date 2026-12-15
+python -m agentdex.validate dist/agentdex-full.zip --full
+python tools/full_repair.py
+python tools/validate_yomitan.py dist/agentdex-full.zip
+```
+
+Baseline reports are in `data/reviews/qa-report-full-baseline.md` and
+`data/reviews/full-review-pack-sample.md`. Track reviewed sequences in
+`data/reviews/COVERAGE.md`. Start with the full QA flags (655 paraphrase flags, 30
+new-example headword flags from seed entries, 6 repeated definitions inside entries, 2
+ASCII punctuation flags) and the repeated-definition leaders, then sample by POS with
+`--full`. Follow [`review-handbook.md`](review-handbook.md) for the rubric and priority
+order.
+
 ## Known quality trade-offs
 
 - Full-port definitions are generated in bulk by DeepSeek Flash; they have automated
   structural checks and a repair pass, but not the per-entry semantic review of the seed
-  pilot. Use `tools/qa_report.py` and `tools/review_pack.py` on the full build to improve.
+  pilot. Use `tools/qa_report.py --full` and `tools/review_pack.py --full` to improve.
 - Senses without a Tatoeba example have no example box in the full port (Jitendex
   structure preserved). The 3,000-word seed keeps generated examples for learner value.
 - Homograph clusters and duplicate headword/reading warnings grow with full coverage.
 - `data/full/definitions.jsonl.gz` (compressed full definitions, ~10 MB) is committed;
   generated batches/retries/raw failures in `data/full/` are gitignored. Rebuild the zip
   with `python tools/full_port.py build --date 2026-12-15`.
+- Import into Yomitan and Droid Sentence Miner is still unverified on device.

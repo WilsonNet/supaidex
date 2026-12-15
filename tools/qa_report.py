@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import gzip
 import json
 import re
 from pathlib import Path
@@ -47,11 +48,72 @@ def load_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def source_batches() -> dict[int, dict]:
+def load_definitions(full: bool) -> list[dict]:
+    if not full:
+        return load_json(DATA / "definitions.json")["entries"]
+    entries: list[dict] = []
+    with gzip.open(DATA / "full" / "definitions.jsonl.gz", "rt", encoding="utf-8") as fh:
+        for line in fh:
+            entries.append(json.loads(line))
+    return entries
+
+
+def _from_a(entry: list) -> dict:
+    seq, term, reading, senses = entry
+    return {
+        "sequence": int(seq),
+        "term": term,
+        "reading": reading,
+        "senses": [
+            {
+                "pos": [],
+                "defs": list(glosses),
+                "notes": [],
+                "examples": [],
+                "info": [],
+                "xrefs": [],
+                "antonyms": [],
+            }
+            for glosses in senses
+        ],
+    }
+
+
+def _from_b(entry: dict) -> dict:
+    return {
+        "sequence": int(entry["s"]),
+        "term": entry["t"],
+        "reading": entry["r"],
+        "senses": [
+            {
+                "pos": sense.get("p") or [],
+                "defs": sense.get("e") or [],
+                "notes": sense.get("n") or [],
+                "examples": sense.get("x") or [],
+                "info": sense.get("i") or [],
+                "xrefs": [{"gloss": gloss} for gloss in (sense.get("xr") or [])],
+                "antonyms": [{"gloss": gloss} for gloss in (sense.get("a") or [])],
+            }
+            for sense in entry["senses"]
+        ],
+    }
+
+
+def source_batches(full: bool = False) -> dict[int, dict]:
     result: dict[int, dict] = {}
     for path in sorted((DATA / "batches").glob("batch-*.json")):
         for entry in load_json(path).get("entries", []):
             result[int(entry["sequence"])] = entry
+    if full:
+        full_dir = DATA / "full" / "batches"
+        for path in sorted((full_dir / "a").glob("*.json")):
+            for entry in load_json(path).get("e", []):
+                if isinstance(entry, list) and int(entry[0]) not in result:
+                    result[int(entry[0])] = _from_a(entry)
+        for path in sorted((full_dir / "b").glob("*.json")):
+            for entry in load_json(path).get("e", []):
+                if isinstance(entry, dict) and int(entry["s"]) not in result:
+                    result[int(entry["s"])] = _from_b(entry)
     return result
 
 
@@ -76,14 +138,26 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Report systematic quality risks in AgentDex data.")
     parser.add_argument("--top", type=int, default=12, help="items shown per section")
     parser.add_argument("--out", default="", help="write the report to this path")
+    parser.add_argument("--full", action="store_true", help="scan all full-port definitions")
     args = parser.parse_args()
 
-    definitions = load_json(DATA / "definitions.json")
-    selection = load_json(DATA / "selection.json")
-    batches = source_batches()
-    sel_by_seq = {int(entry["sequence"]): entry for entry in selection["entries"]}
+    entries = load_definitions(args.full)
+    batches = source_batches(args.full)
+    if args.full:
+        from full_meta import full_pos_map
 
-    entries = definitions["entries"]
+        posmap = full_pos_map()
+        for seq, src in batches.items():
+            if src.get("senses") and not any(sense.get("pos") for sense in src["senses"]):
+                src["senses"][0]["pos"] = posmap.get(seq, [])
+    sel_by_seq = {
+        seq: {"term": src.get("term", ""), "reading": src.get("reading", ""), "rows": []}
+        for seq, src in batches.items()
+    }
+    if not args.full:
+        selection = load_json(DATA / "selection.json")
+        sel_by_seq = {int(entry["sequence"]): entry for entry in selection["entries"]}
+
     flags: list[dict] = []
     def_counter: collections.Counter[str] = collections.Counter()
     def_owners: dict[str, set[str]] = collections.defaultdict(set)
@@ -106,8 +180,12 @@ def main() -> None:
         bucket = entry_bucket(entry, batches.get(int(entry["sequence"])))
         bucket_flags[(bucket, code)] += 1
 
-    for entry in selection["entries"]:
-        homographs[(entry["term"], entry["reading"])].append(entry)
+    for entry in entries:
+        sequence = int(entry["sequence"])
+        source_reading = (batches.get(sequence) or {}).get("reading", "")
+        homographs[(entry["term"], source_reading)].append(
+            {"term": entry["term"], "reading": source_reading, "sequence": sequence}
+        )
 
     for entry in entries:
         sequence = int(entry["sequence"])
@@ -165,7 +243,7 @@ def main() -> None:
             for key in ("notes", "info", "xrefs", "antonyms"):
                 values = sense.get(key) or []
                 source_values = src_sense.get(key) or []
-                if len(values) != len(source_values):
+                if source is not None and len(values) != len(source_values):
                     add("count_drift", "error", entry, index, f"{key}: {len(values)} vs {len(source_values)}")
                 for value in values:
                     for match in LATIN_RE.findall(value):
@@ -185,7 +263,7 @@ def main() -> None:
                     candidates = [entry["term"], reading, *variants]
                     if not has_headword(example_ja, candidates):
                         add("new_example_missing_headword", "medium", entry, index, example_ja)
-                if not example_ja:
+                if not example_ja and not args.full:
                     add("missing_new_example", "error", entry, index, "")
 
             for para in paras:
@@ -213,6 +291,7 @@ def main() -> None:
     out: list[str] = []
     out.append("# AgentDex QA report")
     out.append("")
+    out.append(f"- scope: {'full port (211,900 sequences)' if args.full else 'seed (3,000 sequences)'}")
     out.append(f"- entries: {len(entries)}")
     out.append(f"- senses: {total_senses}")
     out.append(f"- definition lines: {total_defs}")
@@ -283,12 +362,26 @@ def main() -> None:
     out.append("")
     out.append("## How to use this report")
     out.append("")
-    out.append("1. Fix `error` and `high` findings by editing the source generated JSON, not")
-    out.append("   `definitions.json` or the zip. Find the sequence in `data/generated/*.json`.")
-    out.append("2. Re-run `python -m agentdex.merge && python -m agentdex.build && python -m agentdex.validate dist/agentdex.zip`.")
-    out.append("3. Use `tools/review_pack.py` to sample entries for semantic review; this report")
-    out.append("   cannot judge whether a definition is correct or natural.")
-    out.append("4. Record the review in `data/reviews/` and update `docs/qa.md`.")
+    if args.full:
+        out.append("1. Inspect a sequence with `python tools/full_edit.py --show <seq>`; patch")
+        out.append("   full-port findings with `python tools/full_edit.py --patch fixes.json`")
+        out.append("   (or `tools/full_repair.py --fix` for variant/Latin repairs). Seed")
+        out.append("   sequences also exist in `data/generated/*.json` and accept seed fixes.")
+        out.append("2. Rebuild with `python tools/full_port.py build --date YYYY-MM-DD`, then re-run")
+        out.append("   `python -m agentdex.validate dist/agentdex-full.zip --full`,")
+        out.append("   `python tools/full_repair.py`, and `python tools/qa_report.py --full`.")
+        out.append("3. Use `tools/review_pack.py --full` to sample entries for semantic review; this")
+        out.append("   report cannot judge whether a definition is correct or natural.")
+        out.append("4. Record the review in `data/reviews/`, update `data/reviews/COVERAGE.md`, and")
+        out.append("   update `docs/qa.md`.")
+    else:
+        out.append("1. Fix `error` and `high` findings by editing the source generated JSON, not")
+        out.append("   `definitions.json` or the zip. Find the sequence in `data/generated/*.json`.")
+        out.append("2. Re-run `python -m agentdex.merge && python -m agentdex.build && python -m agentdex.validate dist/agentdex.zip`.")
+        out.append("3. Use `tools/review_pack.py` to sample entries for semantic review; this report")
+        out.append("   cannot judge whether a definition is correct or natural.")
+        out.append("4. Record the review in `data/reviews/`, update `data/reviews/COVERAGE.md`, and")
+        out.append("   update `docs/qa.md`.")
 
     text = "\n".join(out) + "\n"
     if args.out:

@@ -2,29 +2,47 @@
 
 ## Acceptance criteria
 
-A release candidate must satisfy all of these:
+Two artifacts are built: the **seed** (`dist/agentdex.zip`, 3,000 sequences) and the
+**full port** (`dist/agentdex-full.zip`, all 437,367 Jitendex rows / 211,900 real
+sequences). A release candidate must satisfy:
 
 1. `pytest` passes.
-2. `python -m agentdex.validate dist/agentdex.zip` reports 0 errors.
-3. `python tools/validate_yomitan.py dist/agentdex.zip` reports 0 schema errors.
+2. `python -m agentdex.validate dist/agentdex.zip` reports 0 errors (or
+   `python -m agentdex.validate dist/agentdex-full.zip --full` for the full port).
+3. `python tools/validate_yomitan.py <zip>` reports 0 schema errors (takes ~15 minutes for
+   the full 176-bank zip).
 4. Every generated entry covers the Jitendex sense count exactly.
-5. No definition contains its own headword or reading.
-6. Every sense has an example and a Japanese paraphrase.
-7. No English text remains outside attribution footers.
+5. No definition contains its own headword, reading, or variant (quoted patterns are
+   checked manually in review; `--full` tolerates quoted usage notes in the validator).
+6. Seed: every sense has an example and a Japanese paraphrase. Full port: source Tatoeba
+   examples have paraphrases; source-less senses have no example box (expected).
+7. No English text remains outside attribution footers and allowed `記号は` symbol lines.
 8. A sample of at least 10% of entries is read by a human or a reviewer agent, stratified
    by part of speech: nouns, verbs, adjectives, adverbs, particles/auxiliaries, counters,
-   expressions, names.
+   expressions, names. Current status: 61/211,900 sequences (seed pilot only).
 9. The zip imports into Yomitan and Droid Sentence Miner; lookups work for a noun, a verb,
-   an inflected verb, an adjective, and a particle.
+   an inflected verb, an adjective, and a particle. **Not yet verified on device** (no
+   device was connected during the seed/full builds).
 
 ## Automated checks
 
 `agentdex/validate.py` is the executable form of the list above. It reports errors and
-warnings separately; warnings do not block a release but must be reviewed.
+warnings separately; warnings do not block a release but must be reviewed. Full-port
+baseline: 0 errors, 2,463 warnings (largely legitimate homograph term/reading pairs across
+sequences and numeric variants).
 
 `tools/validate_yomitan.py` downloads Yomitan's published v3 JSON schemas and validates
 `index.json`, every term bank, and every tag bank against them. This is the closest thing to
-a real Yomitan import without launching the extension.
+a real Yomitan import without launching the extension. Full-port result: 0 errors.
+
+Full-port review/repair commands:
+
+```bash
+python tools/full_repair.py                       # scan all variants; 0 bad senses expected
+python tools/qa_report.py --full --out data/reviews/qa-report-full.md
+python tools/review_pack.py --full --count 40 --seed 1 --out data/reviews/full-pack-01.md
+python tools/full_edit.py --show 1514320          # inspect/patch committed full definitions
+```
 
 Additional checks worth running manually:
 
@@ -58,28 +76,36 @@ PY
 
 For each sampled entry:
 
-- [ ] definition does not repeat the headword or reading
+- [ ] definition does not repeat the headword, reading, or any variant (including compounds/quotes)
 - [ ] sense count and order match Jitendex
 - [ ] definitions are understandable without another dictionary
 - [ ] part of speech matches the definition pattern
-- [ ] every example actually uses the headword in the defined sense
-- [ ] paraphrase explains the example, not just repeats it
+- [ ] every example actually uses the headword in the defined sense (full-port source-less
+      senses have no example box — not a defect)
+- [ ] paraphrase explains the example, not just repeats it (full baseline: 655 flags to audit)
 - [ ] notes, xrefs, antonyms are translated and still link correctly
 - [ ] no machine-translation tone, no copied phrasing
 - [ ] forms/priority tags preserved
 
 ## Known limitations
 
-- **Partial coverage.** The seed covers a ranked subset of common `★` entries, not all of
-  Jitendex. Absence is not a statement about a word.
-- **No native-speaker review of every entry.** Spot checks only.
+- **Partial coverage in the seed only.** The seed covers a ranked subset of common `★`
+  entries (3,000 sequences). The full port covers all 437,367 Jitendex rows; use it for
+  breadth. Neither is semantically reviewed beyond the seed pilot.
+- **No native-speaker review of every entry.** Spot checks only; 208,900 bulk full-port
+  definitions passed automated checks and repair, not semantic review.
 - **Sense alignment is inherited.** If Jitendex merges or splits a sense, AgentDex does the
   same. Definitions cannot recover a distinction the source does not make.
 - **Example paraphrases are AI rewrites.** They are not translations and may miss nuance.
+  Full QA baseline found 655 paraphrases that repeat/contain the source sentence.
 - **No audio, pitch accent, or frequency metadata.** These can be added as separate banks.
-- **Names and proper nouns** are underrepresented in the seed ranking.
+- **Names and proper nouns** are underrepresented in the seed ranking (included in full).
 - **Domain vocabulary** (medicine, law, engineering) is only as good as the source entry
-  and the generation prompt.
+  and the generation prompt; bulk definitions may be terse or miss nuance.
+- **Full-port example policy:** senses without a Tatoeba example have no example box.
+- **On-device compatibility** with Yomitan and Droid Sentence Miner is still unverified.
+- **Repeated generic definitions** in the full port need review (see
+  `data/reviews/qa-report-full-baseline.md`).
 
 ## Review log
 

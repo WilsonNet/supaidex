@@ -191,6 +191,32 @@ Partial generation is allowed: ungenerated sequences are skipped and reported.
 - built sense counts match the generated definitions,
 - vocabulary variants of a sequence share sense counts.
 
+The full port has its own pipeline and validator mode; see
+[`docs/full-port.md`](full-port.md):
+
+```
+data/source/jitendex-yomitan.zip
+        │  tools/full_port.py prepare
+        ▼
+data/full/batches/{a,b}/*.json ──► generate (Tier A/B) ──► data/full/generated/
+        │  collect (normalizes + merges seed)
+        ▼
+data/full/definitions.jsonl.gz (committed source of truth)
+        │  tools/full_port.py build
+        ▼
+dist/agentdex-full.zip (all 437,367 rows; 176 banks)
+        │
+python -m agentdex.validate dist/agentdex-full.zip --full
+python tools/validate_yomitan.py dist/agentdex-full.zip
+python tools/full_repair.py
+```
+
+Full mode keeps redirect rows and source-less senses (no invented examples), checks
+every real row against its sequence definitions, strips quoted segments in the circular
+check (reviewers still catch quoted circularity manually), and allows `記号は` Latin
+symbols. Review/edit/rebuild commands are in
+[`docs/review-handbook.md`](review-handbook.md).
+
 ## 8. Release
 
 1. `pytest`
@@ -198,11 +224,17 @@ Partial generation is allowed: ungenerated sequences are skipped and reported.
 3. `python -m agentdex.select_words && python -m agentdex.batch` (only when changing
    coverage)
 4. `python -m agentdex.merge && python -m agentdex.build && python -m agentdex.validate`
-5. Import the zip into Yomitan and Droid Sentence Miner; look up a noun, a verb, an
+5. Full port: `python tools/full_port.py build --date YYYY-MM-DD`,
+   `python -m agentdex.validate dist/agentdex-full.zip --full`,
+   `python tools/full_repair.py`, `python tools/validate_yomitan.py dist/agentdex-full.zip`
+6. Import the zip into Yomitan and Droid Sentence Miner; look up a noun, a verb, an
    adjective, a particle, and an inflected form.
-6. Tag `vX.Y.Z`; `.github/workflows/release.yml` attaches the zip.
+7. Tag `vX.Y.Z` only when the user explicitly requests a release;
+   `.github/workflows/release.yml` attaches the seed zip.
 
 Never tag a test build: Droid Sentence Miner offers every release to every installed app.
+Never launch an Android emulator; use a connected physical device and restore its
+stay-awake settings afterwards.
 
 ## Troubleshooting
 

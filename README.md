@@ -111,7 +111,9 @@ python -m agentdex.generate --workers 4
 ```
 
 The subagent workflow used to build the seed release is documented in
-[`docs/pipeline.md`](docs/pipeline.md).
+[`docs/pipeline.md`](docs/pipeline.md). The full Jitendex port is built from committed
+`data/full/definitions.jsonl.gz` with `python tools/full_port.py build --date 2026-12-15`
+(see [`docs/full-port.md`](docs/full-port.md)).
 
 ## Quality rules
 
@@ -129,19 +131,24 @@ definitions, leftover English, sense alignment, and Yomitan import rules.
 
 ## Reviewing and improving
 
-AgentDex is pre-alpha and most entries are still unreviewed. New contributors and future
-models should start with [`AGENTS.md`](AGENTS.md) and
-[`docs/review-handbook.md`](docs/review-handbook.md).
+AgentDex is pre-alpha and most entries are unreviewed. **New contributors and future
+models: read [`AGENTS.md`](AGENTS.md) first, then
+[`docs/review-handbook.md`](docs/review-handbook.md).** They contain the artifacts,
+source-of-truth rules, review rubric, prompt templates, full-port commands, and open
+issues. Both seed and full port have QA and review tooling:
 
 ```bash
-python tools/qa_report.py --out data/reviews/qa-report.md   # systematic risk flags
+python tools/qa_report.py --out data/reviews/qa-report-seed.md          # seed risk flags
+python tools/qa_report.py --full --out data/reviews/qa-report-full.md   # full port flags
 python tools/review_pack.py --count 40 --seed 1 --out data/reviews/pack-01.md
+python tools/review_pack.py --full --count 40 --seed 1 --out data/reviews/full-pack-01.md
 ```
 
-The handbook records the data model, real failure patterns from the seed reviews, review
-rubrics, prompt templates, open issues, and the roadmap for coverage and quality. Only 61
-seed entries (function words and basic vocabulary) have had semantic review and fixes so
-far; the remaining ~2,900 entries are the next priority.
+Only 61 seed entries (function words and basic vocabulary) have had semantic review and
+fixes. The other 2,939 seed entries and all 208,900 bulk full-port definitions are not
+semantically reviewed; track review progress in `data/reviews/COVERAGE.md`. Full
+definitions are edited with `tools/full_edit.py` (seed definitions via
+`data/generated/*.json`), then rebuilt and validated.
 
 ## Licensing
 
