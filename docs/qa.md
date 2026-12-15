@@ -88,6 +88,7 @@ For each sampled entry:
 | Function words (21 entries, 133 senses) | reviewer agent | 2026-12-14 | 11 high, 19 medium, 12 low | high/medium fixed; low fixed where unambiguous |
 | Basic vocabulary (40 entries, 170 senses) | reviewer agent | 2026-12-14 | 5 high, 22 medium, 21 low | high/medium fixed; low fixed where unambiguous |
 | Full build (3,000 sequences) | automated | 2026-12-14 | 0 errors, Yomitan schema 0 | accepted as pre-alpha |
+| Full Jitendex port (437,367 rows / 211,900 real definitions) | automated + repair | 2026-12-15 | 0 errors, 2,463 warnings, Yomitan schema 0, 0 repair-scan failures | accepted as pre-alpha; bulk definitions not semantically reviewed |
 
 The generated batches were produced before the final selection cut. They are merged by
 `sequence`, not by batch name, so the stale batch labels do not affect the build; the review

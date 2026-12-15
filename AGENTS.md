@@ -117,11 +117,49 @@ the source sentence.
 Validate JSON parses and counts; report fixed/skipped findings.
 ```
 
+## Full Jitendex port (in progress)
+
+The full port uses `tools/full_port.py`:
+
+```bash
+python tools/full_port.py prepare-remaining   # batches for sequences not yet generated
+python tools/full_port.py generate --tier a --workers 32 --models opencode-go/deepseek-v4.1-flash
+python tools/full_port.py generate --tier b --workers 16 --models opencode-go/deepseek-v4.1-flash
+python tools/full_port.py collect             # data/full/definitions.jsonl.gz
+python tools/full_port.py build --date 2026-12-14   # dist/agentdex-full.zip
+python -m agentdex.validate dist/agentdex-full.zip --full
+python tools/full_repair.py                   # scan variant circularity / Latin issues
+python tools/full_repair.py --fix             # repair via API, then merge + collect again
+```
+
+- **Model budget rule:** only `opencode-go/deepseek-v4.1-flash` (low reasoning variant;
+  currently Flash 1214) and free models (`*-free`, currently
+  `opencode-go/muse-ember-1.1-free`, `opencode-go/subq-savant-1.4-free`). Never use paid
+  non-Flash models; they burn the workspace token budget. The `generate` command rejects
+  any other model.
+- Use 20 workers for Tier B (32 triggers occasional local `HTTP 503` failures). Re-run
+  `generate` to retry pending batches; `salvage` preserves good entries from partials.
+- The generator uses the OpenCode REST API (`opencode api post /api/session/.../generate`)
+  with a minimal tool-less `definer` agent in `/tmp/agentdex-bulk/.opencode/opencode.json`.
+  This cuts per-call input from ~14k tokens to ~600 tokens.
+- Tier A = entries without source examples/notes/info/xrefs/antonyms (compact
+  `[sequence, term, reading, [[glosses], ...]]` input, definitions only).
+- Tier B = entries with source examples or extra glosses (definitions + paraphrases and
+  translated notes/info/xrefs/antonyms).
+- Full entries without a Tatoeba example intentionally have no example box (Jitendex
+  structure preserved); only source examples get the `言い換え：` paraphrase line.
+- `data/full/` is intermediate and not committed; the deliverable is
+  `dist/agentdex-full.zip` plus the seed repository data.
+- Current scope: 211,900 real sequences + 76,318 redirect sequences = 437,367 rows.
+  Redirect rows are localized deterministically (`「X」からの転送`).
+
 ## Known open issues (priority order)
 
 1. **Most entries are unreviewed.** Only 21 function-word entries (133 senses) and 40 basic
-   vocabulary entries (170 senses) received semantic review + fixes; 2,900+ entries were
-   generated but not semantically reviewed. Start here.
+   vocabulary entries (170 senses) received semantic review + fixes; the 3,000-word seed's
+   other entries and the **208,900 full-port definitions** (`data/full/`) are bulk-generated
+   with automated checks only. Start with the seed; then review the full port by POS/
+   homograph/example risk using `tools/review_pack.py` on full definitions.
 2. **Paraphrase faithfulness.** `qa_report.py` flags 8 paraphrases that repeat the source
    sentence; the checker is lexical. A model should judge every paraphrase against its
    source sentence and sense.

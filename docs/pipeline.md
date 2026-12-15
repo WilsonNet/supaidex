@@ -37,7 +37,11 @@ Jitendex zip ──► select_words ──► data/selection.json
 release, shows it, and asks before re-pinning.
 
 Pinning matters: Jitendex updates monthly, and rebuilding from a different release would
-silently change headwords, senses, and examples.
+silently change headwords, senses, and examples. Note that the `Jitendex/Jitendex` GitHub
+repository's own Releases page is stale; the data zips are published under
+`stephenmk/stephenmk.github.io` releases (`https://github.com/stephenmk/stephenmk.github.io/releases`).
+`agentdex.source.fetch_latest` queries that repository. The current pin is `2026.11.23.0`,
+whose release page is from November 2026 despite the old-looking page elsewhere.
 
 ## 2. Select the seed vocabulary
 

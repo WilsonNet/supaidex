@@ -13,6 +13,8 @@ data/source/
 data/cache/
 data/todo/
 data/todo2/
+data/full/*
+!data/full/definitions.jsonl.gz
 
 # Generated artifacts
 data/generated/*.tmp

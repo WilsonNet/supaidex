@@ -139,6 +139,31 @@ def _apply_glossary(sense: dict, defs: list[str]) -> None:
     node["content"] = [{"tag": "li", "content": line} for line in defs]
 
 
+def _is_example_box(node: Any) -> bool:
+    return (
+        isinstance(node, dict)
+        and sc_class(node) == "extra-box"
+        and sc_content(node) == "example-sentence"
+    )
+
+
+def _strip_example_boxes(value: Any) -> None:
+    if isinstance(value, list):
+        value[:] = [item for item in value if not _is_example_box(item)]
+        for item in value:
+            _strip_example_boxes(item)
+    elif isinstance(value, dict):
+        content = value.get("content")
+        if isinstance(content, list):
+            value["content"] = [item for item in content if not _is_example_box(item)]
+            _strip_example_boxes(value["content"])
+        elif isinstance(content, dict):
+            if _is_example_box(content):
+                value["content"] = []
+            else:
+                _strip_example_boxes(content)
+
+
 def _apply_example(sense: dict, generated: dict) -> None:
     boxes = find_nodes(
         sense,
@@ -148,9 +173,12 @@ def _apply_example(sense: dict, generated: dict) -> None:
     example_ja = generated.get("example_ja")
     if boxes:
         if len(paraphrases) != len(boxes):
-            raise ValueError(
-                f"example count mismatch: {len(boxes)} source, {len(paraphrases)} paraphrases"
-            )
+            # Variant rows of one Jitendex sequence can carry a different number of
+            # examples than the primary row used for generation. Drop the unmatched
+            # example boxes on this row rather than pairing a paraphrase with the wrong
+            # sentence. The primary row keeps its examples.
+            _strip_example_boxes(sense)
+            return
         for box, paraphrase in zip(boxes, paraphrases, strict=True):
             b = find_first(box, lambda n: sc_content(n) == "example-sentence-b")
             if b is not None:

@@ -9,6 +9,11 @@ All notable changes to AgentDex are documented here. The format follows
 ### Added
 
 - Initial repository: Yomitan v3 build pipeline, validator, and documentation.
+- Full Jitendex port completed: 437,367 rows / 211,900 real sequences / 176 banks /
+  ~37 MB (`dist/agentdex-full.zip`, revision `2026.12.15.2`), 0 project validation
+  errors and 0 Yomitan schema errors. Built with DeepSeek Flash 1214 low reasoning only.
+- Full port pipeline (`tools/full_port.py`, `tools/full_repair.py`), salvage + retry
+  handling, and `docs/full-port.md`.
 - Review handoff for future models: `AGENTS.md`, `docs/review-handbook.md`,
   `tools/qa_report.py`, `tools/review_pack.py`.
 - Seed dictionary generated from 3,000 common Jitendex sequences (3,596

@@ -29,6 +29,34 @@ word does not exist.
 The build is pinned to Jitendex **2026.11.23.0** (`data/source.lock.json`) and every bank
 is checked against Yomitan's published v3 JSON schemas.
 
+## Full Jitendex port
+
+The full port covers **all 437,367 Jitendex 2026.11.23.0 rows**:
+
+| | count |
+| --- | ---: |
+| term rows | 437,367 |
+| real rows (with senses) | 297,779 |
+| redirect rows | 139,588 |
+| unique real sequences | 211,900 |
+| unique redirect-only sequences | 76,318 |
+| senses in real sequences | 357,120 |
+
+It is built by `tools/full_port.py` into **`dist/agentdex-full.zip`** — 37 MB, 176 term
+banks, 39,286,185 bytes — using only `opencode-go/deepseek-v4.1-flash` (low reasoning,
+Flash 1214) and free models; see [`docs/full-port.md`](docs/full-port.md). The full port
+keeps source examples only (senses without a Tatoeba example have no invented example
+box). Project validation reports **0 errors** (2,463 warnings, mostly legitimate homograph
+and numeric-variant headwords); Yomitan published v3 schemas report **0 errors** as well.
+
+Like the seed, the full port is AI-generated, pre-alpha, and **not semantically reviewed
+entry by entry**: definitions are bulk-generated with automated structural/circularity
+checks and a repair pass, not the pilot-style human/model review of the seed. Use it as a
+broad fallback dictionary, not an authority. Full definitions are committed at
+`data/full/definitions.jsonl.gz`; rebuild the zip with
+`python tools/full_port.py build --date 2026-12-15` after
+`python -m agentdex.fetch_source`.
+
 ## What is inside
 
 - **Monolingual definitions** written in simple Japanese (plain form, short sentences).

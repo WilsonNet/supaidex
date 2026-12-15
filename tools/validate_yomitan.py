@@ -42,10 +42,17 @@ def fetch(name: str) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+_COMPILED: dict[int, object] = {}
+
+
 def check(data, schema: dict, label: str) -> int:
     if fastjsonschema is not None:
         try:
-            fastjsonschema.validate(schema, data)
+            compiled = _COMPILED.get(id(schema))
+            if compiled is None:
+                compiled = fastjsonschema.compile(schema)
+                _COMPILED[id(schema)] = compiled
+            compiled(data)
             return 0
         except fastjsonschema.JsonSchemaValueException as error:
             print(f"{label}: {error.path}: {error.message[:400]}")

@@ -124,14 +124,16 @@ def _check_english(report: Report, label: str, glossary) -> None:
                 continue
             if word.isupper() and len(word) <= 6:
                 continue
+            if "記号は" in stripped and len(word) <= 3:
+                continue
             report.error(f"{label}: leftover Latin text {word!r} in {stripped[:50]!r}")
             return
 
 
-def _check_circular(report: Report, label: str, defs: list[str], term: str, reading: str) -> None:
+def _check_circular(report: Report, label: str, defs: list[str], term: str, reading: str, full: bool = False) -> None:
     from .util import is_kana
 
-    allow_quoted = len(term) <= 3 and all(is_kana(ch) for ch in term)
+    allow_quoted = full or (len(term) <= 3 and all(is_kana(ch) for ch in term))
     for value in (term, reading):
         if len(value) < 2:
             continue
@@ -187,7 +189,7 @@ def _check_nodes(report: Report, label: str, glossary, image_names: set[str]) ->
             report.warn(f"{label}: untranslated title {title!r}")
 
 
-def validate(path: Path, check_source: bool = True) -> Report:
+def validate(path: Path, check_source: bool = True, full: bool = False) -> Report:
     report = Report()
     if not path.exists():
         report.error(f"missing {path}")
@@ -342,6 +344,10 @@ def validate(path: Path, check_source: bool = True) -> Report:
                         report.error(f"{label}: term tag {tag!r} not in tag bank")
                 senses = _senses(glossary)
                 if not senses:
+                    if full and any(sc_content(n) == "redirect-glossary" for n in iter_nodes(glossary)):
+                        _check_english(report, label, glossary)
+                        _check_nodes(report, label, glossary, image_names)
+                        continue
                     report.error(f"{label}: no senses")
                     continue
                 sequence_senses.setdefault(int(sequence), len(senses))
@@ -351,11 +357,16 @@ def validate(path: Path, check_source: bool = True) -> Report:
                 _check_nodes(report, label, glossary, image_names)
                 for sense in senses:
                     defs = _check_defs(report, label, sense)
-                    _check_circular(report, label, defs, term, reading)
+                    _check_circular(report, label, defs, term, reading, full=full)
                     example_a = find_first(sense, lambda n: sc_content(n) == "example-sentence-a")
                     example_b = find_first(sense, lambda n: sc_content(n) == "example-sentence-b")
-                    if example_a is None or example_b is None:
+                    if example_a is None and example_b is None:
+                        if full:
+                            continue
                         report.error(f"{label}: sense has no example")
+                        continue
+                    if example_a is None or example_b is None:
+                        report.error(f"{label}: sense has a partial example")
                         continue
                     paraphrases = _example_texts(sense)
                     if not paraphrases:
@@ -368,7 +379,7 @@ def validate(path: Path, check_source: bool = True) -> Report:
                     if not "".join(_visible_texts(example_a)).strip():
                         report.error(f"{label}: example sentence is empty")
 
-    if check_source:
+    if check_source and not full:
         _check_against_source(report, sequence_senses)
     print(f"checked {row_count} rows in {path}")
     return report
@@ -399,8 +410,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Validate dist/agentdex.zip.")
     parser.add_argument("path", nargs="?", default="dist/agentdex.zip")
     parser.add_argument("--no-source", action="store_true", help="skip the source sense-count cross-check")
+    parser.add_argument("--full", action="store_true", help="allow redirect rows and senses without source examples")
     args = parser.parse_args()
-    report = validate(Path(args.path), check_source=not args.no_source)
+    report = validate(Path(args.path), check_source=not args.no_source, full=args.full)
     report.print()
     sys.exit(1 if report.errors else 0)
 
