@@ -1,6 +1,6 @@
-# AgentDex style guide
+# Supaidex style guide
 
-AgentDex is a **monolingual learner's dictionary**. The reader is studying Japanese at
+Supaidex is a **monolingual learner's dictionary**. The reader is studying Japanese at
 roughly JLPT N4–N2 and can already read kana and common kanji. Every definition must be
 understandable without a second dictionary.
 
@@ -136,7 +136,7 @@ For a sense with **no** Tatoeba example, write one new example sentence:
   English explanation after it. Label 「参照」.
 - **Antonyms**: keep the link. Translate the English gloss. Label 「対義語」.
 - **Part-of-speech labels**: use the standard Japanese names from
-  `agentdex/tags_ja.py` (名詞, 五段動詞, 一段動詞, い形容詞, な形容詞, 副詞, 助詞, 助動詞,
+  `supaidex/tags_ja.py` (名詞, 五段動詞, 一段動詞, い形容詞, な形容詞, 副詞, 助詞, 助動詞,
   接続詞, 感動詞, 連体詞, 接頭辞, 接尾辞, 他動詞, 自動詞, サ変名詞, …).
 - **Form/priority tags**: keep Jitendex's markers and localize the label:
   ★ → ★, priority form → 優先表記, rarely used form → まれな表記,

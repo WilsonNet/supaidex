@@ -2,9 +2,9 @@ import json
 import zipfile
 from pathlib import Path
 
-from agentdex.build import _dump, _tag_bank
-from agentdex.tags_ja import label_for
-from agentdex.validate import validate
+from supaidex.build import _dump, _tag_bank
+from supaidex.tags_ja import label_for
+from supaidex.validate import validate
 
 
 def make_glossary(defs, paraphrase="駅まで歩いて行く。", example=True):
@@ -68,7 +68,7 @@ def make_glossary(defs, paraphrase="駅まで歩いて行く。", example=True):
 
 def write_zip(path: Path, glossary):
     index = {
-        "title": "AgentDex",
+        "title": "Supaidex",
         "format": 3,
         "revision": "2026.12.14.1",
         "sequenced": True,
@@ -84,28 +84,28 @@ def write_zip(path: Path, glossary):
 
 
 def test_valid_zip(tmp_path):
-    path = tmp_path / "agentdex.zip"
+    path = tmp_path / "supaidex.zip"
     write_zip(path, make_glossary(["足を交互に動かして、地面を進む。"]))
     report = validate(path, check_source=False)
     assert report.errors == []
 
 
 def test_circular_definition_is_reported(tmp_path):
-    path = tmp_path / "agentdex.zip"
+    path = tmp_path / "supaidex.zip"
     write_zip(path, make_glossary(["歩くこと。"]))
     report = validate(path, check_source=False)
     assert any("circular" in error for error in report.errors)
 
 
 def test_leftover_english_is_reported(tmp_path):
-    path = tmp_path / "agentdex.zip"
+    path = tmp_path / "supaidex.zip"
     write_zip(path, make_glossary(["walking around"]))
     report = validate(path, check_source=False)
     assert any("leftover Latin" in error for error in report.errors)
 
 
 def test_missing_example_is_reported(tmp_path):
-    path = tmp_path / "agentdex.zip"
+    path = tmp_path / "supaidex.zip"
     write_zip(path, make_glossary(["足を交互に動かして、地面を進む。"], example=False))
     report = validate(path, check_source=False)
     assert any("no example" in error for error in report.errors)

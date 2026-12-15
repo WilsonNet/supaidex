@@ -1,6 +1,6 @@
-# AGENTS.md — reviewing and extending AgentDex
+# AGENTS.md — reviewing and extending Supaidex
 
-AgentDex is an AI-generated **monolingual Japanese** dictionary in **Yomitan format 3**,
+Supaidex is an AI-generated **monolingual Japanese** dictionary in **Yomitan format 3**,
 written as a learner-first port of [Jitendex](https://jitendex.org). It keeps Jitendex's
 keys, readings, POS tags, deinflection rules, sense structure, notes, xrefs, antonyms,
 forms tables, Tatoeba examples, media, and attribution; English glosses become Japanese
@@ -13,12 +13,12 @@ and the full roadmap. For the bulk-port pipeline specifically, read
 
 ## Current state (2026-12-15)
 
-Two artifacts share the title `AgentDex` (stable, so installing one replaces the other):
+Two artifacts share the title `Supaidex` (stable, so installing one replaces the other):
 
 | Artifact | Scope | Data |
 | --- | --- | --- |
-| Seed `dist/agentdex.zip` | 3,000 common sequences / 3,596 rows / 7,268 senses / 4 banks / 5.9 MB | revision `2026.12.15.1` |
-| Full `dist/agentdex-full.zip` | **all 437,367 Jitendex rows**: 297,779 real + 139,588 redirect, **211,900 real sequences**, 176 banks, 37.5 MB | revision `2026.12.15.2` |
+| Seed `dist/supaidex.zip` | 3,000 common sequences / 3,596 rows / 7,268 senses / 4 banks / 5.9 MB | revision `2026.12.15.1` |
+| Full `dist/supaidex-full.zip` | **all 437,367 Jitendex rows**: 297,779 real + 139,588 redirect, **211,900 real sequences**, 176 banks, 37.5 MB | revision `2026.12.15.2` |
 
 - Full definitions are committed as `data/full/definitions.jsonl.gz` (9.8 MB, 211,900
   entries, 246,813 senses, 258,870 definition lines). Generated batches/raw outputs in
@@ -39,10 +39,47 @@ Two artifacts share the title `AgentDex` (stable, so installing one replaces the
   2,939 seed entries and all 208,900 bulk full-port definitions are **not semantically
   reviewed** yet — this is the main work for future models.
 
+## Website (GitHub Pages)
+
+- Live dictionary: **https://wilsonnet.github.io/supaidex/** (static Astro 7 + Tailwind 4
+  + vanilla TypeScript in `site/`; base path `/supaidex/`; deployed by
+  `.github/workflows/pages.yml`). Generated shards/fonts are gitignored and built in CI.
+- **Read [`docs/site.md`](docs/site.md) before touching site code or search data.** It
+  has the search-strategy research and decision (custom sharded JSON over SQLite/Turso
+  WASM; word prefix shards, entry chunks, definition bigram buckets, lazy docs table),
+  shard sizes, local commands, validation checklist, and limits.
+- Design records: `PRODUCT.md`, `DESIGN.md`, `.impeccable/surfaces/site-src-pages-index-astro.md`
+  (direction contract: 国語辞典 fore-edge thumb index world, `seed:96535566696a4f5b`), and
+  `docs/site-review.md` (critique/audit/detector findings; markdown instead of an
+  Impeccable account). Keep the world: cool paper ground, indigo shell, flat five-colour
+  kana tabs (藍・若竹・山吹・朱・藤), Shippori Mincho B1 headwords, Zen Kaku Gothic New UI.
+- Engagement requirements: keep browsing fun — 今日の言葉, おまかせ random, 拾い読み home
+  picks, kana-row tabs with browse lists, same-reading homophones and reading/kanji chips
+  on entries, definition-search snippets, focus example chips, `/` shortcut.
+- Commands (Node 24 is required by Astro 7; pnpm 11.12; TypeScript 6):
+  ```bash
+  python -m supaidex.fetch_source
+  python tools/full_port.py build --date 2026-12-15
+  python tools/site_data.py      # site/public/dict/ (gitignored)
+  python tools/site_fonts.py     # site/public/fonts/ (gitignored)
+  cd site && pnpm install && pnpm dev   # /supaidex/
+  pnpm check && pnpm build
+  ```
+  If asdf's default node is old: run commands with
+  `PATH="$HOME/.asdf/installs/nodejs/24.22.1/bin:$PATH"` and pnpm at
+  `~/.asdf/installs/pnpm/11.12.0/bin/pnpm`.
+- Site quality gate: `pytest`; `python -m supaidex.validate dist/supaidex-full.zip --full`;
+  `python tools/full_repair.py`; data sanity checks; `pnpm check && pnpm build`;
+  1440x900 and 360–390 px browser passes; `impeccable detect --json --viewport ...` on
+  home/search/entry/definition pages (log results in `docs/site-review.md`).
+- GitHub Pages repo was renamed from AgentDex to **Supaidex**; old URLs/identifiers are
+  renamed throughout (package `supaidex`, CLI `python -m supaidex`, zip names `supaidex*.zip`).
+  Use `WilsonNet/supaidex` links; push over HTTPS with the gh credential helper.
+
 ## Non-negotiable rules
 
 1. **Edit content sources, not derived artifacts.**
-   - Seed: edit `data/generated/*.json`, then `python -m agentdex.merge && python -m agentdex.build`.
+   - Seed: edit `data/generated/*.json`, then `python -m supaidex.merge && python -m supaidex.build`.
    - Full: edit `data/full/definitions.jsonl.gz` with `tools/full_edit.py`, then
      `python tools/full_port.py build --date YYYY-MM-DD`.
    - Never hand-edit `data/definitions.json`, `dist/*.zip`, or `term_bank_*.json`.
@@ -81,17 +118,17 @@ Two artifacts share the title `AgentDex` (stable, so installing one replaces the
 
 ```bash
 # Seed build / checks
-python -m agentdex.fetch_source
-python -m agentdex.select_words --limit 3000
-python -m agentdex.batch && python -m agentdex.merge && python -m agentdex.build --date 2026-12-15
-python -m agentdex.validate dist/agentdex.zip
-python tools/validate_yomitan.py dist/agentdex.zip
+python -m supaidex.fetch_source
+python -m supaidex.select_words --limit 3000
+python -m supaidex.batch && python -m supaidex.merge && python -m supaidex.build --date 2026-12-15
+python -m supaidex.validate dist/supaidex.zip
+python tools/validate_yomitan.py dist/supaidex.zip
 
 # Full build / checks (definitions are already committed)
-python -m agentdex.fetch_source
-python tools/full_port.py build --date 2026-12-15     # dist/agentdex-full.zip
-python -m agentdex.validate dist/agentdex-full.zip --full
-python tools/validate_yomitan.py dist/agentdex-full.zip
+python -m supaidex.fetch_source
+python tools/full_port.py build --date 2026-12-15     # dist/supaidex-full.zip
+python -m supaidex.validate dist/supaidex-full.zip --full
+python tools/validate_yomitan.py dist/supaidex-full.zip
 
 # Review tooling
 python tools/qa_report.py --out data/reviews/qa-report-seed.md
@@ -139,8 +176,8 @@ pytest
 ### Reviewer prompt template
 
 ```
-You are reviewing Japanese definitions for AgentDex, a learner's monolingual dictionary.
-Repo: /Users/wilsonneto/www/agentdex
+You are reviewing Japanese definitions for Supaidex, a learner's monolingual dictionary.
+Repo: /Users/wilsonneto/www/supaidex
 Read STYLE_GUIDE.md, docs/generation-prompt.md, docs/review-handbook.md, and
 docs/full-port.md. Review the entries in <review pack / definitions>. Compare each sense
 with its English source sense (the pack includes it). Check naturalness, learner level,
@@ -155,8 +192,8 @@ plus counts and the five worst entries.
 ### Fixer prompt template
 
 ```
-You are fixing findings in AgentDex definitions.
-Repo: /Users/wilsonneto/www/agentdex
+You are fixing findings in Supaidex definitions.
+Repo: /Users/wilsonneto/www/supaidex
 Read <review report>. Apply every high and medium finding to <target>.
 Do not change entry/sense counts, sequence, or notes/info/xrefs/antonyms counts.
 Keep defs 1–3 lines, <=60 chars, plain form, Japanese only, no HTML/markdown.
@@ -169,7 +206,7 @@ report fixed/skipped findings.
 
 ## Full Jitendex port
 
-Complete: `tools/full_port.py` built `dist/agentdex-full.zip` from committed
+Complete: `tools/full_port.py` built `dist/supaidex-full.zip` from committed
 `data/full/definitions.jsonl.gz`.
 
 - Scope: 211,900 real sequences (246,813 primary senses) + 76,318 redirect-only
@@ -179,7 +216,7 @@ Complete: `tools/full_port.py` built `dist/agentdex-full.zip` from committed
   120 entries, Tier B 60 entries.
 - Transport: OpenCode REST API (`opencode api post /api/session` then
   `/api/session/{id}/generate`) with a minimal tool-less `definer` agent in
-  `/tmp/agentdex-bulk`. Cuts per-call input ~14k → ~600 tokens. Tier A used 32 workers;
+  `/tmp/supaidex-bulk`. Cuts per-call input ~14k → ~600 tokens. Tier A used 32 workers;
   Tier B retries used 20 workers after occasional `HTTP 503` bursts. `salvage` kept valid
   entries from partial batches and created retry batches for missing ones.
 - Model: DeepSeek V4.1 Flash 1214 (`opencode-go/deepseek-v4.1-flash`, session variant
@@ -221,7 +258,7 @@ Complete: `tools/full_port.py` built `dist/agentdex-full.zip` from committed
    particles, internal `?query=` links, and images/media.
 8. **Optional banks:** frequency (`term_meta_bank`, `frequencyMode: "rank-based"`), pitch
    accent, kanji bank. Add only if they pass Yomitan schemas and DSM import.
-9. **Coverage beyond Jitendex** is not a goal: AgentDex is a port of the pinned Jitendex
+9. **Coverage beyond Jitendex** is not a goal: Supaidex is a port of the pinned Jitendex
    release. Update the pinned source only through `fetch_source --latest` + regenerate.
 
 ## File map
@@ -231,7 +268,7 @@ Complete: `tools/full_port.py` built `dist/agentdex-full.zip` from committed
   `data/full/generated/`, `data/full/batches/`, `data/full/failed/` — gitignored pipeline
 - `data/batches/` — seed English source batches; `data/full/batches/` — full English source
 - `data/selection.json`, `data/core.json`, `data/frequency.json`, `data/source.lock.json`
-- `agentdex/` — seed pipeline (`extract`, `transform`, `merge`, `build`, `validate`, …)
+- `supaidex/` — seed pipeline (`extract`, `transform`, `merge`, `build`, `validate`, …)
 - `tools/full_port.py` — prepare/generate/salvage/collect/build full port
 - `tools/full_repair.py` — full variant/Latin scanner + API repair
 - `tools/full_edit.py` — direct patch of `data/full/definitions.jsonl.gz`
@@ -239,7 +276,18 @@ Complete: `tools/full_port.py` built `dist/agentdex-full.zip` from committed
 - `tools/qa_report.py`, `tools/review_pack.py` — QA scan / stratified review packs
   (`--full` works on both)
 - `tools/validate_yomitan.py` — real Yomitan v3 JSON schemas
+- `site/` — Astro 7 + Tailwind 4 web dictionary (`src/pages/index.astro`,
+  `src/styles/global.css`, `src/scripts/app.ts`, `public/favicon.svg`, `package.json`,
+  `astro.config.mjs`, `pnpm-lock.yaml`); `site/public/dict/` and `site/public/fonts/` are
+  generated/gitignored
+- `tools/site_data.py` — builds sharded search data, entry chunks, definition index,
+  browse/pool and media from `dist/supaidex-full.zip`
+- `tools/site_fonts.py` — downloads self-hosted Google Fonts woff2 slices/CSS
+- `.github/workflows/pages.yml` — Pages build/deploy workflow
+- `.impeccable/` — surface briefs, review captures, detector output (working material)
 - `data/reviews/` — reports, QA baselines, coverage ledger `COVERAGE.md`, sample packs
+- `docs/site.md` — website architecture/search strategy/research/toolchain/checklist
+- `docs/site-review.md` — site critique, audit, detector and finish-review record
 - `docs/review-handbook.md` — deep review guide/roadmap
 - `docs/full-port.md` — full-port recipe/result
 - `docs/qa.md` — acceptance criteria and review log
@@ -249,5 +297,5 @@ Complete: `tools/full_port.py` built `dist/agentdex-full.zip` from committed
 ## Git
 
 Commit as `Wilson Neto <wilsonpsn@hotmail.com>`. Remote:
-`https://github.com/WilsonNet/agentdex`. Pushing a `v*` tag runs the release workflow and
+`https://github.com/WilsonNet/supaidex`. Pushing a `v*` tag runs the release workflow and
 should only happen on explicit request.

@@ -39,7 +39,7 @@ rejects them. It is better to run for hours on Flash/free than to run out of tok
 - `tools/full_port.py collect` — merge all generated outputs + seed into
   `data/full/definitions.jsonl.gz`
 - `tools/full_port.py build --date YYYY-MM-DD` — stream all 437,367 rows into
-  `dist/agentdex-full.zip`
+  `dist/supaidex-full.zip`
 - `tools/full_repair.py` — check every definition against every variant (quotes removed)
   and against Latin/symbol false positives
 - `tools/full_repair.py --fix` — repair failing senses through the API, then re-run
@@ -66,7 +66,7 @@ Tier A batches are 120 entries; Tier B batches are 60 entries.
 ## Transport
 
 The generator uses the **OpenCode REST API** through `opencode api`:
-`POST /api/session` creates a session in `/tmp/agentdex-bulk` with a minimal tool-less
+`POST /api/session` creates a session in `/tmp/supaidex-bulk` with a minimal tool-less
 `definer` agent, then `POST /api/session/{id}/generate` returns the text synchronously.
 This cuts per-call input from ~14k tokens to ~600 and makes 32-way concurrency practical.
 Direct HTTP calls to `opencode.ai/inference/go` are blocked because the local API key is
@@ -80,9 +80,9 @@ validator accepts redirect rows in `--full` mode and checks links/images/tags/La
 
 ## Result
 
-- `dist/agentdex-full.zip`: **437,367 rows** (297,779 real + 139,588 redirect),
+- `dist/supaidex-full.zip`: **437,367 rows** (297,779 real + 139,588 redirect),
   **211,900 real definitions**, **176 term banks**, ~37 MB, revision `2026.12.15.2`.
-- `agentdex.validate --full`: **0 errors**, 2,463 warnings (mostly homographs sharing a
+- `supaidex.validate --full`: **0 errors**, 2,463 warnings (mostly homographs sharing a
   term/reading across different sequences, and numeric variants such as 三時/３時).
 - `tools/full_repair.py`: final scan **0 bad senses** (started at 116, repaired 106 via
   the DeepSeek Flash API, 10 legitimate Latin/circular items fixed manually).
@@ -107,9 +107,9 @@ python tools/review_pack.py --full --count 40 --seed 1 --out data/reviews/full-p
 python tools/full_edit.py --show 1514320
 python tools/full_edit.py --patch /tmp/fixes.json
 python tools/full_port.py build --date 2026-12-15
-python -m agentdex.validate dist/agentdex-full.zip --full
+python -m supaidex.validate dist/supaidex-full.zip --full
 python tools/full_repair.py
-python tools/validate_yomitan.py dist/agentdex-full.zip
+python tools/validate_yomitan.py dist/supaidex-full.zip
 ```
 
 Baseline reports are in `data/reviews/qa-report-full-baseline.md` and

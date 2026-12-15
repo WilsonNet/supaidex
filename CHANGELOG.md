@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to AgentDex are documented here. The format follows
+All notable changes to Supaidex are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to
 [Semantic Versioning](https://semver.org/).
 
@@ -10,8 +10,20 @@ All notable changes to AgentDex are documented here. The format follows
 
 - Initial repository: Yomitan v3 build pipeline, validator, and documentation.
 - Full Jitendex port completed: 437,367 rows / 211,900 real sequences / 176 banks /
-  ~37 MB (`dist/agentdex-full.zip`, revision `2026.12.15.2`), 0 project validation
+  ~37 MB (`dist/supaidex-full.zip`, revision `2026.12.15.2`), 0 project validation
   errors and 0 Yomitan schema errors. Built with DeepSeek Flash 1214 low reasoning only.
+- Project renamed from AgentDex to **Supaidex** (package, CLI, zip filenames, docs, links,
+  GitHub repo); seed/full `index.json` titles and HTML source markers use Supaidex.
+- Online dictionary on GitHub Pages (`https://wilsonnet.github.io/supaidex/`): Astro 7 +
+  Tailwind 4, `site/`; `tools/site_data.py` builds compact sharded search data (word prefix
+  chunks, top single-char files, entry chunks, definition bigram buckets, lazy docs table,
+  browse/pool, media); `tools/site_fonts.py` self-hosts Shippori Mincho B1 + Zen Kaku
+  Gothic New slices. Search supports kanji/kana/romaji, deinflection, redirect rows, and
+  definition search. Browsing features: 今日の言葉, おまかせ, 拾い読み, kana-row fore-edge
+  tabs with browse lists, same-reading homophones, reading/kanji chips, definition
+  snippets, focus search suggestions. Deployed by `.github/workflows/pages.yml`.
+  `PRODUCT.md`, `.impeccable/surfaces/site-src-pages-index-astro.md`, `docs/site.md`,
+  `docs/site-review.md` record product/search/design/review.
 - Full port pipeline (`tools/full_port.py`, `tools/full_repair.py`), salvage + retry
   handling, and `docs/full-port.md`.
 - Review handoff for future models: `AGENTS.md`, `docs/review-handbook.md`,

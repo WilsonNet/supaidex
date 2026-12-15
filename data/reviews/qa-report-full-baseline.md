@@ -1,4 +1,4 @@
-# AgentDex QA report
+# Supaidex QA report
 
 - scope: full port (211,900 sequences)
 - entries: 211900
@@ -135,7 +135,7 @@ Legitimate homographs exist, but clusters need a sense-order and register check.
    (or `tools/full_repair.py --fix` for variant/Latin repairs). Seed
    sequences also exist in `data/generated/*.json` and accept seed fixes.
 2. Rebuild with `python tools/full_port.py build --date YYYY-MM-DD`, then re-run
-   `python -m agentdex.validate dist/agentdex-full.zip --full`,
+   `python -m supaidex.validate dist/supaidex-full.zip --full`,
    `python tools/full_repair.py`, and `python tools/qa_report.py --full`.
 3. Use `tools/review_pack.py --full` to sample entries for semantic review; this
    report cannot judge whether a definition is correct or natural.

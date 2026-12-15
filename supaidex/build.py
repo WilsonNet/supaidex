@@ -94,7 +94,7 @@ ALLOWED_RULES = {
 
 ATTRIBUTION = (
     "Dictionary data: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). "
-    "AgentDex is an unofficial adaptation of Jitendex © Stephen Kraus 2023-2026 "
+    "Supaidex is an unofficial adaptation of Jitendex © Stephen Kraus 2023-2026 "
     "(https://jitendex.org, CC BY-SA 4.0), which includes JMdict data © EDRDG "
     "(https://www.edrdg.org/, CC BY-SA 4.0 and EDRDG conditions), Tatoeba example sentences "
     "(CC BY 2.0 FR, https://tatoeba.org/), and JmdictFurigana (CC BY-SA). Changes: English "
@@ -105,7 +105,7 @@ ATTRIBUTION = (
 )
 
 DESCRIPTION = (
-    "AgentDex is an AI-generated monolingual Japanese dictionary: a learner-first port of "
+    "Supaidex is an AI-generated monolingual Japanese dictionary: a learner-first port of "
     "Jitendex. It keeps Jitendex's terms, readings, part-of-speech tags, deinflection rules, "
     "sense structure, form tables, example sentences, and attribution, and replaces the "
     "English definitions with simple Japanese written for learners. Example translations "
@@ -208,12 +208,12 @@ def build(date: str | None = None) -> dict:
 
     date = date or dt.date.today().isoformat()
     index = {
-        "title": "AgentDex",
+        "title": "Supaidex",
         "format": 3,
         "revision": f"{date.replace('-', '.')}.1",
         "sequenced": True,
-        "author": "Wilson Neto and AgentDex contributors",
-        "url": "https://github.com/WilsonNet/agentdex",
+        "author": "Wilson Neto and Supaidex contributors",
+        "url": "https://github.com/WilsonNet/supaidex",
         "description": DESCRIPTION,
         "attribution": ATTRIBUTION,
         "sourceLanguage": "ja",
@@ -231,10 +231,10 @@ def build(date: str | None = None) -> dict:
             media.append((name, zip_file.read(name)))
 
     DIST.mkdir(parents=True, exist_ok=True)
-    out = DIST / "agentdex.zip"
+    out = DIST / "supaidex.zip"
     with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zip_file:
         _write(zip_file, "index.json", json.dumps(index, ensure_ascii=False, indent=2) + "\n")
-        _write(zip_file, "styles.css", "/* AgentDex: Jitendex styles, CC BY-SA 4.0 */\n" + styles)
+        _write(zip_file, "styles.css", "/* Supaidex: Jitendex styles, CC BY-SA 4.0 */\n" + styles)
         _write(zip_file, "tag_bank_1.json", _dump(_tag_bank()))
         banks = _banks(rows)
         for number, bank in enumerate(banks, start=1):
@@ -246,7 +246,7 @@ def build(date: str | None = None) -> dict:
         _write(zip_file, "licenses/OFL-1.1.txt", (ROOT / "licenses" / "OFL-1.1.txt").read_text(encoding="utf-8"))
         lock = load_lock()
         source_txt = (
-            "AgentDex dictionary data\n"
+            "Supaidex dictionary data\n"
             f"Source: Jitendex {source_index.get('title')} ({source_index.get('revision')})\n"
             f"Source URL: {lock.get('url')}\n"
             f"Source SHA-256: {lock.get('sha256')}\n"
@@ -307,7 +307,7 @@ def _write_bytes(zip_file: zipfile.ZipFile, name: str, data: bytes) -> None:
 def main() -> None:
     import argparse
 
-    parser = argparse.ArgumentParser(description="Build dist/agentdex.zip.")
+    parser = argparse.ArgumentParser(description="Build dist/supaidex.zip.")
     parser.add_argument("--date", default=None, help="title date, default today (YYYY-MM-DD)")
     args = parser.parse_args()
     build(args.date)

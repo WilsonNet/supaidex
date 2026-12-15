@@ -1,19 +1,19 @@
-# AgentDex review handbook
+# Supaidex review handbook
 
-This file is the deep reference for future models that improve AgentDex. `AGENTS.md` is
+This file is the deep reference for future models that improve Supaidex. `AGENTS.md` is
 the short operational checklist; this file explains the data model, the failure modes we
 actually hit, what the automation can and cannot see, and a concrete plan for reviewing and
 expanding the dictionary.
 
-## 1. What AgentDex is
+## 1. What Supaidex is
 
-AgentDex is an **AI-generated monolingual Japanese dictionary** in Yomitan format 3, built
+Supaidex is an **AI-generated monolingual Japanese dictionary** in Yomitan format 3, built
 as a learner-first port of Jitendex 2026.11.23.0.
 
-- **Seed** (`dist/agentdex.zip`): 3,000 common Jitendex sequences, 3,596 spelling/reading
+- **Seed** (`dist/supaidex.zip`): 3,000 common Jitendex sequences, 3,596 spelling/reading
   rows, 7,268 senses, 4 banks (~5.9 MB). Every sense has an example (source Tatoeba or a
   generated 8–20 character sentence).
-- **Full port** (`dist/agentdex-full.zip`, package `data/full/definitions.jsonl.gz`):
+- **Full port** (`dist/supaidex-full.zip`, package `data/full/definitions.jsonl.gz`):
   **all 437,367 Jitendex 2026.11.23.0 rows** — 297,779 real rows (211,900 unique
   sequences, 246,813 definition senses, 357,120 sense nodes across variants) and 139,588
   redirect rows (76,318 redirect-only sequences). 176 banks, ~37 MB. Full definitions are
@@ -54,7 +54,7 @@ data/generated/*.json                  Japanese output, one object per sequence
         │  merge
 data/definitions.json                  merged seed, validated (derived; edit sources instead)
         │  build + Jitendex structure + media
-dist/agentdex.zip                      seed Yomitan dictionary (derived)
+dist/supaidex.zip                      seed Yomitan dictionary (derived)
 
 FULL PORT
 data/source/jitendex-yomitan.zip       same pinned source
@@ -63,7 +63,7 @@ data/full/generated/{a,b}/*.json       generated Japanese (gitignored)
         │  collect
 data/full/definitions.jsonl.gz         211,900 full definitions (committed source of truth)
         │  full_port.py build (streams all 437,367 rows incl. redirects)
-dist/agentdex-full.zip                 full Yomitan dictionary (derived)
+dist/supaidex-full.zip                 full Yomitan dictionary (derived)
 ```
 
 Rules that follow from this:
@@ -72,7 +72,7 @@ Rules that follow from this:
    `data/full/definitions.jsonl.gz` with `tools/full_edit.py`, never the zip.**
    `merge.py` rebuilds seed definitions; `full_port.py collect` rebuilds full JSONL from
    generated batches (only when you have `data/full/generated/`). On a fresh clone edit the
-   committed JSONL with `full_edit.py` and rebuild `dist/agentdex-full.zip`.
+   committed JSONL with `full_edit.py` and rebuild `dist/supaidex-full.zip`.
 2. **Find the sequence first.** Both pipelines key everything by `sequence` (JMdict/Jitendex
    entry ID), never by batch file name or term alone. Generated files whose names do not
    match current batches still merge correctly (the seed's `batch-001/002` are examples).
@@ -140,7 +140,7 @@ Jitendex source edge cases handled by the pipeline:
   `語源`; graphics and HanaMinA glyphs are copied from Jitendex.
 - `definitionTags` and tag-bank names are localized together (`★`, `優先表記`, `旧字体`, …).
 - Redirect entries (no senses, 139,588 rows in the full port) are included in
-  `dist/agentdex-full.zip`; `redirect-glossary` is already Japanese and the bare
+  `dist/supaidex-full.zip`; `redirect-glossary` is already Japanese and the bare
   `["target", ["redirected from X"]]` list becomes `「X」からの転送`. Seed selection skips
   redirects.
 - Full Tier A/B compact source shapes: see `docs/full-port.md`. Tier A has English gloss
@@ -152,16 +152,16 @@ Jitendex source edge cases handled by the pipeline:
 
 ```bash
 pytest
-python -m agentdex.validate dist/agentdex.zip
-python -m agentdex.validate dist/agentdex-full.zip --full
-python tools/validate_yomitan.py dist/agentdex.zip
-python tools/validate_yomitan.py dist/agentdex-full.zip
+python -m supaidex.validate dist/supaidex.zip
+python -m supaidex.validate dist/supaidex-full.zip --full
+python tools/validate_yomitan.py dist/supaidex.zip
+python tools/validate_yomitan.py dist/supaidex-full.zip
 python tools/full_repair.py                       # full variant/Latin scan
 python tools/qa_report.py --top 20 --out data/reviews/qa-report-seed.md
 python tools/qa_report.py --full --top 20 --out data/reviews/qa-report-full.md
 ```
 
-`agentdex.validate` checks:
+`supaidex.validate` checks:
 
 - index fields, numeric revision, stable title, bank numbering, bank row/byte budgets
 - 8-element rows, localized tag names exist in tag bank, allowed deinflection rules
@@ -376,7 +376,7 @@ example really shows. Report the mismatch in the review log.
   **or** 4.5 MB (seed 4 banks; full port 176 banks).
 - `definitionTags` were localized while tag-bank names were not; fixed together.
 - `revision` had `+source` and failed Yomitan's numeric revision rule; now `YYYY.MM.DD.N`.
-- Dated title `AgentDex [date]` made Yomitan updates unreliable; now stable `AgentDex`.
+- Dated title `Supaidex [date]` made Yomitan updates unreliable; now stable `Supaidex`.
 - `rule` strings: Jitendex's generic `v5` is enough for Yomitan but not DSM's detailed
   deinflector; build emits `v5 v5k`, `vs vs-i`, etc.
 - `data` values must be strings; `a href` must be `?query=` or http(s); images must exist
@@ -480,8 +480,8 @@ For each pack:
 ### Reviewer
 
 ```
-You are reviewing Japanese definitions for AgentDex, a learner's monolingual dictionary.
-Repo: /Users/wilsonneto/www/agentdex
+You are reviewing Japanese definitions for Supaidex, a learner's monolingual dictionary.
+Repo: /Users/wilsonneto/www/supaidex
 Read STYLE_GUIDE.md, docs/generation-prompt.md, docs/review-handbook.md, docs/full-port.md.
 Review <data/reviews/pack-NN.md / full-pack-NN.md / listed definitions>. Every pack includes
 the English source sense; for seed sources use data/batches, for full use the pack itself
@@ -499,8 +499,8 @@ Write data/reviews/<name>.md:
 ### Fixer
 
 ```
-You are fixing AgentDex findings.
-Repo: /Users/wilsonneto/www/agentdex
+You are fixing Supaidex findings.
+Repo: /Users/wilsonneto/www/supaidex
 Read <review report>. Apply all high and medium findings to <target>.
 Seed target: data/generated/*.json (preserve counts; then merge). Full target:
 data/full/definitions.jsonl.gz via tools/full_edit.py --patch (or full_repair.py --fix).
@@ -515,7 +515,7 @@ fixed and skipped findings with reasons.
 ### Generator (new full-port batches only if Jitendex pin changes)
 
 ```
-Write Japanese definitions for AgentDex.
+Write Japanese definitions for Supaidex.
 Read STYLE_GUIDE.md, docs/generation-prompt.md, docs/full-port.md, and
 data/full/batches/<tier>/batch-NNNNNN.json; write
 data/full/generated/<tier>/batch-NNNNNN.json.
@@ -528,19 +528,19 @@ invent examples for full-port senses without source examples. No English/HTML/ma
 ## 9. Commands and files quick reference
 
 ```bash
-python -m agentdex.fetch_source          # verify/download pinned Jitendex
+python -m supaidex.fetch_source          # verify/download pinned Jitendex
 # seed
-python -m agentdex.select_words --limit 3000
-python -m agentdex.batch                 # seed batches from selection
+python -m supaidex.select_words --limit 3000
+python -m supaidex.batch                 # seed batches from selection
 python tools/make_todo.py                # batches for missing seed sequences
-python -m agentdex.merge                 # generated/*.json → definitions.json
-python -m agentdex.build --date 2026-12-15
-python -m agentdex.validate dist/agentdex.zip
-python tools/validate_yomitan.py dist/agentdex.zip
+python -m supaidex.merge                 # generated/*.json → definitions.json
+python -m supaidex.build --date 2026-12-15
+python -m supaidex.validate dist/supaidex.zip
+python tools/validate_yomitan.py dist/supaidex.zip
 # full port
 python tools/full_port.py build --date 2026-12-15
-python -m agentdex.validate dist/agentdex-full.zip --full
-python tools/validate_yomitan.py dist/agentdex-full.zip
+python -m supaidex.validate dist/supaidex-full.zip --full
+python tools/validate_yomitan.py dist/supaidex-full.zip
 python tools/full_repair.py              # scan all full variants; 0 = clean
 python tools/full_repair.py --fix
 python tools/full_edit.py --show 1514320
@@ -565,13 +565,13 @@ Files a reviewer touches:
   (full)
 - never edit: `dist/*.zip`, generated `term_bank_*.json`, hand-edited `data/definitions.json`
   (regenerate via merge), `data/source/*`
-- regenerate: `python -m agentdex.merge && python -m agentdex.build --date YYYY-MM-DD`
+- regenerate: `python -m supaidex.merge && python -m supaidex.build --date YYYY-MM-DD`
   (seed), `python tools/full_port.py build --date YYYY-MM-DD` (full)
 
 ## 10. Licensing constraints (short form)
 
 - **Jitendex data**: CC BY-SA 4.0, © Stephen Kraus 2023–2026. Jitendex build code is
-  AGPL-3.0-or-later; AgentDex does not copy it.
+  AGPL-3.0-or-later; Supaidex does not copy it.
 - **JMdict/EDRDG**: CC BY-SA 4.0 plus EDRDG conditions; EDRDG acknowledgement and update
   procedure required. Source is refreshed through the pinned Jitendex release.
 - **Tatoeba**: CC BY 2.0 FR; sentence IDs/links preserved; per-sentence author is an open
@@ -579,7 +579,7 @@ Files a reviewer touches:
 - **JmdictFurigana**: CC BY-SA; furigana positioning comes through Jitendex.
 - **Bundled graphics/HanaMinA**: per-entry `graphic-attribution` preserved; HanaMinA is
   dual-licensed including SIL OFL 1.1; license files are in the zip.
-- **Yomitan**: application GPL-3.0; AgentDex only writes its documented file format and
+- **Yomitan**: application GPL-3.0; Supaidex only writes its documented file format and
   uses its published JSON schemas as a test oracle (downloaded at validation time, not
   redistributed).
 - **No third-party dictionary copying.** Reference sites are for sense coverage only.
@@ -590,9 +590,9 @@ Files a reviewer touches:
 - [ ] all high/medium findings applied or explicitly rejected with a reason
 - [ ] full edits applied via `full_edit.py` or seed edits via generated + merge
 - [ ] `pytest` passes
-- [ ] Seed: `agentdex.validate dist/agentdex.zip` → 0 errors; `validate_yomitan.py` → 0
-- [ ] Full: `full_repair.py` → 0; `agentdex.validate dist/agentdex-full.zip --full` → 0
-      errors; `validate_yomitan.py dist/agentdex-full.zip` → 0
+- [ ] Seed: `supaidex.validate dist/supaidex.zip` → 0 errors; `validate_yomitan.py` → 0
+- [ ] Full: `full_repair.py` → 0; `supaidex.validate dist/supaidex-full.zip --full` → 0
+      errors; `validate_yomitan.py dist/supaidex-full.zip` → 0
 - [ ] `qa_report.py` (seed) and/or `qa_report.py --full` flags reduced or explained
 - [ ] `docs/qa.md` review log updated
 - [ ] commit created with a scoped message

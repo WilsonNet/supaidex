@@ -16,13 +16,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -e ".[dev]"
-      - run: python -m agentdex.fetch_source
-      - run: python -m agentdex.build --date "$(date +%F)"
-      - run: python -m agentdex.validate dist/agentdex.zip
-      - run: python tools/validate_yomitan.py dist/agentdex.zip
+      - run: python -m supaidex.fetch_source
+      - run: python -m supaidex.build --date "$(date +%F)"
+      - run: python -m supaidex.validate dist/supaidex.zip
+      - run: python tools/validate_yomitan.py dist/supaidex.zip
       - uses: softprops/action-gh-release@v2
         with:
           files: |
-            dist/agentdex.zip
+            dist/supaidex.zip
             dist/manifest.json
           fail_on_unmatched_files: true

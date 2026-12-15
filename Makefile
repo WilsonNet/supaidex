@@ -7,22 +7,22 @@ venv:
 	.venv/bin/pip install -e ".[dev]"
 
 fetch:
-	$(PY) -m agentdex.fetch_source
+	$(PY) -m supaidex.fetch_source
 
 select:
-	$(PY) -m agentdex.select_words --limit 3000
+	$(PY) -m supaidex.select_words --limit 3000
 
 batch:
-	$(PY) -m agentdex.batch
+	$(PY) -m supaidex.batch
 
 merge:
-	$(PY) -m agentdex.merge
+	$(PY) -m supaidex.merge
 
 build:
-	$(PY) -m agentdex.build
+	$(PY) -m supaidex.build
 
 validate:
-	$(PY) -m agentdex.validate dist/agentdex.zip
+	$(PY) -m supaidex.validate dist/supaidex.zip
 
 test:
 	$(PY) -m pytest

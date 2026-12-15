@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Report systematic quality risks in the generated AgentDex data.
+"""Report systematic quality risks in the generated Supaidex data.
 
 This is the machine layer of the review handbook. It does not decide semantic quality;
 it finds patterns that historically hid bad entries: repeated generic definitions,
@@ -135,7 +135,7 @@ def has_headword(text: str, candidates: list[str]) -> bool:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Report systematic quality risks in AgentDex data.")
+    parser = argparse.ArgumentParser(description="Report systematic quality risks in Supaidex data.")
     parser.add_argument("--top", type=int, default=12, help="items shown per section")
     parser.add_argument("--out", default="", help="write the report to this path")
     parser.add_argument("--full", action="store_true", help="scan all full-port definitions")
@@ -289,7 +289,7 @@ def main() -> None:
 
     by_code = collections.Counter(flag["code"] for flag in flags)
     out: list[str] = []
-    out.append("# AgentDex QA report")
+    out.append("# Supaidex QA report")
     out.append("")
     out.append(f"- scope: {'full port (211,900 sequences)' if args.full else 'seed (3,000 sequences)'}")
     out.append(f"- entries: {len(entries)}")
@@ -368,7 +368,7 @@ def main() -> None:
         out.append("   (or `tools/full_repair.py --fix` for variant/Latin repairs). Seed")
         out.append("   sequences also exist in `data/generated/*.json` and accept seed fixes.")
         out.append("2. Rebuild with `python tools/full_port.py build --date YYYY-MM-DD`, then re-run")
-        out.append("   `python -m agentdex.validate dist/agentdex-full.zip --full`,")
+        out.append("   `python -m supaidex.validate dist/supaidex-full.zip --full`,")
         out.append("   `python tools/full_repair.py`, and `python tools/qa_report.py --full`.")
         out.append("3. Use `tools/review_pack.py --full` to sample entries for semantic review; this")
         out.append("   report cannot judge whether a definition is correct or natural.")
@@ -377,7 +377,7 @@ def main() -> None:
     else:
         out.append("1. Fix `error` and `high` findings by editing the source generated JSON, not")
         out.append("   `definitions.json` or the zip. Find the sequence in `data/generated/*.json`.")
-        out.append("2. Re-run `python -m agentdex.merge && python -m agentdex.build && python -m agentdex.validate dist/agentdex.zip`.")
+        out.append("2. Re-run `python -m supaidex.merge && python -m supaidex.build && python -m supaidex.validate dist/supaidex.zip`.")
         out.append("3. Use `tools/review_pack.py` to sample entries for semantic review; this report")
         out.append("   cannot judge whether a definition is correct or natural.")
         out.append("4. Record the review in `data/reviews/`, update `data/reviews/COVERAGE.md`, and")

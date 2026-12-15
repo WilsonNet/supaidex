@@ -28,7 +28,7 @@ from full_port import (  # noqa: E402
     load_definitions,
     source_sequences,
 )
-from agentdex.structured import iter_nodes, sc_content  # noqa: E402
+from supaidex.structured import iter_nodes, sc_content  # noqa: E402
 
 LATIN_RE = re.compile(r"[A-Za-z]{2,}")
 QUOTE_RE = re.compile(r"「[^」]*」")

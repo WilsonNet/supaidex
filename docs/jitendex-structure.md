@@ -5,7 +5,7 @@ walk the tree and replace English text without breaking structure.
 
 * **Source**: `jitendex.org` Yomitan release, `index.json` title `"Jitendex.org [2026-11-23]"`,
   revision `2026.11.23.0`, format 3, `sourceLanguage: ja`, `targetLanguage: en`.
-* **Extracted at**: `/tmp/agentdex-src/jx` — `index.json`, `styles.css`, `tag_bank_1.json`,
+* **Extracted at**: `/tmp/supaidex-src/jx` — `index.json`, `styles.css`, `tag_bank_1.json`,
   `term_bank_1.json` … `term_bank_219.json`.
 * **Volume**: 219 banks, **437,367 term rows** (218 banks of 2,000 rows + `term_bank_219` with 1,367).
 * **Method**: every bank parsed and every node visited (`/tmp` throwaway scripts). All counts in this

@@ -14,7 +14,7 @@ from pathlib import Path
 from .paths import BATCHES, GENERATED
 from .util import read_json, write_json
 
-SYSTEM = """You write Japanese definitions for AgentDex, a monolingual learner's dictionary.
+SYSTEM = """You write Japanese definitions for Supaidex, a monolingual learner's dictionary.
 Your reader studies Japanese at JLPT N4-N2 level.
 
 Rules:
@@ -42,7 +42,7 @@ def _post(base: str, key: str, model: str, payload: dict, timeout: int = 300) ->
         headers={
             "Content-Type": "application/json",
             "Authorization": f"Bearer {key}",
-            "User-Agent": "AgentDex/0.1",
+            "User-Agent": "Supaidex/0.1",
         },
         method="POST",
     )
@@ -80,7 +80,7 @@ def _generate_batch(path: Path, base: str, key: str, model: str, temperature: fl
         return 0
 
     user = (
-        "Write AgentDex entries for this batch. Keep the same sense count and order.\n"
+        "Write Supaidex entries for this batch. Keep the same sense count and order.\n"
         + json.dumps({"entries": pending}, ensure_ascii=False, separators=(",", ":"))
     )
     body = {
@@ -116,23 +116,23 @@ def main() -> None:
     import argparse
 
     parser = argparse.ArgumentParser(description="Generate dictionary entries with an OpenAI-compatible API.")
-    parser.add_argument("--base", default=os.environ.get("AGENTDEX_API_BASE", ""))
-    parser.add_argument("--key", default=os.environ.get("AGENTDEX_API_KEY", ""))
-    parser.add_argument("--model", default=os.environ.get("AGENTDEX_MODEL", ""))
-    parser.add_argument("--temperature", type=float, default=float(os.environ.get("AGENTDEX_TEMPERATURE", "0.3")))
+    parser.add_argument("--base", default=os.environ.get("SUPAIDEX_API_BASE", ""))
+    parser.add_argument("--key", default=os.environ.get("SUPAIDEX_API_KEY", ""))
+    parser.add_argument("--model", default=os.environ.get("SUPAIDEX_MODEL", ""))
+    parser.add_argument("--temperature", type=float, default=float(os.environ.get("SUPAIDEX_TEMPERATURE", "0.3")))
     parser.add_argument("--workers", type=int, default=2)
     parser.add_argument("--batch", default="", help="batch name or number, default all")
     parser.add_argument("--overwrite", action="store_true")
     args = parser.parse_args()
     if not args.base or not args.key or not args.model:
-        raise SystemExit("set AGENTDEX_API_BASE, AGENTDEX_API_KEY and AGENTDEX_MODEL (or pass flags)")
+        raise SystemExit("set SUPAIDEX_API_BASE, SUPAIDEX_API_KEY and SUPAIDEX_MODEL (or pass flags)")
 
     paths = sorted(BATCHES.glob("batch-*.json"))
     if args.batch:
         needle = args.batch.removeprefix("batch-").removesuffix(".json").zfill(3)
         paths = [path for path in paths if path.stem.endswith(needle)]
     if not paths:
-        raise SystemExit(f"no batches in {BATCHES}; run `python -m agentdex.batch`")
+        raise SystemExit(f"no batches in {BATCHES}; run `python -m supaidex.batch`")
     GENERATED.mkdir(parents=True, exist_ok=True)
 
     total = 0

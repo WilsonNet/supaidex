@@ -1,4 +1,4 @@
-from agentdex.structured import clean_text, query_of, text
+from supaidex.structured import clean_text, query_of, text
 
 
 def test_text_skips_ruby_reading():

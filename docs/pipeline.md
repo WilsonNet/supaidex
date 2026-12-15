@@ -1,6 +1,6 @@
 # Pipeline
 
-AgentDex is built from three inputs:
+Supaidex is built from three inputs:
 
 1. a **pinned Jitendex archive** (headwords, readings, tags, rules, senses, examples, forms),
 2. a **frequency ranking** (which common words to cover first),
@@ -25,7 +25,7 @@ Jitendex zip ──► select_words ──► data/selection.json
               Jitendex zip ──► build ◄┘
                                       │
                                       ▼
-                              dist/agentdex.zip
+                              dist/supaidex.zip
                                       │
                                   validate
 ```
@@ -33,19 +33,19 @@ Jitendex zip ──► select_words ──► data/selection.json
 ## 1. Pin the source
 
 `data/source.lock.json` records the exact release URL, SHA-256, title, and revision.
-`python -m agentdex.fetch_source` downloads and verifies it. `--latest` resolves a new
+`python -m supaidex.fetch_source` downloads and verifies it. `--latest` resolves a new
 release, shows it, and asks before re-pinning.
 
 Pinning matters: Jitendex updates monthly, and rebuilding from a different release would
 silently change headwords, senses, and examples. Note that the `Jitendex/Jitendex` GitHub
 repository's own Releases page is stale; the data zips are published under
 `stephenmk/stephenmk.github.io` releases (`https://github.com/stephenmk/stephenmk.github.io/releases`).
-`agentdex.source.fetch_latest` queries that repository. The current pin is `2026.11.23.0`,
+`supaidex.source.fetch_latest` queries that repository. The current pin is `2026.11.23.0`,
 whose release page is from November 2026 despite the old-looking page elsewhere.
 
 ## 2. Select the seed vocabulary
 
-`python -m agentdex.select_words --limit 3000`:
+`python -m supaidex.select_words --limit 3000`:
 
 - keeps only entries tagged `★` (Jitendex's high-priority marker),
 - ranks sequences by `data/frequency.json` (headword or reading match),
@@ -58,7 +58,7 @@ Selection is a ranking, not a judgment: a word outside the seed is not "rare".
 
 ## 3. Batch
 
-`python -m agentdex.batch` writes `data/batches/batch-001.json` … and an index. A batch
+`python -m supaidex.batch` writes `data/batches/batch-001.json` … and an index. A batch
 entry looks like this:
 
 ```json
@@ -96,7 +96,7 @@ Rules for batching:
 2. The agent reads `STYLE_GUIDE.md` and writes exactly the output contract below.
 3. A reviewer agent checks a sample of each batch for circular definitions, merged senses,
    machine-translation tone, and leftover English.
-4. `python -m agentdex.merge` rejects structural problems before they reach the build.
+4. `python -m supaidex.merge` rejects structural problems before they reach the build.
 
 Batch assignments are recorded in `docs/qa.md`. When generation is resumed, run
 `python tools/make_todo.py` to write `data/todo/batch-NNN.json` containing only entries that
@@ -106,14 +106,14 @@ do not yet have a generated sequence; agents write `data/generated/todo-batch-NN
 ### API workflow
 
 ```bash
-export AGENTDEX_API_BASE=https://api.example.com/v1
-export AGENTDEX_API_KEY=...
-export AGENTDEX_MODEL=...
-python -m agentdex.generate --workers 4
+export SUPAIDEX_API_BASE=https://api.example.com/v1
+export SUPAIDEX_API_KEY=...
+export SUPAIDEX_MODEL=...
+python -m supaidex.generate --workers 4
 ```
 
 `generate` uses the same output contract and resumes partial files. Any OpenAI-compatible
-chat endpoint works. The prompt is in `agentdex/generate.py`.
+chat endpoint works. The prompt is in `supaidex/generate.py`.
 
 ### Output contract
 
@@ -153,7 +153,7 @@ See [`docs/generation-prompt.md`](generation-prompt.md) for the full contract.
 
 ## 5. Merge
 
-`python -m agentdex.merge`:
+`python -m supaidex.merge`:
 
 - reads every `data/generated/*.json`,
 - checks sense count, definition count and length, example policy, and required fields,
@@ -164,7 +164,7 @@ Partial generation is allowed: ungenerated sequences are skipped and reported.
 
 ## 6. Build
 
-`python -m agentdex.build`:
+`python -m supaidex.build`:
 
 - re-reads the pinned Jitendex rows for the selected sequences,
 - replaces English text nodes in the glossary with generated Japanese,
@@ -173,12 +173,12 @@ Partial generation is allowed: ungenerated sequences are skipped and reported.
 - emits one row per selected variant (variants share the sequence's definitions),
 - writes Yomitan banks (2,500 rows or 4.5 MB each), `index.json`, localized `tag_bank_1.json`,
   and Jitendex's `styles.css`,
-- writes `dist/agentdex.zip` with fixed zip timestamps for reproducible output, plus
+- writes `dist/supaidex.zip` with fixed zip timestamps for reproducible output, plus
   `dist/manifest.json`.
 
 ## 7. Validate
 
-`python -m agentdex.validate dist/agentdex.zip` checks:
+`python -m supaidex.validate dist/supaidex.zip` checks:
 
 - Yomitan v3 index fields and bank layout,
 - 8-element rows and structured-content glossaries,
@@ -204,10 +204,10 @@ data/full/batches/{a,b}/*.json ──► generate (Tier A/B) ──► data/full
 data/full/definitions.jsonl.gz (committed source of truth)
         │  tools/full_port.py build
         ▼
-dist/agentdex-full.zip (all 437,367 rows; 176 banks)
+dist/supaidex-full.zip (all 437,367 rows; 176 banks)
         │
-python -m agentdex.validate dist/agentdex-full.zip --full
-python tools/validate_yomitan.py dist/agentdex-full.zip
+python -m supaidex.validate dist/supaidex-full.zip --full
+python tools/validate_yomitan.py dist/supaidex-full.zip
 python tools/full_repair.py
 ```
 
@@ -220,13 +220,13 @@ symbols. Review/edit/rebuild commands are in
 ## 8. Release
 
 1. `pytest`
-2. `python -m agentdex.fetch_source`
-3. `python -m agentdex.select_words && python -m agentdex.batch` (only when changing
+2. `python -m supaidex.fetch_source`
+3. `python -m supaidex.select_words && python -m supaidex.batch` (only when changing
    coverage)
-4. `python -m agentdex.merge && python -m agentdex.build && python -m agentdex.validate`
+4. `python -m supaidex.merge && python -m supaidex.build && python -m supaidex.validate`
 5. Full port: `python tools/full_port.py build --date YYYY-MM-DD`,
-   `python -m agentdex.validate dist/agentdex-full.zip --full`,
-   `python tools/full_repair.py`, `python tools/validate_yomitan.py dist/agentdex-full.zip`
+   `python -m supaidex.validate dist/supaidex-full.zip --full`,
+   `python tools/full_repair.py`, `python tools/validate_yomitan.py dist/supaidex-full.zip`
 6. Import the zip into Yomitan and Droid Sentence Miner; look up a noun, a verb, an
    adjective, a particle, and an inflected form.
 7. Tag `vX.Y.Z` only when the user explicitly requests a release;
@@ -243,7 +243,7 @@ stay-awake settings afterwards.
 - **`source has N senses, generated M`** — the generator merged or dropped senses; fix the
   batch or regenerate it.
 - **`definition tag ... not in tag bank`** — a Jitendex priority tag was not localized in
-  `agentdex/tags_ja.py`.
+  `supaidex/tags_ja.py`.
 - **`leftover Latin text`** — a note, xref, or paraphrase was not translated.
 - **Build is slow** — the first `select_words` streams all 437k source rows; later steps
   use `data/cache/selected-source.json`.

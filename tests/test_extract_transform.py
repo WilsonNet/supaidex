@@ -2,9 +2,9 @@ import copy
 
 import pytest
 
-from agentdex.extract import flat_senses, parse_entry
-from agentdex.tags_ja import label_for, localize_def_tags, title_for
-from agentdex.transform import apply_generated
+from supaidex.extract import flat_senses, parse_entry
+from supaidex.tags_ja import label_for, localize_def_tags, title_for
+from supaidex.transform import apply_generated
 
 
 def make_row(term="歩く", reading="あるく", english="to walk", example=True):

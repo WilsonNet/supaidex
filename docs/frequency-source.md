@@ -51,7 +51,7 @@ still a derivative, so the attribution stays.
 ### The derived file
 
 Because it adapts Wikipedia text, `data/frequency.json` is distributed under
-**CC BY-SA 4.0**, which is the same license already used for AgentDex data
+**CC BY-SA 4.0**, which is the same license already used for Supaidex data
 (`LICENSE-DATA`). Redistribution of this derived ranking is allowed, including commercial
 use, provided that:
 
@@ -247,7 +247,7 @@ highest-scoring entry only.
 ### 9. JMdict membership and final selection
 
 - Every surviving term must be a surface form in JMdict (`kanji` or `kana`). This makes the
-  file directly usable for an AgentDex/JMdict-derived dictionary; corpus tokens that are
+  file directly usable for an Supaidex/JMdict-derived dictionary; corpus tokens that are
   not dictionary entries are discarded.
 - Drop mixed-script terms (for example full-width digit forms such as `１つ`).
 - Sort by `p` descending, take 10,000, assign `rank` 1..10000.
@@ -336,7 +336,7 @@ No word needed a manual rank fix.
   above. No API keys were used.
 - Raw corpora are not committed. The only artifact this frequency build adds to the
   repository is `data/frequency.json`.
-- `agentdex/select_words.py` reads this file: it accepts the top-level array and matches
+- `supaidex/select_words.py` reads this file: it accepts the top-level array and matches
   on `term` and `reading` using `rank`.
 - Validation performed on the committed file: 10,000 rows, ranks exactly 1..10000,
   non-increasing scores, unique terms, all terms Japanese-script only, no kanji in

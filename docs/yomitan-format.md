@@ -1,6 +1,6 @@
 # Yomitan dictionary format v3 + Droid Sentence Miner importer contract
 
-Actionable build contract for AgentDex. Two consumers must accept the archive:
+Actionable build contract for Supaidex. Two consumers must accept the archive:
 
 - **Yomitan** (browser extension). The format is defined by its JSON schemas, not by prose.
 - **Droid Sentence Miner** (DSM, Android). Its importer is a lenient, streaming reader of the same
@@ -64,11 +64,11 @@ DSM sources, referenced by `path:line` below, all live under
 | File | Required | Yomitan | DSM |
 | --- | --- | --- | --- |
 | `index.json` | yes | required; schema-validated | required; `ImportException("Not a Yomitan dictionary: index.json is missing")` (`YomitanImporter.kt:167-169`) |
-| `term_bank_<N>.json` | yes for AgentDex | optional in principle; validated if present | read if present (`YomitanImporter.kt:254-274`) |
-| `tag_bank_<N>.json` | yes for AgentDex | optional | read (`YomitanImporter.kt:293-304`) |
+| `term_bank_<N>.json` | yes for Supaidex | optional in principle; validated if present | read if present (`YomitanImporter.kt:254-274`) |
+| `tag_bank_<N>.json` | yes for Supaidex | optional | read (`YomitanImporter.kt:293-304`) |
 | `styles.css` | optional | loaded at import, whole file must be non-empty | loaded at import, trimmed check `isNotBlank()` (`YomitanImporter.kt:170`) |
 | `term_meta_bank_<N>.json` | optional (frequency/pitch/IPA) | optional | read (`YomitanImporter.kt:306-317`) |
-| `kanji_bank_<N>.json`, `kanji_meta_bank_<N>.json` | no | optional | imported but not needed by AgentDex |
+| `kanji_bank_<N>.json`, `kanji_meta_bank_<N>.json` | no | optional | imported but not needed by Supaidex |
 | media (images) | optional | any path inside the zip | any path inside the zip |
 
 Yomitan's expected filenames are listed in `docs/making-yomitan-dictionaries.md` (note its typo
@@ -127,9 +127,9 @@ total, ~2–3 MB per bank uncompressed.
 Yomitan schema: `ext/data/schemas/dictionary-index-schema.json`.
 DSM parser: `YomitanIndexParser.parse` (`YomitanImporter.kt:442-474`), model in `DictModels.kt:15-39`.
 
-| Field | Type | Yomitan | DSM | Recommended for AgentDex |
+| Field | Type | Yomitan | DSM | Recommended for Supaidex |
 | --- | --- | --- | --- | --- |
-| `title` | string | **required**; import is refused when another installed dictionary has the same title (`dictionaryExists`) | **required** (`Missing title in index.json`); also used for replacement matching | `"AgentDex"` (stable) |
+| `title` | string | **required**; import is refused when another installed dictionary has the same title (`dictionaryExists`) | **required** (`Missing title in index.json`); also used for replacement matching | `"Supaidex"` (stable) |
 | `revision` | string | **required**; displayed and used for update checks | default `"1"`; used by update check | `"2026.12.14.0"` |
 | `format` | integer `1\|2\|3` | one of `format`/`version` is required (schema `anyOf`); `format` wins over `version` | default `3`; stored; **DSM always parses v3 rows** | `3` |
 | `version` | integer `1\|2\|3` | alias for `format`, copied into `version` at import | stored | omit |
@@ -158,19 +158,19 @@ Two schema rules that silently break builds:
 
 ```json
 {
-  "title": "AgentDex",
+  "title": "Supaidex",
   "format": 3,
   "revision": "2026.12.14.0",
   "sequenced": true,
   "author": "Wilson Neto",
-  "url": "https://github.com/WilsonNet/agentdex",
+  "url": "https://github.com/WilsonNet/supaidex",
   "description": "Monolingual Japanese dictionary for learners. AI-generated definitions of JMdict headwords, in the shape of Jitendex. Build 2026-12-14.",
   "attribution": "Dictionary data derived from JMdict (© Electronic Dictionary Research and Development Group, CC BY-SA 4.0) and Tatoeba example sentences (CC BY 2.0 FR). Structure derived from Jitendex (© Stephen Kraus, CC BY-SA 4.0). Definitions are AI-generated and unreviewed.",
   "sourceLanguage": "ja",
   "targetLanguage": "ja",
   "isUpdatable": true,
-  "indexUrl": "https://github.com/WilsonNet/agentdex/releases/latest/download/agentdex.json",
-  "downloadUrl": "https://github.com/WilsonNet/agentdex/releases/latest/download/agentdex.zip"
+  "indexUrl": "https://github.com/WilsonNet/supaidex/releases/latest/download/supaidex.json",
+  "downloadUrl": "https://github.com/WilsonNet/supaidex/releases/latest/download/supaidex.zip"
 }
 ```
 
@@ -179,7 +179,7 @@ Notes:
 - **Title stability.** DSM replaces an installed dictionary when the title matches exactly, or when
   the title with a trailing `[...]` stripped matches (`findExistingForImport`,
   `YomitanImporter.kt:388-392`, `baseDictionaryTitle` at `:425-426`). A stable title is the safest
-  choice; if you adopt a dated title (`AgentDex [2026.12.14]`), never let two different products
+  choice; if you adopt a dated title (`Supaidex [2026.12.14]`), never let two different products
   share the same base title.
 - **Do not put `jmnedict`, `name dictionary` or `japanese names` in the title.** DSM installs such
   titles at the bottom of the dictionary order (`RecommendedDictionaries.isNameDictionary`,
@@ -212,7 +212,7 @@ DSM mapping: `YomitanImporter.kt:254-274`; model `DictModels.kt:41-51`.
 | 2 | definitionTags | string **or null** per schema | prefer `""` | split on ASCII space; `null` treated as no tags | stored; **`null` becomes the literal string `"null"`** (see 3.4) |
 | 3 | rules | string | `""` = uninflected | split on ASCII space and matched against condition flags | split on `" "` **and `","`**; unknown token → mask bit 0 |
 | 4 | score | number | integer | popularity/ranking | `intOrNull`; a float or string becomes `0` (`:504`) |
-| 5 | glossary | array | must not be empty for AgentDex | one definition per element | raw JSON string stored; parsed at display time |
+| 5 | glossary | array | must not be empty for Supaidex | one definition per element | raw JSON string stored; parsed at display time |
 | 6 | sequence | integer | `0` allowed | grouping key in merge mode; negative values are not grouped | `longOrNull`, else `0`; part of the de-duplication key |
 | 7 | termTags | string | `""` | term-level tags (forms table etc.) | stored **but never displayed** |
 
@@ -253,7 +253,7 @@ loosely, and an **unknown** token makes Yomitan accept every candidate.
   (`glossaryKey`, `:477-478`; `SEPARATE_HOMOGRAPHS` is only enabled for the Wiktionary languages,
   `lang/LookupFeature.kt:51`).
 
-Therefore, for AgentDex:
+Therefore, for Supaidex:
 
 > **Emit exactly one row per `(expression, reading, sequence, definitionTags)`.** Put every sense of
 > that headword into the row's `glossary` array. A second row that differs only in its glossary is
@@ -435,7 +435,7 @@ Collapsed images are a `<details>` (tap), not hover.
 ]
 ```
 
-### 4.7 Maximal valid glossary (every construct AgentDex should support)
+### 4.7 Maximal valid glossary (every construct Supaidex should support)
 
 ```json
 [
@@ -609,7 +609,7 @@ Collapsed images are a `<details>` (tap), not hover.
 ```
 
 Requires a file `img/yomu.png` in the archive. `<<<TARGET>>>` is the mined word placeholder —
-Jitendex wraps it in `<span data-sc-content="example-keyword">`; AgentDex should emit either the
+Jitendex wraps it in `<span data-sc-content="example-keyword">`; Supaidex should emit either the
 plain word or that span.
 
 ---
@@ -665,7 +665,7 @@ This is not hypothetical: 7 of Jitendex's 8 tags contain NBSP (`priority form`, 
 `old kanji form`, `obsolete reading`, `rarely used form`, `irregular form`, `special reading`);
 only `★` has no space.
 
-### 5.4 AgentDex tag set
+### 5.4 Supaidex tag set
 
 Mirror Jitendex: the tag bank holds the **form/variant** tags, not parts of speech. Per-sense POS
 information lives inside the glossary as
@@ -694,7 +694,7 @@ Schema: `ext/data/schemas/dictionary-term-meta-bank-v3-schema.json`. Exactly 3 i
 `[expression, mode, data]`; `mode ∈ {"freq","pitch","ipa"}`; DSM mapping at
 `YomitanImporter.kt:306-317`.
 
-AgentDex does not need this bank for the first release. If added later:
+Supaidex does not need this bank for the first release. If added later:
 
 ### 6.1 Frequency
 
@@ -763,7 +763,7 @@ Consequences:
    entries never have it (only glossary image anchors do). Selectors that work in Yomitan but not DSM
    are exactly the ones that depend on it.
 2. Because DSM appends every installed dictionary's stylesheet to one document, generic selectors
-   (`.tag`, `li`) can leak across dictionaries. Scope by AgentDex-specific `data-sc-content` /
+   (`.tag`, `li`) can leak across dictionaries. Scope by Supaidex-specific `data-sc-content` /
    `data-sc-class` values instead.
 3. Because the same text is nested inside a rule for Anki, the stylesheet must be valid CSS
    **when nested**. Normal rule sets are (native CSS nesting); avoid top-level `@import`, `@charset`
@@ -931,7 +931,7 @@ matching.
 
 ## 9. Validation checklist
 
-Run these as hard assertions in `agentdex.build`/`validate`. Every item is a failure, not a warning.
+Run these as hard assertions in `supaidex.build`/`validate`. Every item is a failure, not a warning.
 
 ### Archive
 
@@ -951,7 +951,7 @@ Run these as hard assertions in `agentdex.build`/`validate`. Every item is a fai
 ### `index.json`
 
 8. `title` is a non-empty string and is not equal to — and does not share its `[...]`-stripped base
-   with — any other dictionary AgentDex ships.
+   with — any other dictionary Supaidex ships.
 9. `revision` matches `^\d+(\.\d+){2,}$` and always has the same number of segments.
 10. `format == 3` (and `version`, if present, is `3`).
 11. `sequenced` is a boolean; it is `true` only if `sequence` values are meaningful.
@@ -1146,13 +1146,13 @@ would therefore pass Yomitan and vanish in DSM — validate `strip()` is non-emp
 
 DSM's header says "format 3 and legacy", but the importer always reads v3 rows
 (`importTerms` destructures 8 positions). Yomitan dispatches to the v1 schema when
-`index.version === 1` (`_getDataBankSchemas`). AgentDex must keep `format: 3`.
+`index.version === 1` (`_getDataBankSchemas`). Supaidex must keep `format: 3`.
 
 ---
 
 ## 11. Yomitan vs DSM difference matrix
 
-| Behaviour | Yomitan | DSM | Action for AgentDex |
+| Behaviour | Yomitan | DSM | Action for Supaidex |
 | --- | --- | --- | --- |
 | Bank ordering | zip entry order | numeric sort of the first digit group | contiguous numbered banks |
 | Format 1/2 | supported | not supported | format 3 only |

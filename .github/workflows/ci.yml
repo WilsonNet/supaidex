@@ -25,13 +25,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -e ".[dev]"
-      - run: python -m agentdex.fetch_source
-      - run: python -m agentdex.build --date 2026-12-14
-      - run: python -m agentdex.validate dist/agentdex.zip
-      - run: python tools/validate_yomitan.py dist/agentdex.zip
+      - run: python -m supaidex.fetch_source
+      - run: python -m supaidex.build --date 2026-12-14
+      - run: python -m supaidex.validate dist/supaidex.zip
+      - run: python tools/validate_yomitan.py dist/supaidex.zip
       - uses: actions/upload-artifact@v4
         with:
-          name: agentdex
+          name: supaidex
           path: |
-            dist/agentdex.zip
+            dist/supaidex.zip
             dist/manifest.json

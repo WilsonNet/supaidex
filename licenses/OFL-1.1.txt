@@ -1,4 +1,4 @@
-AgentDex bundles HanaMinA glyph SVGs (Hanazono Mincho, from the Hanazono font
+Supaidex bundles HanaMinA glyph SVGs (Hanazono Mincho, from the Hanazono font
 project, https://fonts.osdn.jp/hanazono/) via Jitendex. The font software is
 licensed under the SIL Open Font License, Version 1.1. Copyright belongs to the
 Hanazono font project; this file reproduces the license text.

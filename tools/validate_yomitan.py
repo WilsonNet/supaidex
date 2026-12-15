@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Validate a built AgentDex zip against Yomitan's published JSON schemas.
+"""Validate a built Supaidex zip against Yomitan's published JSON schemas.
 
 The schemas are fetched from the Yomitan repository at run time and cached under
 data/cache/yomitan-schemas. They are GPL-3.0; they are used as a test oracle and are not
-part of the AgentDex dictionary or its MIT code.
+part of the Supaidex dictionary or its MIT code.
 """
 
 from __future__ import annotations
@@ -36,7 +36,7 @@ def fetch(name: str) -> dict:
     CACHE.mkdir(parents=True, exist_ok=True)
     path = CACHE / name
     if not path.exists():
-        request = urllib.request.Request(f"{BASE}/{name}", headers={"User-Agent": "AgentDex/0.1"})
+        request = urllib.request.Request(f"{BASE}/{name}", headers={"User-Agent": "Supaidex/0.1"})
         with urllib.request.urlopen(request) as response:
             path.write_bytes(response.read())
     return json.loads(path.read_text(encoding="utf-8"))
@@ -67,8 +67,8 @@ def check(data, schema: dict, label: str) -> int:
 def main() -> None:
     import argparse
 
-    parser = argparse.ArgumentParser(description="Validate dist/agentdex.zip with Yomitan's schemas.")
-    parser.add_argument("path", nargs="?", default="dist/agentdex.zip")
+    parser = argparse.ArgumentParser(description="Validate dist/supaidex.zip with Yomitan's schemas.")
+    parser.add_argument("path", nargs="?", default="dist/supaidex.zip")
     args = parser.parse_args()
     path = Path(args.path)
     if not path.exists():

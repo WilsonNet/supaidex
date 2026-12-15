@@ -20,5 +20,11 @@ data/full/*
 data/generated/*.tmp
 docs/build/
 
+# Impeccable working captures / questions (product + surface records are committed)
+.impeccable/review/
+.impeccable/questions/
+.impeccable/mocks/
+.playwright-mcp/
+
 # OS
 .DS_Store

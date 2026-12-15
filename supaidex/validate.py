@@ -1,4 +1,4 @@
-"""Validate a built AgentDex zip against Yomitan and project rules."""
+"""Validate a built Supaidex zip against Yomitan and project rules."""
 
 from __future__ import annotations
 
@@ -240,8 +240,8 @@ def validate(path: Path, check_source: bool = True, full: bool = False) -> Repor
         title = index.get("title")
         if not isinstance(title, str) or not title.strip():
             report.error("index.json title is empty")
-        elif title != "AgentDex":
-            report.warn(f"index.json title is {title!r}, expected 'AgentDex'")
+        elif title != "Supaidex":
+            report.warn(f"index.json title is {title!r}, expected 'Supaidex'")
         if index.get("isUpdatable"):
             for field in ("indexUrl", "downloadUrl"):
                 url = str(index.get(field, ""))
@@ -407,8 +407,8 @@ def _check_against_source(report: Report, sequence_senses: dict[int, int]) -> No
 def main() -> None:
     import argparse
 
-    parser = argparse.ArgumentParser(description="Validate dist/agentdex.zip.")
-    parser.add_argument("path", nargs="?", default="dist/agentdex.zip")
+    parser = argparse.ArgumentParser(description="Validate dist/supaidex.zip.")
+    parser.add_argument("path", nargs="?", default="dist/supaidex.zip")
     parser.add_argument("--no-source", action="store_true", help="skip the source sense-count cross-check")
     parser.add_argument("--full", action="store_true", help="allow redirect rows and senses without source examples")
     args = parser.parse_args()

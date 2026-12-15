@@ -2,7 +2,7 @@
 
 Read [`STYLE_GUIDE.md`](../STYLE_GUIDE.md) first. This file is the exact input/output
 format for one **seed** batch (`data/batches/batch-NNN.json` →
-`data/generated/<batch>.json`). Follow it literally; `agentdex.merge` rejects deviations.
+`data/generated/<batch>.json`). Follow it literally; `supaidex.merge` rejects deviations.
 The full Jitendex port uses its own compact Tier A/Tier B contract and REST transport in
 [`full-port.md`](full-port.md); it does not invent examples for source-less senses.
 

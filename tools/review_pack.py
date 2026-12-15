@@ -172,7 +172,7 @@ def main() -> None:
             chosen.append((bucket, entry))
 
     lines: list[str] = []
-    lines.append("# AgentDex review pack")
+    lines.append("# Supaidex review pack")
     lines.append("")
     lines.append(f"Seed {args.seed}, {len(chosen)} entries across {', '.join(BUCKET_JA.get(b, b) for b in wanted)}.")
     lines.append("")

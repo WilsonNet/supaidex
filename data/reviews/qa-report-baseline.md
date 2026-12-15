@@ -1,4 +1,4 @@
-# AgentDex QA report
+# Supaidex QA report
 
 - scope: seed (3,000 sequences)
 - entries: 3000
@@ -128,7 +128,7 @@ Legitimate homographs exist, but clusters need a sense-order and register check.
 
 1. Fix `error` and `high` findings by editing the source generated JSON, not
    `definitions.json` or the zip. Find the sequence in `data/generated/*.json`.
-2. Re-run `python -m agentdex.merge && python -m agentdex.build && python -m agentdex.validate dist/agentdex.zip`.
+2. Re-run `python -m supaidex.merge && python -m supaidex.build && python -m supaidex.validate dist/supaidex.zip`.
 3. Use `tools/review_pack.py` to sample entries for semantic review; this report
    cannot judge whether a definition is correct or natural.
 4. Record the review in `data/reviews/`, update `data/reviews/COVERAGE.md`, and

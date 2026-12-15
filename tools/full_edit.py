@@ -17,7 +17,7 @@ Patch JSON shape:
 
 `sense` is 1-based. Only listed fields change. After editing, rebuild and validate:
     python tools/full_port.py build --date 2026-12-15
-    python -m agentdex.validate dist/agentdex-full.zip --full
+    python -m supaidex.validate dist/supaidex-full.zip --full
     python tools/full_repair.py
 """
 

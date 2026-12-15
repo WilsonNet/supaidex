@@ -88,7 +88,7 @@ def _example_box(example_ja: str, paraphrase: str) -> dict:
         "data": {
             "class": "extra-box",
             "content": "example-sentence",
-            "source": "agentdex",
+            "source": "supaidex",
             "source-type": "ai",
         },
         "content": [

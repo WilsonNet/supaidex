@@ -1,7 +1,7 @@
 # NOTICE
 
-AgentDex is a derivative work of **Jitendex**, which is itself derived from **JMdict** and
-includes example sentences from **Tatoeba**. AgentDex is not affiliated with or endorsed by
+Supaidex is a derivative work of **Jitendex**, which is itself derived from **JMdict** and
+includes example sentences from **Tatoeba**. Supaidex is not affiliated with or endorsed by
 Jitendex, EDRDG, Tatoeba or Yomitan.
 
 ## Jitendex
@@ -11,15 +11,15 @@ Jitendex, EDRDG, Tatoeba or Yomitan.
 - URL: https://jitendex.org
 - Source: https://github.com/Jitendex/Jitendex
 - License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
-  for the dictionary files. Jitendex's build code is AGPL-3.0-or-later; AgentDex does not
+  for the dictionary files. Jitendex's build code is AGPL-3.0-or-later; Supaidex does not
   copy or include it.
 - Copyright: © Stephen Kraus 2023–2026
 - Pinned data release: 2026.11.23.0 (`data/source.lock.json`)
 
-AgentDex copies Jitendex's term keys, readings, part-of-speech tags, deinflection rules,
+Supaidex copies Jitendex's term keys, readings, part-of-speech tags, deinflection rules,
 sense structure, form tables, and example sentences, and replaces the English definitions
 with AI-generated Japanese definitions. The result is an adaptation and must be
-distributed under CC BY-SA 4.0 or a BY-SA Compatible License. AgentDex uses CC BY-SA 4.0.
+distributed under CC BY-SA 4.0 or a BY-SA Compatible License. Supaidex uses CC BY-SA 4.0.
 
 ## JMdict / EDRDG
 
@@ -33,14 +33,14 @@ distributed under CC BY-SA 4.0 or a BY-SA Compatible License. AgentDex uses CC B
   Development Group (EDRDG)
 
 JMdict data is used through Jitendex. Entries that derive from JMdict carry a JMdict link
-in their attribution footer. AgentDex does not claim copyright over JMdict material.
+in their attribution footer. Supaidex does not claim copyright over JMdict material.
 
 For software packages, servers and apps that use the files, EDRDG additionally requires:
 acknowledgement in the documentation and on an About/Sources screen (not only a launch
 page); copies of, or links to, the licence and documentation; acknowledgement on each
 screen that displays JMdict-derived entries, unless the entries are mixed with other
 sources, in which case a general acknowledgement is enough; and a procedure for regularly
-updating the data. AgentDex refreshes its pinned Jitendex release from the current Jitendex
+updating the data. Supaidex refreshes its pinned Jitendex release from the current Jitendex
 data release; the refresh procedure is in `docs/licensing.md`.
 
 ## Tatoeba
@@ -71,8 +71,8 @@ Furigana positioning in examples (and any headword ruby) is derived from JmdictF
 - URL: https://github.com/yomidevs/yomitan
 - License: GPL-3.0-or-later (the Yomitan application)
 
-AgentDex produces files in Yomitan's documented dictionary format. The format is a data
-interchange format; AgentDex does not copy Yomitan's source, schemas or stylesheets, and
+Supaidex produces files in Yomitan's documented dictionary format. The format is a data
+interchange format; Supaidex does not copy Yomitan's source, schemas or stylesheets, and
 it is not affiliated with or endorsed by Yomitan.
 
 ## Bundled media
@@ -80,14 +80,14 @@ it is not affiliated with or endorsed by Yomitan.
 Jitendex's dictionary zip contains per-entry graphics (each with its own per-file
 attribution; Jitendex stores a `graphic-attribution` block, often a Wikimedia Commons or
 Flickr link) and HanaMinA glyph SVGs (Hanazono Mincho, SIL Open Font License 1.1).
-AgentDex ships those files so the preserved glossary image nodes resolve in Yomitan:
+Supaidex ships those files so the preserved glossary image nodes resolve in Yomitan:
 
 - **Graphics** (`jitendex/graphics/`): the entry keeps its `graphic-attribution` block with
   the author, source link, and license. Do not strip it.
 - **HanaMinA** (`jitendex/HanaMinA/`): Hanazono font project, SIL OFL 1.1. The license text
   is in `licenses/OFL-1.1.txt`.
 - **Audio**: Jitendex's MDict build contains pronunciation audio from Kanji alive
-  (CC BY 4.0). AgentDex does not ship that audio.
+  (CC BY 4.0). Supaidex does not ship that audio.
 
 ## Frequency ranking
 
@@ -110,7 +110,7 @@ output can be wrong; see the warning in the README.
 
 ## Share-alike
 
-If you redistribute AgentDex, a modified version, or a dictionary built from a substantial
+If you redistribute Supaidex, a modified version, or a dictionary built from a substantial
 part of its data, you must:
 
 1. credit Jitendex, JMdict/EDRDG, Tatoeba, and JmdictFurigana,
@@ -118,7 +118,7 @@ part of its data, you must:
 3. indicate that changes were made,
 4. distribute the adapted data under CC BY-SA 4.0 or a BY-SA Compatible License.
 
-The upstream material remains under its own notices; AgentDex does not claim copyright
+The upstream material remains under its own notices; Supaidex does not claim copyright
 over it. Keep the data updated as EDRDG requires. See
 https://creativecommons.org/licenses/by-sa/4.0/ for the full terms and
 `docs/licensing.md` for the compliance checklist.

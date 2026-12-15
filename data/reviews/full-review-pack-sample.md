@@ -1,4 +1,4 @@
-# AgentDex review pack
+# Supaidex review pack
 
 Seed 1, 8 entries across 動詞, 名詞, 形容詞, 助詞・助動詞・接続詞, 表現・感動詞・ことわざ, 副詞, その他.
 

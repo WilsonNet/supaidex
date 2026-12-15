@@ -14,14 +14,14 @@ from pathlib import Path
 from .paths import SOURCE_LOCK, SOURCE_ZIP
 from .util import fmt_bytes, read_json
 
-USER_AGENT = "AgentDex/0.1 (+https://github.com/WilsonNet/agentdex)"
+USER_AGENT = "Supaidex/0.1 (+https://github.com/WilsonNet/supaidex)"
 
 BANK_RE = __import__("re").compile(r"^term_bank_(\d+)\.json$")
 
 
 def load_lock() -> dict:
     if not SOURCE_LOCK.exists():
-        raise SystemExit(f"missing {SOURCE_LOCK}; run `python -m agentdex.fetch_source --latest` once")
+        raise SystemExit(f"missing {SOURCE_LOCK}; run `python -m supaidex.fetch_source --latest` once")
     return read_json(SOURCE_LOCK)
 
 
@@ -35,7 +35,7 @@ def sha256(path: Path) -> str:
 
 def source_zip() -> Path:
     if not SOURCE_ZIP.exists():
-        raise SystemExit(f"missing {SOURCE_ZIP}; run `python -m agentdex.fetch_source`")
+        raise SystemExit(f"missing {SOURCE_ZIP}; run `python -m supaidex.fetch_source`")
     return SOURCE_ZIP
 
 

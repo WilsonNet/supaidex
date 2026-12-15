@@ -1,7 +1,7 @@
 # Licensing, attribution and compliance
 
 **Status:** compliance reading, not legal advice. This document records what the upstream
-licences say and how AgentDex reads them. It is not a substitute for advice from a lawyer
+licences say and how Supaidex reads them. It is not a substitute for advice from a lawyer
 in your jurisdiction.
 
 **Verified:** 2026-12-14 against Jitendex `2026.11.23.0`, the current EDRDG licence page,
@@ -21,10 +21,10 @@ document says so.
 
 | Part | License | Notes |
 | --- | --- | --- |
-| AgentDex dictionary data | **CC BY-SA 4.0** | Recommended and used. The port is an adaptation of Jitendex, so share-alike applies. |
-| AgentDex build code | **MIT** | Original Python code; no Jitendex or Yomitan code is copied. Data tables embedded in the code (tag labels, localized reference labels) are derived from Jitendex/JMdict and are CC BY-SA 4.0; see 7.8. |
+| Supaidex dictionary data | **CC BY-SA 4.0** | Recommended and used. The port is an adaptation of Jitendex, so share-alike applies. |
+| Supaidex build code | **MIT** | Original Python code; no Jitendex or Yomitan code is copied. Data tables embedded in the code (tag labels, localized reference labels) are derived from Jitendex/JMdict and are CC BY-SA 4.0; see 7.8. |
 | Jitendex dictionary files | **CC BY-SA 4.0** | © Stephen Kraus 2023–2026. |
-| Jitendex build code | **AGPL-3.0-or-later** | Not used by AgentDex. |
+| Jitendex build code | **AGPL-3.0-or-later** | Not used by Supaidex. |
 | JMdict / EDRDG data | **CC BY-SA 4.0 plus EDRDG conditions** | Reached through Jitendex. |
 | Tatoeba sentences | **CC BY 2.0 FR** | Per-sentence attribution; a few Japanese sentences are CC0. |
 | Yomitan application | **GPL-3.0-or-later** | Does not reach a separate dictionary file. |
@@ -32,7 +32,7 @@ document says so.
 **The data cannot be relicensed as MIT, proprietary, CC0 or GPL-2.0.** It can be distributed
 under CC BY-SA 4.0 (recommended) or under a licence Creative Commons has declared a
 **BY-SA Compatible License**. GPL-3.0 is one of those, one-way only. That option exists, but
-AgentDex should not use it as its primary data licence. See section 8.
+Supaidex should not use it as its primary data licence. See section 8.
 
 **The port is an adaptation.** Replacing the English definitions with Japanese does not
 remove the copied expression, the copied example sentences or the copied selection and
@@ -54,7 +54,7 @@ Primary sources:
 
 - Jitendex Legal page: <https://jitendex.org/pages/legal.html>
 - Jitendex repository: <https://github.com/Jitendex/Jitendex>
-- Published Yomitan zip used by AgentDex:
+- Published Yomitan zip used by Supaidex:
   <https://github.com/stephenmk/stephenmk.github.io/releases/tag/2026.11.23.0>
   (pinned in `data/source.lock.json`)
 - `index.json` inside that zip (the authoritative notice for the dictionary files)
@@ -82,12 +82,12 @@ The published `index.json` says:
 **Code vs data.** The repository's current default branch (`dotnet`) has `COPYING` =
 GNU Affero General Public License v3.0, and its source files carry
 `SPDX-License-Identifier: AGPL-3.0-or-later`. That is the licence for Jitendex's build code,
-not for the published dictionary files. The dictionary files are CC BY-SA 4.0. AgentDex
-does not copy Jitendex code, so the AGPL does not apply to AgentDex. Do not copy C# files
+not for the published dictionary files. The dictionary files are CC BY-SA 4.0. Supaidex
+does not copy Jitendex code, so the AGPL does not apply to Supaidex. Do not copy C# files
 from that repository into this MIT-licensed codebase; if you ever do, the copied files are
 AGPL-3.0-or-later and the repository notices must change.
 
-**What AgentDex copies.** Term keys, readings, part-of-speech tags, deinflection rules,
+**What Supaidex copies.** Term keys, readings, part-of-speech tags, deinflection rules,
 sense structure, sense order, notes, cross-references, antonyms, variant/forms tables,
 example sentences, source IDs and per-entry source links. It replaces the English
 definitions and the English example translations with Japanese text. That is an adaptation
@@ -147,17 +147,17 @@ It also imposes conditions that go beyond the plain CC BY-SA 4.0 text:
 Copyright is held by James William Breen and the Electronic Dictionary Research and
 Development Group. The EDRDG notice should say that, not only "EDRDG".
 
-**Implications for AgentDex:**
+**Implications for Supaidex:**
 
 - The index attribution, `NOTICE.md` and every entry footer that uses JMdict data must
   credit JMdict/EDRDG and link to the licence. A general "Sources" screen in a downstream
   app is also required; a startup splash alone is not enough.
-- AgentDex must not claim copyright over JMdict material. It can claim copyright over its
+- Supaidex must not claim copyright over JMdict material. It can claim copyright over its
   own compilation and contributions.
-- For apps and services that use the data, EDRDG requires an update procedure. AgentDex
+- For apps and services that use the data, EDRDG requires an update procedure. Supaidex
   documents a refresh path as the conservative reading and to make downstream compliance
-  easier. `agentdex.source` already pins and can refresh a Jitendex release; that is the
-  update path, because JMdict reaches AgentDex through Jitendex. Record the pinned release
+  easier. `supaidex.source` already pins and can refresh a Jitendex release; that is the
+  update path, because JMdict reaches Supaidex through Jitendex. Record the pinned release
   in the zip notice and keep the refresh command in the README.
 - Commercial use is allowed. MIT code is allowed. No open-source obligation is imposed on
   downstream software by EDRDG.
@@ -214,7 +214,7 @@ Tatoeba's downloads page adds:
   `https://tatoeba.org/en/api_v0/sentence/<id>`. Example 162365 returns
   `"license": "CC BY 2.0 FR"` and `"user": null` because the author was deleted.
 
-**Implications for AgentDex:**
+**Implications for Supaidex:**
 
 - Keep the sentence ID and the sentence link for every Tatoeba example.
 - Add the author name where Tatoeba supplies it. If the author is deleted (`\N` in the
@@ -230,7 +230,7 @@ Tatoeba's downloads page adds:
   practice.
 
 **Current gap:** Jitendex stores only the Japanese sentence ID and a `Tatoeba` link in the
-entry footer. It does not store the author name or the per-sentence licence. AgentDex
+entry footer. It does not store the author name or the per-sentence licence. Supaidex
 currently inherits that gap. The build should enrich each `example-sentence` block with
 `source-author` and `source-license`, or carry a `credits.json` inside the zip mapping
 sentence IDs to authors and licences. Section 5.4 gives the display format.
@@ -279,9 +279,9 @@ evidence that CC-licensed dictionary data is normal in this ecosystem.
 
 - Do not vendor Yomitan's `ext/data/schemas/*.json` files into this repository. Those files
   are part of the GPL-covered codebase.
-- Do not copy Yomitan JavaScript, CSS or build scripts into AgentDex.
+- Do not copy Yomitan JavaScript, CSS or build scripts into Supaidex.
 - Do not copy Jitendex's `styles.css` without keeping its CC BY-SA 4.0 provenance. It is
-  part of the Jitendex data distribution. If AgentDex ships a modified copy, add a header
+  part of the Jitendex data distribution. If Supaidex ships a modified copy, add a header
   comment saying it is derived from Jitendex and licensed CC BY-SA 4.0.
 - The dictionary format itself is a functional data format. Field names such as `title`,
   `revision`, `term_bank_1.json` and the array positions are functional requirements, not
@@ -289,9 +289,9 @@ evidence that CC-licensed dictionary data is normal in this ecosystem.
   schema's expression. Do not copy the schema text itself.
 
 **Yomitan update fields:** do not copy Jitendex's `indexUrl` or `downloadUrl` into
-AgentDex's `index.json`. If `isUpdatable` is true and those fields point at Jitendex,
-Yomitan will offer a Jitendex update over AgentDex. Leave `isUpdatable` absent unless
-AgentDex publishes its own update index with valid `indexUrl`/`downloadUrl`. Do **not** set
+Supaidex's `index.json`. If `isUpdatable` is true and those fields point at Jitendex,
+Yomitan will offer a Jitendex update over Supaidex. Leave `isUpdatable` absent unless
+Supaidex publishes its own update index with valid `indexUrl`/`downloadUrl`. Do **not** set
 it to `false`: Yomitan's importer treats a boolean `isUpdatable` as an updatable
 dictionary and throws `Invalid index data for updatable dictionary` when it is false or the
 URLs are invalid.
@@ -308,13 +308,13 @@ Jitendex's Legal page names these additional sources:
 > Attribution-ShareAlike License.
 
 - **JmdictFurigana**: <https://github.com/Doublevil/JmdictFurigana>. The README says the
-  resource is distributed under the same licence as JMdict (CC BY-SA). If AgentDex keeps
+  resource is distributed under the same licence as JMdict (CC BY-SA). If Supaidex keeps
   Jitendex's ruby/furigana positioning, credit JmdictFurigana.
-- **Kanji alive audio**: CC BY 4.0. AgentDex does not include pronunciation audio. If that
+- **Kanji alive audio**: CC BY 4.0. Supaidex does not include pronunciation audio. If that
   changes, keep the Kanji alive attribution and the per-file licence.
 - **Graphics**: the Jitendex Yomitan zip contains `jitendex/graphics/*.avif` and per-entry
   `graphic` blocks with a `graphic-attribution` link to Wikimedia Commons. Example: the
-  entry for 馬酔木 carries an image by Stan Shebs, CC BY-SA 3.0. If AgentDex copies those
+  entry for 馬酔木 carries an image by Stan Shebs, CC BY-SA 3.0. If Supaidex copies those
   images, it must preserve the attribution and comply with each image's licence. If it
   keeps the `graphic` HTML but not the image files, the popup shows a broken image. Decide
   explicitly: copy the files and the attribution, or strip the `graphic` blocks.
@@ -322,7 +322,7 @@ Jitendex's Legal page names these additional sources:
   their own licence. Do not copy them unless the term HTML needs them and the licence file
   travels with them.
 
-At the time of this review, the AgentDex build reads term banks, `index.json` and
+At the time of this review, the Supaidex build reads term banks, `index.json` and
 `styles.css`, and writes a localized `tag_bank_1.json`; it does not copy graphics, audio
 or HanaMinA files. Because
 `transform.py` deep-copies the Jitendex glossary, `graphic` blocks and their
@@ -362,7 +362,7 @@ exclusive right of translation; Article 2(3) protects translations as original w
 "without prejudice to the copyright in the original work". The same logic applies to a
 close paraphrase that follows the source's sense structure and wording.
 
-AgentDex's Japanese definitions are generated from Jitendex's English glosses. Even if the
+Supaidex's Japanese definitions are generated from Jitendex's English glosses. Even if the
 model paraphrases rather than translates word for word, the definitions follow the source
 sense by sense. They are adaptations of the English glosses, not independent creations.
 The Japanese example paraphrases are adaptations of the English Tatoeba translations and,
@@ -375,7 +375,7 @@ source. The output is a mixture:
 
 - **Upstream material**: Jitendex glosses and structure, JMdict data, Tatoeba sentences,
   furigana positioning, possibly images. These remain under their upstream licences.
-- **AgentDex contributions**: the Japanese definitions, notes, paraphrases and the new
+- **Supaidex contributions**: the Japanese definitions, notes, paraphrases and the new
   compilation. These are licensed CC BY-SA 4.0 by the project.
 
 In the United States, purely AI-generated text may lack human authorship and therefore may
@@ -425,7 +425,7 @@ the two."
 
 So:
 
-- You **may** license AgentDex's contributions to the adaptation under GPL-3.0, and
+- You **may** license Supaidex's contributions to the adaptation under GPL-3.0, and
   distribute the adaptation under GPL-3.0, provided the CC BY-SA attribution and notice
   conditions for the upstream material are met. GPLv3 compatibility satisfies CC BY-SA
   4.0's ShareAlike condition, but it does **not** waive EDRDG's additional conditions
@@ -434,7 +434,7 @@ So:
 - You **may not** relicense Jitendex's or JMdict's material as GPL-3.0 in the sense of
   replacing their licence. Their material remains available under CC BY-SA 4.0 (and, for
   JMdict, EDRDG's additional conditions). A recipient of the GPL-3.0 adaptation must comply
-  with both the GPL-3.0 for AgentDex's contributions and CC BY-SA 4.0 for the upstream
+  with both the GPL-3.0 for Supaidex's contributions and CC BY-SA 4.0 for the upstream
   material.
 - You **may not** use GPL-2.0, MIT, proprietary terms, CC0 or CC BY for the adaptation.
   Those are not BY-SA Compatible Licenses for CC BY-SA 4.0 material and would violate
@@ -464,7 +464,7 @@ So:
 | --- | --- | --- |
 | CC BY-SA 4.0 | Yes | Same licence as upstream; recommended. |
 | CC BY-SA 4.0 or later | Yes | Same licence elements; 4.0 is the natural choice. (3.0 is earlier, not "this version or later"; 4.0 material may not be adapted under 3.0.) |
-| GPL-3.0 | Yes, one-way | A BY-SA Compatible License. Upstream remains CC BY-SA; GPLv3 terms apply to AgentDex's contributions. Not recommended. |
+| GPL-3.0 | Yes, one-way | A BY-SA Compatible License. Upstream remains CC BY-SA; GPLv3 terms apply to Supaidex's contributions. Not recommended. |
 | GPL-2.0 | No | Not a BY-SA Compatible License; no share-alike compatibility. |
 | MIT / Apache-2.0 / proprietary | No | No share-alike; would violate CC BY-SA 4.0 section 3(b). |
 | CC BY 4.0 | No | No share-alike. |
@@ -473,7 +473,7 @@ So:
 
 ### 4.4 If a downstream distributor wants GPLv3
 
-A distributor that combines AgentDex data with GPLv3 code may:
+A distributor that combines Supaidex data with GPLv3 code may:
 
 1. Keep the data under CC BY-SA 4.0 and distribute it alongside the GPLv3 code as a
    separate work (the usual case; mere aggregation does not change either licence).
@@ -482,7 +482,7 @@ A distributor that combines AgentDex data with GPLv3 code may:
    Tatoeba, and state what changed. The upstream material is still available under
    CC BY-SA 4.0.
 
-AgentDex itself should not do option 2 by default. It adds complexity and does not improve
+Supaidex itself should not do option 2 by default. It adds complexity and does not improve
 compliance.
 
 ---
@@ -491,42 +491,42 @@ compliance.
 
 ### 5.1 `index.json`
 
-Use a title that does not present AgentDex as Jitendex. Suggested metadata:
+Use a title that does not present Supaidex as Jitendex. Suggested metadata:
 
 ```json
 {
-  "title": "AgentDex [2026-12-14]",
+  "title": "Supaidex [2026-12-14]",
   "revision": "0.1.0",
-  "author": "Wilson Neto and AgentDex contributors",
-  "url": "https://github.com/WilsonNet/agentdex",
+  "author": "Wilson Neto and Supaidex contributors",
+  "url": "https://github.com/WilsonNet/supaidex",
   "format": 3,
   "sequenced": true,
   "sourceLanguage": "ja",
   "targetLanguage": "ja",
-  "description": "AI-generated monolingual Japanese dictionary adapted from Jitendex. Definitions are unreviewed; use as a study aid, not as an authority. AgentDex is not affiliated with Jitendex, EDRDG, Tatoeba or Yomitan.",
-  "attribution": "AgentDex compilation and contributions © 2026 Wilson Neto and AgentDex contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).\n\nAdapted from Jitendex dictionary files © Stephen Kraus 2023–2026, CC BY-SA 4.0 (https://jitendex.org, https://github.com/Jitendex/Jitendex). Changes: English definitions replaced with AI-generated Japanese definitions; term keys, readings, part-of-speech tags, deinflection rules, sense structure, forms tables, example sentences, and source links retained. AgentDex is not affiliated with or endorsed by Jitendex.\n\nJMdict (EDICT, etc.) dictionary data is provided by the Electronic Dictionary Research and Development Group (EDRDG), CC BY-SA 4.0 (https://www.edrdg.org/edrdg/licence.html). Used via Jitendex. AgentDex does not claim copyright over JMdict material.\n\nExample sentences are provided by Tatoeba contributors, CC BY 2.0 FR (https://tatoeba.org/). Sentence IDs and links are retained; the linked Tatoeba page identifies the sentence author. Japanese paraphrases of the English translations are adaptations of those sentences.\n\nFurigana positioning is derived from JmdictFurigana (https://github.com/Doublevil/JmdictFurigana), CC BY-SA (same as JMdict).\n\nYomitan dictionary format 3. AgentDex contains no Yomitan source code and is not affiliated with Yomitan (GPL-3.0-or-later, https://github.com/yomidevs/yomitan)."
+  "description": "AI-generated monolingual Japanese dictionary adapted from Jitendex. Definitions are unreviewed; use as a study aid, not as an authority. Supaidex is not affiliated with Jitendex, EDRDG, Tatoeba or Yomitan.",
+  "attribution": "Supaidex compilation and contributions © 2026 Wilson Neto and Supaidex contributors, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).\n\nAdapted from Jitendex dictionary files © Stephen Kraus 2023–2026, CC BY-SA 4.0 (https://jitendex.org, https://github.com/Jitendex/Jitendex). Changes: English definitions replaced with AI-generated Japanese definitions; term keys, readings, part-of-speech tags, deinflection rules, sense structure, forms tables, example sentences, and source links retained. Supaidex is not affiliated with or endorsed by Jitendex.\n\nJMdict (EDICT, etc.) dictionary data is provided by the Electronic Dictionary Research and Development Group (EDRDG), CC BY-SA 4.0 (https://www.edrdg.org/edrdg/licence.html). Used via Jitendex. Supaidex does not claim copyright over JMdict material.\n\nExample sentences are provided by Tatoeba contributors, CC BY 2.0 FR (https://tatoeba.org/). Sentence IDs and links are retained; the linked Tatoeba page identifies the sentence author. Japanese paraphrases of the English translations are adaptations of those sentences.\n\nFurigana positioning is derived from JmdictFurigana (https://github.com/Doublevil/JmdictFurigana), CC BY-SA (same as JMdict).\n\nYomitan dictionary format 3. Supaidex contains no Yomitan source code and is not affiliated with Yomitan (GPL-3.0-or-later, https://github.com/yomidevs/yomitan)."
 }
 ```
 
-`revision` is required by Yomitan's index schema; use the AgentDex release version or date,
+`revision` is required by Yomitan's index schema; use the Supaidex release version or date,
 not Jitendex's revision. Keep the Jitendex source revision in `NOTICE.md` or a separate
 `SOURCE.txt` inside the zip.
 
 The readable version of the same attribution:
 
-> AgentDex compilation and contributions © 2026 Wilson Neto and AgentDex contributors,
+> Supaidex compilation and contributions © 2026 Wilson Neto and Supaidex contributors,
 > CC BY-SA 4.0 (<https://creativecommons.org/licenses/by-sa/4.0/>).
 >
 > Adapted from Jitendex dictionary files © Stephen Kraus 2023–2026, CC BY-SA 4.0
 > (<https://jitendex.org>, <https://github.com/Jitendex/Jitendex>). Changes: English
 > definitions replaced with AI-generated Japanese definitions; term keys, readings,
 > part-of-speech tags, deinflection rules, sense structure, forms tables, example
-> sentences, and source links retained. AgentDex is not affiliated with or endorsed by
+> sentences, and source links retained. Supaidex is not affiliated with or endorsed by
 > Jitendex.
 >
 > JMdict (EDICT, etc.) dictionary data is provided by the Electronic Dictionary Research
 > and Development Group (EDRDG), CC BY-SA 4.0
-> (<https://www.edrdg.org/edrdg/licence.html>). Used via Jitendex. AgentDex does not claim
+> (<https://www.edrdg.org/edrdg/licence.html>). Used via Jitendex. Supaidex does not claim
 > copyright over JMdict material.
 >
 > Example sentences are provided by Tatoeba contributors, CC BY 2.0 FR
@@ -537,12 +537,12 @@ The readable version of the same attribution:
 > Furigana positioning is derived from JmdictFurigana
 > (<https://github.com/Doublevil/JmdictFurigana>), CC BY-SA (same as JMdict).
 >
-> Yomitan dictionary format 3. AgentDex contains no Yomitan source code and is not
+> Yomitan dictionary format 3. Supaidex contains no Yomitan source code and is not
 > affiliated with Yomitan (GPL-3.0-or-later, <https://github.com/yomidevs/yomitan>).
 
 ### 5.2 Entry footer
 
-Preserve Jitendex's `attribution` div and add AgentDex's modification marker. Example for
+Preserve Jitendex's `attribution` div and add Supaidex's modification marker. Example for
 an entry that uses JMdict and a Tatoeba sentence:
 
 ```html
@@ -552,10 +552,10 @@ an entry that uses JMdict and a Tatoeba sentence:
   <a href="https://tatoeba.org/en/sentences/show/162365"
      title="Tatoeba sentence 162365 by &lt;author or 'author deleted'&gt;, CC BY 2.0 FR">Tatoeba #162365</a> |
   <a href="https://jitendex.org"
-     title="Jitendex © Stephen Kraus, CC BY-SA 4.0; AgentDex replaced the English definitions">Jitendex</a> |
+     title="Jitendex © Stephen Kraus, CC BY-SA 4.0; Supaidex replaced the English definitions">Jitendex</a> |
   <a href="https://creativecommons.org/licenses/by-sa/4.0/"
-     title="AgentDex data licence">CC BY-SA 4.0</a> |
-  <span data-content="agentdex-modification">AgentDex modifications: CC BY-SA 4.0</span>
+     title="Supaidex data licence">CC BY-SA 4.0</a> |
+  <span data-content="supaidex-modification">Supaidex modifications: CC BY-SA 4.0</span>
 </div>
 ```
 
@@ -581,7 +581,7 @@ EDRDG's sample for a software package fits a downstream app:
 > property of the Electronic Dictionary Research and Development Group, and are used in
 > conformance with the Group's licence.
 
-Use one of these in the "Sources"/"About" screen of any app that displays AgentDex, plus
+Use one of these in the "Sources"/"About" screen of any app that displays Supaidex, plus
 the per-entry footer links.
 
 ### 5.4 Tatoeba per-sentence attribution
@@ -592,7 +592,7 @@ Display format:
 「私は、このＣＤプレイヤーをただで得ました。」
 Tatoeba #162365, by <username> (or "author deleted"), CC BY 2.0 FR
 https://tatoeba.org/en/sentences/show/162365
-Japanese paraphrase by AgentDex, CC BY-SA 4.0
+Japanese paraphrase by Supaidex, CC BY-SA 4.0
 ```
 
 The author name is required "if supplied". Tatoeba supplies it in
@@ -634,11 +634,11 @@ Do not strip these files when re-zipping.
 - [ ] Do not copy Jitendex C# code (AGPL-3.0-or-later) or Yomitan JS/schemas
       (GPL-3.0-or-later) into the MIT codebase.
 - [ ] Do not copy Jitendex's `indexUrl`/`downloadUrl`; leave `isUpdatable` absent, or set
-      it true only with AgentDex's own valid URLs.
+      it true only with Supaidex's own valid URLs.
 - [ ] Include `NOTICE.md`, `LICENSE-DATA`, a `SOURCE.txt` and the attribution in the zip.
 - [ ] Record the pinned Jitendex release and its SHA-256; document the refresh command.
       EDRDG requires an update procedure.
-- [ ] State that AgentDex is not affiliated with or endorsed by Jitendex, EDRDG, Tatoeba or
+- [ ] State that Supaidex is not affiliated with or endorsed by Jitendex, EDRDG, Tatoeba or
       Yomitan.
 - [ ] Use "Jitendex" only descriptively. Do not put it in the dictionary title or imply
       endorsement.
@@ -721,11 +721,11 @@ Mitigations:
 ### 7.3 Share-alike on derived data
 
 - A translation, format conversion, subset, or app database built from a substantial part
-  of AgentDex is Adapted Material and must stay CC BY-SA 4.0 (or a compatible licence).
-- An Anki deck that embeds AgentDex definitions is not automatically a "collection" that
+  of Supaidex is Adapted Material and must stay CC BY-SA 4.0 (or a compatible licence).
+- An Anki deck that embeds Supaidex definitions is not automatically a "collection" that
   escapes share-alike; the copied definitions remain CC BY-SA. The deck's original content
-  can be under another licence, but the AgentDex-derived parts are not.
-- A website that displays AgentDex entries must credit the sources and keep the licence
+  can be under another licence, but the Supaidex-derived parts are not.
+- A website that displays Supaidex entries must credit the sources and keep the licence
   notice. The site's code can be proprietary or MIT; the data cannot.
 - The one-way GPLv3 compatibility is available, but it does not let a redistributor drop
   the CC BY-SA notices.
@@ -736,8 +736,8 @@ Mitigations:
   per-image attribution (for example CC BY-SA 3.0). Copying the term HTML without the
   images produces broken images; copying the images without the attribution violates the
   image licences.
-- Pronunciation audio is Kanji alive, CC BY 4.0. AgentDex does not ship it.
-- HanaMinA SVGs have their own licence file. AgentDex does not ship them.
+- Pronunciation audio is Kanji alive, CC BY 4.0. Supaidex does not ship it.
+- HanaMinA SVGs have their own licence file. Supaidex does not ship them.
 - Furigana positioning is JmdictFurigana, CC BY-SA. Credit it if used.
 - Decision needed in the build: keep images + attribution, or strip `graphic` blocks.
 
@@ -745,28 +745,28 @@ Mitigations:
 
 - **Jitendex**: a project name of Stephen Kraus. Descriptive use ("a port of Jitendex",
   "adapted from Jitendex") is nominative and is what the licence and attribution require.
-  Do not use it as the AgentDex product name, logo, or in a way that suggests endorsement.
-  Do not title the dictionary "Jitendex 日本語版"; use "AgentDex" and explain the
+  Do not use it as the Supaidex product name, logo, or in a way that suggests endorsement.
+  Do not title the dictionary "Jitendex 日本語版"; use "Supaidex" and explain the
   relationship in the description.
-- **AgentDex**: no trademark clearance has been done. An unrelated npm package named
-  `agentdex` and the site `agentdex.store` exist; GitHub has several unrelated `agentdex`
+- **Supaidex**: no trademark clearance has been done. An unrelated npm package named
+  `supaidex` and the site `supaidex.store` exist; GitHub has several unrelated `supaidex`
   repositories. This is a confusion/branding risk, not a licensing blocker. If the project
-  grows, consider a distinctive name or a qualifier such as "AgentDex Japanese Dictionary".
+  grows, consider a distinctive name or a qualifier such as "Supaidex Japanese Dictionary".
 - **Yomitan**: use "Yomitan format" descriptively. Do not imply that Yomitan endorses
-  AgentDex. The dictionary is not an official Yomitan dictionary.
+  Supaidex. The dictionary is not an official Yomitan dictionary.
 - **EDRDG / JMdict / Tatoeba**: use the names only to credit the sources; do not imply
   endorsement.
 
 ### 7.6 EDRDG update requirement
 
 EDRDG's licence is unusual: for software packages, servers and apps that use the files, it
-requires a procedure for regular updating. AgentDex pins a Jitendex release
+requires a procedure for regular updating. Supaidex pins a Jitendex release
 (`data/source.lock.json`) and can refresh it with
-`python -m agentdex.fetch_source --latest`. Document that path in the README and in the
+`python -m supaidex.fetch_source --latest`. Document that path in the README and in the
 zip's `SOURCE.txt`, and refresh on a stated cadence. A frozen 2026 snapshot with no update
 path is the kind of thing EDRDG's licence language targets.
 
-One concrete issue: `agentdex/source.py:fetch_latest` queries
+One concrete issue: `supaidex/source.py:fetch_latest` queries
 `Jitendex/Jitendex/releases/latest`, but the `jitendex-yomitan.zip` assets are published
 under `stephenmk/stephenmk.github.io`. The pinned lock file uses the correct URL;
 `--latest` should be pointed at the same release feed before it can serve as the EDRDG
@@ -779,7 +779,7 @@ updated with it.
 ### 7.7 AI copyright uncertainty
 
 Purely AI-generated text may not be protected by copyright in some jurisdictions. That
-does not weaken the upstream CC BY-SA obligations, but it affects how AgentDex describes
+does not weaken the upstream CC BY-SA obligations, but it affects how Supaidex describes
 its own rights. Use "to the extent of the project's rights" language; do not claim
 exclusive copyright over the AI output. The compilation and human edits are separately
 protectable.
@@ -789,9 +789,9 @@ protectable.
 - The Python build code is original; MIT is fine for the code.
 - Jitendex's current C# code is AGPL-3.0-or-later. Do not copy it into this repository.
 - Yomitan's JavaScript and JSON schemas are GPL-3.0-or-later. Do not vendor them.
-- Some code files embed data derived from Jitendex/JMdict: `agentdex/tags_ja.py` (tag
-  names, categories and descriptions), `agentdex/transform.py` (localized reference,
-  extra-info and language labels), and `agentdex/build.py` (attribution strings, which are
+- Some code files embed data derived from Jitendex/JMdict: `supaidex/tags_ja.py` (tag
+  names, categories and descriptions), `supaidex/transform.py` (localized reference,
+  extra-info and language labels), and `supaidex/build.py` (attribution strings, which are
   notices rather than creative data). The MIT code licence covers the Python; the derived
   tables are CC BY-SA 4.0. Add a header to those files saying so, or move the tables into
   `data/` and keep them under `LICENSE-DATA`. The current `LICENSE-CODE` alone is not a
@@ -806,9 +806,9 @@ protectable.
 
 ### 8.1 What was already accurate
 
-- AgentDex is a derivative of Jitendex; Jitendex is CC BY-SA 4.0.
+- Supaidex is a derivative of Jitendex; Jitendex is CC BY-SA 4.0.
 - JMdict is used through Jitendex; Tatoeba examples are CC BY 2.0 FR.
-- Yomitan is GPL-3.0-or-later and AgentDex does not include Yomitan source code.
+- Yomitan is GPL-3.0-or-later and Supaidex does not include Yomitan source code.
 - The share-alike list (credit, link, indicate changes, distribute under CC BY-SA 4.0) is
   correct as far as it goes.
 
@@ -826,7 +826,7 @@ protectable.
   sentence overstated originality.
 - The Yomitan section stated as fact that the format "is not a derivative of Yomitan
   code". That is the right conclusion, but it is a legal reading, not a licence statement.
-- Jitendex's **graphics/audio/HanaMinA** material was not mentioned. AgentDex does not
+- Jitendex's **graphics/audio/HanaMinA** material was not mentioned. Supaidex does not
   ship it, but a future build could copy it accidentally.
 - The **update procedure** required by EDRDG was not documented.
 - No `NOTICE`/`LICENSE-DATA`/`SOURCE.txt` requirement for the zip was stated.
@@ -852,7 +852,7 @@ No other files were changed by the licensing pass.
 
 Updated after the build was aligned with this review:
 
-1. **`ATTRIBUTION`** now includes AgentDex's CC BY-SA notice, the licence URL, Jitendex's
+1. **`ATTRIBUTION`** now includes Supaidex's CC BY-SA notice, the licence URL, Jitendex's
    years, an explicit changes statement, JmdictFurigana, EDRDG conditions, and the
    no-affiliation note. **Resolved.**
 2. **License files in the zip.** `build.py` writes `NOTICE.md`, `LICENSE-DATA`,

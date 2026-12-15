@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from agentdex.build import (  # noqa: E402
+from supaidex.build import (  # noqa: E402
     ATTRIBUTION,
     BANK_SIZE,
     FIXED_DATE,
@@ -36,14 +36,14 @@ from agentdex.build import (  # noqa: E402
     _tag_bank,
     _dump,
 )
-from agentdex.extract import parse_entry  # noqa: E402
-from agentdex.paths import DEFINITIONS, SELECTION, SOURCE_ZIP  # noqa: E402
-from agentdex.select_words import _is_archaic  # noqa: E402
-from agentdex.source import load_lock, open_zip, read_index, read_styles, term_bank_names  # noqa: E402
-from agentdex.structured import iter_nodes, sc_content  # noqa: E402
-from agentdex.tags_ja import localize_def_tags  # noqa: E402
-from agentdex.transform import apply_generated  # noqa: E402
-from agentdex.util import read_json, write_json  # noqa: E402
+from supaidex.extract import parse_entry  # noqa: E402
+from supaidex.paths import DEFINITIONS, SELECTION, SOURCE_ZIP  # noqa: E402
+from supaidex.select_words import _is_archaic  # noqa: E402
+from supaidex.source import load_lock, open_zip, read_index, read_styles, term_bank_names  # noqa: E402
+from supaidex.structured import iter_nodes, sc_content  # noqa: E402
+from supaidex.tags_ja import localize_def_tags  # noqa: E402
+from supaidex.transform import apply_generated  # noqa: E402
+from supaidex.util import read_json, write_json  # noqa: E402
 
 FULL = ROOT / "data" / "full"
 BATCH_A = FULL / "batches" / "a"
@@ -54,7 +54,7 @@ FAILED = FULL / "failed"
 DEFS_FULL = FULL / "definitions.jsonl.gz"
 META = FULL / "meta.json"
 DIST = ROOT / "dist"
-FULL_ZIP = DIST / "agentdex-full.zip"
+FULL_ZIP = DIST / "supaidex-full.zip"
 MANIFEST_FULL = DIST / "manifest-full.json"
 
 TIER_A_SIZE = 120
@@ -63,7 +63,7 @@ LATIN_RE = re.compile(r"[a-z]{2,}")
 ALLOWED_LATIN = {"AI", "CPU", "DNA", "EU", "ID", "IT", "JR", "OK", "PDF", "QR", "SNS", "TV", "UK", "URL", "US"}
 REDIRECT_RE = re.compile(r"^redirected from (.+)$")
 JSON_OBJECT_RE = re.compile(r"\{.*\}", re.S)
-BULK_DIR = Path("/tmp/agentdex-bulk")
+BULK_DIR = Path("/tmp/supaidex-bulk")
 BULK_CONFIG = {
     "$schema": "https://opencode.ai/config.json",
     "agents": {
@@ -105,7 +105,7 @@ def make_session(model_ref: str) -> str:
     if model == "deepseek-v4.1-flash":
         model_obj["variant"] = "low"
     payload = {
-        "title": "agentdex bulk",
+        "title": "supaidex bulk",
         "agent": "definer",
         "model": model_obj,
         "location": {"directory": str(BULK_DIR)},
@@ -706,14 +706,14 @@ def build_full(date: str) -> None:
         source_index = read_index(source)
         styles = read_styles(source)
         index = {
-            "title": "AgentDex",
+            "title": "Supaidex",
             "format": 3,
             "revision": f"{date.replace('-', '.')}.2",
             "sequenced": True,
-            "author": "Wilson Neto and AgentDex contributors",
-            "url": "https://github.com/WilsonNet/agentdex",
+            "author": "Wilson Neto and Supaidex contributors",
+            "url": "https://github.com/WilsonNet/supaidex",
             "description": (
-                "AgentDex Full is an AI-generated monolingual Japanese port of Jitendex. "
+                "Supaidex Full is an AI-generated monolingual Japanese port of Jitendex. "
                 "It keeps Jitendex's terms, readings, part-of-speech tags, deinflection rules, "
                 "sense structure, form tables, example sentences, links, media, and attribution, "
                 "and replaces English definitions with Japanese definitions. Pre-alpha: AI-generated "
@@ -779,7 +779,7 @@ def build_full(date: str) -> None:
 
         with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
             _write_text(zf, "index.json", json.dumps(index, ensure_ascii=False, indent=2) + "\n")
-            _write_text(zf, "styles.css", "/* AgentDex: Jitendex styles, CC BY-SA 4.0 */\n" + styles)
+            _write_text(zf, "styles.css", "/* Supaidex: Jitendex styles, CC BY-SA 4.0 */\n" + styles)
             _write_text(zf, "tag_bank_1.json", _dump(_tag_bank()))
             for number, bank in enumerate(banks, start=1):
                 _write_text(zf, f"term_bank_{number}.json", "[" + ",".join(bank) + "]\n")
@@ -792,7 +792,7 @@ def build_full(date: str) -> None:
                 _write_text(zf, name, (ROOT / name).read_text(encoding="utf-8"))
             _write_text(zf, "licenses/OFL-1.1.txt", (ROOT / "licenses" / "OFL-1.1.txt").read_text(encoding="utf-8"))
             source_txt = (
-                "AgentDex Full dictionary data\n"
+                "Supaidex Full dictionary data\n"
                 f"Source: Jitendex {source_index.get('title')} ({source_index.get('revision')})\n"
                 f"Source URL: {lock.get('url')}\n"
                 f"Source SHA-256: {lock.get('sha256')}\n"

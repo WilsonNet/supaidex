@@ -1,4 +1,4 @@
-from agentdex.build import _rules_for
+from supaidex.build import _rules_for
 
 
 def row(rules=""):

@@ -3,8 +3,8 @@
 ## Repository layout
 
 ```
-agentdex/
-├── agentdex/            Python package (no runtime dependencies)
+supaidex/
+├── supaidex/            Python package (no runtime dependencies)
 │   ├── source.py        pinned Jitendex download, bank iteration
 │   ├── structured.py    Yomitan structured-content helpers
 │   ├── extract.py       Jitendex row → translatable model
@@ -23,7 +23,14 @@ agentdex/
 │   ├── full_meta.py     cached POS map for full-port review tools
 │   ├── qa_report.py     systematic risk flags (--full for all definitions)
 │   ├── review_pack.py   stratified review packs (--full)
+│   ├── site_data.py     web dictionary data shards/entries/definition index/media
+│   ├── site_fonts.py    self-hosted Japanese font slices for the site
 │   └── validate_yomitan.py  real Yomitan v3 schema check
+├── site/                Astro 7 + Tailwind 4 GitHub Pages site
+│   ├── src/pages/index.astro   shell/search UI/footer
+│   ├── src/styles/global.css   tokens + dictionary components
+│   ├── src/scripts/app.ts      client search, deinflection, views, explore
+│   └── public/favicon.svg      generated dict/fonts are gitignored
 ├── data/
 │   ├── source.lock.json pinned Jitendex release
 │   ├── frequency.json   ranked common words (derived)
@@ -53,8 +60,18 @@ sequence's variants.
 `data/full/definitions.jsonl.gz` by sequence (with source examples/notes/xrefs/antonyms
 preserved), localizes redirect rows (`「X」からの転送`), drops unmatched variant example
 boxes when the variant row has a different example count, and writes
-`dist/agentdex-full.zip` with 176 banks. It does not depend on the gitignored generated
+`dist/supaidex-full.zip` with 176 banks. It does not depend on the gitignored generated
 batches; edit the committed JSONL with `tools/full_edit.py` and rebuild.
+
+## Website
+
+The static web dictionary in `site/` consumes the built full zip via `tools/site_data.py`.
+It does not add dictionary content: it regenerates browser search shards (word/reading
+prefix chunks, single-char top files), entry chunks, definition bigram buckets, browse
+rows, the random pool, and media. `tools/site_fonts.py` fetches self-hosted font slices.
+GitHub Pages builds and deploys it through `.github/workflows/pages.yml`; see
+[`docs/site.md`](site.md) for search strategy research, shard sizes, commands, and limits,
+and [`DESIGN.md`](../DESIGN.md) for the visual system.
 
 Why sequences: Jitendex emits one row per spelling/reading (見る, 観る, みる). Generating a
 definition per row would duplicate work and risk contradictions. The primary row's glossary
@@ -82,7 +99,7 @@ contains the forms table for the whole family, so variants stay coherent.
 ## Yomitan output
 
 ```
-agentdex.zip
+supaidex.zip
 ├── index.json          title, format 3, sequenced, ja/ja, license attribution
 ├── styles.css          Jitendex CSS
 ├── tag_bank_1.json     localized priority/form tags

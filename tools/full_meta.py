@@ -10,8 +10,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from agentdex.source import open_zip, term_bank_names  # noqa: E402
-from agentdex.structured import iter_nodes, sc_class, sc_code, sc_content  # noqa: E402
+from supaidex.source import open_zip, term_bank_names  # noqa: E402
+from supaidex.structured import iter_nodes, sc_class, sc_code, sc_content  # noqa: E402
 
 CACHE = ROOT / "data" / "cache" / "full-pos-map.json"
 POS_CONTENTS = {"part-of-speech-info", "misc-info", "field-info", "dialect-info"}

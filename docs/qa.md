@@ -2,13 +2,13 @@
 
 ## Acceptance criteria
 
-Two artifacts are built: the **seed** (`dist/agentdex.zip`, 3,000 sequences) and the
-**full port** (`dist/agentdex-full.zip`, all 437,367 Jitendex rows / 211,900 real
+Two artifacts are built: the **seed** (`dist/supaidex.zip`, 3,000 sequences) and the
+**full port** (`dist/supaidex-full.zip`, all 437,367 Jitendex rows / 211,900 real
 sequences). A release candidate must satisfy:
 
 1. `pytest` passes.
-2. `python -m agentdex.validate dist/agentdex.zip` reports 0 errors (or
-   `python -m agentdex.validate dist/agentdex-full.zip --full` for the full port).
+2. `python -m supaidex.validate dist/supaidex.zip` reports 0 errors (or
+   `python -m supaidex.validate dist/supaidex-full.zip --full` for the full port).
 3. `python tools/validate_yomitan.py <zip>` reports 0 schema errors (takes ~15 minutes for
    the full 176-bank zip).
 4. Every generated entry covers the Jitendex sense count exactly.
@@ -26,7 +26,7 @@ sequences). A release candidate must satisfy:
 
 ## Automated checks
 
-`agentdex/validate.py` is the executable form of the list above. It reports errors and
+`supaidex/validate.py` is the executable form of the list above. It reports errors and
 warnings separately; warnings do not block a release but must be reviewed. Full-port
 baseline: 0 errors, 2,463 warnings (largely legitimate homograph term/reading pairs across
 sequences and numeric variants).
@@ -50,7 +50,7 @@ Additional checks worth running manually:
 # duplicate headwords that are not sequenced variants
 python - <<'PY'
 import json, zipfile, collections
-z = zipfile.ZipFile("dist/agentdex.zip")
+z = zipfile.ZipFile("dist/supaidex.zip")
 rows = []
 for n in z.namelist():
     if n.startswith("term_bank_"):
@@ -94,7 +94,7 @@ For each sampled entry:
   breadth. Neither is semantically reviewed beyond the seed pilot.
 - **No native-speaker review of every entry.** Spot checks only; 208,900 bulk full-port
   definitions passed automated checks and repair, not semantic review.
-- **Sense alignment is inherited.** If Jitendex merges or splits a sense, AgentDex does the
+- **Sense alignment is inherited.** If Jitendex merges or splits a sense, Supaidex does the
   same. Definitions cannot recover a distinction the source does not make.
 - **Example paraphrases are AI rewrites.** They are not translations and may miss nuance.
   Full QA baseline found 655 paraphrases that repeat/contain the source sentence.
