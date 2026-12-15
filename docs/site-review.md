@@ -148,16 +148,32 @@ home-mobile, search, search-mobile, entry, entry-mobile, def; file pass: 0 findi
 8. **Search input click dead-action check:** focusing/clicking search now reveals a compact
    example-chip assist row (useful + first-viewport tool passes "answers a click").
 
-### Performance notes
+### Performance notes (live, 2026-12-15)
 
-- Initial site JS 39 KB raw / 13 KB gzip; CSS 37 KB raw / 8 KB gzip; HTML small.
+- Initial site JS 39 KB raw / 13 KB gzip; CSS 37 KB raw / 8 KB gzip; HTML ~4 KB gzip.
 - Data chunks: word avg 11.3 KB gzip (max 15.4 KB); entry avg 25 KB gzip (p95 33.5 KB,
-  max 208 KB); posting buckets avg 14.8 KB gzip (max 41.7 KB); meta 7.8 KB gzip;
-  word manifest 25.1 KB gzip; browse 8.8 KB gzip; docs table 3.0 MB gzip lazy.
+  max 208 KB); posting buckets avg 14.8 KB gzip (max 41.7 KB); meta ~10 KB gzip on Pages;
+  word manifest 26.8 KB gzip; browse ~9 KB gzip; docs table 3.0 MB gzip lazy.
 - Shippori Mincho B1 700 self-hosted as 122 unicode-range slices (5.4 MB on disk;
-  stylesheet 111 KB raw / 30 KB gzip; only slices for glyphs on the page load).
-  Definitions/UI use the platform Japanese gothic stack (Hiragino Sans / Yu Gothic /
-  Noto Sans CJK), avoiding the ~1 MB gothic webfont slice burst measured on first load.
+  stylesheet 111 KB raw / 30 KB gzip; only slices for glyphs on the page load). Home
+  loaded 15 slices (~350 KB encoded); the earlier 3-weight gothic webfont loaded ~44
+  slices (~1 MB) on first home view and was removed in favor of the platform Japanese
+  gothic stack for body/UI.
+- GitHub Pages confirmed `content-encoding: gzip` for HTML, JSON, CSS and JS. Live home
+  first load: 22 resources, ~480 KB total. Live word search (`食べた`, `taberu`, `かんじ`)
+  ≈0.32–0.35 s including the 70 ms input debounce/polling; `果物` definition search
+  ≈0.20 s with cached docs table, 385 matches, 12 hydrated snippets.
+- No third-party requests at runtime (fonts self-hosted; no analytics).
+
+### Deployment notes
+
+- Repo renamed to `WilsonNet/supaidex`; Pages enabled with `build_type=workflow` via the
+  GitHub API; workflow run deploys `site/dist`.
+- First deploy job failed once with a transient GitHub OIDC 503 ("Failed to get ID
+  Token"); `gh run rerun --failed` succeeded. Treat that as an infrastructure retry, not a
+  workflow bug.
+- Local checkout is renamed to `/Users/wilsonneto/www/supaidex`; GitHub repo name,
+  package, CLI, zip filenames, docs and links are all `supaidex` / `Supaidex`.
 
 ### Remaining limits (not blocking ship)
 
@@ -165,8 +181,8 @@ home-mobile, search, search-mobile, entry, entry-mobile, def; file pass: 0 findi
   secondary mode, could be sharded further if mobile analytics show pain.
 - Definition snippets only hydrate top 12 rows; rows 13–40 show headword/reading/tags.
 - No kanji detail, audio, pitch accent, or handwriting input in this surface.
-- GitHub Pages gzip behavior for `.json` was verified after deploy (see deployment
-  notes); if Pages ever serves uncompressed JSON, pre-gzip shards + DecompressionStream is
-  the fallback.
-- Local directory rename (`agentdex` → `supaidex`) is completed after deployment; GitHub
-  repo is `WilsonNet/supaidex`.
+- GitHub Pages gzip behavior for `.json` was verified live (see deployment notes); if
+  Pages ever serves uncompressed JSON, pre-gzip shards + DecompressionStream is the
+  fallback.
+- Local checkout directory rename (`agentdex` → `supaidex`) is done at the end of the
+  session; GitHub repo is `WilsonNet/supaidex`.

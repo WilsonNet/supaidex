@@ -14,8 +14,6 @@ on:
       - "NOTICE.md"
       - "LICENSE-DATA"
       - "LICENSE-CODE"
-      - "AGENTS.md"
-      - "docs/**"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 

@@ -144,7 +144,19 @@ Key techniques:
 - Pages pipeline `.github/workflows/pages.yml`: Python install → fetch pinned source →
   `tools/full_port.py build --date 2026-12-15` → `tools/site_data.py` →
   `tools/site_fonts.py` → pnpm install/check/build → upload-pages-artifact → deploy-pages.
-  Push to `main` touching `site/`, `supaidex/`, tools, data, or docs triggers it.
+  Push to `main` touching `site/`, `supaidex/`, tools, data, or license/notice files
+  triggers it (docs-only changes do not redeploy).
+- **Live verification (2026-12-15):** GitHub Pages serves gzip on HTML, JSON, CSS and JS
+  (`meta.json` 10,085 bytes, word manifest 26,755, word chunk 10,841, WotD entry chunk
+  33,539, docs table 3,247,623, fonts CSS 30,415, app CSS 7,990, JS 13,187 on the wire).
+  Home transferred 22 resources / ~480 KB: 15 Shippori slices (~350 KB), fonts CSS 30 KB,
+  app CSS 8 KB, JS 13 KB, data ~75 KB, HTML ~4 KB. Live word searches measured ~0.32–0.35 s
+  end-to-end including the 70 ms input debounce and polling (`食べた`, `taberu`, `かんじ`);
+  definition search `果物` ~0.20 s with docs table cached, 385 matches and 12 hydrated
+  snippets; entry open loaded same-reading homophones and reading/kanji chips. (The first
+  definition search in a fresh session must also download the 3.0 MB gzip docs table.)
+- **Repo rename:** GitHub repository, package, CLI, zips, docs and site all use
+  `supaidex` / `Supaidex`; live URL is `https://wilsonnet.github.io/supaidex/`.
 
 ## Toolchain
 
