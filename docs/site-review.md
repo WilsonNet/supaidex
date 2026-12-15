@@ -173,6 +173,9 @@ Implemented on top of the existing site; full record in [`docs/seo.md`](seo.md).
   entries plus full regex scan of built pages).
 - **Detector:** 0 findings on home 1440/390, static entry 1440/390 after capping
   `.entry-ai-note` at 78ch and tightening description text.
+- **Live verified (commit `ece54e9`):** robots/text, sitemap gzip (2,267 URLs), OG image
+  PNG, static entry gzip HTML with canonical/JSON-LD/title, home SSR head + WebSite/
+  SearchAction; live app home popular links/picks and `食べた→食べる` search work.
 
 ### Performance notes (live, 2026-12-15)
 

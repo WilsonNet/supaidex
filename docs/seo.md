@@ -128,8 +128,13 @@ Validation performed on the built site (script checks, 2026-12-15):
   `og-image.png` 1200×630 exists (107 KB).
 - `impeccable detect`: 0 findings on home (1440/390) and static entry (1440/390) after
   adding a 78ch cap on the entry AI note.
-- Live after deploy (verify): `/supaidex/robots.txt`, `/supaidex/sitemap.xml`,
-  `/supaidex/og-image.png`, `/supaidex/word/<seq>/` return 200 with gzip on HTML/JSON.
+- Live after deploy (2026-12-15, commit `ece54e9`): `/supaidex/robots.txt` 200
+  `text/plain` (82 B); `/supaidex/sitemap.xml` 200 gzip (2,267 URLs);
+  `/supaidex/og-image.png` 200 `image/png` (107,244 B); `/supaidex/word/1204810/` 200
+  gzip HTML (5,298 B) with unique title/description, canonical, `DefinedTerm` JSON-LD
+  and `<h1>柿</h1>`; home SSR HTML has title, canonical, `WebSite`/`SearchAction` and
+  intro `<h1>`. Live app home renders 20 popular static links, static picks, and
+  `食べた` → 食べる search results.
 
 ## Outside the repo (owner actions)
 
