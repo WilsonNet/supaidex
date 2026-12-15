@@ -179,8 +179,8 @@ their quieter tag tints.
 ## Layout
 
 The site is a single centered column, max-width 1320px, with 16–32px gutters. The shell
-is full-bleed indigo: a 64px sticky header, then the search band (input, mode toggle, status,
-optional example chips). Below it a CSS grid gives the dictionary sheet `minmax(0, 1fr)`
+is full-bleed indigo: a 64px sticky header (wordmark/nav left, Yomitan download CTA right),
+then the search band (input, mode toggle, status, optional example chips). Below it a CSS grid gives the dictionary sheet `minmax(0, 1fr)`
 and a 56px fore-edge column on ≥1024px; the sheet has 1px rule borders and 28px inner
 padding (16px on mobile). On smaller screens the kana tabs move above the sheet as a
 full-width 10-column strip sticky under the header, with 44px-tall targets.
@@ -207,6 +207,11 @@ used for △/✕/古/旧/▽/◇ symbols. Borders are 1px rules; section top/bot
 No side-stripe boxes, no angled cuts, no geometric masks.
 
 ## Components
+
+### Header and Yomitan download
+- **Shape:** 64px sticky indigo band; Shippori Mincho wordmark + 日本語 国語辞典 subtitle left; secondary links (今日の言葉, おまかせ, GitHub at ≥1024px) inline; flat sheet download block at the far right (48px tall ≥640px, 44px touch target below).
+- **Download CTA:** Sheet ground with ink text, 1px sheet border, 0px radius — no new saturated field. Two-line copy "Yomitan 用" (0.72rem, muted, 600) + "辞書をダウンロード" (0.84rem, 700) with a 17px stroke download icon at ≥640px; icon + 辞書 below 640px. Links to `/supaidex/supaidex-full.zip` with `download`, `type="application/zip"`, and full aria-label/title (ZIP, 約38 MB).
+- **States:** Hover shifts the block to paper ground and nudges the download icon down 1px; focus-visible uses the yamabuki outline; the CTA keeps 6.4:1+ text contrast. Secondary link labels hide under 768px and GitHub hides under 1024px so the CTA never crowds the wordmark, down to 320px.
 
 ### Search field
 - **Shape:** Full-width rectangular sheet inside the indigo band, 3.5rem tall (4rem ≥640px), 1px sheet/35 border, 0px radius.
@@ -260,6 +265,7 @@ No side-stripe boxes, no angled cuts, no geometric masks.
 - **Do** cap reading measure at ~74ch and keep mobile free of horizontal overflow at 360px.
 - **Do** keep the AI-generated warning visible in the footer and on every entry, with Jitendex/JMdict/Tatoeba attribution intact.
 - **Do** reveal the example-chip row on search focus and keep `/` and Escape working as keyboard accelerators.
+- **Do** keep the Yomitan download CTA visible in the sticky header on home and static entry pages at every width; it is the primary conversion action.
 
 ### Don't:
 - **Don't** add rounded cards, drop shadows, gradients, glass blur, or coloured glow halos.

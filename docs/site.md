@@ -32,6 +32,13 @@ and no analytics.
   button. Xrefs and antonyms remain clickable in the entry body.
 - **Shareable, history-aware URLs**: `?q=`, `&mode=def`, `?row=あ`, `&entry=<sequence>`;
   browser back/forward restores state; no full reload for in-app navigation.
+- **Yomitan download**: the sticky header on home and every static entry page carries a
+  large sheet download CTA (`Yomitan 用 / 辞書をダウンロード`, icon + `辞書` below 640px)
+  linking to `/supaidex/supaidex-full.zip` with `download`/`type="application/zip"`.
+  The Pages workflow copies the freshly built `dist/supaidex-full.zip` (37.5 MiB,
+  39,287,863 bytes) into `site/public/` before the Astro build, so the direct download is
+  always in sync with the site data and needs no release tag. The generated file is
+  gitignored.
 - **Honest framing**: the AI-generated warning is in the footer of every view and on each
   entry; license/attribution links are in the footer; Jitendex/JMdict/Tatoeba attribution
   is rendered per entry.
@@ -120,8 +127,9 @@ Key techniques:
 
 - Astro static output ships one interactive HTML page, one CSS file and one JS module,
   plus **2,266 static entry pages** `/word/<seq>/`, `sitemap.xml` (2,267 URLs),
-  `robots.txt` and `og-image.png`. Entry pages have no JS bundle; they share the CSS/fonts
-  and use a GET search form that submits to the app (`?q=`).
+  `robots.txt`, `og-image.png`, and the 37.5 MiB Yomitan download `supaidex-full.zip`.
+  Entry pages have no JS bundle; they share the CSS/fonts and use a GET search form that
+  submits to the app (`?q=`).
   CSS 37 KB raw / ~8 KB gzip; JS 39 KB raw / ~13 KB gzip (build output; hashes vary).
   Font stylesheet is 111 KB raw / 30 KB gzip; the browser downloads only Shippori slices
   for glyphs actually on the page (122 slices total, 5.4 MB on disk).
@@ -141,14 +149,19 @@ Key techniques:
 
 ### GitHub Pages constraints
 
-- Raw generated site is ~438 MB (dict ~394 MB, fonts, 2,266 static word pages ~34 MB),
-  under the 1 GB published limit; it compresses well in transit. The repository does not
-  store generated data (`site/public/dict/` and `site/public/fonts/` are gitignored).
-- Bandwidth soft limit 100 GB/month: page loads and per-query assets are small; no
-  analytics; shards are immutable and cacheable.
+- Raw generated site is ~476 MB (dict ~394 MB, fonts, 2,266 static word pages ~34 MB,
+  Yomitan zip 37.5 MiB), under the 1 GB published limit; it compresses well in transit.
+  The repository does not store generated data (`site/public/dict/`,
+  `site/public/fonts/` and `site/public/supaidex-full.zip` are gitignored).
+- Bandwidth soft limit 100 GB/month: page loads and per-query assets are small; a full
+  dictionary download is 37.5 MiB (~2,700 downloads before the soft limit), acceptable
+  for current traffic; if downloads grow, mirror the same zip on a GitHub Release and
+  keep the header CTA pointing at the best mirror. No analytics; shards are immutable
+  and cacheable.
 - Pages pipeline `.github/workflows/pages.yml`: Python install → fetch pinned source →
-  `tools/full_port.py build --date 2026-12-15` → `tools/site_data.py` →
-  `tools/site_fonts.py` → pnpm install/check/build → upload-pages-artifact → deploy-pages.
+  `tools/full_port.py build --date 2026-12-15` → `tools/site_data.py` → copy
+  `dist/supaidex-full.zip` to `site/public/supaidex-full.zip` → `tools/site_fonts.py` →
+  pnpm install/check/build → upload-pages-artifact → deploy-pages.
   Push to `main` touching `site/`, `supaidex/`, tools, data, or license/notice files
   triggers it (docs-only changes do not redeploy).
 - **Live verification (2026-12-15):** GitHub Pages serves gzip on HTML, JSON, CSS and JS

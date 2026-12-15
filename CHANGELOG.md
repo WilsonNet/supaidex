@@ -24,6 +24,11 @@ All notable changes to Supaidex are documented here. The format follows
   snippets, focus search suggestions. Deployed by `.github/workflows/pages.yml`.
   `PRODUCT.md`, `.impeccable/surfaces/site-src-pages-index-astro.md`, `docs/site.md`,
   `docs/site-review.md` record product/search/design/review.
+- Yomitan download CTA: sticky header now has a prominent flat sheet download button
+  ("Yomitan 用 / 辞書をダウンロード", compact icon+辞書 on mobile) linking to
+  `/supaidex/supaidex-full.zip` on every page; Pages workflow stages the freshly built
+  37.5 MiB full zip into `site/public/`, and secondary nav labels/GitHub collapse at
+  narrower widths so the CTA always fits.
 - SEO: SSR home content, 2,266 static entry pages `/word/<seq>/` (pool + kana-row tops
   via generated `seo.json`), static popular/same-reading links, unique titles/descriptions,
   canonicals, `hreflang=ja`, Open Graph/Twitter cards + `og-image.png`, JSON-LD (`WebSite`

@@ -50,7 +50,7 @@ today's word, 拾い読み picks on home, and random word. Focus on the search f
 example chips; definition mode shows snippets. Trust comes from density, precision,
 visible attribution, and the honest AI warning.
 
-FIRST VIEWPORT: Deep indigo masthead (Supaidex wordmark + 今日の言葉 / おまかせ / GitHub),
+FIRST VIEWPORT: Deep indigo masthead (Supaidex wordmark + 今日の言葉 / おまかせ / GitHub + flat sheet Yomitan download CTA at the far right, icon+辞書 on mobile),
 then a full-width paper search band with a large standard input and flat 語句/定義 toggle;
 below it the dictionary sheet shows today's word in large Mincho with its reading, tags,
 and first senses, while the right fore-edge rail carries the ten colored kana tabs and the

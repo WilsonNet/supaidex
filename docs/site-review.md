@@ -177,6 +177,30 @@ Implemented on top of the existing site; full record in [`docs/seo.md`](seo.md).
   PNG, static entry gzip HTML with canonical/JSON-LD/title, home SSR head + WebSite/
   SearchAction; live app home popular links/picks and `食べた→食べる` search work.
 
+### Yomitan download CTA (2026-12-15)
+
+The downloadable dictionary was absent from the site chrome; added as the primary header
+action while keeping the fore-edge dictionary world.
+
+- **Design:** flat sheet block on the indigo header, same ground/border language as the
+  search box and active mode button; no new saturated colour (Five-Tab Rule intact).
+  Two-line label `Yomitan 用` (0.72rem muted, 600) + `辞書をダウンロード` (0.84rem, 700)
+  with stroke download icon; compact `辞書` + icon below 640px. 48px tall ≥640px,
+  44px touch target below; hover shifts to paper and nudges icon 1px, focus uses yamabuki
+  outline. Truthful aria-label/title include ZIP and 約38 MB.
+- **Target:** `/supaidex/supaidex-full.zip`, staged by `.github/workflows/pages.yml` from
+  the same `dist/supaidex-full.zip` build used for site data (`download`,
+  `type="application/zip"`; local preview HEAD: 200, `application/zip`,
+  39,287,863 bytes). Present on home and all 2,266 static entry pages.
+- **Responsive:** secondary nav labels hide below 768px (icon-only) and GitHub hides below
+  1024px so the CTA keeps its size without crowding the wordmark. Screenshots reviewed at
+  1440, 1024, 768, 390, 360 and 320px: no horizontal overflow; header stays 64px; CTA
+  remains the largest header control (182×48 desktop, ~81×44 mobile).
+- **Detector:** 0 findings on home and static entry (`word/1204810`) at 1440 and 390, plus
+  entry at 768. `pnpm check` 0 errors; build 2,267 pages.
+- **Live check:** local preview HEAD serves the staged zip as `application/zip`,
+  39,287,863 bytes; header CTA present on all 2,267 built HTML pages.
+
 ### Performance notes (live, 2026-12-15)
 
 - Initial site JS 39 KB raw / 13 KB gzip; CSS 37 KB raw / 8 KB gzip; HTML ~4 KB gzip.

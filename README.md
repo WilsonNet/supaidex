@@ -26,8 +26,10 @@ conjugated forms to dictionary form (食べた → 食べる), searches definiti
 you browsing with 今日の言葉 (word of the day), おまかせ (random word), 拾い読み (daily
 picks), a kana-row fore-edge index, and same-reading/kanji exploration from every entry.
 The site is Astro + Tailwind, built entirely in CI from the pinned source and committed
-full definitions; architecture, search strategy research (SQLite/Turso WASM vs sharded
-JSON), shard sizes, and validation steps are in [`docs/site.md`](docs/site.md). For search
+full definitions; its sticky header has a **Yomitan download** button for the full port
+(`supaidex-full.zip`, 37.5 MB, staged by the same Pages build). Architecture, search
+strategy research (SQLite/Turso WASM vs sharded JSON), shard sizes, and validation steps
+are in [`docs/site.md`](docs/site.md). For search
 engines it ships server-rendered home content plus **2,266 static entry pages**
 (`/supaidex/word/<sequence>/`), unique titles/descriptions, canonical URLs, structured
 data, Open Graph cards, `robots.txt`, and a 2,267-URL `sitemap.xml`; details and audit in
@@ -90,7 +92,9 @@ broad fallback dictionary, not an authority. Full definitions are committed at
 
 ## Install
 
-1. Download `supaidex.zip` from [Releases](https://github.com/WilsonNet/supaidex/releases).
+1. Download `supaidex-full.zip` from the **Yomitan 用 辞書をダウンロード** button in the
+   [online dictionary](https://wilsonnet.github.io/supaidex/) header (direct:
+   `https://wilsonnet.github.io/supaidex/supaidex-full.zip`, 37.5 MB).
 2. **Yomitan** (browser): Settings → Dictionaries → Import dictionary → choose the zip.
 3. **Droid Sentence Miner** (Android): Settings → Dictionaries → Import → choose the zip.
 

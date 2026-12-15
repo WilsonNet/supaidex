@@ -62,6 +62,12 @@ Two artifacts share the title `Supaidex` (stable, so installing one replaces the
   `docs/site-review.md` (critique/audit/detector findings; markdown instead of an
   Impeccable account). Keep the world: cool paper ground, indigo shell, flat five-colour
   kana tabs (藍・若竹・山吹・朱・藤), Shippori Mincho B1 headwords, platform Japanese gothic stack UI.
+- **Yomitan download is the primary CTA:** keep the big flat sheet download button in
+  `SiteHeader.astro` on home and static entry pages (links to `/supaidex/supaidex-full.zip`,
+  compact icon+辞書 under 640px; secondary nav labels hide under 768px, GitHub under
+  1024px). `.github/workflows/pages.yml` copies `dist/supaidex-full.zip` into
+  `site/public/supaidex-full.zip` (gitignored) before the Astro build; don't commit the
+  zip. Check local preview serves `application/zip` with 39,287,863 bytes.
 - Engagement requirements: keep browsing fun — 今日の言葉, おまかせ random, 拾い読み home
   picks, kana-row tabs with browse lists, same-reading homophones and reading/kanji chips
   on entries, definition-search snippets, focus example chips, `/` shortcut.

@@ -48,6 +48,9 @@ jobs:
       - name: Build static dictionary data
         run: python tools/site_data.py
 
+      - name: Stage dictionary download
+        run: cp dist/supaidex-full.zip site/public/supaidex-full.zip
+
       - name: Fetch self-hosted fonts
         run: python tools/site_fonts.py
 
