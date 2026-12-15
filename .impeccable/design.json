@@ -227,12 +227,12 @@
         "purpose": "Result headwords (1.7rem), home picks title (1.3rem), explore title (1.3rem)."
       },
       "body": {
-        "displayName": "Noto Sans JP variable (400–700)",
-        "purpose": "Definitions, examples, UI, labels; 1.04rem/1.85 capped at 74ch."
+        "displayName": "System Japanese Gothic 400–700",
+        "purpose": "Platform Japanese gothic stack (Hiragino Sans / Yu Gothic / Noto Sans CJK) for definitions, examples and UI; 1.04rem/1.85 capped at 74ch."
       },
       "label": {
-        "displayName": "Noto Sans JP variable (400–700)",
-        "purpose": "Tags, mode buttons, source links; floor 0.72rem (11.5px), never below 11px."
+        "displayName": "System Japanese Gothic 500–700",
+        "purpose": "Platform Japanese gothic stack for tags, mode buttons, source links; floor 0.72rem (11.5px), never below 11px."
       }
     },
     "shadows": [],
@@ -275,7 +275,7 @@
       "refersTo": "button-primary",
       "description": "Square indigo action used for opening today's word and prominent next steps.",
       "html": "<a class=\"ds-btn-primary\" href=\"#\">この項目を開く <span aria-hidden=\"true\">→</span></a>",
-      "css": ".ds-btn-primary { display:inline-flex; align-items:center; gap:0.4rem; padding:0.55rem 0.9rem; font-family:\"Noto Sans JP\",sans-serif; font-size:0.82rem; font-weight:500; line-height:1.5; color:#fbfcf8; background:#173642; border:1px solid #173642; border-radius:0; text-decoration:none; transition:background-color 130ms ease-out, border-color 130ms ease-out; } .ds-btn-primary:hover { background:#b33d28; border-color:#b33d28; } .ds-btn-primary:focus-visible { outline:2px solid currentColor; outline-offset:3px; }"
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; gap:0.4rem; padding:0.55rem 0.9rem; font-family:\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Yu Gothic\",\"Noto Sans JP\",\"Noto Sans CJK JP\",sans-serif; font-size:0.82rem; font-weight:500; line-height:1.5; color:#fbfcf8; background:#173642; border:1px solid #173642; border-radius:0; text-decoration:none; transition:background-color 130ms ease-out, border-color 130ms ease-out; } .ds-btn-primary:hover { background:#b33d28; border-color:#b33d28; } .ds-btn-primary:focus-visible { outline:2px solid currentColor; outline-offset:3px; }"
     },
     {
       "name": "Outline action",
@@ -283,7 +283,7 @@
       "refersTo": "button-outline",
       "description": "Square sheet action with ink border for secondary actions (load more, random, filters).",
       "html": "<button type=\"button\" class=\"ds-btn-outline\">さらに表示</button>",
-      "css": ".ds-btn-outline { display:inline-flex; align-items:center; gap:0.4rem; padding:0.55rem 1.05rem; font-family:\"Noto Sans JP\",sans-serif; font-size:0.82rem; font-weight:500; letter-spacing:0.04em; line-height:1.5; color:#14272f; background:#fbfcf8; border:1px solid #14272f; border-radius:0; cursor:pointer; transition:background-color 130ms ease-out, color 130ms ease-out; } .ds-btn-outline:hover { background:#14272f; color:#fbfcf8; } .ds-btn-outline:focus-visible { outline:2px solid currentColor; outline-offset:3px; } .ds-btn-outline:disabled { opacity:0.55; cursor:not-allowed; }"
+      "css": ".ds-btn-outline { display:inline-flex; align-items:center; gap:0.4rem; padding:0.55rem 1.05rem; font-family:\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Yu Gothic\",\"Noto Sans JP\",\"Noto Sans CJK JP\",sans-serif; font-size:0.82rem; font-weight:500; letter-spacing:0.04em; line-height:1.5; color:#14272f; background:#fbfcf8; border:1px solid #14272f; border-radius:0; cursor:pointer; transition:background-color 130ms ease-out, color 130ms ease-out; } .ds-btn-outline:hover { background:#14272f; color:#fbfcf8; } .ds-btn-outline:focus-visible { outline:2px solid currentColor; outline-offset:3px; } .ds-btn-outline:disabled { opacity:0.55; cursor:not-allowed; }"
     },
     {
       "name": "Search input",
@@ -291,7 +291,7 @@
       "refersTo": "search-input",
       "description": "Large square search field on the indigo band; focus reveals a yamabuki outline and example chips.",
       "html": "<div class=\"ds-search-box\" role=\"search\"><svg class=\"ds-search-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><circle cx=\"8.7\" cy=\"8.7\" r=\"5.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"m13 13 4.4 4.4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"/></svg><input class=\"ds-search-input\" type=\"search\" placeholder=\"ことば・読み・ローマ字で検索\" aria-label=\"検索\"></div>",
-      "css": ".ds-search-box { display:flex; align-items:center; height:4rem; background:#fbfcf8; color:#14272f; border:1px solid rgba(251,252,248,0.35); border-radius:0; } .ds-search-box:focus-within { border-color:#fbfcf8; outline:3px solid #d8a127; outline-offset:2px; } .ds-search-icon { flex:0 0 3.5rem; display:grid; place-items:center; color:#4c6066; margin:0 auto; } .ds-search-input { flex:1 1 auto; min-width:0; height:100%; padding:0 0.5rem; font-family:\"Noto Sans JP\",sans-serif; font-size:1.28rem; font-weight:500; color:#14272f; background:transparent; border:0; outline:none; } .ds-search-input::placeholder { color:#4c6066; opacity:1; }"
+      "css": ".ds-search-box { display:flex; align-items:center; height:4rem; background:#fbfcf8; color:#14272f; border:1px solid rgba(251,252,248,0.35); border-radius:0; } .ds-search-box:focus-within { border-color:#fbfcf8; outline:3px solid #d8a127; outline-offset:2px; } .ds-search-icon { flex:0 0 3.5rem; display:grid; place-items:center; color:#4c6066; margin:0 auto; } .ds-search-input { flex:1 1 auto; min-width:0; height:100%; padding:0 0.5rem; font-family:\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Yu Gothic\",\"Noto Sans JP\",\"Noto Sans CJK JP\",sans-serif; font-size:1.28rem; font-weight:500; color:#14272f; background:transparent; border:0; outline:none; } .ds-search-input::placeholder { color:#4c6066; opacity:1; }"
     },
     {
       "name": "Search mode toggle",
@@ -299,7 +299,7 @@
       "refersTo": "mode-active",
       "description": "Flat two-state search mode switch: 語句 / 定義.",
       "html": "<div class=\"ds-mode-toggle\" role=\"group\" aria-label=\"検索の種類\"><button type=\"button\" class=\"ds-mode-btn ds-mode-btn--active\" aria-pressed=\"true\">語句</button><button type=\"button\" class=\"ds-mode-btn\" aria-pressed=\"false\">定義</button></div>",
-      "css": ".ds-mode-toggle { display:inline-flex; border:1px solid rgba(251,252,248,0.3); background:#173642; } .ds-mode-btn { min-width:5.25rem; padding:0.45rem 1rem; font-family:\"Noto Sans JP\",sans-serif; font-size:0.82rem; font-weight:500; letter-spacing:0.08em; color:rgba(251,252,248,0.76); background:transparent; border:0; border-radius:0; cursor:pointer; } .ds-mode-btn + .ds-mode-btn { border-left:1px solid rgba(251,252,248,0.24); } .ds-mode-btn--active { background:#fbfcf8; color:#14272f; } .ds-mode-btn:focus-visible { outline:2px solid currentColor; outline-offset:3px; }"
+      "css": ".ds-mode-toggle { display:inline-flex; border:1px solid rgba(251,252,248,0.3); background:#173642; } .ds-mode-btn { min-width:5.25rem; padding:0.45rem 1rem; font-family:\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Yu Gothic\",\"Noto Sans JP\",\"Noto Sans CJK JP\",sans-serif; font-size:0.82rem; font-weight:500; letter-spacing:0.08em; color:rgba(251,252,248,0.76); background:transparent; border:0; border-radius:0; cursor:pointer; } .ds-mode-btn + .ds-mode-btn { border-left:1px solid rgba(251,252,248,0.24); } .ds-mode-btn--active { background:#fbfcf8; color:#14272f; } .ds-mode-btn:focus-visible { outline:2px solid currentColor; outline-offset:3px; }"
     },
     {
       "name": "Fore-edge kana tabs",
@@ -315,30 +315,30 @@
       "refersTo": "tag-pos",
       "description": "Square filled label for part-of-speech information; misc/field/dialect/star tags use the same box with tints.",
       "html": "<div class=\"ds-tag-row\"><span class=\"ds-tag ds-tag--pos\">名詞</span><span class=\"ds-tag ds-tag--misc\">話し言葉</span><span class=\"ds-tag ds-tag--star\">★</span></div>",
-      "css": ".ds-tag-row { display:flex; flex-wrap:wrap; gap:0.3rem; } .ds-tag { display:inline-flex; align-items:center; padding:0.1rem 0.42rem; font-family:\"Noto Sans JP\",sans-serif; font-size:0.7rem; font-weight:500; line-height:1.5; letter-spacing:0.02em; white-space:nowrap; border:1px solid transparent; border-radius:0; } .ds-tag--pos { background:#173642; color:#fbfcf8; border-color:#173642; } .ds-tag--misc { color:#14272f; background:rgba(216,161,39,0.18); border-color:rgba(216,161,39,0.65); } .ds-tag--star { color:#6b4700; background:rgba(216,161,39,0.34); border-color:#d8a127; font-weight:700; }"
+      "css": ".ds-tag-row { display:flex; flex-wrap:wrap; gap:0.3rem; } .ds-tag { display:inline-flex; align-items:center; padding:0.1rem 0.42rem; font-family:\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Yu Gothic\",\"Noto Sans JP\",\"Noto Sans CJK JP\",sans-serif; font-size:0.7rem; font-weight:500; line-height:1.5; letter-spacing:0.02em; white-space:nowrap; border:1px solid transparent; border-radius:0; } .ds-tag--pos { background:#173642; color:#fbfcf8; border-color:#173642; } .ds-tag--misc { color:#14272f; background:rgba(216,161,39,0.18); border-color:rgba(216,161,39,0.65); } .ds-tag--star { color:#6b4700; background:rgba(216,161,39,0.34); border-color:#d8a127; font-weight:700; }"
     },
     {
       "name": "Result row",
       "kind": "custom",
       "description": "Compact dictionary-row link: Mincho headword, reading, tags and definition snippet, separated by hairlines.",
       "html": "<a class=\"ds-result-row\" href=\"#\"><span class=\"ds-result-main\"><span class=\"ds-result-term\" lang=\"ja\">食べる</span><span class=\"ds-result-reading\" lang=\"ja\">たべる</span><span class=\"ds-tag ds-tag--pos\">一段動詞</span></span><span class=\"ds-result-def\" lang=\"ja\">食物を口に入れ、かんで飲み込む。</span><span class=\"ds-result-arrow\" aria-hidden=\"true\">→</span></a>",
-      "css": ".ds-result-row { display:grid; grid-template-columns:minmax(8rem,12.5rem) minmax(0,1fr) 1.25rem; align-items:start; gap:0 1.25rem; padding:1rem 0.5rem; color:#14272f; text-decoration:none; border-bottom:1px solid #c6d1cc; transition:background-color 120ms ease-out; } .ds-result-row:hover { background:rgba(23,54,66,0.05); } .ds-result-row:focus-visible { outline:2px solid currentColor; outline-offset:3px; } .ds-result-main { display:flex; flex-direction:column; align-items:flex-start; } .ds-result-term { font-family:\"Shippori Mincho B1\",serif; font-size:1.7rem; font-weight:700; line-height:1.25; } .ds-result-reading { margin-top:0.15rem; font-family:\"Noto Sans JP\",sans-serif; font-size:0.82rem; color:#4c6066; } .ds-result-def { font-family:\"Noto Sans JP\",sans-serif; font-size:0.92rem; line-height:1.72; padding-top:0.18rem; } .ds-result-arrow { color:#99aca4; text-align:center; padding-top:0.4rem; }"
+      "css": ".ds-result-row { display:grid; grid-template-columns:minmax(8rem,12.5rem) minmax(0,1fr) 1.25rem; align-items:start; gap:0 1.25rem; padding:1rem 0.5rem; color:#14272f; text-decoration:none; border-bottom:1px solid #c6d1cc; transition:background-color 120ms ease-out; } .ds-result-row:hover { background:rgba(23,54,66,0.05); } .ds-result-row:focus-visible { outline:2px solid currentColor; outline-offset:3px; } .ds-result-main { display:flex; flex-direction:column; align-items:flex-start; } .ds-result-term { font-family:\"Shippori Mincho B1\",serif; font-size:1.7rem; font-weight:700; line-height:1.25; } .ds-result-reading { margin-top:0.15rem; font-family:\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Yu Gothic\",\"Noto Sans JP\",\"Noto Sans CJK JP\",sans-serif; font-size:0.82rem; color:#4c6066; } .ds-result-def { font-family:\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Yu Gothic\",\"Noto Sans JP\",\"Noto Sans CJK JP\",sans-serif; font-size:0.92rem; line-height:1.72; padding-top:0.18rem; } .ds-result-arrow { color:#99aca4; text-align:center; padding-top:0.4rem; }"
     },
     {
       "name": "Entry header",
       "kind": "custom",
       "description": "Dictionary-page headword block: large Mincho term, tracked reading, flags and variant line.",
       "html": "<header class=\"ds-entry-head\"><h1 class=\"ds-entry-term\" lang=\"ja\">掲示</h1><p class=\"ds-entry-reading\" lang=\"ja\">けいじ</p><div class=\"ds-tag-row\"><span class=\"ds-tag ds-tag--star\">★</span></div></header>",
-      "css": ".ds-entry-head { padding-bottom:1.1rem; border-bottom:1px solid #c6d1cc; } .ds-entry-term { margin:0; font-family:\"Shippori Mincho B1\",serif; font-size:clamp(2.35rem,6vw,4rem); font-weight:700; line-height:1.16; letter-spacing:0.01em; color:#14272f; } .ds-entry-reading { margin:0.4rem 0 0; font-family:\"Noto Sans JP\",sans-serif; font-size:0.98rem; font-weight:500; letter-spacing:0.08em; color:#4c6066; } .ds-tag-row { display:flex; gap:0.35rem; margin-top:0.65rem; }"
+      "css": ".ds-entry-head { padding-bottom:1.1rem; border-bottom:1px solid #c6d1cc; } .ds-entry-term { margin:0; font-family:\"Shippori Mincho B1\",serif; font-size:clamp(2.35rem,6vw,4rem); font-weight:700; line-height:1.16; letter-spacing:0.01em; color:#14272f; } .ds-entry-reading { margin:0.4rem 0 0; font-family:\"Hiragino Sans\",\"Hiragino Kaku Gothic ProN\",\"Yu Gothic\",\"Noto Sans JP\",\"Noto Sans CJK JP\",sans-serif; font-size:0.98rem; font-weight:500; letter-spacing:0.08em; color:#4c6066; } .ds-tag-row { display:flex; gap:0.35rem; margin-top:0.65rem; }"
     }
   ],
   "narrative": {
     "northStar": "The Fore-Edge Index",
-    "overview": "Supaidex borrows its visual world from a physical Japanese 国語辞典: a cool, thin-paper page dense with Mincho headwords and restrained rules, and the coloured thumb tabs on its fore edge. The site is a working dictionary first; the world enters through a committed indigo shell and paper ground, a five-colour kana-row index that visibly protrudes at the edge of the results sheet, and the typographic contrast between Shippori Mincho B1 headwords and Noto Sans JP definitions.\n\nThe default it refuses is Jisho's neutral link list and the generic SaaS search shell. It also avoids the cream-paper + serif + terracotta look that Japanese-themed sites default to: the paper is a cool pale celadon-grey, the shell is deep indigo, and the saturated colour belongs to the kana tabs as functional navigation. There are no rounded cards, no drop shadows, and no gradients; depth comes from paper/sheet contrast, hairlines, and flat tinted fields.",
+    "overview": "Supaidex borrows its visual world from a physical Japanese 国語辞典: a cool, thin-paper page dense with Mincho headwords and restrained rules, and the coloured thumb tabs on its fore edge. The site is a working dictionary first; the world enters through a committed indigo shell and paper ground, a five-colour kana-row index that visibly protrudes at the edge of the results sheet, and the typographic contrast between Shippori Mincho B1 headwords and system Japanese gothic definitions.\n\nThe default it refuses is Jisho's neutral link list and the generic SaaS search shell. It also avoids the cream-paper + serif + terracotta look that Japanese-themed sites default to: the paper is a cool pale celadon-grey, the shell is deep indigo, and the saturated colour belongs to the kana tabs as functional navigation. There are no rounded cards, no drop shadows, and no gradients; depth comes from paper/sheet contrast, hairlines, and flat tinted fields.",
     "keyCharacteristics": [
       "Deep indigo masthead/search band and footer enclosing a cool paper ground with a lighter dictionary sheet.",
       "Ten flat, full-colour kana-row tabs (あ〜わ) that cycle through 藍・若竹・山吹・朱・藤 and protrude when active.",
-      "Shippori Mincho B1 700 for headwords and titles; Noto Sans JP for definitions, controls, and metadata.",
+      "Shippori Mincho B1 700 for headwords and titles; the platform Japanese gothic stack for definitions, controls, and metadata.",
       "Hairline rules, square corners, flat tinted boxes, and compact dictionary-row density.",
       "One authored interaction: the active fore-edge tab and the focus outline on the search box."
     ],
@@ -350,14 +350,14 @@
       },
       {
         "name": "The Headword Rule",
-        "body": "Headwords are always Shippori Mincho B1 700; readings are always Noto Sans JP, slightly smaller, muted, and tracked out. Never set a Japanese headword in the sans stack.",
+        "body": "Headwords are always Shippori Mincho B1 700; readings are always the platform gothic stack, slightly smaller, muted, and tracked out. Never set a Japanese headword in the sans stack.",
         "section": "typography"
       }
     ],
     "dos": [
       "Do keep the page on cool paper #edf1eb with a lighter sheet #fbfcf8 and an indigo #173642 shell; put the primary reading material on the sheet.",
       "Do keep all corners at 0px; use 1px #c6d1cc rules and 2px ink section rules for structure.",
-      "Do set every headword in Shippori Mincho B1 700 and every control/definition in Noto Sans JP.",
+      "Do set every headword in Shippori Mincho B1 700 and every control/definition in the platform Japanese gothic stack.",
       "Do keep functional text at ≥11px (0.72rem is the label floor) and preserve 4.5:1 contrast for muted/placeholder text.",
       "Do use the five tab colours only on the kana tabs and their small tag/box echoes; let the active tab protrude and outline in ink.",
       "Do cap reading measure at ~74ch and keep mobile free of horizontal overflow at 360px.",

@@ -34,7 +34,7 @@ through the contract and evidence checks below instead).
     today's word in Mincho, live fore-edge tabs with active row protruding; no marketing
     hero. Desktop and mobile verified visually.
   - *World:* cool paper, indigo shell, five flat tab colours (藍 #2d5b7a, 若竹 #46745a,
-    山吹 #d8a127, 朱 #b33d28, 藤 #6f5b91), Shippori Mincho B1 + Noto Sans JP,
+    山吹 #d8a127, 朱 #b33d28, 藤 #6f5b91), Shippori Mincho B1 + platform Japanese gothic stack,
     hairlines, square corners, no shadows/gradients/rounded cards.
   - *Story:* search → ranked dictionary rows → entry senses/examples/xrefs → same-reading
     homophones and kanji/reading chips → tabs/home picks/random keep browsing. All
@@ -154,9 +154,10 @@ home-mobile, search, search-mobile, entry, entry-mobile, def; file pass: 0 findi
 - Data chunks: word avg 11.3 KB gzip (max 15.4 KB); entry avg 25 KB gzip (p95 33.5 KB,
   max 208 KB); posting buckets avg 14.8 KB gzip (max 41.7 KB); meta 7.8 KB gzip;
   word manifest 25.1 KB gzip; browse 8.8 KB gzip; docs table 3.0 MB gzip lazy.
-- Fonts self-hosted as 246 unicode-range slices (10.9 MB on disk; page loads only needed
-  slices; Noto Sans JP variable 400–700 shares one slice per range instead of three
-  static weights). No third-party requests at runtime.
+- Shippori Mincho B1 700 self-hosted as 122 unicode-range slices (5.4 MB on disk;
+  stylesheet 111 KB raw / 30 KB gzip; only slices for glyphs on the page load).
+  Definitions/UI use the platform Japanese gothic stack (Hiragino Sans / Yu Gothic /
+  Noto Sans CJK), avoiding the ~1 MB gothic webfont slice burst measured on first load.
 
 ### Remaining limits (not blocking ship)
 

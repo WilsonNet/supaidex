@@ -52,7 +52,7 @@ Two artifacts share the title `Supaidex` (stable, so installing one replaces the
   (direction contract: 国語辞典 fore-edge thumb index world, `seed:96535566696a4f5b`), and
   `docs/site-review.md` (critique/audit/detector findings; markdown instead of an
   Impeccable account). Keep the world: cool paper ground, indigo shell, flat five-colour
-  kana tabs (藍・若竹・山吹・朱・藤), Shippori Mincho B1 headwords, Noto Sans JP UI.
+  kana tabs (藍・若竹・山吹・朱・藤), Shippori Mincho B1 headwords, platform Japanese gothic stack UI.
 - Engagement requirements: keep browsing fun — 今日の言葉, おまかせ random, 拾い読み home
   picks, kana-row tabs with browse lists, same-reading homophones and reading/kanji chips
   on entries, definition-search snippets, focus example chips, `/` shortcut.

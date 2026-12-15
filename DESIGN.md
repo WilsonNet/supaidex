@@ -35,13 +35,13 @@ typography:
     lineHeight: 1.25
     letterSpacing: "0.01em"
   body:
-    fontFamily: "Noto Sans JP, Hiragino Sans, Yu Gothic, sans-serif"
+    fontFamily: "Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans JP, Noto Sans CJK JP, sans-serif"
     fontSize: "1.04rem"
     fontWeight: 400
     lineHeight: 1.85
     letterSpacing: "0.01em"
   label:
-    fontFamily: "Noto Sans JP, Hiragino Sans, Yu Gothic, sans-serif"
+    fontFamily: "Hiragino Sans, Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans JP, Noto Sans CJK JP, sans-serif"
     fontSize: "0.72rem"
     fontWeight: 500
     lineHeight: 1.5
@@ -114,7 +114,7 @@ page dense with Mincho headwords and restrained rules, and the coloured thumb ta
 fore edge. The site is a working dictionary first; the world enters through a committed
 indigo shell and paper ground, a five-colour kana-row index that visibly protrudes at the
 edge of the results sheet, and the typographic contrast between Shippori Mincho B1
-headwords and Noto Sans JP definitions.
+headwords and system Japanese gothic definitions.
 
 The default it refuses is Jisho's neutral link list and the generic SaaS search shell. It
 also avoids the cream-paper + serif + terracotta look that Japanese-themed sites default
@@ -126,7 +126,7 @@ tinted fields.
 **Key Characteristics:**
 - Deep indigo masthead/search band and footer enclosing a cool paper ground with a lighter dictionary sheet.
 - Ten flat, full-colour kana-row tabs (あ〜わ) that cycle through 藍・若竹・山吹・朱・藤 and protrude when active.
-- Shippori Mincho B1 700 for headwords and titles; Noto Sans JP for definitions, controls, and metadata.
+- Shippori Mincho B1 700 for headwords and titles; the platform Japanese gothic stack for definitions, controls, and metadata.
 - Hairline rules, square corners, flat tinted boxes, and compact dictionary-row density.
 - One authored interaction: the active fore-edge tab and the focus outline on the search box.
 
@@ -162,8 +162,8 @@ their quieter tag tints.
 ## Typography
 
 **Display Font:** Shippori Mincho B1 (700), fallback Hiragino Mincho ProN / Yu Mincho / serif.
-**Body Font:** Noto Sans JP variable (400–700), fallback Hiragino Sans / Yu Gothic / sans-serif.
-**Label Font:** Noto Sans JP (500/700) at small sizes with tracking; no monospace costume.
+**Body Font:** System Japanese gothic stack, fallback Hiragino Sans / Yu Gothic / sans-serif.
+**Label Font:** System Japanese gothic stack (500/700) at small sizes with tracking; no monospace costume.
 
 **Character:** Mincho gives headwords the authority and calligraphic cut of a printed dictionary; the humanist Gothic keeps definitions, ruby, tags, and controls plain and readable. Ruby is set in 0.72rem Gothic so it never falls below legibility.
 
@@ -174,7 +174,7 @@ their quieter tag tints.
 - **Body** (400, 1.04rem, 1.85): Definitions, capped at 74ch for a comfortable Japanese measure; examples and extras at 0.84–0.98rem.
 - **Label** (500/700, 0.72–0.82rem, 0.04–0.08em tracking): Mode toggle, tags, source links, form labels. Functional text never goes below 11px (0.6875rem); the smallest label is 0.72rem.
 
-**The Headword Rule.** Headwords are always Shippori Mincho B1 700; readings are always Noto Sans JP, slightly smaller, muted, and tracked out. Never set a Japanese headword in the sans stack.
+**The Headword Rule.** Headwords are always Shippori Mincho B1 700; readings are always the system gothic stack, slightly smaller, muted, and tracked out. Never set a Japanese headword in the sans stack.
 
 ## Layout
 
@@ -252,7 +252,7 @@ No side-stripe boxes, no angled cuts, no geometric masks.
 ### Do:
 - **Do** keep the page on cool paper #edf1eb with a lighter sheet #fbfcf8 and an indigo #173642 shell; put the primary reading material on the sheet.
 - **Do** keep all corners at 0px; use 1px #c6d1cc rules and 2px ink section rules for structure.
-- **Do** set every headword in Shippori Mincho B1 700 and every control/definition in Noto Sans JP.
+- **Do** set every headword in Shippori Mincho B1 700 and every control/definition in the system Japanese gothic stack.
 - **Do** keep functional text at ≥11px (0.72rem is the label floor) and preserve 4.5:1 contrast for muted/placeholder text.
 - **Do** use the five tab colours only on the kana tabs and their small tag/box echoes; let the active tab protrude and outline in ink.
 - **Do** cap reading measure at ~74ch and keep mobile free of horizontal overflow at 360px.

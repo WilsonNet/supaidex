@@ -118,15 +118,15 @@ Key techniques:
 
 - Astro static output ships one HTML page, one CSS file and one JS module:
   CSS 37 KB raw / ~8 KB gzip; JS 39 KB raw / ~13 KB gzip (build output; hashes vary).
-  Font stylesheet is 221 KB raw / 61 KB gzip; the browser downloads only needed unicode
-  slices (typically ~15–25 slices per page, not all 246).
+  Font stylesheet is 111 KB raw / 30 KB gzip; the browser downloads only Shippori slices
+  for glyphs actually on the page (122 slices total, 5.4 MB on disk).
 - No UI framework runtime; client is vanilla TypeScript (`site/src/scripts/app.ts`).
 - Fonts are fetched at build time by `tools/site_fonts.py` (Google Fonts unicode-range
-  slices, 246 files / 10.9 MB total, self-hosted under `site/public/fonts/`). The browser
-  downloads only slices containing glyphs actually on the page; no third-party request at
-  runtime. Fonts: Shippori Mincho B1 700 for headwords, Noto Sans JP variable (400–700)
-  for UI and definitions (one variable file per unicode slice, so 400–700 weights share
-  downloads).
+  slices for self-hosted Shippori Mincho B1 700, under `site/public/fonts/`). No
+  third-party request at runtime. Definitions and UI use the platform Japanese gothic
+  stack (`"Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans JP",
+  "Noto Sans CJK JP", sans-serif`) with no body webfont download; this replaced a
+  3-weight gothic webfont that loaded ~44 slices (~1 MB) on first home view.
 - Initial page fetch: HTML + CSS + JS (~25 KB gzip combined) + meta (7.8 KB gzip) + font
   slices on demand + WotD entry chunk (~25 KB gzip avg). Word manifest (25.1 KB gzip) is
   prefetched in parallel; `browse.json` (8.8 KB) only for 拾い読み/tab views.

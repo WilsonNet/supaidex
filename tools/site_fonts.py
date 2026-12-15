@@ -20,7 +20,6 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "public" / "fonts"
 FAMILIES = (
     "Shippori+Mincho+B1:wght@700",
-    "Noto+Sans+JP:wght@400..700",
 )
 CSS_URL = (
     "https://fonts.googleapis.com/css2?"

@@ -39,7 +39,7 @@ search shell.
 OWN-WORLD: Cool thin-paper ground (#edf1eb) and lighter sheet (#fbfcf8), deep indigo ink
 (#14272f) and shell (#173642), hairline indigo rules, full-flat kana-row thumb tabs in five
 和色 (藍 #2d5b7a, 若竹 #46745a, 山吹 #d8a127, 朱 #b33d28, 藤 #6f5b91) painted only on the
-live fore-edge index, Shippori Mincho B1 700 for headwords, Noto Sans JP for UI and
+live fore-edge index, Shippori Mincho B1 700 for headwords, platform Japanese gothic stack for UI and
 definitions. No rounded cards, no shadows, no gradients.
 
 STORY: The visitor types a word, reading, or romaji and immediately sees compact dictionary
