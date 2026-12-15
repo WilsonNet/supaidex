@@ -2,7 +2,7 @@
 
 @theme {
   --font-mincho: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
-  --font-gothic: "Zen Kaku Gothic New", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --font-gothic: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
 
   --color-paper: #edf1eb;
   --color-sheet: #fbfcf8;
@@ -324,6 +324,7 @@ button:disabled {
 }
 
 .view-note {
+  max-width: 78ch;
   padding: 0.65rem 0;
   font-size: 0.82rem;
   line-height: 1.7;
@@ -389,6 +390,7 @@ button:disabled {
 .result-def {
   grid-area: def;
   min-width: 0;
+  max-width: 72ch;
   font-size: 0.92rem;
   line-height: 1.72;
   color: color-mix(in srgb, var(--color-ink) 88%, transparent);
@@ -762,6 +764,7 @@ button:disabled {
 
 .sense-body {
   min-width: 0;
+  max-width: 74ch;
 }
 
 .defs {

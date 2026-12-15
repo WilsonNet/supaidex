@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T14:50:00.000Z",
+  "title": "Design System: Supaidex",
+  "extensions": {
+    "colorMeta": {
+      "indigo-shell": {
+        "role": "primary",
+        "displayName": "Indigo Shell",
+        "description": "Shell ground for masthead, search band, primary actions, POS tags.",
+        "canonical": "#173642",
+        "tonalRamp": [
+          "#0a1820",
+          "#0f252e",
+          "#173642",
+          "#254b59",
+          "#3a6372",
+          "#5d8592",
+          "#8eaab3",
+          "#c3d2d6"
+        ]
+      },
+      "indigo-deep": {
+        "role": "primary",
+        "displayName": "Deep Indigo",
+        "description": "Footer ground and warning band.",
+        "canonical": "#0f252e",
+        "tonalRamp": [
+          "#08151b",
+          "#0b1c24",
+          "#0f252e",
+          "#163640",
+          "#234a55",
+          "#3a606b",
+          "#63858c",
+          "#9ab0b5"
+        ]
+      },
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Dictionary Sheet",
+        "description": "Reading surface: input, rows, entry page, tables.",
+        "canonical": "#fbfcf8",
+        "tonalRamp": [
+          "#a8ada9",
+          "#c3c8c4",
+          "#d9dedb",
+          "#e9eeea",
+          "#fbfcf8",
+          "#fcfdfb",
+          "#fdfefc",
+          "#ffffff"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "description": "Page ground around the sheet; quiet tint base.",
+        "canonical": "#edf1eb",
+        "tonalRamp": [
+          "#6e7873",
+          "#8f9994",
+          "#b3bdb7",
+          "#d1d9d3",
+          "#edf1eb",
+          "#f3f5f0",
+          "#f8faf6",
+          "#fcfdfb"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Sumi Ink",
+        "description": "Primary text, headings, 1px/2px rules.",
+        "canonical": "#14272f",
+        "tonalRamp": [
+          "#061013",
+          "#0c181d",
+          "#14272f",
+          "#243b44",
+          "#3b555f",
+          "#5f7881",
+          "#95a6ab",
+          "#cbd4d6"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Slate Muted",
+        "description": "Secondary text, readings, placeholders (6.4:1 on sheet).",
+        "canonical": "#4c6066",
+        "tonalRamp": [
+          "#1e2a2d",
+          "#2f3d41",
+          "#415257",
+          "#4c6066",
+          "#657a80",
+          "#87999e",
+          "#b4c0c3",
+          "#dde3e4"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "description": "Borders, separators, table grids.",
+        "canonical": "#c6d1cc",
+        "tonalRamp": [
+          "#61706a",
+          "#7b8b84",
+          "#96a59e",
+          "#b0bdb7",
+          "#c6d1cc",
+          "#d5ddd9",
+          "#e4e9e6",
+          "#f1f4f2"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Rule Strong",
+        "description": "Decorative arrows only; never text.",
+        "canonical": "#99aca4",
+        "tonalRamp": [
+          "#46554f",
+          "#5e6e67",
+          "#788881",
+          "#8d9d96",
+          "#99aca4",
+          "#afbeb7",
+          "#c8d3ce",
+          "#e2e8e5"
+        ]
+      },
+      "vermilion": {
+        "role": "accent",
+        "displayName": "Vermilion",
+        "description": "Sense markers, active accents, via tags, contrast partner.",
+        "canonical": "#b33d28",
+        "tonalRamp": [
+          "#4c1409",
+          "#751f10",
+          "#962d1c",
+          "#a93522",
+          "#b33d28",
+          "#d26950",
+          "#e59a88",
+          "#f4d1c8"
+        ]
+      },
+      "yamabuki": {
+        "role": "secondary",
+        "displayName": "Yamabuki",
+        "description": "Search focus outline, さ/や tabs, stars, notes, keyword highlight.",
+        "canonical": "#d8a127",
+        "tonalRamp": [
+          "#5c3f05",
+          "#876111",
+          "#b1811d",
+          "#c89625",
+          "#d8a127",
+          "#e6bb59",
+          "#f0d58f",
+          "#f8ebca"
+        ]
+      },
+      "wakake": {
+        "role": "secondary",
+        "displayName": "Wakake",
+        "description": "か/ま tabs, primary-form marks, share of tag tints.",
+        "canonical": "#46745a",
+        "tonalRamp": [
+          "#183024",
+          "#284d3a",
+          "#39634c",
+          "#406b53",
+          "#46745a",
+          "#6d987f",
+          "#9dc0aa",
+          "#d3e4d9"
+        ]
+      },
+      "ai-blue": {
+        "role": "secondary",
+        "displayName": "Ai Blue",
+        "description": "あ/は tabs, links, xref boxes, explore chips.",
+        "canonical": "#2d5b7a",
+        "tonalRamp": [
+          "#0f2533",
+          "#193f54",
+          "#23526d",
+          "#285878",
+          "#2d5b7a",
+          "#5785a3",
+          "#8bb0c6",
+          "#c9deea"
+        ]
+      },
+      "fuji": {
+        "role": "secondary",
+        "displayName": "Fuji",
+        "description": "な/わ tabs, etymology boxes, wasei badge.",
+        "canonical": "#6f5b91",
+        "tonalRamp": [
+          "#2c213f",
+          "#44345b",
+          "#584773",
+          "#645180",
+          "#6f5b91",
+          "#927fb0",
+          "#b9accd",
+          "#e0d9ea"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Shippori Mincho B1 700",
+        "purpose": "Entry headwords and today's word; clamp(2.35rem, 6vw, 4rem), line-height 1.16."
+      },
+      "headline": {
+        "displayName": "Shippori Mincho B1 700",
+        "purpose": "View titles (今日の言葉, 検索結果, 定義検索); clamp(1.45rem, 3vw, 2rem)."
+      },
+      "title": {
+        "displayName": "Shippori Mincho B1 700",
+        "purpose": "Result headwords (1.7rem), home picks title (1.3rem), explore title (1.3rem)."
+      },
+      "body": {
+        "displayName": "Noto Sans JP variable (400–700)",
+        "purpose": "Definitions, examples, UI, labels; 1.04rem/1.85 capped at 74ch."
+      },
+      "label": {
+        "displayName": "Noto Sans JP variable (400–700)",
+        "purpose": "Tags, mode buttons, source links; floor 0.72rem (11.5px), never below 11px."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "state-fast",
+        "value": "120-160ms ease-out",
+        "purpose": "Hover/active tint, tab protrusion, arrow slide."
+      },
+      {
+        "name": "search-focus",
+        "value": "140ms ease-out",
+        "purpose": "Search box border + 3px yamabuki outline."
+      },
+      {
+        "name": "pulse-dot",
+        "value": "900ms ease-in-out infinite alternate",
+        "purpose": "Loading dot only; disabled under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Square indigo action used for opening today's word and prominent next steps.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">この項目を開く <span aria-hidden=\"true\">→</span></a>",
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; gap:0.4rem; padding:0.55rem 0.9rem; font-family:\"Noto Sans JP\",sans-serif; font-size:0.82rem; font-weight:500; line-height:1.5; color:#fbfcf8; background:#173642; border:1px solid #173642; border-radius:0; text-decoration:none; transition:background-color 130ms ease-out, border-color 130ms ease-out; } .ds-btn-primary:hover { background:#b33d28; border-color:#b33d28; } .ds-btn-primary:focus-visible { outline:2px solid currentColor; outline-offset:3px; }"
+    },
+    {
+      "name": "Outline action",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Square sheet action with ink border for secondary actions (load more, random, filters).",
+      "html": "<button type=\"button\" class=\"ds-btn-outline\">さらに表示</button>",
+      "css": ".ds-btn-outline { display:inline-flex; align-items:center; gap:0.4rem; padding:0.55rem 1.05rem; font-family:\"Noto Sans JP\",sans-serif; font-size:0.82rem; font-weight:500; letter-spacing:0.04em; line-height:1.5; color:#14272f; background:#fbfcf8; border:1px solid #14272f; border-radius:0; cursor:pointer; transition:background-color 130ms ease-out, color 130ms ease-out; } .ds-btn-outline:hover { background:#14272f; color:#fbfcf8; } .ds-btn-outline:focus-visible { outline:2px solid currentColor; outline-offset:3px; } .ds-btn-outline:disabled { opacity:0.55; cursor:not-allowed; }"
+    },
+    {
+      "name": "Search input",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "Large square search field on the indigo band; focus reveals a yamabuki outline and example chips.",
+      "html": "<div class=\"ds-search-box\" role=\"search\"><svg class=\"ds-search-icon\" width=\"20\" height=\"20\" viewBox=\"0 0 20 20\" fill=\"none\" aria-hidden=\"true\"><circle cx=\"8.7\" cy=\"8.7\" r=\"5.6\" stroke=\"currentColor\" stroke-width=\"1.5\"/><path d=\"m13 13 4.4 4.4\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"square\"/></svg><input class=\"ds-search-input\" type=\"search\" placeholder=\"ことば・読み・ローマ字で検索\" aria-label=\"検索\"></div>",
+      "css": ".ds-search-box { display:flex; align-items:center; height:4rem; background:#fbfcf8; color:#14272f; border:1px solid rgba(251,252,248,0.35); border-radius:0; } .ds-search-box:focus-within { border-color:#fbfcf8; outline:3px solid #d8a127; outline-offset:2px; } .ds-search-icon { flex:0 0 3.5rem; display:grid; place-items:center; color:#4c6066; margin:0 auto; } .ds-search-input { flex:1 1 auto; min-width:0; height:100%; padding:0 0.5rem; font-family:\"Noto Sans JP\",sans-serif; font-size:1.28rem; font-weight:500; color:#14272f; background:transparent; border:0; outline:none; } .ds-search-input::placeholder { color:#4c6066; opacity:1; }"
+    },
+    {
+      "name": "Search mode toggle",
+      "kind": "button",
+      "refersTo": "mode-active",
+      "description": "Flat two-state search mode switch: 語句 / 定義.",
+      "html": "<div class=\"ds-mode-toggle\" role=\"group\" aria-label=\"検索の種類\"><button type=\"button\" class=\"ds-mode-btn ds-mode-btn--active\" aria-pressed=\"true\">語句</button><button type=\"button\" class=\"ds-mode-btn\" aria-pressed=\"false\">定義</button></div>",
+      "css": ".ds-mode-toggle { display:inline-flex; border:1px solid rgba(251,252,248,0.3); background:#173642; } .ds-mode-btn { min-width:5.25rem; padding:0.45rem 1rem; font-family:\"Noto Sans JP\",sans-serif; font-size:0.82rem; font-weight:500; letter-spacing:0.08em; color:rgba(251,252,248,0.76); background:transparent; border:0; border-radius:0; cursor:pointer; } .ds-mode-btn + .ds-mode-btn { border-left:1px solid rgba(251,252,248,0.24); } .ds-mode-btn--active { background:#fbfcf8; color:#14272f; } .ds-mode-btn:focus-visible { outline:2px solid currentColor; outline-offset:3px; }"
+    },
+    {
+      "name": "Fore-edge kana tabs",
+      "kind": "nav",
+      "refersTo": "kana-tab",
+      "description": "Signature ten-row kana index: flat colour blocks that protrude when active.",
+      "html": "<ol class=\"ds-fore-edge\"><li><button type=\"button\" class=\"ds-tab\" data-row=\"あ\">あ</button></li><li><button type=\"button\" class=\"ds-tab\" data-row=\"か\" aria-current=\"true\">か</button></li><li><button type=\"button\" class=\"ds-tab\" data-row=\"さ\">さ</button></li><li><button type=\"button\" class=\"ds-tab\" data-row=\"た\">た</button></li><li><button type=\"button\" class=\"ds-tab\" data-row=\"な\">な</button></li><li><button type=\"button\" class=\"ds-tab\" data-row=\"は\">は</button></li><li><button type=\"button\" class=\"ds-tab\" data-row=\"ま\">ま</button></li><li><button type=\"button\" class=\"ds-tab\" data-row=\"や\">や</button></li><li><button type=\"button\" class=\"ds-tab\" data-row=\"ら\">ら</button></li><li><button type=\"button\" class=\"ds-tab\" data-row=\"わ\">わ</button></li></ol>",
+      "css": ".ds-fore-edge { display:flex; flex-direction:column; align-items:flex-end; gap:0.3rem; list-style:none; margin:0; padding:0; width:6rem; } .ds-tab { width:2.5rem; height:2.65rem; display:flex; align-items:center; justify-content:center; font-family:\"Shippori Mincho B1\",serif; font-size:1.12rem; font-weight:700; border:0; border-radius:0; cursor:pointer; transition:width 160ms ease-out, margin 160ms ease-out, font-size 160ms ease-out; } .ds-tab[data-row=\"あ\"],.ds-tab[data-row=\"は\"] { background:#2d5b7a; color:#fbfcf8; } .ds-tab[data-row=\"か\"],.ds-tab[data-row=\"ま\"] { background:#46745a; color:#fbfcf8; } .ds-tab[data-row=\"さ\"],.ds-tab[data-row=\"や\"] { background:#d8a127; color:#14272f; } .ds-tab[data-row=\"た\"],.ds-tab[data-row=\"ら\"] { background:#b33d28; color:#fbfcf8; } .ds-tab[data-row=\"な\"],.ds-tab[data-row=\"わ\"] { background:#6f5b91; color:#fbfcf8; } .ds-tab[aria-current=\"true\"] { width:3.125rem; margin-left:-0.625rem; font-size:1.35rem; outline:2px solid #14272f; outline-offset:2px; } .ds-tab:focus-visible { outline:2px solid currentColor; outline-offset:3px; }"
+    },
+    {
+      "name": "Position tag",
+      "kind": "chip",
+      "refersTo": "tag-pos",
+      "description": "Square filled label for part-of-speech information; misc/field/dialect/star tags use the same box with tints.",
+      "html": "<div class=\"ds-tag-row\"><span class=\"ds-tag ds-tag--pos\">名詞</span><span class=\"ds-tag ds-tag--misc\">話し言葉</span><span class=\"ds-tag ds-tag--star\">★</span></div>",
+      "css": ".ds-tag-row { display:flex; flex-wrap:wrap; gap:0.3rem; } .ds-tag { display:inline-flex; align-items:center; padding:0.1rem 0.42rem; font-family:\"Noto Sans JP\",sans-serif; font-size:0.7rem; font-weight:500; line-height:1.5; letter-spacing:0.02em; white-space:nowrap; border:1px solid transparent; border-radius:0; } .ds-tag--pos { background:#173642; color:#fbfcf8; border-color:#173642; } .ds-tag--misc { color:#14272f; background:rgba(216,161,39,0.18); border-color:rgba(216,161,39,0.65); } .ds-tag--star { color:#6b4700; background:rgba(216,161,39,0.34); border-color:#d8a127; font-weight:700; }"
+    },
+    {
+      "name": "Result row",
+      "kind": "custom",
+      "description": "Compact dictionary-row link: Mincho headword, reading, tags and definition snippet, separated by hairlines.",
+      "html": "<a class=\"ds-result-row\" href=\"#\"><span class=\"ds-result-main\"><span class=\"ds-result-term\" lang=\"ja\">食べる</span><span class=\"ds-result-reading\" lang=\"ja\">たべる</span><span class=\"ds-tag ds-tag--pos\">一段動詞</span></span><span class=\"ds-result-def\" lang=\"ja\">食物を口に入れ、かんで飲み込む。</span><span class=\"ds-result-arrow\" aria-hidden=\"true\">→</span></a>",
+      "css": ".ds-result-row { display:grid; grid-template-columns:minmax(8rem,12.5rem) minmax(0,1fr) 1.25rem; align-items:start; gap:0 1.25rem; padding:1rem 0.5rem; color:#14272f; text-decoration:none; border-bottom:1px solid #c6d1cc; transition:background-color 120ms ease-out; } .ds-result-row:hover { background:rgba(23,54,66,0.05); } .ds-result-row:focus-visible { outline:2px solid currentColor; outline-offset:3px; } .ds-result-main { display:flex; flex-direction:column; align-items:flex-start; } .ds-result-term { font-family:\"Shippori Mincho B1\",serif; font-size:1.7rem; font-weight:700; line-height:1.25; } .ds-result-reading { margin-top:0.15rem; font-family:\"Noto Sans JP\",sans-serif; font-size:0.82rem; color:#4c6066; } .ds-result-def { font-family:\"Noto Sans JP\",sans-serif; font-size:0.92rem; line-height:1.72; padding-top:0.18rem; } .ds-result-arrow { color:#99aca4; text-align:center; padding-top:0.4rem; }"
+    },
+    {
+      "name": "Entry header",
+      "kind": "custom",
+      "description": "Dictionary-page headword block: large Mincho term, tracked reading, flags and variant line.",
+      "html": "<header class=\"ds-entry-head\"><h1 class=\"ds-entry-term\" lang=\"ja\">掲示</h1><p class=\"ds-entry-reading\" lang=\"ja\">けいじ</p><div class=\"ds-tag-row\"><span class=\"ds-tag ds-tag--star\">★</span></div></header>",
+      "css": ".ds-entry-head { padding-bottom:1.1rem; border-bottom:1px solid #c6d1cc; } .ds-entry-term { margin:0; font-family:\"Shippori Mincho B1\",serif; font-size:clamp(2.35rem,6vw,4rem); font-weight:700; line-height:1.16; letter-spacing:0.01em; color:#14272f; } .ds-entry-reading { margin:0.4rem 0 0; font-family:\"Noto Sans JP\",sans-serif; font-size:0.98rem; font-weight:500; letter-spacing:0.08em; color:#4c6066; } .ds-tag-row { display:flex; gap:0.35rem; margin-top:0.65rem; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Fore-Edge Index",
+    "overview": "Supaidex borrows its visual world from a physical Japanese 国語辞典: a cool, thin-paper page dense with Mincho headwords and restrained rules, and the coloured thumb tabs on its fore edge. The site is a working dictionary first; the world enters through a committed indigo shell and paper ground, a five-colour kana-row index that visibly protrudes at the edge of the results sheet, and the typographic contrast between Shippori Mincho B1 headwords and Noto Sans JP definitions.\n\nThe default it refuses is Jisho's neutral link list and the generic SaaS search shell. It also avoids the cream-paper + serif + terracotta look that Japanese-themed sites default to: the paper is a cool pale celadon-grey, the shell is deep indigo, and the saturated colour belongs to the kana tabs as functional navigation. There are no rounded cards, no drop shadows, and no gradients; depth comes from paper/sheet contrast, hairlines, and flat tinted fields.",
+    "keyCharacteristics": [
+      "Deep indigo masthead/search band and footer enclosing a cool paper ground with a lighter dictionary sheet.",
+      "Ten flat, full-colour kana-row tabs (あ〜わ) that cycle through 藍・若竹・山吹・朱・藤 and protrude when active.",
+      "Shippori Mincho B1 700 for headwords and titles; Noto Sans JP for definitions, controls, and metadata.",
+      "Hairline rules, square corners, flat tinted boxes, and compact dictionary-row density.",
+      "One authored interaction: the active fore-edge tab and the focus outline on the search box."
+    ],
+    "rules": [
+      {
+        "name": "The Five-Tab Rule",
+        "body": "Saturated colour fields belong to the fore-edge kana tabs (and their small tag echoes). Do not tint the page ground or scatter accent gradients; the shell is indigo, the page is paper, and colour marks position and state.",
+        "section": "colors"
+      },
+      {
+        "name": "The Headword Rule",
+        "body": "Headwords are always Shippori Mincho B1 700; readings are always Noto Sans JP, slightly smaller, muted, and tracked out. Never set a Japanese headword in the sans stack.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do keep the page on cool paper #edf1eb with a lighter sheet #fbfcf8 and an indigo #173642 shell; put the primary reading material on the sheet.",
+      "Do keep all corners at 0px; use 1px #c6d1cc rules and 2px ink section rules for structure.",
+      "Do set every headword in Shippori Mincho B1 700 and every control/definition in Noto Sans JP.",
+      "Do keep functional text at ≥11px (0.72rem is the label floor) and preserve 4.5:1 contrast for muted/placeholder text.",
+      "Do use the five tab colours only on the kana tabs and their small tag/box echoes; let the active tab protrude and outline in ink.",
+      "Do cap reading measure at ~74ch and keep mobile free of horizontal overflow at 360px.",
+      "Do keep the AI-generated warning visible in the footer and on every entry, with Jitendex/JMdict/Tatoeba attribution intact.",
+      "Do reveal the example-chip row on search focus and keep `/` and Escape working as keyboard accelerators."
+    ],
+    "donts": [
+      "Don't add rounded cards, drop shadows, gradients, glass blur, or coloured glow halos.",
+      "Don't use a one-sided border bar on boxes; use full borders and flat tints.",
+      "Don't use stock emoji or Unicode glyphs as UI icons; use the inline stroke SVGs (search, clear, book, dice, copy, arrow, external).",
+      "Don't use warm cream paper or terracotta as the dominant palette; the ground is cool celadon-grey and the accent is a precise vermilion.",
+      "Don't set Japanese headwords in sans, or drop ruby/labels below legible sizes.",
+      "Don't turn the fore-edge tabs into decorative pills or hide them on mobile; they are the signature navigation.",
+      "Don't fabricate definitions, counts, or attribution in UI copy; all numbers come from `dict/meta.json` or the build."
+    ]
+  }
+}
