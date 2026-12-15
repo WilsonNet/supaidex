@@ -993,6 +993,81 @@ def main() -> None:
         pool = [seq for seq, _ in pool_candidates]
     print(f"pool candidates: {len(pool_candidates)}, pool: {len(pool)}", flush=True)
 
+    # ---- SEO static entry pages ------------------------------------------------
+    # Static, crawlable pages cover the word-of-the-day pool plus every kana-row top
+    # entry (2k+ common words), with same-reading peers precomputed for internal links.
+    seo_sequences = sorted(
+        set(pool)
+        | {int(record[0]) for records in browse_rows.values() for record in records}
+    )
+    reading_groups: dict[str, list[int]] = defaultdict(list)
+    for seq in seo_sequences:
+        info = summaries.get(seq)
+        if info is None:
+            continue
+        reading_groups[norm_word(info["reading"] or info["term"])].append(seq)
+    seo_set = set(seo_sequences)
+    seo_entry_data: dict[int, dict] = {}
+    for mapping in entries_by_bucket.values():
+        for seq_str, data in mapping.items():
+            seq = int(seq_str)
+            if seq in seo_set:
+                seo_entry_data[seq] = data
+
+    def peer_key(peer: int) -> tuple:
+        info = summaries[peer]
+        return (
+            -info["score"],
+            0 if "★" in info["flags"] else 1,
+            len(info["term"]),
+            peer,
+        )
+
+    seo_entries: dict[str, dict] = {}
+    for seq in seo_sequences:
+        info = summaries.get(seq)
+        data = seo_entry_data.get(seq)
+        if info is None or data is None:
+            continue
+        reading_key = norm_word(info["reading"] or info["term"])
+        peers = [peer for peer in reading_groups.get(reading_key, []) if peer != seq]
+        peers.sort(key=peer_key)
+        same_reading = []
+        for peer in peers[:6]:
+            pinfo = summaries[peer]
+            same_reading.append(
+                [
+                    peer,
+                    pinfo["term"],
+                    pinfo["reading"],
+                    pinfo["flags"],
+                    pinfo["pos"],
+                    pinfo["short"],
+                ]
+            )
+        seo_entries[str(seq)] = {
+            "seq": seq,
+            "term": info["term"],
+            "reading": info["reading"],
+            "flags": info["flags"],
+            "pos": info["pos"],
+            "short": info["short"],
+            "rows": data["r"],
+            "h": data["h"],
+            "sameReading": same_reading,
+        }
+    seo_payload = {
+        "sequences": [seq for seq in seo_sequences if str(seq) in seo_entries],
+        "entries": seo_entries,
+    }
+    seo_raw = json.dumps(seo_payload, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    (out / "seo.json").write_bytes(seo_raw)
+    print(
+        f"SEO static pages: {len(seo_payload['sequences'])} sequences, seo.json raw "
+        f"{len(seo_raw)/1e6:.2f} MB",
+        flush=True,
+    )
+
     # ---- definition bigram index + docs table -------------------------------
     import gzip as gzip_mod
 

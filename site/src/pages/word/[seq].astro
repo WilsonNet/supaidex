@@ -1,0 +1,321 @@
+---
+import '../../styles/global.css';
+import SiteFooter from '../../components/SiteFooter.astro';
+import SiteHead from '../../components/SiteHead.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import {
+  BASE_PATH,
+  HOME_URL,
+  KANA_ROWS,
+  entryDescription,
+  entryLabel,
+  entryTitle,
+  getMeta,
+  getSeo,
+  getStaticSeqSet,
+  kanaRowFromReading,
+  popularLinks,
+  rewriteEntryHtml,
+  wordPath,
+  wordUrl,
+} from '../../lib/dictionary';
+
+export function getStaticPaths() {
+  return getSeo().sequences.map((seq) => ({ params: { seq: String(seq) } }));
+}
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const seq = Number(Astro.params.seq);
+const seo = getSeo();
+const meta = getMeta();
+const entry = seo.entries[String(seq)];
+if (!entry) throw new Error(`missing SEO entry ${seq}`);
+const staticSet = getStaticSeqSet();
+const canonical = wordUrl(seq);
+const title = entryTitle(entry);
+const description = entryDescription(entry);
+const html = rewriteEntryHtml(entry.h);
+const activeRow = kanaRowFromReading(entry.reading || entry.term);
+const exploreReading = entry.reading || entry.term;
+const kanji = [...new Set([...entry.term].filter((ch) => /[\u3400-\u9fff\u3005]/.test(ch)))].slice(0, 6);
+const flags = entry.flags.split(/\s+/).filter(Boolean);
+const variants = entry.rows.filter(
+  (row) => !(row[0] === entry.term && row[1] === entry.reading),
+);
+const related = entry.sameReading;
+const otherPopular = popularLinks(14).filter((link) => link.seq !== seq).slice(0, 12);
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage',
+      '@id': `${canonical}#webpage`,
+      url: canonical,
+      name: title,
+      description,
+      inLanguage: 'ja',
+      isPartOf: { '@id': `${HOME_URL}#website` },
+      breadcrumb: { '@id': `${canonical}#breadcrumb` },
+      mainEntity: { '@id': `${canonical}#term` },
+    },
+    {
+      '@type': 'DefinedTerm',
+      '@id': `${canonical}#term`,
+      name: entry.term,
+      alternateName: entry.reading || entry.term,
+      description: entry.short || description,
+      url: canonical,
+      inLanguage: 'ja',
+      inDefinedTermSet: {
+        '@type': 'DefinedTermSet',
+        name: 'Supaidex 国語辞典',
+        url: HOME_URL,
+        inLanguage: 'ja',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': `${canonical}#breadcrumb`,
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Supaidex 国語辞典', item: HOME_URL },
+        { '@type': 'ListItem', position: 2, name: entryLabel(entry), item: canonical },
+      ],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${HOME_URL}#website`,
+      name: 'Supaidex',
+      url: HOME_URL,
+      inLanguage: 'ja',
+    },
+  ],
+};
+
+function tagMarkup(value: string): string {
+  return value
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((token) => {
+      const cls = token === '★' ? 'tag tag--star' : 'tag tag--flag';
+      return `<span class="${cls}">${token.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')}</span>`;
+    })
+    .join('');
+}
+
+function posMarkup(value: string): string {
+  return value
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 3)
+    .map((label) => `<span class="tag tag--pos">${label.replaceAll('&', '&amp;').replaceAll('<', '&lt;')}</span>`)
+    .join('');
+}
+---
+
+<!doctype html>
+<html lang="ja">
+  <head>
+    <SiteHead
+      title={title}
+      description={description}
+      canonical={canonical}
+      jsonLd={jsonLd}
+      type="article"
+      robots="index, follow, max-image-preview:large"
+    />
+  </head>
+  <body class="min-h-screen bg-paper font-gothic text-ink antialiased">
+    <a
+      href="#entry-term"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[100] focus:bg-sheet focus:px-4 focus:py-2 focus:text-ink"
+    >
+      本文へスキップ
+    </a>
+
+    <SiteHeader interactive={false} />
+
+    <section class="search-band bg-indigo text-sheet" aria-label="辞書検索">
+      <div class="mx-auto max-w-[1320px] px-4 pb-4 pt-1 sm:px-6 sm:pb-5 lg:px-8">
+        <form role="search" class="m-0" action={base} method="get" autocomplete="off">
+          <div class="search-box flex h-14 items-stretch border border-sheet/35 bg-sheet text-ink sm:h-16">
+            <span class="grid w-11 shrink-0 place-items-center text-muted sm:w-14" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <circle cx="8.7" cy="8.7" r="5.6" stroke="currentColor" stroke-width="1.5" />
+                <path d="m13 13 4.4 4.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="square" />
+              </svg>
+            </span>
+            <label for="entry-search-q" class="sr-only">Supaidex でことばを検索</label>
+            <input
+              id="entry-search-q"
+              name="q"
+              type="search"
+              inputmode="search"
+              placeholder="ことば・読み・ローマ字で検索"
+              class="min-w-0 flex-1 bg-transparent px-1 font-gothic text-[1.02rem] font-medium text-ink placeholder:text-muted focus:outline-none sm:px-2 sm:text-[1.28rem]"
+            />
+            <button
+              type="submit"
+              class="shrink-0 border-l border-rule bg-sheet px-4 font-gothic text-[0.8rem] font-medium tracking-[0.06em] text-ink transition-colors hover:bg-indigo hover:text-sheet"
+            >
+              検索
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <div class="mx-auto max-w-[1320px] px-3 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_56px]">
+        <main class="order-2 min-h-[58vh] min-w-0 border border-rule bg-sheet px-4 py-5 sm:px-7 sm:py-7 lg:order-1">
+          <nav class="breadcrumb" aria-label="パンくずリスト">
+            <ol>
+              <li><a href={base}>Supaidex 国語辞典</a></li>
+              <li aria-current="page">{entryLabel(entry)}</li>
+            </ol>
+          </nav>
+
+          <article class="entry" aria-labelledby="entry-term">
+            <header class="entry-head">
+              <div class="entry-title">
+                <h1 id="entry-term" class="entry-term" lang="ja">{entry.term}</h1>
+                {entry.reading && entry.reading !== entry.term && <p class="entry-reading" lang="ja">{entry.reading}</p>}
+                {flags.length > 0 && (
+                  <div class="entry-flags" set:html={tagMarkup(entry.flags)} />
+                )}
+              </div>
+              {variants.length > 0 && (
+                <div class="entry-variants">
+                  <span class="entry-variants-label">別表記</span>
+                  {variants.map((row, index) => (
+                    <span class="entry-variant">
+                      <span class="entry-variant-term" lang="ja">{row[0]}</span>
+                      {row[1] && row[1] !== row[0] && <span>（{row[1]}）</span>}
+                      {row[2] && index > 0 && <span class="entry-variant-flag">{row[2]}</span>}
+                    </span>
+                  ))}
+                </div>
+              )}
+            </header>
+
+            <div class="entry-body" set:html={html} />
+
+            <section class="entry-explore" aria-labelledby="explore-title">
+              <div class="explore-head">
+                <h2 id="explore-title" class="explore-title">この言葉から広がる</h2>
+                <div class="explore-chips">
+                  <a
+                    class="explore-chip"
+                    href={`${base}?q=${encodeURIComponent(exploreReading)}`}
+                  >
+                    読み「{exploreReading}」で検索
+                  </a>
+                  {kanji.map((ch) => (
+                    <a class="explore-chip" href={`${base}?q=${encodeURIComponent(ch)}`}>「{ch}」で始まる語</a>
+                  ))}
+                </div>
+              </div>
+
+              <div class="related-block">
+                <div class="related-head">
+                  <h3 class="subhead">
+                    同じ読みのことば
+                    {related.length > 0 && <span class="related-count">{related.length}語</span>}
+                  </h3>
+                  <a class="related-all" href={`${base}?q=${encodeURIComponent(exploreReading)}`}>
+                    読みで検索 <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+                {related.length > 0 ? (
+                  <ol class="result-list">
+                    {related.map(([peerSeq, term, reading, flagsText, posText, short]) => (
+                      <li class="result-item">
+                        <a
+                          class="result-row result-row--snippet"
+                          href={staticSet.has(peerSeq) ? wordPath(peerSeq) : `${BASE_PATH}?entry=${peerSeq}`}
+                        >
+                          <div class="result-main">
+                            <div class="result-head">
+                              <span class="result-term" lang="ja">{term}</span>
+                              {reading && reading !== term && <span class="result-reading" lang="ja">{reading}</span>}
+                            </div>
+                            {(flagsText || posText) && (
+                              <div class="result-meta" set:html={`${tagMarkup(flagsText)}${posMarkup(posText)}`} />
+                            )}
+                          </div>
+                          <p class="result-def" lang="ja">{short}</p>
+                          <span class="result-arrow" aria-hidden="true">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                              <path d="M3 8h9M8.5 3.8 12.7 8l-4.2 4.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+                            </svg>
+                          </span>
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                ) : (
+                  <p class="related-empty">ほかに同じ読みの登録はありません。</p>
+                )}
+              </div>
+
+              <a class="btn-outline explore-again" href={`${base}?q=${encodeURIComponent(entry.term)}`}>
+                Supaidex の検索・今日の言葉・おまかせへ
+              </a>
+            </section>
+
+            <aside class="entry-ai-note" aria-label="注意">
+              Supaidex は AI が生成した定義を使う非公式の学習用国語辞典です。内容には誤りや不足が含まれる場合があります。重要な判断には信頼できる国語辞典や原典を確認してください。
+              <br />
+              出典: Jitendex © Stephen Kraus（CC BY-SA 4.0）、JMdict © EDRDG、Tatoeba 例文（CC BY 2.0 FR）。
+              この項目のデータ: リビジョン {meta.revision} / Jitendex {meta.source.revision} ベース。
+            </aside>
+          </article>
+
+          <nav class="home-popular entry-popular" aria-label="ほかの言葉">
+            <div class="home-picks-head">
+              <h2 class="home-picks-title">ほかの言葉</h2>
+              <span class="picks-note">気になる言葉を開いてみる</span>
+            </div>
+            <ul class="popular-list">
+              {otherPopular.map((link) => (
+                <li>
+                  <a class="popular-link" href={wordPath(link.seq)}>
+                    <span class="popular-term" lang="ja">{link.term}</span>
+                    {link.reading && link.reading !== link.term && (
+                      <span class="popular-reading" lang="ja">{link.reading}</span>
+                    )}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </main>
+
+        <aside class="order-1 min-w-0 lg:order-2" aria-label="五十音の小口見出し">
+          <nav class="fore-edge" aria-label="五十音から探す">
+            <ol class="fore-edge-tabs">
+              {
+                KANA_ROWS.map((row) => (
+                  <li>
+                    <a
+                      class="tab"
+                      data-row={row}
+                      href={`${base}?row=${encodeURIComponent(row)}`}
+                      aria-current={row === activeRow ? 'true' : undefined}
+                      aria-label={`${row}行のことば`}
+                    >
+                      {row}
+                    </a>
+                  </li>
+                ))
+              }
+            </ol>
+          </nav>
+        </aside>
+      </div>
+    </div>
+
+    <SiteFooter />
+  </body>
+</html>

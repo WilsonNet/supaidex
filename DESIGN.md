@@ -242,8 +242,10 @@ No side-stripe boxes, no angled cuts, no geometric masks.
 - **Shape:** Top 2px ink rule; title "この言葉から広がる" in Mincho 1.3rem; flat square explore chips (ai-blue tint/border, 0.74rem) for reading and kanji search; related list reuses result rows with a 1px rule header showing count and "読みで検索 →"; outline random button at the end.
 - **Behavior:** Same-reading list loads from one exact-key shard asynchronously and never blocks the entry.
 
-### Home picks, footer, states
-- **Home picks:** "拾い読み" heading in Mincho 1.3rem with hairline rule; six daily result rows from browse data.
+### Home picks, popular words, footer, states
+- **Home picks:** "拾い読み" heading in Mincho 1.3rem with hairline rule; six daily result rows from browse data, linked to static `/word/<seq>/` pages.
+- **Popular words:** "主な言葉/ほかの言葉" hairline section with flat square paper-tint chips (Mincho term 0.98rem + muted reading 0.72rem); hovering shows an ai-blue border and 7% tint. Every static entry page carries 12 popular links for crawl paths and browsing.
+- **Static entry pages:** SSR copy of the entry view shares the same shell, search band (GET form to `/supaidex/`), breadcrumb, kana tabs, entry body, explore block and footer without JS; only the interactive home/search shell loads the 13 KB JS module.
 - **Footer:** Deep indigo band; AI warning in yamabuki-tinted full-border box, three-column credits and links in sheet/80 at 0.74rem.
 - **States:** Loading uses a pulsing vermilion dot and muted text; empty states are left-aligned max 44rem blocks with Mincho title, muted explanation, and outline actions; errors include retry and home.
 

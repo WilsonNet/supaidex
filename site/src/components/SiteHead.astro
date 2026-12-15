@@ -1,0 +1,57 @@
+---
+import { SITE_ORIGIN } from '../lib/dictionary';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical: string;
+  dictBase?: string;
+  jsonLd?: unknown;
+  type?: 'website' | 'article';
+  image?: string;
+  robots?: string;
+}
+
+const rawBase = import.meta.env.BASE_URL;
+const base = rawBase.endsWith('/') ? rawBase : `${rawBase}/`;
+const {
+  title,
+  description,
+  canonical,
+  dictBase,
+  jsonLd,
+  type = 'website',
+  image = `${SITE_ORIGIN}${base}og-image.png`,
+  robots = 'index, follow, max-image-preview:large',
+} = Astro.props;
+const jsonText = jsonLd ? JSON.stringify(jsonLd).replaceAll('<', '\\u003c') : null;
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="light" />
+<meta name="theme-color" content="#173642" />
+{dictBase && <meta name="dict-base" content={dictBase} />}
+<meta name="site-base" content={base} />
+<title>{title}</title>
+<meta name="description" content={description} />
+<meta name="robots" content={robots} />
+<link rel="canonical" href={canonical} />
+<link rel="alternate" hreflang="ja" href={canonical} />
+<link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+<link rel="stylesheet" href={`${base}fonts/fonts.css`} />
+<meta property="og:site_name" content="Supaidex" />
+<meta property="og:locale" content="ja_JP" />
+<meta property="og:type" content={type} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={image} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Supaidex — 日本語 国語辞典" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
+{jsonText && <script type="application/ld+json" set:html={jsonText} />}

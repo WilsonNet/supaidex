@@ -148,6 +148,32 @@ home-mobile, search, search-mobile, entry, entry-mobile, def; file pass: 0 findi
 8. **Search input click dead-action check:** focusing/clicking search now reveals a compact
    example-chip assist row (useful + first-viewport tool passes "answers a click").
 
+### SEO audit (2026-12-15)
+
+Implemented on top of the existing site; full record in [`docs/seo.md`](seo.md).
+
+- **Static pages:** `tools/site_data.py` now emits `site/public/dict/seo.json` for 2,266
+  common sequences (word-of-the-day pool + kana-row browse top entries); Astro generates
+  `/supaidex/word/<seq>/index.html` with full entry HTML, same-reading/other-popular
+  links, breadcrumb, GET search form, footer/AI warning, no JS dependency. Astro build:
+  2,267 pages in ~3.7 s locally; word pages 33.5 MB raw.
+- **SSR home:** real `<h1>`, intro, feature list, 20 popular-word static links, stats,
+  noscript note. JS app still hydrates and adds the same 主な言葉 links/picks (verified
+  live-local: 20 popular links, 6 picks pointing to `/supaidex/word/<seq>/`, no SSR
+  fallback left after boot).
+- **Metadata:** unique titles/descriptions for all 2,266 entries (0 duplicate titles/
+  descriptions; all descriptions 40–160 chars), canonical per page, robots index/follow,
+  hreflang ja, Open Graph/Twitter cards with `og-image.png` (1200×630, 107 KB).
+- **Structured data:** JSON-LD parses on every page (`WebPage`, `DefinedTerm`,
+  `BreadcrumbList`, `WebSite` on entries; `WebSite` + `SearchAction` + `DefinedTermSet`
+  on home).
+- **Crawl:** `robots.txt` + `sitemap.xml` (2,267 unique URLs, home first, lastmod
+  `2026-12-15`); 0 links to missing static pages; 0 missing media; all xref/media URLs
+  rewritten to `/supaidex/` paths (checked 406 xref-bearing entries and 2 media-bearing
+  entries plus full regex scan of built pages).
+- **Detector:** 0 findings on home 1440/390, static entry 1440/390 after capping
+  `.entry-ai-note` at 78ch and tightening description text.
+
 ### Performance notes (live, 2026-12-15)
 
 - Initial site JS 39 KB raw / 13 KB gzip; CSS 37 KB raw / 8 KB gzip; HTML ~4 KB gzip.

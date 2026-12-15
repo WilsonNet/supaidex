@@ -1,5 +1,8 @@
 const metaDict = document.querySelector<HTMLMetaElement>('meta[name="dict-base"]');
 const DICT_BASE = metaDict?.content ?? '/dict/';
+const metaSiteBase = document.querySelector<HTMLMetaElement>('meta[name="site-base"]');
+const rawSiteBase = metaSiteBase?.content ?? '/supaidex/';
+const SITE_BASE = rawSiteBase.endsWith('/') ? rawSiteBase : `${rawSiteBase}/`;
 
 type Mode = 'word' | 'def';
 
@@ -1157,9 +1160,10 @@ function posHtml(pos: string): string {
 function resultRowHtml(
   item: ResultItem,
   from: Route,
-  options: { placeholderSnippet?: boolean } = {},
+  options: { placeholderSnippet?: boolean; staticLinks?: boolean } = {},
 ): string {
-  const href = entryHref(item.seq, from);
+  const href = options.staticLinks ? `${SITE_BASE}word/${item.seq}/` : entryHref(item.seq, from);
+  const entryAttr = options.staticLinks ? '' : ` data-entry="${item.seq}"`;
   const metaTags: string[] = [];
   if (item.flags) metaTags.push(tagHtml(item.flags));
   if (item.pos) metaTags.push(posHtml(item.pos));
@@ -1173,7 +1177,7 @@ function resultRowHtml(
     defBlock = `<p class="result-def" data-snippet-for="${item.seq}" lang="ja"></p>`;
   }
   return `<li class="result-item">
-    <a class="result-row${hasSnippet || options.placeholderSnippet ? ' result-row--snippet' : ''}" href="${esc(href)}" data-entry="${item.seq}">
+    <a class="result-row${hasSnippet || options.placeholderSnippet ? ' result-row--snippet' : ''}" href="${esc(href)}"${entryAttr}>
       <div class="result-main">
         <div class="result-head">
           <span class="result-term" lang="ja">${esc(item.term)}</span>
@@ -1192,13 +1196,14 @@ function resultRowHtml(
 function resultListHtml(
   items: ResultItem[],
   from: Route,
-  options: { placeholderSnippet?: boolean; snippetLimit?: number } = {},
+  options: { placeholderSnippet?: boolean; snippetLimit?: number; staticLinks?: boolean } = {},
 ): string {
   const limit = options.snippetLimit ?? 12;
   return `<ol class="result-list">${items
     .map((item, index) =>
       resultRowHtml(item, from, {
         placeholderSnippet: options.placeholderSnippet === true && index < limit,
+        staticLinks: options.staticLinks === true,
       }),
     )
     .join('')}</ol>`;
@@ -1278,7 +1283,7 @@ function rowName(row: string): string {
 // Views
 
 async function renderHome(token: number): Promise<void> {
-  document.title = 'Supaidex — 日本語 国語辞典';
+  document.title = 'Supaidex — 日本語 国語辞典｜無料で引ける学習辞典';
   setActiveRow(null);
   setStatus(`全 ${compactCount(meta?.counts.sequences ?? 211900)} 語を収録`);
   const current = route;
@@ -1392,11 +1397,37 @@ async function loadHomePicks(token: number, dayNumber: number): Promise<void> {
       return;
     }
     const context: Route = { q: '', mode: 'word', row: null, entry: null };
+    const popular: string[] = [];
+    const popularSeen = new Set<number>();
+    for (const row of rows) {
+      const list = data.rows[row];
+      if (!list) continue;
+      for (const record of list.slice(0, 2)) {
+        if (popularSeen.has(record[0])) continue;
+        popularSeen.add(record[0]);
+        popular.push(
+          `<li><a class="popular-link" href="${esc(`${SITE_BASE}word/${record[0]}/`)}"><span class="popular-term" lang="ja">${esc(record[1])}</span>${
+            record[2] && record[2] !== record[1]
+              ? `<span class="popular-reading" lang="ja">${esc(record[2])}</span>`
+              : ''
+          }</a></li>`,
+        );
+        if (popular.length >= 20) break;
+      }
+      if (popular.length >= 20) break;
+    }
     container.innerHTML = `<div class="home-picks-head">
         <h2 class="home-picks-title">拾い読み</h2>
         <span class="picks-note">気になる言葉を開いて、言葉の散歩へ</span>
       </div>
-      ${resultListHtml(picks, context)}`;
+      ${resultListHtml(picks, context, { staticLinks: true })}
+      <nav class="home-popular" aria-labelledby="home-popular-title">
+        <div class="home-picks-head">
+          <h2 id="home-popular-title" class="home-picks-title">主な言葉</h2>
+          <span class="picks-note">気になる言葉から引いてみる</span>
+        </div>
+        <ul class="popular-list">${popular.join('')}</ul>
+      </nav>`;
   } catch {
     if (token === renderToken) {
       const container = document.getElementById('home-picks');

@@ -77,6 +77,8 @@ dict/
 │   └── top/<hex>.json        top 36 records for common single-character queries
 ├── entries/<bucket>.json     917 buckets keyed by floor(sequence / 2048); full parsed
 │                             HTML + row metadata; avg 25 KB gzip, p95 33.5 KB
+├── seo.json                  2,266 static-page entries: HTML, rows and same-reading
+│                             peers for Astro SSR (4.4 MB raw, build-only, gitignored)
 ├── defs/
 │   ├── docs.json             211,900 seq/term/reading/flags/pos arrays (3.0 MB gzip,
 │   │                         loaded lazily only in definition mode)
@@ -116,7 +118,10 @@ Key techniques:
 
 ### Code splitting and assets
 
-- Astro static output ships one HTML page, one CSS file and one JS module:
+- Astro static output ships one interactive HTML page, one CSS file and one JS module,
+  plus **2,266 static entry pages** `/word/<seq>/`, `sitemap.xml` (2,267 URLs),
+  `robots.txt` and `og-image.png`. Entry pages have no JS bundle; they share the CSS/fonts
+  and use a GET search form that submits to the app (`?q=`).
   CSS 37 KB raw / ~8 KB gzip; JS 39 KB raw / ~13 KB gzip (build output; hashes vary).
   Font stylesheet is 111 KB raw / 30 KB gzip; the browser downloads only Shippori slices
   for glyphs actually on the page (122 slices total, 5.4 MB on disk).
@@ -136,9 +141,9 @@ Key techniques:
 
 ### GitHub Pages constraints
 
-- Raw generated site is ~394 MB (dict ~381 MB, fonts ~13 MB), under the 1 GB published
-  limit; it compresses well in transit. The repository does not store generated data
-  (`site/public/dict/` and `site/public/fonts/` are gitignored).
+- Raw generated site is ~438 MB (dict ~394 MB, fonts, 2,266 static word pages ~34 MB),
+  under the 1 GB published limit; it compresses well in transit. The repository does not
+  store generated data (`site/public/dict/` and `site/public/fonts/` are gitignored).
 - Bandwidth soft limit 100 GB/month: page loads and per-query assets are small; no
   analytics; shards are immutable and cacheable.
 - Pages pipeline `.github/workflows/pages.yml`: Python install → fetch pinned source →
@@ -157,6 +162,19 @@ Key techniques:
   definition search in a fresh session must also download the 3.0 MB gzip docs table.)
 - **Repo rename:** GitHub repository, package, CLI, zips, docs and site all use
   `supaidex` / `Supaidex`; live URL is `https://wilsonnet.github.io/supaidex/`.
+
+## SEO
+
+The home page is server-rendered with real content and popular-word links; 2,266 common
+entries (word-of-the-day pool + kana-row browse tops) are statically generated at
+`/supaidex/word/<seq>/` with full definitions, same-reading/related links, GET search form
+and approved footer. Each page and the home carry unique titles/descriptions, canonical
+URLs, OG/Twitter cards (`og-image.png` 1200×630), JSON-LD (`WebSite` + `SearchAction`,
+`DefinedTermSet`, `DefinedTerm`, `BreadcrumbList`, `WebPage`), `hreflang="ja"`, and
+`robots.txt` + `sitemap.xml` (2,267 URLs). Full implementation, selection criteria, audit
+results, and owner-side next steps (Search Console submission, backlinks) are in
+[`docs/seo.md`](seo.md). Rebuild SEO artifacts with `tools/site_data.py` (writes
+`seo.json`) and `pnpm build`; validate unique metadata/sitemap/JSON-LD after changes.
 
 ## Toolchain
 

@@ -24,6 +24,11 @@ All notable changes to Supaidex are documented here. The format follows
   snippets, focus search suggestions. Deployed by `.github/workflows/pages.yml`.
   `PRODUCT.md`, `.impeccable/surfaces/site-src-pages-index-astro.md`, `docs/site.md`,
   `docs/site-review.md` record product/search/design/review.
+- SEO: SSR home content, 2,266 static entry pages `/word/<seq>/` (pool + kana-row tops
+  via generated `seo.json`), static popular/same-reading links, unique titles/descriptions,
+  canonicals, `hreflang=ja`, Open Graph/Twitter cards + `og-image.png`, JSON-LD (`WebSite`
+  + `SearchAction`, `DefinedTermSet`, `DefinedTerm`, `BreadcrumbList`, `WebPage`),
+  `robots.txt`, `sitemap.xml` (2,267 URLs). Documented/audited in `docs/seo.md`.
 - Full port pipeline (`tools/full_port.py`, `tools/full_repair.py`), salvage + retry
   handling, and `docs/full-port.md`.
 - Review handoff for future models: `AGENTS.md`, `docs/review-handbook.md`,
